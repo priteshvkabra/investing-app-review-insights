@@ -2,40 +2,55 @@
  "app": "groww",
  "app_name": "Groww",
  "trigger": "manual",
- "generated_at": "2026-12-19T19:44:27Z",
- "fetched": 4028,
- "new_or_edited": 4028,
+ "generated_at": "2026-12-19T19:47:01Z",
+ "fetched": 238,
+ "new_or_edited": 0,
  "window": {
-  "start": "2026-12-13T01:14:27.266451+05:30",
-  "end": "2026-12-20T01:14:27.266451+05:30"
+  "start": "2026-12-12",
+  "end": "2026-12-18"
  },
+ "data_through": "2026-12-18",
  "summary": {
-  "reviews": 726,
-  "avg_rating": 4.45,
+  "reviews": 810,
+  "avg_rating": 4.46,
   "stars": {
-   "1": 65,
+   "1": 71,
    "2": 10,
-   "3": 21,
-   "4": 64,
-   "5": 566
+   "3": 23,
+   "4": 76,
+   "5": 630
   },
-  "one_star_share": 0.09,
-  "happy_share": 0.868
+  "one_star_share": 0.088,
+  "happy_share": 0.872
  },
  "baseline": {
-  "reviews": 3209,
+  "reviews": 3215,
   "avg_rating": 4.47,
   "stars": {
-   "1": 291,
-   "2": 41,
-   "3": 74,
-   "4": 262,
-   "5": 2541
+   "1": 296,
+   "2": 42,
+   "3": 73,
+   "4": 255,
+   "5": 2549
   },
-  "one_star_share": 0.091,
-  "happy_share": 0.873
+  "one_star_share": 0.092,
+  "happy_share": 0.872
  },
  "days": [
+  {
+   "day": "2026-12-12",
+   "reviews": 87,
+   "avg_rating": 4.47,
+   "stars": {
+    "1": 7,
+    "2": 0,
+    "3": 3,
+    "4": 12,
+    "5": 65
+   },
+   "one_star_share": 0.08,
+   "happy_share": 0.885
+  },
   {
    "day": "2026-12-13",
    "reviews": 78,
@@ -119,20 +134,6 @@
    },
    "one_star_share": 0.08,
    "happy_share": 0.864
-  },
-  {
-   "day": "2026-12-19",
-   "reviews": 3,
-   "avg_rating": 3.0,
-   "stars": {
-    "1": 1,
-    "2": 0,
-    "3": 1,
-    "4": 0,
-    "5": 1
-   },
-   "one_star_share": 0.333,
-   "happy_share": 0.333
   }
  ],
  "unusual_days": [],
@@ -209,19 +210,19 @@
   },
   {
    "week": "2026-W51",
-   "reviews": 648,
-   "avg_rating": 4.45,
+   "reviews": 645,
+   "avg_rating": 4.46,
    "stars": {
-    "1": 59,
+    "1": 58,
     "2": 8,
-    "3": 20,
+    "3": 19,
     "4": 56,
-    "5": 505
+    "5": 504
    },
-   "one_star_share": 0.091,
-   "happy_share": 0.866
+   "one_star_share": 0.09,
+   "happy_share": 0.868
   }
  ],
- "with_text": 274,
+ "with_text": 299,
  "ai": null
 }
