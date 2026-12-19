@@ -1,0 +1,20 @@
+{
+  "categories": [
+    {"key": "kyc", "name": "Account opening and KYC", "about": "Signing up, KYC, documents, verification, account activation, nominee, closing an account."},
+    {"key": "speed", "name": "Speed and crashes", "about": "App slow, lag, freezes, crashes, login failures, OTP not arriving, outages, bugs that stop the app working."},
+    {"key": "orders", "name": "Orders and execution", "about": "Placing, modifying or cancelling orders, order rejected, wrong price, delays in execution, F&O and intraday trading."},
+    {"key": "charges", "name": "Charges and fees", "about": "Brokerage, hidden charges, DP charges, platform fees, pricing complaints or praise."},
+    {"key": "payments", "name": "Withdrawals and payments", "about": "Adding money, withdrawals, UPI, bank linking, refunds, money stuck or delayed."},
+    {"key": "support", "name": "Customer support", "about": "Reaching support, response time, quality of help, tickets, calls, chat with a human agent."},
+    {"key": "mf", "name": "Mutual funds and SIP", "about": "Mutual funds, SIP set-up or cancellation, NAV, redemption of funds, fund choices."},
+    {"key": "design", "name": "Features and design", "about": "The existing app's screens, navigation, charts, watchlists, ease of use, missing features, general UI."},
+    {"key": "launches", "name": "AI and new launches", "about": "Any AI tool (assistant, chatbot, AI insights) or a recently launched product named in the app's launch list."},
+    {"key": "other", "name": "General / other", "about": "Vague praise or complaints with no specific topic, such as 'good app' or 'worst app', and anything that fits nowhere else."}
+  ],
+  "tie_breaks": [
+    "If a review names a recent launch or any AI tool, use 'launches', even if the tool is a support bot.",
+    "Otherwise, complaints about screens and ease of use go to 'design'.",
+    "Pick the single topic the reviewer cares about most."
+  ],
+  "feelings": ["praise", "complaint", "mixed"]
+}

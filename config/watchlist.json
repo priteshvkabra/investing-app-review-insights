@@ -1,0 +1,11 @@
+{
+  "focus": "groww",
+  "apps": [
+    {
+      "key": "groww",
+      "name": "Groww",
+      "play_id": "com.nextbillion.groww",
+      "launches": ["GR-1", "MF Prime", "AI Insights", "US stocks", "Bonds"]
+    }
+  ]
+}
