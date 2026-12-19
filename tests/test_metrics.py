@@ -17,9 +17,9 @@ def test_numbers_are_exact():
     assert s["reviews"] == 10 and s["avg_rating"] == 4.2 and s["one_star_share"] == 0.2
 
 
-def test_scheduled_window_is_last_seven_full_days():
-    start, end = metrics.window_bounds("schedule", NOW)
-    assert (end - start).days == 7 and end.hour == 0
+def test_window_skips_the_incomplete_latest_day():
+    start, end = metrics.window_bounds("2026-12-18T19:37:27Z")   # 19 Dec 01:07 IST
+    assert end.date().isoformat() == "2026-12-19" and end.hour == 0 and (end - start).days == 7
 
 
 def test_flags_a_bad_day_only():
@@ -28,7 +28,7 @@ def test_flags_a_bad_day_only():
         bad = d == 3
         for r in make(d, 5, 90) + make(d, 1, 60 if bad else 10, start_id=500):
             store[r["id"]] = r
-    rep = metrics.build(store, "schedule", NOW)
+    rep = metrics.build(store)
     flagged = [u["day"] for u in rep["unusual_days"]]
     assert len(flagged) == 1
     assert rep["summary"]["reviews"] == sum(d["reviews"] for d in rep["days"])

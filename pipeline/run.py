@@ -32,14 +32,13 @@ def run(app_key: str, trigger: str) -> dict:
         "generated_at": now_iso(),
         "fetched": len(fresh),
         "new_or_edited": changed,
-        **metrics.build(reviews, trigger),
+        **metrics.build(reviews),
         "ai": None,   # categories, quotes and ideas arrive in Stage 2
     }
     folder = app_dir(app_key)
     save_json(folder / "latest.json", report)
     if trigger == "schedule":
-        week = report["weekly_trend"][-1]["week"] if report["weekly_trend"] else "unknown"
-        save_json(folder / "weeks" / f"{week}.json", report)
+        save_json(folder / "weeks" / f"{report['data_through']}.json", report)
     return report
 
 

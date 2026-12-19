@@ -30,13 +30,15 @@ def summarise(rows: list[dict]) -> dict:
     }
 
 
-def window_bounds(trigger: str, now: datetime | None = None) -> tuple[datetime, datetime]:
-    """Scheduled runs cover the last 7 full days (IST). Manual runs cover the 7 days up to now."""
-    now = (now or datetime.now(timezone.utc)).astimezone(IST)
-    if trigger == "schedule":
-        end = now.replace(hour=0, minute=0, second=0, microsecond=0)
-    else:
-        end = now
+def window_bounds(newest_at: str) -> tuple[datetime, datetime]:
+    """The 7 most recent complete days (IST).
+
+    The Play Store shows reviews about a day late, so the day of the newest review
+    is always incomplete. The window ends at the start of that day, for scheduled
+    and manual runs alike.
+    """
+    newest = parse(newest_at).astimezone(IST)
+    end = newest.replace(hour=0, minute=0, second=0, microsecond=0)
     return end - timedelta(days=7), end
 
 
@@ -47,7 +49,7 @@ def by_day(rows):
     return days
 
 
-def unusual_days(window_rows, baseline_rows, full_days: set[str]) -> list[dict]:
+def unusual_days(window_rows, baseline_rows) -> list[dict]:
     """Flag a day whose 1-star share, rating or volume is far from the 4 weeks before."""
     base = [summarise(v) for v in by_day(baseline_rows).values()]
     base = [b for b in base if b["reviews"] >= 10]
@@ -58,8 +60,6 @@ def unusual_days(window_rows, baseline_rows, full_days: set[str]) -> list[dict]:
     n_mean, n_sd = mean(b["reviews"] for b in base), pstdev(b["reviews"] for b in base)
     out = []
     for day, rows in sorted(by_day(window_rows).items()):
-        if day not in full_days:
-            continue
         s = summarise(rows)
         if s["reviews"] < MIN_DAY_REVIEWS:
             continue
@@ -85,25 +85,20 @@ def weekly_trend(all_rows, weeks: int = 12) -> list[dict]:
     return [{"week": k, **summarise(groups[k])} for k in keys]
 
 
-def build(store: dict, trigger: str, now: datetime | None = None) -> dict:
-    start, end = window_bounds(trigger, now)
-    b_start = start - timedelta(days=BASELINE_DAYS)
+def build(store: dict) -> dict:
     rows = sorted(store.values(), key=lambda r: r["at"])
+    start, end = window_bounds(rows[-1]["at"])
+    b_start = start - timedelta(days=BASELINE_DAYS)
     win = [r for r in rows if start <= parse(r["at"]) < end]
     base = [r for r in rows if b_start <= parse(r["at"]) < start]
-    full_days = {(start + timedelta(days=i)).date().isoformat() for i in range(7)}
-    if trigger != "schedule":
-        # a rolling window cuts its first and last days, so only whole days are judged
-        full_days.discard(start.date().isoformat())
-        full_days.add((start + timedelta(days=7)).date().isoformat())
-        full_days.discard(end.date().isoformat())
     days = [{"day": d, **summarise(v)} for d, v in sorted(by_day(win).items())]
     return {
-        "window": {"start": start.isoformat(), "end": end.isoformat()},
+        "window": {"start": start.date().isoformat(), "end": (end - timedelta(days=1)).date().isoformat()},
+        "data_through": (end - timedelta(days=1)).date().isoformat(),
         "summary": summarise(win),
         "baseline": summarise(base),
         "days": days,
-        "unusual_days": unusual_days(win, base, full_days),
-        "weekly_trend": weekly_trend(rows),
+        "unusual_days": unusual_days(win, base),
+        "weekly_trend": weekly_trend([r for r in rows if parse(r["at"]) < end]),
         "with_text": sum(1 for r in win if len(r["text"].split()) >= 3),
     }
