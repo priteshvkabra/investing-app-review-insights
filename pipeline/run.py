@@ -6,8 +6,15 @@ If anything fails, the last good report is left untouched, status.json records
 the failure honestly, and the process exits non-zero so GitHub marks the run failed.
 """
 import argparse
+import os
 import sys
+import time
 import traceback
+
+# The scraper turns review times into this machine's local time, so pin it to UTC
+# here as well as in the workflow. Then a run anywhere stores the same times.
+os.environ["TZ"] = "UTC"
+time.tzset()
 from datetime import datetime, timezone
 
 from pipeline import fetch, metrics, store
