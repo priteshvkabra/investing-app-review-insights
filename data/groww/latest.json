@@ -2,9 +2,10 @@
  "app": "groww",
  "app_name": "Groww",
  "trigger": "manual",
- "generated_at": "2026-12-19T19:47:01Z",
- "fetched": 238,
- "new_or_edited": 0,
+ "generated_at": "2026-12-19T20:17:31Z",
+ "fetched": 239,
+ "new_or_edited": 2,
+ "baseline_label": "previous four weeks",
  "window": {
   "start": "2026-12-12",
   "end": "2026-12-18"
@@ -139,90 +140,64 @@
  "unusual_days": [],
  "weekly_trend": [
   {
-   "week": "2026-W46",
-   "reviews": 170,
-   "avg_rating": 4.35,
-   "stars": {
-    "1": 20,
-    "2": 3,
-    "3": 6,
-    "4": 10,
-    "5": 131
-   },
-   "one_star_share": 0.118,
-   "happy_share": 0.829
-  },
-  {
-   "week": "2026-W47",
-   "reviews": 831,
-   "avg_rating": 4.49,
-   "stars": {
-    "1": 73,
-    "2": 10,
-    "3": 17,
-    "4": 66,
-    "5": 665
-   },
-   "one_star_share": 0.088,
-   "happy_share": 0.88
-  },
-  {
-   "week": "2026-W48",
-   "reviews": 755,
-   "avg_rating": 4.49,
-   "stars": {
-    "1": 65,
-    "2": 8,
-    "3": 22,
-    "4": 59,
-    "5": 601
-   },
-   "one_star_share": 0.086,
-   "happy_share": 0.874
-  },
-  {
-   "week": "2026-W49",
-   "reviews": 793,
-   "avg_rating": 4.46,
-   "stars": {
-    "1": 72,
-    "2": 14,
-    "3": 16,
-    "4": 65,
-    "5": 626
-   },
-   "one_star_share": 0.091,
-   "happy_share": 0.871
-  },
-  {
-   "week": "2026-W50",
-   "reviews": 831,
-   "avg_rating": 4.46,
-   "stars": {
-    "1": 79,
-    "2": 9,
-    "3": 16,
-    "4": 75,
-    "5": 652
-   },
-   "one_star_share": 0.095,
-   "happy_share": 0.875
-  },
-  {
-   "week": "2026-W51",
-   "reviews": 645,
-   "avg_rating": 4.46,
+   "week_ending": "2026-11-27",
+   "reviews": 760,
+   "avg_rating": 4.51,
    "stars": {
     "1": 58,
-    "2": 8,
-    "3": 19,
-    "4": 56,
-    "5": 504
+    "2": 9,
+    "3": 21,
+    "4": 68,
+    "5": 604
    },
-   "one_star_share": 0.09,
+   "one_star_share": 0.076,
+   "happy_share": 0.884
+  },
+  {
+   "week_ending": "2026-12-04",
+   "reviews": 801,
+   "avg_rating": 4.44,
+   "stars": {
+    "1": 76,
+    "2": 14,
+    "3": 16,
+    "4": 67,
+    "5": 628
+   },
+   "one_star_share": 0.095,
    "happy_share": 0.868
+  },
+  {
+   "week_ending": "2026-12-11",
+   "reviews": 812,
+   "avg_rating": 4.49,
+   "stars": {
+    "1": 75,
+    "2": 8,
+    "3": 14,
+    "4": 64,
+    "5": 651
+   },
+   "one_star_share": 0.092,
+   "happy_share": 0.881
+  },
+  {
+   "week_ending": "2026-12-18",
+   "reviews": 810,
+   "avg_rating": 4.46,
+   "stars": {
+    "1": 71,
+    "2": 10,
+    "3": 23,
+    "4": 76,
+    "5": 630
+   },
+   "one_star_share": 0.088,
+   "happy_share": 0.872
   }
  ],
  "with_text": 299,
- "ai": null
+ "ai": {
+  "status": "not_configured"
+ }
 }
