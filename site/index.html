@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#121318" media="(prefers-color-scheme: dark)">
+  <title>Review Pulse: what Groww users said this week</title>
+  <meta name="description" content="Every week, Groww's public Play Store reviews turned into top pain points, real quotes and product ideas. Free and unofficial.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Review Pulse">
+  <meta property="og:title" content="Review Pulse: what Groww users said this week">
+  <meta property="og:description" content="Top pain points, real quotes and product ideas from Groww's Play Store reviews. Updated every week.">
+  <meta property="og:url" content="__SITE_URL__/">
+  <meta property="og:image" content="__SITE_URL__/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/style.css">
+  <script>
+    try {
+      var saved = localStorage.getItem('theme');
+      if (saved === 'light' || saved === 'dark') document.documentElement.dataset.theme = saved;
+    } catch (e) { }
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <img class="brand-mark" src="/icon.svg" alt="" width="32" height="32">
+        <div class="brand-text">
+          <span class="brand-name">Review Pulse</span>
+          <span class="brand-sub" id="brand-sub">Groww Play Store reviews</span>
+        </div>
+      </div>
+      <div class="theme">
+        <span class="theme-label" id="theme-label" aria-hidden="true"></span>
+        <button type="button" class="icon-btn theme-toggle" id="theme-toggle" data-choice="system" aria-label="Appearance: System. Tap to change">
+          <svg class="icon-light" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg>
+          <svg class="icon-dark" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+          <svg class="icon-system" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page" id="page" aria-busy="true">
+    <section class="hero">
+      <h1 id="title">What Groww users said this week</h1>
+      <p class="meta" id="meta"><span class="sk sk-line"></span></p>
+      <p class="notice" id="notice" hidden></p>
+      <div class="actions">
+        <a class="btn" id="btn-brief" href="#" download hidden>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 20h14"/></svg>Download brief
+        </a>
+        <button type="button" class="btn" id="btn-share">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4M7.5 8.5 12 4l4.5 4.5M5 13v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5"/></svg>Share
+        </button>
+        <button type="button" class="btn" id="btn-refresh" hidden>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.3-5.6M20 4.5v4h-4"/></svg>Refresh
+        </button>
+      </div>
+      <div class="share-panel" id="share-panel" hidden>
+        <div class="share-row">
+          <button type="button" class="chip" id="share-copy">Copy link</button>
+          <a class="chip" id="share-wa" target="_blank" rel="noopener">WhatsApp</a>
+          <a class="chip" id="share-li" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="chip" id="share-x" target="_blank" rel="noopener">X</a>
+          <a class="chip" id="share-mail">Email</a>
+          <button type="button" class="chip" id="share-pdf" hidden>Share PDF</button>
+        </div>
+        <p class="fine">Opens your own apps. This site doesn't see or store anything you share.</p>
+      </div>
+      <div class="progress" id="progress" hidden>
+        <p class="progress-text" id="progress-text"></p>
+        <div class="bar"><span id="progress-bar"></span></div>
+      </div>
+    </section>
+
+    <section class="stats-wrap" aria-label="This week in numbers">
+    <div class="stats" id="stats">
+      <div class="stat"><span class="stat-value sk"></span><span class="stat-label">Reviews</span><span class="stat-change">&nbsp;</span></div>
+      <div class="stat"><span class="stat-value sk"></span><span class="stat-label">Average rating</span><span class="stat-change">&nbsp;</span></div>
+      <div class="stat"><span class="stat-value sk"></span><span class="stat-label">1-star reviews</span><span class="stat-change">&nbsp;</span></div>
+      <div class="stat"><span class="stat-value sk"></span><span class="stat-label">4 or 5 stars</span><span class="stat-change">&nbsp;</span></div>
+    </div>
+    <p class="fine">Before means the weekly average of the 4 weeks before.</p>
+    </section>
+
+    <p class="lead" id="lead"><span class="sk sk-line"></span><span class="sk sk-line short"></span></p>
+
+    <section class="block" id="pains-block">
+      <h2>Top pain points</h2>
+      <p class="block-note">Complaints include unhappy parts of 4 and 5 star reviews.</p>
+      <div id="pains"><div class="card sk-card"></div><div class="card sk-card"></div><div class="card sk-card"></div></div>
+    </section>
+
+    <section class="block" id="spike-block">
+      <h2>Unusual days</h2>
+      <div id="spike"><div class="card sk-card short"></div></div>
+    </section>
+
+    <section class="block" id="launches-block">
+      <h2>AI and new launches</h2>
+      <p class="block-note">How users react to recent launches. Low numbers mean few reviews mention them.</p>
+      <div id="launches"><div class="card sk-card short"></div></div>
+    </section>
+
+    <section class="block" id="cats-block">
+      <h2>All categories</h2>
+      <p class="block-note">Share of this week's complaints, from reviews with at least three words.</p>
+      <div id="cats"><div class="card sk-card tall"></div></div>
+    </section>
+
+    <section class="block" id="trend-block">
+      <h2>Rating by week</h2>
+      <p class="block-note">Average star rating for each full week of reviews.</p>
+      <div class="chart" id="trend"></div>
+    </section>
+
+    <section class="block" id="ideas-block">
+      <h2>Product ideas</h2>
+      <div id="ideas"><div class="card sk-card short"></div></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <p>Unofficial, built on public Play Store reviews. Not linked to Groww.</p>
+      <p>Every number is computed in code. Every quote is word for word. Personal details are removed before any AI sees a review.</p>
+      <p>Built by Pritesh Vijay Kabra · <a href="https://github.com/priteshvkabra/Groww-app-review-insights" target="_blank" rel="noopener">How it works</a></p>
+    </div>
+  </footer>
+
+  <script src="/app.js"></script>
+</body>
+</html>

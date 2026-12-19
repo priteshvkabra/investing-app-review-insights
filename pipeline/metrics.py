@@ -75,14 +75,21 @@ def unusual_days(window_rows, baseline_rows) -> list[dict]:
     return out
 
 
-def weekly_trend(all_rows, weeks: int = 12) -> list[dict]:
-    """Average rating and 1-star share per ISO week (IST), oldest first."""
-    groups = defaultdict(list)
-    for r in all_rows:
-        y, w, _ = parse(r["at"]).astimezone(IST).isocalendar()
-        groups[f"{y}-W{w:02d}"].append(r)
-    keys = sorted(groups)[-weeks:]
-    return [{"week": k, **summarise(groups[k])} for k in keys]
+def weekly_trend(all_rows, end: datetime, weeks: int = 12) -> list[dict]:
+    """Seven-day blocks ending on the report's last complete day, oldest first.
+    Only whole weeks are shown, so a half-fetched first week never skews the chart."""
+    if not all_rows:
+        return []
+    first = parse(all_rows[0]["at"])
+    out = []
+    for k in range(weeks):
+        b_end = end - timedelta(days=7 * k)
+        b_start = b_end - timedelta(days=7)
+        if b_start < first:
+            break
+        rows = [r for r in all_rows if b_start <= parse(r["at"]) < b_end]
+        out.append({"week_ending": (b_end - timedelta(days=1)).date().isoformat(), **summarise(rows)})
+    return out[::-1]
 
 
 def build(store: dict) -> dict:
@@ -99,6 +106,6 @@ def build(store: dict) -> dict:
         "baseline": summarise(base),
         "days": days,
         "unusual_days": unusual_days(win, base),
-        "weekly_trend": weekly_trend([r for r in rows if parse(r["at"]) < end]),
+        "weekly_trend": weekly_trend(rows, end),
         "with_text": sum(1 for r in win if len(r["text"].split()) >= 3),
     }

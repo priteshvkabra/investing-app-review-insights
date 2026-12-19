@@ -3,7 +3,7 @@ name: Weekly review report
 on:
   schedule:
     - cron: "37 2 * * 1"        # Monday 08:07 IST
-  workflow_dispatch:            # the Run button in the Actions tab, and later the site's Refresh now
+  workflow_dispatch:            # the Run button in the Actions tab, and the site's Refresh button
     inputs:
       app:
         description: "App key from config/watchlist.json"
@@ -19,11 +19,18 @@ concurrency:
 jobs:
   report:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 25
     env:
       TZ: UTC
       APP: ${{ inputs.app || 'groww' }}
       TRIGGER: ${{ github.event_name == 'schedule' && 'schedule' || 'manual' }}
+      GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      SMTP_USER: ${{ secrets.SMTP_USER }}
+      SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+      ALERT_EMAIL: ${{ secrets.ALERT_EMAIL }}
+      BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+      SITE_URL: ${{ vars.SITE_URL }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -31,7 +38,7 @@ jobs:
           python-version: "3.12"
           cache: pip
       - run: pip install -r requirements.txt
-      - run: python -m pytest -q tests
+      - run: python -m pytest -q tests && node --test tests/refresh.test.js
       - name: Run report
         id: run
         continue-on-error: true
@@ -46,8 +53,8 @@ jobs:
           git commit -m "Report: $APP ($TRIGGER) $(date -u +%Y-%m-%d)"
           for i in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 5; done
           exit 1
-      - name: Fail the run if the report failed
+      - name: Fail the run if anything went wrong
         if: steps.run.outcome == 'failure'
         run: |
-          echo "::error::The report failed. The last good report was kept. See the Run report step."
+          echo "::error::Something failed. See the Run report step. If the report itself failed, the last good report was kept."
           exit 1

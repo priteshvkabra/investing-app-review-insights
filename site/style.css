@@ -1,0 +1,210 @@
+/* Review Pulse: same tokens as Mutual Fund Assistant. Groww-inspired, calm and even.
+   Type scale 12 / 14 / 16 / 20 / 28. Weights 400 / 500 / 600. Spacing on an 8px grid. */
+
+@font-face {
+  font-family: 'Inter';
+  src: url('/fonts/inter.woff2') format('woff2');
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+:root {
+  --ink: #44475B;
+  --ink-strong: #262A3F;
+  --muted: #7C7E8C;
+  --line: #E9E9EB;
+  --surface: #F7F8FA;
+  --green: #00D09C;
+  --green-ink: #00875F;
+  --tint: #EBFAF5;
+  --bg: #FFFFFF;
+  --skeleton: #F0F1F3;
+  --col: 760px;
+  --pad: 24px;
+  --gap: 48px;          /* the one space between sections, everywhere */
+  --r-card: 12px;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #121318; --ink: #C9CBD3; --ink-strong: #EEEFF2; --muted: #8E909B;
+  --line: #2A2C34; --surface: #1B1D23; --green-ink: #3DDBAE; --tint: #123A2F; --skeleton: #1E2027;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --bg: #121318; --ink: #C9CBD3; --ink-strong: #EEEFF2; --muted: #8E909B;
+    --line: #2A2C34; --surface: #1B1D23; --green-ink: #3DDBAE; --tint: #123A2F; --skeleton: #1E2027;
+  }
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  /* Native-app feel: scrolling allowed, pinch and double-tap zoom blocked.
+     Set on every element because iOS does not carry touch-action into boxes
+     that scroll on their own. This page has no swipe or drag code. */
+  touch-action: pan-x pan-y;
+}
+
+html { scrollbar-width: none; -webkit-text-size-adjust: 100%; }
+html::-webkit-scrollbar { display: none; }
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  font-variant-numeric: tabular-nums;
+  -webkit-font-smoothing: antialiased;
+}
+
+button, input { font: inherit; color: inherit; }
+a { color: var(--green-ink); text-decoration: none; font-weight: 500; }
+a:hover { text-decoration: underline; }
+:focus-visible { outline: 2px solid var(--green-ink); outline-offset: 2px; border-radius: 8px; }
+[hidden] { display: none !important; }
+
+/* ---------- Header (as in Mutual Fund Assistant) ---------- */
+
+.topbar { border-bottom: 1px solid var(--line); padding-top: env(safe-area-inset-top); }
+.topbar-inner {
+  max-width: var(--col); margin: 0 auto; height: 64px; padding: 0 var(--pad);
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+}
+.brand { display: flex; align-items: center; gap: 12px; min-width: 0; }
+.brand-mark { width: 32px; height: 32px; flex: none; }
+.brand-text { display: flex; flex-direction: column; min-width: 0; }
+.brand-name { font-size: 16px; font-weight: 600; color: var(--ink-strong); line-height: 1.25; }
+.brand-sub { font-size: 12px; color: var(--muted); line-height: 1.3; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+.theme { position: relative; display: flex; align-items: center; gap: 8px; }
+.theme-label { font-size: 12px; color: var(--muted); opacity: 0; transition: opacity 0.4s ease; pointer-events: none; }
+.theme-label.show { opacity: 1; transition: none; }
+.icon-btn {
+  width: 40px; height: 40px; flex: none; display: grid; place-items: center;
+  border: 1px solid var(--line); border-radius: 50%; background: var(--bg); color: var(--ink-strong); cursor: pointer;
+}
+.icon-btn:hover { background: var(--surface); }
+.icon-btn svg, .btn svg {
+  width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round;
+}
+.theme-toggle svg { display: none; transition: transform 0.25s ease; }
+.theme-toggle:active svg { transform: rotate(-20deg) scale(0.92); }
+.theme-toggle[data-choice="light"] .icon-light,
+.theme-toggle[data-choice="dark"] .icon-dark,
+.theme-toggle[data-choice="system"] .icon-system { display: block; }
+
+/* ---------- Page ---------- */
+
+.page { max-width: var(--col); margin: 0 auto; padding: 40px var(--pad) var(--gap); display: flex; flex-direction: column; gap: var(--gap); }
+
+h1 { font-size: 28px; line-height: 1.25; font-weight: 600; letter-spacing: -0.01em; color: var(--ink-strong); }
+h2 { font-size: 20px; line-height: 1.3; font-weight: 600; color: var(--ink-strong); }
+.meta { margin-top: 8px; font-size: 14px; color: var(--muted); min-height: 21px; }
+.notice { margin-top: 16px; font-size: 14px; padding: 12px 16px; border-radius: var(--r-card); background: var(--surface); color: var(--ink); }
+
+.actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 24px; }
+.btn {
+  display: inline-flex; align-items: center; gap: 8px; height: 40px; padding: 0 16px;
+  border: 1px solid var(--line); border-radius: 999px; background: var(--bg);
+  color: var(--ink-strong); font-size: 14px; font-weight: 500; cursor: pointer; text-decoration: none;
+}
+.btn:hover { background: var(--surface); text-decoration: none; }
+.btn:disabled { color: var(--muted); cursor: default; background: var(--bg); }
+.btn.primary { background: var(--green); border-color: var(--green); color: #FFFFFF; }
+
+.share-panel { margin-top: 16px; }
+.share-row { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip {
+  height: 32px; padding: 0 12px; display: inline-flex; align-items: center;
+  border: 1px solid var(--line); border-radius: 999px; background: var(--bg);
+  font-size: 14px; font-weight: 500; color: var(--ink-strong); cursor: pointer;
+}
+.chip:hover { background: var(--surface); text-decoration: none; }
+.fine { margin-top: 8px; font-size: 12px; color: var(--muted); }
+
+.progress { margin-top: 16px; }
+.progress-text { font-size: 14px; color: var(--ink); }
+.bar { margin-top: 8px; height: 4px; border-radius: 999px; background: var(--line); overflow: hidden; }
+.bar span { display: block; height: 100%; width: 0; background: var(--green); transition: width 1s linear; }
+
+/* ---------- Numbers ---------- */
+
+.stats-wrap .fine { margin-top: 8px; }
+.stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.stat { display: flex; flex-direction: column; gap: 4px; padding: 16px; border: 1px solid var(--line); border-radius: var(--r-card); min-width: 0; }
+.stat-value { font-size: 28px; line-height: 1.25; font-weight: 600; color: var(--ink-strong); min-height: 35px; }
+.stat-label { font-size: 12px; color: var(--muted); }
+.stat-change { font-size: 12px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+.lead { font-size: 20px; line-height: 1.45; color: var(--ink-strong); max-width: 60ch; min-height: 58px; }
+
+.block { display: flex; flex-direction: column; gap: 16px; }
+.block-note { font-size: 14px; color: var(--muted); margin-top: -8px; }
+.block > div { display: flex; flex-direction: column; gap: 16px; }
+
+.card { border: 1px solid var(--line); border-radius: var(--r-card); padding: 24px; display: flex; flex-direction: column; gap: 8px; }
+.card-head { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; flex-wrap: wrap; }
+.card-title { font-size: 16px; font-weight: 600; color: var(--ink-strong); }
+.card-nums { font-size: 14px; color: var(--muted); }
+.card p { font-size: 16px; max-width: 65ch; }
+.quote { border-left: 2px solid var(--line); padding-left: 16px; color: var(--muted); font-size: 14px; }
+.quote small { display: block; margin-top: 4px; font-size: 12px; }
+.card .idea { display: flex; gap: 8px; font-size: 16px; color: var(--ink-strong); }
+.card .idea::before { content: ''; flex: none; width: 8px; height: 8px; border-radius: 50%; background: var(--green); margin-top: 8px; }
+.card .topics { font-size: 14px; color: var(--muted); }
+.empty { font-size: 16px; color: var(--muted); }
+
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th { text-align: left; font-weight: 500; color: var(--muted); font-size: 12px; padding: 0 0 8px; border-bottom: 1px solid var(--line); }
+td { padding: 12px 0; border-bottom: 1px solid var(--line); color: var(--ink-strong); vertical-align: middle; }
+tr:last-child td { border-bottom: 0; }
+th.num, td.num { text-align: right; padding-left: 16px; white-space: nowrap; }
+.share-bar { display: block; height: 4px; margin-top: 8px; border-radius: 999px; background: var(--line); }
+.share-bar span { display: block; height: 100%; border-radius: 999px; background: var(--green); }
+.table-card { padding: 16px 24px 8px; }
+
+.chart svg { display: block; width: 100%; height: 168px; overflow: visible; }
+.chart { min-height: 168px; }
+.chart .axis { stroke: var(--line); stroke-width: 1; }
+.chart .line { fill: none; stroke: var(--green); stroke-width: 2; }
+.chart .dot { fill: var(--bg); stroke: var(--green); stroke-width: 2; }
+.chart text { font-size: 12px; fill: var(--muted); font-family: inherit; }
+.chart .val { fill: var(--ink-strong); font-weight: 500; }
+
+/* ---------- Loading: reserve space so nothing jumps ---------- */
+
+.sk { display: inline-block; background: var(--skeleton); border-radius: 6px; animation: pulse 1.4s ease-in-out infinite; }
+.sk-line { display: block; height: 1em; width: 70%; }
+.sk-line.short { width: 40%; margin-top: 8px; }
+.stat-value.sk { width: 64px; }
+.sk-card { height: 152px; background: var(--skeleton); border: 0; animation: pulse 1.4s ease-in-out infinite; }
+.sk-card.short { height: 88px; }
+.sk-card.tall { height: 320px; }
+@keyframes pulse { 50% { opacity: 0.55; } }
+
+/* ---------- Footer ---------- */
+
+.footer { border-top: 1px solid var(--line); }
+.footer-inner { max-width: var(--col); margin: 0 auto; padding: 24px var(--pad) calc(24px + env(safe-area-inset-bottom)); display: flex; flex-direction: column; gap: 8px; font-size: 12px; color: var(--muted); }
+
+/* ---------- Small screens ---------- */
+
+@media (max-width: 600px) {
+  :root { --pad: 16px; --gap: 40px; }
+  .page { padding-top: 32px; }
+  h1 { font-size: 20px; }
+  .stats { grid-template-columns: repeat(2, 1fr); gap: 8px; }
+  .stat-value { font-size: 20px; min-height: 25px; }
+  .lead { font-size: 16px; min-height: 48px; }
+  .card { padding: 16px; }
+  .table-card { padding: 8px 16px 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sk, .sk-card { animation: none; }
+  .theme-toggle svg, .bar span, .theme-label { transition: none; }
+}
