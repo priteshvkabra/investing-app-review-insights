@@ -1,0 +1,339 @@
+{
+ "focus": "groww",
+ "apps": [
+  {
+   "key": "groww",
+   "name": "Groww",
+   "short": "Groww",
+   "accent": "#00D09C",
+   "ok": true,
+   "data_through": "2026-12-18",
+   "generated_at": "2026-12-20T04:54:24Z",
+   "summary": {
+    "reviews": 810,
+    "avg_rating": 4.46,
+    "stars": {
+     "1": 71,
+     "2": 10,
+     "3": 23,
+     "4": 76,
+     "5": 630
+    },
+    "one_star_share": 0.088,
+    "happy_share": 0.872
+   },
+   "baseline": {
+    "reviews": 3215,
+    "avg_rating": 4.47,
+    "stars": {
+     "1": 296,
+     "2": 42,
+     "3": 73,
+     "4": 255,
+     "5": 2549
+    },
+    "one_star_share": 0.092,
+    "happy_share": 0.872
+   },
+   "weekly_trend": [
+    {
+     "week_ending": "2026-11-27",
+     "avg_rating": 4.51
+    },
+    {
+     "week_ending": "2026-12-04",
+     "avg_rating": 4.44
+    },
+    {
+     "week_ending": "2026-12-11",
+     "avg_rating": 4.49
+    },
+    {
+     "week_ending": "2026-12-18",
+     "avg_rating": 4.46
+    }
+   ],
+   "unusual_days": [],
+   "ai_ok": false,
+   "shares": {},
+   "pains": [],
+   "better": []
+  },
+  {
+   "key": "angelone",
+   "name": "Angel One",
+   "short": "Angel",
+   "accent": "#3D5AFE",
+   "ok": true,
+   "data_through": "2026-12-18",
+   "generated_at": "2026-12-20T04:54:26Z",
+   "summary": {
+    "reviews": 427,
+    "avg_rating": 4.05,
+    "stars": {
+     "1": 71,
+     "2": 15,
+     "3": 13,
+     "4": 50,
+     "5": 278
+    },
+    "one_star_share": 0.166,
+    "happy_share": 0.768
+   },
+   "baseline": {
+    "reviews": 1320,
+    "avg_rating": 3.85,
+    "stars": {
+     "1": 264,
+     "2": 44,
+     "3": 85,
+     "4": 154,
+     "5": 773
+    },
+    "one_star_share": 0.2,
+    "happy_share": 0.702
+   },
+   "weekly_trend": [
+    {
+     "week_ending": "2026-11-27",
+     "avg_rating": 3.91
+    },
+    {
+     "week_ending": "2026-12-04",
+     "avg_rating": 3.89
+    },
+    {
+     "week_ending": "2026-12-11",
+     "avg_rating": 3.81
+    },
+    {
+     "week_ending": "2026-12-18",
+     "avg_rating": 4.05
+    }
+   ],
+   "unusual_days": [
+    {
+     "day": "2026-12-15",
+     "reasons": [
+      "84 reviews vs usual 47"
+     ]
+    },
+    {
+     "day": "2026-12-18",
+     "reasons": [
+      "84 reviews vs usual 47"
+     ]
+    }
+   ],
+   "ai_ok": false,
+   "shares": {},
+   "pains": [],
+   "better": []
+  },
+  {
+   "key": "zerodha",
+   "name": "Zerodha Kite",
+   "short": "Kite",
+   "accent": "#387ED1",
+   "ok": true,
+   "data_through": "2026-12-18",
+   "generated_at": "2026-12-20T04:54:27Z",
+   "summary": {
+    "reviews": 108,
+    "avg_rating": 3.26,
+    "stars": {
+     "1": 29,
+     "2": 10,
+     "3": 14,
+     "4": 14,
+     "5": 41
+    },
+    "one_star_share": 0.269,
+    "happy_share": 0.509
+   },
+   "baseline": {
+    "reviews": 335,
+    "avg_rating": 3.73,
+    "stars": {
+     "1": 76,
+     "2": 11,
+     "3": 26,
+     "4": 38,
+     "5": 184
+    },
+    "one_star_share": 0.227,
+    "happy_share": 0.663
+   },
+   "weekly_trend": [
+    {
+     "week_ending": "2026-11-27",
+     "avg_rating": 4.07
+    },
+    {
+     "week_ending": "2026-12-04",
+     "avg_rating": 4.02
+    },
+    {
+     "week_ending": "2026-12-11",
+     "avg_rating": 3.36
+    },
+    {
+     "week_ending": "2026-12-18",
+     "avg_rating": 3.26
+    }
+   ],
+   "unusual_days": [],
+   "ai_ok": false,
+   "shares": {},
+   "pains": [],
+   "better": []
+  },
+  {
+   "key": "upstox",
+   "name": "Upstox",
+   "short": "Upstox",
+   "accent": "#5A298B",
+   "ok": true,
+   "data_through": "2026-12-18",
+   "generated_at": "2026-12-20T04:54:33Z",
+   "summary": {
+    "reviews": 98,
+    "avg_rating": 3.6,
+    "stars": {
+     "1": 28,
+     "2": 4,
+     "3": 1,
+     "4": 11,
+     "5": 54
+    },
+    "one_star_share": 0.286,
+    "happy_share": 0.663
+   },
+   "baseline": {
+    "reviews": 290,
+    "avg_rating": 3.27,
+    "stars": {
+     "1": 104,
+     "2": 11,
+     "3": 12,
+     "4": 30,
+     "5": 133
+    },
+    "one_star_share": 0.359,
+    "happy_share": 0.562
+   },
+   "weekly_trend": [
+    {
+     "week_ending": "2026-11-27",
+     "avg_rating": 3.14
+    },
+    {
+     "week_ending": "2026-12-04",
+     "avg_rating": 3.43
+    },
+    {
+     "week_ending": "2026-12-11",
+     "avg_rating": 3.16
+    },
+    {
+     "week_ending": "2026-12-18",
+     "avg_rating": 3.6
+    }
+   ],
+   "unusual_days": [],
+   "ai_ok": false,
+   "shares": {},
+   "pains": [],
+   "better": []
+  },
+  {
+   "key": "dhan",
+   "name": "Dhan",
+   "short": "Dhan",
+   "accent": "#5B4CF0",
+   "ok": true,
+   "data_through": "2026-12-17",
+   "generated_at": "2026-12-20T04:54:37Z",
+   "summary": {
+    "reviews": 1798,
+    "avg_rating": 4.91,
+    "stars": {
+     "1": 26,
+     "2": 4,
+     "3": 13,
+     "4": 21,
+     "5": 1734
+    },
+    "one_star_share": 0.014,
+    "happy_share": 0.976
+   },
+   "baseline": {
+    "reviews": 1508,
+    "avg_rating": 4.58,
+    "stars": {
+     "1": 117,
+     "2": 25,
+     "3": 18,
+     "4": 53,
+     "5": 1295
+    },
+    "one_star_share": 0.078,
+    "happy_share": 0.894
+   },
+   "weekly_trend": [
+    {
+     "week_ending": "2026-11-26",
+     "avg_rating": 4.46
+    },
+    {
+     "week_ending": "2026-12-03",
+     "avg_rating": 4.5
+    },
+    {
+     "week_ending": "2026-12-10",
+     "avg_rating": 4.65
+    },
+    {
+     "week_ending": "2026-12-17",
+     "avg_rating": 4.91
+    }
+   ],
+   "unusual_days": [
+    {
+     "day": "2026-12-12",
+     "reasons": [
+      "301 reviews vs usual 56"
+     ]
+    },
+    {
+     "day": "2026-12-13",
+     "reasons": [
+      "198 reviews vs usual 56"
+     ]
+    },
+    {
+     "day": "2026-12-14",
+     "reasons": [
+      "207 reviews vs usual 56"
+     ]
+    },
+    {
+     "day": "2026-12-16",
+     "reasons": [
+      "522 reviews vs usual 56"
+     ]
+    },
+    {
+     "day": "2026-12-17",
+     "reasons": [
+      "348 reviews vs usual 56"
+     ]
+    }
+   ],
+   "ai_ok": false,
+   "shares": {},
+   "pains": [],
+   "better": []
+  }
+ ]
+}

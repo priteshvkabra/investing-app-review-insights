@@ -2,10 +2,9 @@
  "app": "groww",
  "app_name": "Groww",
  "trigger": "manual",
- "generated_at": "2026-12-19T20:17:31Z",
- "fetched": 239,
- "new_or_edited": 2,
- "baseline_label": "previous four weeks",
+ "generated_at": "2026-12-20T04:54:24Z",
+ "fetched": 263,
+ "new_or_edited": 26,
  "window": {
   "start": "2026-12-12",
   "end": "2026-12-18"

@@ -1,0 +1,202 @@
+{
+ "app": "zerodha",
+ "app_name": "Zerodha Kite",
+ "trigger": "manual",
+ "generated_at": "2026-12-20T04:54:27Z",
+ "fetched": 445,
+ "new_or_edited": 445,
+ "window": {
+  "start": "2026-12-12",
+  "end": "2026-12-18"
+ },
+ "data_through": "2026-12-18",
+ "summary": {
+  "reviews": 108,
+  "avg_rating": 3.26,
+  "stars": {
+   "1": 29,
+   "2": 10,
+   "3": 14,
+   "4": 14,
+   "5": 41
+  },
+  "one_star_share": 0.269,
+  "happy_share": 0.509
+ },
+ "baseline": {
+  "reviews": 335,
+  "avg_rating": 3.73,
+  "stars": {
+   "1": 76,
+   "2": 11,
+   "3": 26,
+   "4": 38,
+   "5": 184
+  },
+  "one_star_share": 0.227,
+  "happy_share": 0.663
+ },
+ "days": [
+  {
+   "day": "2026-12-12",
+   "reviews": 18,
+   "avg_rating": 3.61,
+   "stars": {
+    "1": 3,
+    "2": 3,
+    "3": 1,
+    "4": 2,
+    "5": 9
+   },
+   "one_star_share": 0.167,
+   "happy_share": 0.611
+  },
+  {
+   "day": "2026-12-13",
+   "reviews": 4,
+   "avg_rating": 2.75,
+   "stars": {
+    "1": 1,
+    "2": 1,
+    "3": 1,
+    "4": 0,
+    "5": 1
+   },
+   "one_star_share": 0.25,
+   "happy_share": 0.25
+  },
+  {
+   "day": "2026-12-14",
+   "reviews": 11,
+   "avg_rating": 3.0,
+   "stars": {
+    "1": 4,
+    "2": 0,
+    "3": 3,
+    "4": 0,
+    "5": 4
+   },
+   "one_star_share": 0.364,
+   "happy_share": 0.364
+  },
+  {
+   "day": "2026-12-15",
+   "reviews": 21,
+   "avg_rating": 3.19,
+   "stars": {
+    "1": 6,
+    "2": 2,
+    "3": 2,
+    "4": 4,
+    "5": 7
+   },
+   "one_star_share": 0.286,
+   "happy_share": 0.524
+  },
+  {
+   "day": "2026-12-16",
+   "reviews": 18,
+   "avg_rating": 3.28,
+   "stars": {
+    "1": 5,
+    "2": 1,
+    "3": 2,
+    "4": 4,
+    "5": 6
+   },
+   "one_star_share": 0.278,
+   "happy_share": 0.556
+  },
+  {
+   "day": "2026-12-17",
+   "reviews": 20,
+   "avg_rating": 3.2,
+   "stars": {
+    "1": 6,
+    "2": 2,
+    "3": 2,
+    "4": 2,
+    "5": 8
+   },
+   "one_star_share": 0.3,
+   "happy_share": 0.5
+  },
+  {
+   "day": "2026-12-18",
+   "reviews": 16,
+   "avg_rating": 3.31,
+   "stars": {
+    "1": 4,
+    "2": 1,
+    "3": 3,
+    "4": 2,
+    "5": 6
+   },
+   "one_star_share": 0.25,
+   "happy_share": 0.5
+  }
+ ],
+ "unusual_days": [],
+ "weekly_trend": [
+  {
+   "week_ending": "2026-11-27",
+   "reviews": 82,
+   "avg_rating": 4.07,
+   "stars": {
+    "1": 14,
+    "2": 1,
+    "3": 4,
+    "4": 9,
+    "5": 54
+   },
+   "one_star_share": 0.171,
+   "happy_share": 0.768
+  },
+  {
+   "week_ending": "2026-12-04",
+   "reviews": 64,
+   "avg_rating": 4.02,
+   "stars": {
+    "1": 11,
+    "2": 2,
+    "3": 3,
+    "4": 7,
+    "5": 41
+   },
+   "one_star_share": 0.172,
+   "happy_share": 0.75
+  },
+  {
+   "week_ending": "2026-12-11",
+   "reviews": 99,
+   "avg_rating": 3.36,
+   "stars": {
+    "1": 28,
+    "2": 5,
+    "3": 12,
+    "4": 11,
+    "5": 43
+   },
+   "one_star_share": 0.283,
+   "happy_share": 0.545
+  },
+  {
+   "week_ending": "2026-12-18",
+   "reviews": 108,
+   "avg_rating": 3.26,
+   "stars": {
+    "1": 29,
+    "2": 10,
+    "3": 14,
+    "4": 14,
+    "5": 41
+   },
+   "one_star_share": 0.269,
+   "happy_share": 0.509
+  }
+ ],
+ "with_text": 94,
+ "ai": {
+  "status": "not_configured"
+ }
+}
