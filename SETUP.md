@@ -6,7 +6,7 @@ Everything else is built. These steps add your keys and put the site online. The
 
 On github.com in a browser (the mobile app can't do this):
 
-1. Open **github.com/priteshvkabra/Groww-app-review-insights**.
+1. Open **github.com/priteshvkabra/investing-app-review-insights**.
 2. Tap **Settings**, then **Secrets and variables**, then **Actions**.
 3. Tap **New repository secret** for each one below, then **Add secret**.
 
@@ -27,7 +27,7 @@ Emails go to that Gmail address. To send them somewhere else, add `ALERT_EMAIL` 
 
 ## 3. Put the site online with Vercel (free)
 
-1. On **vercel.com**, tap **Add New** → **Project**, find `Groww-app-review-insights`, then tap **Import**.
+1. On **vercel.com**, tap **Add New** → **Project**, find `investing-app-review-insights`, then tap **Import**.
 2. Leave every setting as it is (`vercel.json` already has them), then tap **Deploy**.
 3. Optional: in **Settings** → **General**, rename the project to `review-pulse` for a shorter link.
 4. Copy your site link, for example `https://review-pulse.vercel.app`.
