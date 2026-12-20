@@ -1,0 +1,480 @@
+{"id": "009013ebdad3784c", "h": "119540f901", "category": "design", "feeling": "praise", "topic": "portfolio tracking integration", "model": "gemini/gemini-2.5-flash"}
+{"id": "01244346c7ff1de3", "h": "805cfcf5cb", "category": "design", "feeling": "praise", "topic": "watchlist monitor opportunities", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "01606d40d51a9e05", "h": "eb0c2f8e43", "category": "design", "feeling": "praise", "topic": "price alerts feature", "model": "gemini/gemini-2.5-flash"}
+{"id": "0236bf16e3b179a2", "h": "51822653c8", "category": "design", "feeling": "complaint", "topic": "complex layout and missing features", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "02b55fab1587e1cb", "h": "b37388c40d", "category": "design", "feeling": "praise", "topic": "clean interface", "model": "gemini/gemini-2.5-flash"}
+{"id": "03a9fd97369e18b2", "h": "a41dea2902", "category": "design", "feeling": "praise", "topic": "integrated market tools", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "03cc95acfba405d6", "h": "6b3661a9a6", "category": "design", "feeling": "praise", "topic": "trend tracking tools", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "04ebd7e885e2d75c", "h": "3de3c7724a", "category": "design", "feeling": "praise", "topic": "market tracking research", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "05049a15128909e4", "h": "42a8ee47de", "category": "design", "feeling": "praise", "topic": "trading interface access", "model": "gemini/gemini-2.5-flash"}
+{"id": "0565b90ab017f722", "h": "f062538c66", "category": "support", "feeling": "complaint", "topic": "bad customer support", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "05972b624801f5be", "h": "7b9550c8ff", "category": "design", "feeling": "praise", "topic": "investor tools", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "05b3e0296371b61c", "h": "a4c0005a00", "category": "design", "feeling": "praise", "topic": "holdings view organised", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "05ec79b64164aeae", "h": "282883bbfe", "category": "mf", "feeling": "praise", "topic": "etf section", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "0637052831a43339", "h": "2c624ee590", "category": "design", "feeling": "praise", "topic": "charts trend tracking", "model": "gemini/gemini-2.5-flash"}
+{"id": "064922883bd6247b", "h": "c572f4601f", "category": "design", "feeling": "praise", "topic": "trading tools range", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "077abaaaea33c4f8", "h": "3a3fe4a1ef", "category": "design", "feeling": "praise", "topic": "easy navigation", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "0858a8d514ae64f2", "h": "b130652dbb", "category": "mf", "feeling": "praise", "topic": "expense ratios displayed", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "0990f08226952e97", "h": "485bee6436", "category": "design", "feeling": "praise", "topic": "separate financial products spaces", "model": "gemini/gemini-2.5-flash"}
+{"id": "0a0affaa1219a2a3", "h": "f5eac8f9a2", "category": "design", "feeling": "praise", "topic": "everyday tracking easier", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "0a2f3dba36c309cb", "h": "f75b35807f", "category": "design", "feeling": "praise", "topic": "convenient market monitoring", "model": "groq/openai/gpt-oss-120b"}
+{"id": "0a60fa1777a51ff8", "h": "dfda97a332", "category": "design", "feeling": "praise", "topic": "research features integration", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "0a67512456cbb74b", "h": "176845f921", "category": "other", "feeling": "praise", "topic": "nice app", "model": "groq/openai/gpt-oss-120b"}
+{"id": "0aa38df771ef6613", "h": "c7b2afcf23", "category": "design", "feeling": "praise", "topic": "trading tracking tools", "model": "gemini/gemini-2.5-flash"}
+{"id": "0acebe53146ca884", "h": "2f01ae60d9", "category": "design", "feeling": "praise", "topic": "global indices tracking", "model": "gemini/gemini-2.5-flash"}
+{"id": "0bb1d7e4eeed1988", "h": "268a0ffd38", "category": "design", "feeling": "praise", "topic": "order book helpful", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "0c60674955f54163", "h": "eb5dfd3886", "category": "design", "feeling": "praise", "topic": "app grouping", "model": "gemini/gemini-2.5-flash"}
+{"id": "0d6afa66b29c9d14", "h": "3f15adb959", "category": "design", "feeling": "praise", "topic": "charts watchlists relevance", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "0e01cfad9ecdb426", "h": "cd378669d7", "category": "design", "feeling": "praise", "topic": "portfolio section organization", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "0e2f5b41c55132ca", "h": "88ebec774c", "category": "design", "feeling": "praise", "topic": "features for traders", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "0f38aed33ef77af8", "h": "55d3d73361", "category": "design", "feeling": "praise", "topic": "daily check layout", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "0f5f0acf184b7bd9", "h": "c0e19a04e8", "category": "design", "feeling": "praise", "topic": "market updates", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "0fbf742408d96a1f", "h": "d8edf4f695", "category": "kyc", "feeling": "complaint", "topic": "difficult kyc process", "model": "gemini/gemini-2.5-flash"}
+{"id": "10fc23f5d050a482", "h": "ad5a86fd49", "category": "charges", "feeling": "praise", "topic": "lifetime demat amc", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "1197193f3e30e10a", "h": "0a762c8445", "category": "design", "feeling": "praise", "topic": "design and performance", "model": "gemini/gemini-2.5-flash"}
+{"id": "12907d0fc5dcfa7a", "h": "5c5e0b1086", "category": "design", "feeling": "praise", "topic": "easy etf investment", "model": "groq/openai/gpt-oss-120b"}
+{"id": "12d860965aa89562", "h": "c1d22c0a8a", "category": "design", "feeling": "praise", "topic": "dashboard clean practical", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "13021101d8f6750c", "h": "0d70d4b3db", "category": "design", "feeling": "praise", "topic": "market information access", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "13ed9c609c690005", "h": "50d3b19aa4", "category": "orders", "feeling": "praise", "topic": "draft orders planning", "model": "gemini/gemini-2.5-flash"}
+{"id": "1461cc226572897f", "h": "2273e71cce", "category": "design", "feeling": "praise", "topic": "helpful market scanner", "model": "groq/openai/gpt-oss-120b"}
+{"id": "14bc825f5dcebcc1", "h": "d404768a34", "category": "design", "feeling": "praise", "topic": "quant mode option selection", "model": "gemini/gemini-2.5-flash"}
+{"id": "1586b34acf5aa9aa", "h": "89b1f606ee", "category": "design", "feeling": "praise", "topic": "finding stocks easily", "model": "gemini/gemini-2.5-flash"}
+{"id": "15b9b1021283f3a9", "h": "cf97a6050b", "category": "design", "feeling": "praise", "topic": "options toolkit features", "model": "gemini/gemini-2.5-flash"}
+{"id": "15ee76fca1279eff", "h": "9551de5aea", "category": "design", "feeling": "praise", "topic": "government securities listing", "model": "gemini/gemini-2.5-flash"}
+{"id": "15f5178df59022ce", "h": "7c303f73cd", "category": "design", "feeling": "praise", "topic": "straddle chart analytical view", "model": "gemini/gemini-2.5-flash"}
+{"id": "16870145211ba00f", "h": "bd9994c5bd", "category": "design", "feeling": "praise", "topic": "investment preference support", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "16cf4568579f758c", "h": "10f6e00bcd", "category": "design", "feeling": "praise", "topic": "quant mode analysis", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "1848275fbde29845", "h": "9f793a608b", "category": "design", "feeling": "praise", "topic": "practical trading platform", "model": "groq/openai/gpt-oss-120b"}
+{"id": "1975c98e2fdc85e8", "h": "d664d35b57", "category": "design", "feeling": "praise", "topic": "straightforward portfolio management", "model": "groq/openai/gpt-oss-120b"}
+{"id": "19876d88f733b6e0", "h": "7df8bc17d7", "category": "speed", "feeling": "complaint", "topic": "power scalper chart sync bug", "model": "gemini/gemini-2.5-flash"}
+{"id": "1a3f79ce73062e30", "h": "4812ae588d", "category": "design", "feeling": "praise", "topic": "trading ecosystem convenience", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "1ba015645dbe8f32", "h": "98ee146bb2", "category": "design", "feeling": "praise", "topic": "effortless daily tracking", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "1ba7dc414d49fb07", "h": "ddc4820f92", "category": "orders", "feeling": "complaint", "topic": "order execution", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "1be1a5282d7cfc8b", "h": "20d69b656c", "category": "design", "feeling": "praise", "topic": "stock research ease", "model": "gemini/gemini-2.5-flash"}
+{"id": "1c0bd9456d13191a", "h": "06fed63b7f", "category": "design", "feeling": "praise", "topic": "market updates research", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "1c13ec44e4c6c6d0", "h": "cd35872181", "category": "design", "feeling": "praise", "topic": "easy watchlist use", "model": "groq/openai/gpt-oss-120b"}
+{"id": "1c1820113c63ad32", "h": "11e1f99448", "category": "design", "feeling": "praise", "topic": "watchlist helpful", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "1c27cf5cc62a1cc8", "h": "d9ee812d41", "category": "design", "feeling": "praise", "topic": "price alerts manageable", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "1dd332b956db2c92", "h": "b94aec3460", "category": "design", "feeling": "praise", "topic": "market charts trends", "model": "gemini/gemini-2.5-flash"}
+{"id": "1df78e5b9e38f92c", "h": "f2d753ce78", "category": "design", "feeling": "praise", "topic": "mobile app market details", "model": "gemini/gemini-2.5-flash"}
+{"id": "1ed3ef7a827d05dd", "h": "46de28a8d2", "category": "design", "feeling": "complaint", "topic": "chart drawing tools", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "1f9827db90a9c2da", "h": "2614e85525", "category": "design", "feeling": "praise", "topic": "bonus and split updates", "model": "gemini/gemini-2.5-flash"}
+{"id": "1fdc1f1414a2741c", "h": "06136f9f4a", "category": "design", "feeling": "praise", "topic": "charting functionality useful", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "20b6ac6e88b8c2c9", "h": "9e46a0b396", "category": "design", "feeling": "praise", "topic": "option chain readability", "model": "gemini/gemini-2.5-flash"}
+{"id": "210c3dc1d8a4c954", "h": "a069b95378", "category": "design", "feeling": "praise", "topic": "useful price charts", "model": "groq/openai/gpt-oss-120b"}
+{"id": "213f339fb80b2e5d", "h": "364fdbd1db", "category": "design", "feeling": "praise", "topic": "portfolio tracking", "model": "gemini/gemini-2.5-flash"}
+{"id": "2175c641280b7c6d", "h": "0ab833c635", "category": "mf", "feeling": "praise", "topic": "mutual funds and etfs", "model": "gemini/gemini-2.5-flash"}
+{"id": "21b3b9ba1fae38fb", "h": "47366c892d", "category": "design", "feeling": "praise", "topic": "technical charts overview", "model": "gemini/gemini-2.5-flash"}
+{"id": "23469f8bf55c6e82", "h": "2e14a8db1c", "category": "launches", "feeling": "praise", "topic": "other ai tool", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "238e45292d5a64f9", "h": "387ba00199", "category": "orders", "feeling": "praise", "topic": "flash trade quick option", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "23a4712e699822ac", "h": "4b1c9e951d", "category": "design", "feeling": "praise", "topic": "user experience", "model": "gemini/gemini-2.5-flash"}
+{"id": "23f0ea0fda7fee49", "h": "6e1b499b1f", "category": "orders", "feeling": "praise", "topic": "order type flexibility", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "24a44b620151e9a1", "h": "402e48a72e", "category": "design", "feeling": "praise", "topic": "easy to use", "model": "groq/openai/gpt-oss-120b"}
+{"id": "256e02bef3b2b720", "h": "68bd5d3ac5", "category": "design", "feeling": "praise", "topic": "market tracking tools useful", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "27c23e82109b6f0c", "h": "62a36feb98", "category": "design", "feeling": "praise", "topic": "technical indicators charts", "model": "gemini/gemini-2.5-flash"}
+{"id": "2826c16142d7a29b", "h": "cbb9c3f313", "category": "design", "feeling": "praise", "topic": "trading features range", "model": "gemini/gemini-2.5-flash"}
+{"id": "288ac080482b6deb", "h": "0fa1d0620f", "category": "design", "feeling": "praise", "topic": "interface navigation", "model": "gemini/gemini-2.5-flash"}
+{"id": "28dc3a8179807133", "h": "107ae3f4ac", "category": "design", "feeling": "praise", "topic": "trading dashboard layout", "model": "groq/openai/gpt-oss-120b"}
+{"id": "28df69cd551ddbfc", "h": "48d5e4dfd5", "category": "design", "feeling": "praise", "topic": "investment portfolio management", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "2a104a30a1c0d95c", "h": "375d3d9279", "category": "launches", "feeling": "praise", "topic": "other ai tool", "model": "gemini/gemini-2.5-flash"}
+{"id": "2a5811c394f4fee9", "h": "5d7aa83da8", "category": "design", "feeling": "praise", "topic": "straddle chart visual reference", "model": "gemini/gemini-2.5-flash"}
+{"id": "2a924e8ec56bed1a", "h": "7325883ed2", "category": "design", "feeling": "praise", "topic": "market movements tracking", "model": "gemini/gemini-2.5-flash"}
+{"id": "2c421320d8ad9e63", "h": "07bc7439b8", "category": "design", "feeling": "praise", "topic": "derivatives tools", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "2c8b19968d5d8d55", "h": "a5effe724b", "category": "design", "feeling": "praise", "topic": "charting interface trends", "model": "gemini/gemini-2.5-flash"}
+{"id": "2f902f0888638e2b", "h": "6a72e6120a", "category": "design", "feeling": "praise", "topic": "watchlist tracking shares", "model": "groq/openai/gpt-oss-120b"}
+{"id": "2fa1225301b3e070", "h": "41edc80d60", "category": "design", "feeling": "praise", "topic": "portfolio tracking overview", "model": "gemini/gemini-2.5-flash"}
+{"id": "2fab60c10fc33027", "h": "5f77ecb3f1", "category": "design", "feeling": "praise", "topic": "gold silver contracts", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "2fb4347bec14ca8c", "h": "cd1c89ea54", "category": "design", "feeling": "praise", "topic": "portfolio holding details", "model": "gemini/gemini-2.5-flash"}
+{"id": "2fcbb3980cef6fc9", "h": "e45ba7bc81", "category": "kyc", "feeling": "complaint", "topic": "face scan failure", "model": "gemini/gemini-2.5-flash"}
+{"id": "3234c419b8a1b442", "h": "80acf00c8e", "category": "design", "feeling": "praise", "topic": "equity derivatives access", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "3271bb106e63fee9", "h": "83fe59c61c", "category": "design", "feeling": "praise", "topic": "clean interface", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "32bac5474636a1c2", "h": "6038b3ed26", "category": "design", "feeling": "praise", "topic": "portfolio tracking experience", "model": "gemini/gemini-2.5-flash"}
+{"id": "33f4440d81b8b317", "h": "d1da512465", "category": "design", "feeling": "praise", "topic": "investment activities organization", "model": "gemini/gemini-2.5-flash"}
+{"id": "345d2ed40c057191", "h": "ef7dbec83b", "category": "design", "feeling": "praise", "topic": "stock search", "model": "gemini/gemini-2.5-flash"}
+{"id": "34e4303c2d018eb9", "h": "78c0a6377d", "category": "design", "feeling": "praise", "topic": "market screening functionality", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "353358a6d99e5442", "h": "c6ad902f9d", "category": "design", "feeling": "praise", "topic": "market prices follow", "model": "gemini/gemini-2.5-flash"}
+{"id": "360ae7ed65c1e945", "h": "ae286df0fd", "category": "design", "feeling": "praise", "topic": "market overview", "model": "gemini/gemini-2.5-flash"}
+{"id": "361fbc70c54f3d9f", "h": "9c4975b91c", "category": "design", "feeling": "praise", "topic": "options market monitoring", "model": "gemini/gemini-2.5-flash"}
+{"id": "36a5144d0d624ecb", "h": "5ebdf152b6", "category": "mf", "feeling": "praise", "topic": "portfolio overlap check", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "38075ab17c598b37", "h": "a7ea1d475e", "category": "other", "feeling": "praise", "topic": "excellent user experience", "model": "gemini/gemini-2.5-flash"}
+{"id": "381c4981f3dedbe9", "h": "9b8cdc277d", "category": "design", "feeling": "praise", "topic": "price alerts", "model": "gemini/gemini-2.5-flash"}
+{"id": "3a25b5376dcf601b", "h": "c9c1dec773", "category": "design", "feeling": "praise", "topic": "financial ratios readability", "model": "gemini/gemini-2.5-flash"}
+{"id": "3b2fcc08bf9198d4", "h": "e7b2d2e690", "category": "orders", "feeling": "praise", "topic": "order history check", "model": "gemini/gemini-2.5-flash"}
+{"id": "3bcebd93749232f6", "h": "2b15504ab7", "category": "other", "feeling": "praise", "topic": "interesting mix of features", "model": "groq/openai/gpt-oss-120b"}
+{"id": "3d3a0d322ab04642", "h": "839fc305c8", "category": "design", "feeling": "praise", "topic": "dashboard arrangement", "model": "gemini/gemini-2.5-flash"}
+{"id": "3d926103c8416ef3", "h": "3867fb9be1", "category": "design", "feeling": "praise", "topic": "convenient market monitoring", "model": "groq/openai/gpt-oss-120b"}
+{"id": "3d9d5c9010e79ed8", "h": "468c6ed6ac", "category": "design", "feeling": "praise", "topic": "pleasant regular use", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "3e7aa336953b6f79", "h": "386207d632", "category": "design", "feeling": "praise", "topic": "comfortable getting started", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "3e7fa7c15b6dcb19", "h": "a3f7eae7d8", "category": "design", "feeling": "praise", "topic": "multi account switching", "model": "gemini/gemini-2.5-flash"}
+{"id": "3ee8cd4d729efc34", "h": "59b1610bb0", "category": "orders", "feeling": "praise", "topic": "margin funding positions", "model": "gemini/gemini-2.5-flash"}
+{"id": "3f18b09e5af32627", "h": "965cef575c", "category": "design", "feeling": "praise", "topic": "open position management", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "3f3f61584e55cc6e", "h": "c6e2377072", "category": "design", "feeling": "praise", "topic": "charts for price action", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "3f642e0be60cf9de", "h": "7603dfb0e4", "category": "design", "feeling": "praise", "topic": "watchlist organization", "model": "gemini/gemini-2.5-flash"}
+{"id": "3f6e03020c8add64", "h": "73fba8c959", "category": "design", "feeling": "praise", "topic": "portfolio view organization", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "3ff41a10bc52a862", "h": "42253065dc", "category": "design", "feeling": "praise", "topic": "simple stock monitoring", "model": "groq/openai/gpt-oss-120b"}
+{"id": "405ee7afc94876c5", "h": "74cb3a1938", "category": "design", "feeling": "praise", "topic": "long term investment tracking", "model": "gemini/gemini-2.5-flash"}
+{"id": "41aed3b6ede13103", "h": "6a42c7e3e1", "category": "design", "feeling": "praise", "topic": "rights issue details", "model": "gemini/gemini-2.5-flash"}
+{"id": "41e0054a96370a78", "h": "5087039070", "category": "support", "feeling": "complaint", "topic": "worst customer support", "model": "gemini/gemini-2.5-flash"}
+{"id": "4207f641dd30ad47", "h": "d9e6a772b9", "category": "other", "feeling": "praise", "topic": "best application for traders", "model": "gemini/gemini-2.5-flash"}
+{"id": "4242b47188c71905", "h": "25f1766c1b", "category": "design", "feeling": "praise", "topic": "helpful tools", "model": "gemini/gemini-2.5-flash"}
+{"id": "42dc12b957206cc0", "h": "60664f73de", "category": "design", "feeling": "praise", "topic": "holdings section available", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "4388f97e48309bc6", "h": "f35ed50e06", "category": "design", "feeling": "praise", "topic": "equity charting research tools", "model": "gemini/gemini-2.5-flash"}
+{"id": "43cea29af3196037", "h": "43b766b810", "category": "design", "feeling": "praise", "topic": "order book clear", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "453bd5faa239d45d", "h": "0f41887528", "category": "other", "feeling": "complaint", "topic": "referral bonus not working", "model": "gemini/gemini-2.5-flash"}
+{"id": "45a3d685f9df3ed7", "h": "08a1750da9", "category": "design", "feeling": "praise", "topic": "market dashboard useful", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "45f8526a580b8f4b", "h": "8f1fc03352", "category": "design", "feeling": "praise", "topic": "corporate action tracking", "model": "gemini/gemini-2.5-flash"}
+{"id": "46b951515e95151e", "h": "0089794764", "category": "design", "feeling": "praise", "topic": "smallcase integration", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "476cc6bd2c473a33", "h": "1a08c27bc1", "category": "design", "feeling": "praise", "topic": "dividend tracker", "model": "gemini/gemini-2.5-flash"}
+{"id": "478179aab57355f0", "h": "5e52c42e0a", "category": "design", "feeling": "praise", "topic": "price alerts useful", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "47a69ed5bd8a3ba6", "h": "8d5d343269", "category": "design", "feeling": "praise", "topic": "options chain insights", "model": "gemini/gemini-2.5-flash"}
+{"id": "480db911f882d638", "h": "34db0962a8", "category": "design", "feeling": "praise", "topic": "clean practical design", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "48a22d7bc3806f32", "h": "182b065762", "category": "design", "feeling": "praise", "topic": "layout helps focus", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "48bb5b7381fe77fe", "h": "932133c55a", "category": "design", "feeling": "praise", "topic": "workspace trading tools", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "4999e05b069ed8f7", "h": "70990dacde", "category": "design", "feeling": "praise", "topic": "trading workflows features", "model": "gemini/gemini-2.5-flash"}
+{"id": "4bf3fdc0ab7f57c0", "h": "a0e9fbd83d", "category": "design", "feeling": "praise", "topic": "amounts visible", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "4c0cbf504d81e981", "h": "8d160695b7", "category": "design", "feeling": "praise", "topic": "chart customization flexibility", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "4d1fe46b4860796b", "h": "1e15406c0b", "category": "design", "feeling": "praise", "topic": "stock tracking", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "4d79c55de28ec7b0", "h": "bc40d1b60c", "category": "design", "feeling": "praise", "topic": "option chain reference", "model": "gemini/gemini-2.5-flash"}
+{"id": "4d92e77f07ad5434", "h": "9d243f9388", "category": "launches", "feeling": "praise", "topic": "other ai tool", "model": "gemini/gemini-2.5-flash"}
+{"id": "4dc0b4e938f1c8ff", "h": "e940321636", "category": "design", "feeling": "praise", "topic": "contract comparison information", "model": "gemini/gemini-2.5-flash"}
+{"id": "4e36445c5d8e731b", "h": "8769c8c017", "category": "design", "feeling": "praise", "topic": "segment switching", "model": "gemini/gemini-2.5-flash"}
+{"id": "4e452005baffe7ae", "h": "952ee2971d", "category": "design", "feeling": "praise", "topic": "charts timeframe analysis", "model": "gemini/gemini-2.5-flash"}
+{"id": "4fc4bb5d75e7e9ad", "h": "8492aa0a3a", "category": "design", "feeling": "praise", "topic": "integrated stock market tools", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "4fdf79e2047fb2ea", "h": "2a6adaed0b", "category": "design", "feeling": "praise", "topic": "web trading", "model": "groq/openai/gpt-oss-120b"}
+{"id": "507e8e62b916e942", "h": "e1e70a5686", "category": "payments", "feeling": "complaint", "topic": "payment stuck", "model": "groq/openai/gpt-oss-120b"}
+{"id": "51e27fc0d4701df9", "h": "d5c6261f65", "category": "design", "feeling": "praise", "topic": "relative cycle graph", "model": "groq/openai/gpt-oss-120b"}
+{"id": "528f21a45f8d3c5b", "h": "f3b076e8b6", "category": "design", "feeling": "complaint", "topic": "chart problem", "model": "gemini/gemini-2.5-flash"}
+{"id": "5304721bf7e61cfe", "h": "a4561f8141", "category": "design", "feeling": "praise", "topic": "chart trading experience", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "53e1a0a5c86697cf", "h": "162e71dadd", "category": "design", "feeling": "praise", "topic": "portfolio section", "model": "gemini/gemini-2.5-flash"}
+{"id": "53ebf5e6963bc314", "h": "1706d3fc66", "category": "design", "feeling": "praise", "topic": "useful options", "model": "gemini/gemini-2.5-flash"}
+{"id": "5468d01b8603b5d5", "h": "17974a0fda", "category": "design", "feeling": "praise", "topic": "ipo section", "model": "groq/openai/gpt-oss-120b"}
+{"id": "54ee6cf018a3fdf3", "h": "48e5b2fe2f", "category": "design", "feeling": "praise", "topic": "trading information organised", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "54f35e415d2160b7", "h": "b198164b47", "category": "design", "feeling": "praise", "topic": "watchlist price change", "model": "groq/openai/gpt-oss-120b"}
+{"id": "55770137c0937f0a", "h": "efed6b7292", "category": "design", "feeling": "praise", "topic": "portfolio section information", "model": "gemini/gemini-2.5-flash"}
+{"id": "569b7e85df26aec6", "h": "42ba639462", "category": "design", "feeling": "praise", "topic": "gmp issue details", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "56fc38a6405eb159", "h": "a712b38444", "category": "design", "feeling": "praise", "topic": "clean interface design", "model": "gemini/gemini-2.5-flash"}
+{"id": "5750e1b3d5f01902", "h": "17fd364f20", "category": "design", "feeling": "praise", "topic": "option chain greeks", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "58fbbb24df9d0b7a", "h": "090624e908", "category": "orders", "feeling": "praise", "topic": "order history check", "model": "gemini/gemini-2.5-flash"}
+{"id": "592c554f6506501d", "h": "6ee435a3f5", "category": "design", "feeling": "praise", "topic": "organized trading sections", "model": "groq/openai/gpt-oss-120b"}
+{"id": "5afeee89a37a616c", "h": "d345873824", "category": "design", "feeling": "praise", "topic": "trading sections access", "model": "gemini/gemini-2.5-flash"}
+{"id": "5b2fee110f8026d9", "h": "1898f441d8", "category": "speed", "feeling": "complaint", "topic": "maintenance outages", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "5b76990a4e7d0eea", "h": "4c70793e95", "category": "design", "feeling": "praise", "topic": "no spam user experience", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "5c36a1cc89bbea43", "h": "2bc9e64e18", "category": "charges", "feeling": "praise", "topic": "transaction estimator helpful", "model": "groq/openai/gpt-oss-120b"}
+{"id": "5cbbfab8c686d439", "h": "2ddcc47aab", "category": "charges", "feeling": "praise", "topic": "zero amc offering", "model": "groq/openai/gpt-oss-120b"}
+{"id": "5d4d91f812aa7398", "h": "a5ec86d01b", "category": "design", "feeling": "praise", "topic": "quick feature finding", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "5d600288032855aa", "h": "2b94c2cc46", "category": "design", "feeling": "praise", "topic": "flexible trading options", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "5e05bee9b3361d1d", "h": "319dc563e3", "category": "design", "feeling": "praise", "topic": "etf details review", "model": "gemini/gemini-2.5-flash"}
+{"id": "5e3c025f9254525e", "h": "d52df5c246", "category": "design", "feeling": "praise", "topic": "transaction estimator useful", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "5e537fda96e0dbf6", "h": "50879e947b", "category": "design", "feeling": "praise", "topic": "advanced charting features", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "5e97ebf47996e4c5", "h": "f80bd9087c", "category": "mf", "feeling": "praise", "topic": "stock sip feature", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "5f0801c66cabe01e", "h": "c9a288f739", "category": "design", "feeling": "praise", "topic": "options analysis tools", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "5f1c7c929b2f7da8", "h": "3f0919da3a", "category": "design", "feeling": "praise", "topic": "multi chart view", "model": "gemini/gemini-2.5-flash"}
+{"id": "5f75c18cbe31253f", "h": "db26e0522a", "category": "design", "feeling": "praise", "topic": "research experience", "model": "gemini/gemini-2.5-flash"}
+{"id": "5fb7e8077b032ac7", "h": "4228b27506", "category": "design", "feeling": "praise", "topic": "trading tools accessibility", "model": "gemini/gemini-2.5-flash"}
+{"id": "5fcbd75c808383ee", "h": "4869018ffc", "category": "design", "feeling": "praise", "topic": "dividend information", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "5fe64e0a3e5afa55", "h": "6adaf5c6a9", "category": "design", "feeling": "praise", "topic": "portfolio presentation", "model": "gemini/gemini-2.5-flash"}
+{"id": "603e3dbd01885a5d", "h": "3a0f13ee5b", "category": "design", "feeling": "praise", "topic": "market tracking", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "604d3368af8e523a", "h": "dbc099add0", "category": "design", "feeling": "praise", "topic": "chart movements display", "model": "gemini/gemini-2.5-flash"}
+{"id": "604d77ced3f162fc", "h": "ae3b601405", "category": "design", "feeling": "praise", "topic": "useful chart options", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "605247473ff2e4fe", "h": "8afb977431", "category": "launches", "feeling": "praise", "topic": "other ai tool", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "60c33ed3645a4709", "h": "478f1130b3", "category": "other", "feeling": "praise", "topic": "super app", "model": "groq/openai/gpt-oss-120b"}
+{"id": "61eeb5a386269f1a", "h": "f79b79f92b", "category": "design", "feeling": "praise", "topic": "features easy discover", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "621a2a3626898b01", "h": "97da0e1258", "category": "design", "feeling": "praise", "topic": "portfolio dashboard", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "627f2b5efd705f5f", "h": "6a8c420725", "category": "other", "feeling": "praise", "topic": "best stock market", "model": "groq/openai/gpt-oss-120b"}
+{"id": "62b7f1eac543ec62", "h": "9e3beea6f8", "category": "design", "feeling": "praise", "topic": "advanced option chain", "model": "gemini/gemini-2.5-flash"}
+{"id": "62bf96b4acda05a6", "h": "0d9cad9495", "category": "design", "feeling": "praise", "topic": "price alerts practical", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "64ab52254510e205", "h": "9d33fc8a40", "category": "design", "feeling": "praise", "topic": "charts appear", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "65dee04f3720013a", "h": "9df65320f0", "category": "design", "feeling": "praise", "topic": "holdings view convenience", "model": "gemini/gemini-2.5-flash"}
+{"id": "66268c1b1f0a718d", "h": "8e4bdc2939", "category": "design", "feeling": "praise", "topic": "convenient order book record", "model": "groq/openai/gpt-oss-120b"}
+{"id": "66add3bced849d6f", "h": "f937aac4c9", "category": "orders", "feeling": "praise", "topic": "iceberg plus feature", "model": "gemini/gemini-2.5-flash"}
+{"id": "67ac59b160e8c4d2", "h": "2cfb4295ae", "category": "design", "feeling": "praise", "topic": "independent market management", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "685b379e0b127301", "h": "4dd97121d6", "category": "launches", "feeling": "praise", "topic": "other ai tool", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "68c79b46134b9c38", "h": "3ae7aebb79", "category": "design", "feeling": "praise", "topic": "easy watchlist portfolio access", "model": "groq/openai/gpt-oss-120b"}
+{"id": "68ea0e56bbfd998f", "h": "e0a4a45c33", "category": "design", "feeling": "praise", "topic": "daily trade usage", "model": "gemini/gemini-2.5-flash"}
+{"id": "69129bf43b997f30", "h": "8f92dd72e0", "category": "design", "feeling": "praise", "topic": "chart section organization", "model": "gemini/gemini-2.5-flash"}
+{"id": "69337c8334709dbc", "h": "8cd4e63746", "category": "other", "feeling": "praise", "topic": "best stock market app", "model": "groq/openai/gpt-oss-120b"}
+{"id": "6956b0973638e193", "h": "b6aa21a135", "category": "design", "feeling": "praise", "topic": "easy interface navigation", "model": "groq/openai/gpt-oss-120b"}
+{"id": "697ea62baa89e8da", "h": "3cebffd2a6", "category": "design", "feeling": "praise", "topic": "stock search", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "6a366efac9eb8cc9", "h": "d2304222c3", "category": "design", "feeling": "praise", "topic": "market monitoring tools", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "6b5b1d759e3bddf4", "h": "6265ed0c77", "category": "design", "feeling": "praise", "topic": "stock research resources", "model": "gemini/gemini-2.5-flash"}
+{"id": "6cc1ae3aed36983a", "h": "8b70c3f7d9", "category": "design", "feeling": "praise", "topic": "transaction cost estimator", "model": "gemini/gemini-2.5-flash"}
+{"id": "6d1206d1951ef722", "h": "315423be40", "category": "design", "feeling": "complaint", "topic": "unreliable interface", "model": "gemini/gemini-2.5-flash"}
+{"id": "6d81c31f0620550d", "h": "f6778f8046", "category": "design", "feeling": "praise", "topic": "fractional investing useful", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "6dae84c72c513301", "h": "efad52085e", "category": "design", "feeling": "praise", "topic": "p&l section convenient", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "6dfb6da803924800", "h": "bfa85a1cc0", "category": "design", "feeling": "praise", "topic": "easy chart navigation", "model": "gemini/gemini-2.5-flash"}
+{"id": "6e318041e41c25b9", "h": "80dc8f43d2", "category": "design", "feeling": "praise", "topic": "real-time updates", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "6e46bd14b2b4a2c3", "h": "9130997213", "category": "design", "feeling": "praise", "topic": "stock screeners", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "70832ec8ad293f7f", "h": "482f44b03b", "category": "design", "feeling": "praise", "topic": "watchlist management", "model": "gemini/gemini-2.5-flash"}
+{"id": "7096709f583a5ab2", "h": "9364c1137e", "category": "design", "feeling": "praise", "topic": "organized trading screen", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "70f0b69c7bef517d", "h": "47c8f2e716", "category": "orders", "feeling": "praise", "topic": "pledged securities collateral", "model": "gemini/gemini-2.5-flash"}
+{"id": "7177ca2d2c7c2af6", "h": "87dd3d2316", "category": "design", "feeling": "praise", "topic": "trading features", "model": "gemini/gemini-2.5-flash"}
+{"id": "721a243cd389de8e", "h": "66da2bf44c", "category": "design", "feeling": "praise", "topic": "tracking investments research", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "73e6b6573ed31307", "h": "d009d509ac", "category": "design", "feeling": "praise", "topic": "portfolio tools organization", "model": "gemini/gemini-2.5-flash"}
+{"id": "743d0b2782949ae6", "h": "9938c93b07", "category": "other", "feeling": "praise", "topic": "convenient and useful app", "model": "gemini/gemini-2.5-flash"}
+{"id": "74910a43fcf7c707", "h": "d0eda80c99", "category": "design", "feeling": "praise", "topic": "market segment access", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "74a06ab9bd6d39d7", "h": "92b7ac57c6", "category": "design", "feeling": "praise", "topic": "market screening tools", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "7577c2658e559a2b", "h": "2a9690dfbf", "category": "design", "feeling": "praise", "topic": "power trade mode", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "759417012eb0cc83", "h": "8afecba1b5", "category": "design", "feeling": "praise", "topic": "financial tools organisation", "model": "gemini/gemini-2.5-flash"}
+{"id": "75f2979c07ed0b35", "h": "b83a53645b", "category": "design", "feeling": "praise", "topic": "comfortable layout", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "76134a60096a33a4", "h": "4908a02e49", "category": "design", "feeling": "praise", "topic": "stock monitoring tools", "model": "gemini/gemini-2.5-flash"}
+{"id": "7664a34d5bdbd3c2", "h": "1aa842e5b5", "category": "kyc", "feeling": "complaint", "topic": "demat account closing issue", "model": "gemini/gemini-2.5-flash"}
+{"id": "769cd01d7122b71c", "h": "10d5ac439e", "category": "orders", "feeling": "praise", "topic": "connected tracking and orders", "model": "gemini/gemini-2.5-flash"}
+{"id": "77422c79dfccb2d9", "h": "1549376317", "category": "design", "feeling": "praise", "topic": "market information availability", "model": "gemini/gemini-2.5-flash"}
+{"id": "77d25dad2d044623", "h": "550f3e2425", "category": "other", "feeling": "praise", "topic": "market routine management", "model": "gemini/gemini-2.5-flash"}
+{"id": "77eee4e8e9fb2378", "h": "015e731142", "category": "design", "feeling": "praise", "topic": "exploring trading tools", "model": "groq/openai/gpt-oss-120b"}
+{"id": "77f8e749a7aba9c4", "h": "a5092d79ed", "category": "design", "feeling": "praise", "topic": "chart layout", "model": "gemini/gemini-2.5-flash"}
+{"id": "7805c151303e789d", "h": "25ab100659", "category": "design", "feeling": "praise", "topic": "watchlist organization", "model": "gemini/gemini-2.5-flash"}
+{"id": "79008cfc8e6121b5", "h": "67a02aea3b", "category": "payments", "feeling": "complaint", "topic": "withdrawal delay", "model": "groq/openai/gpt-oss-120b"}
+{"id": "79c5bcfa5a6644c2", "h": "6a974ffb81", "category": "design", "feeling": "praise", "topic": "user friendly and reliable", "model": "gemini/gemini-2.5-flash"}
+{"id": "7a3847cfb5b8a78f", "h": "013f567e63", "category": "charges", "feeling": "praise", "topic": "zero amc", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "7b5016bef874f7b3", "h": "72d9fffe1e", "category": "design", "feeling": "praise", "topic": "payoff graphs profit loss", "model": "gemini/gemini-2.5-flash"}
+{"id": "7b8a543adc5b03e8", "h": "654e2ca3fe", "category": "payments", "feeling": "complaint", "topic": "withdrawal delay", "model": "groq/openai/gpt-oss-120b"}
+{"id": "7ba216d47c3ace82", "h": "96ff14807d", "category": "design", "feeling": "praise", "topic": "trading terminal shortcuts", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "7bcb3283a26245ae", "h": "1da918a398", "category": "design", "feeling": "praise", "topic": "buyback information", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "7cd819b9aa92573c", "h": "330e54fcef", "category": "design", "feeling": "praise", "topic": "us market indices", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "7d860d4aed9afc79", "h": "0ea33f0dd6", "category": "design", "feeling": "praise", "topic": "overall design", "model": "gemini/gemini-2.5-flash"}
+{"id": "7d9d85868a6e880e", "h": "04d437eb19", "category": "design", "feeling": "praise", "topic": "web platform interface", "model": "gemini/gemini-2.5-flash"}
+{"id": "7e84924c6a9b1719", "h": "dc233fc359", "category": "design", "feeling": "praise", "topic": "charting tools", "model": "gemini/gemini-2.5-flash"}
+{"id": "7f2f1072a2495312", "h": "c3716d0f70", "category": "orders", "feeling": "praise", "topic": "order book status", "model": "gemini/gemini-2.5-flash"}
+{"id": "7f86f2e3558bb69f", "h": "b2d10a0e3c", "category": "design", "feeling": "praise", "topic": "comfortable interface", "model": "gemini/gemini-2.5-flash"}
+{"id": "806e5c632bbde3ce", "h": "4d98989525", "category": "design", "feeling": "praise", "topic": "market trends", "model": "gemini/gemini-2.5-flash"}
+{"id": "816aa4d572f0f10a", "h": "3aa21d2602", "category": "design", "feeling": "praise", "topic": "dedicated dividend tracking", "model": "groq/openai/gpt-oss-120b"}
+{"id": "819efca7b1cbbc57", "h": "7d1c1d1cfa", "category": "design", "feeling": "praise", "topic": "market movement tracking", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "822554a603f92a83", "h": "2b0ebcb5c9", "category": "design", "feeling": "praise", "topic": "watchlists and charts", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "822ac6173d57d510", "h": "51e70764f9", "category": "design", "feeling": "praise", "topic": "useful watchlist tracking", "model": "groq/openai/gpt-oss-120b"}
+{"id": "82ac8a3d61e10585", "h": "c162e10cc2", "category": "design", "feeling": "praise", "topic": "trade book", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "83adf5428a6cf74d", "h": "6e169f8873", "category": "design", "feeling": "praise", "topic": "login process", "model": "groq/openai/gpt-oss-120b"}
+{"id": "84122c6bc0758aed", "h": "085ab6da87", "category": "design", "feeling": "praise", "topic": "useful trading functionality", "model": "groq/openai/gpt-oss-120b"}
+{"id": "85769684f22671e3", "h": "11f4bddb44", "category": "design", "feeling": "praise", "topic": "options strategy tools", "model": "groq/openai/gpt-oss-120b"}
+{"id": "85e06d288c142ded", "h": "d6b939137b", "category": "design", "feeling": "praise", "topic": "asset tracking features", "model": "gemini/gemini-2.5-flash"}
+{"id": "868e994f3a21a055", "h": "997a964174", "category": "design", "feeling": "praise", "topic": "watchlist management speed", "model": "gemini/gemini-2.5-flash"}
+{"id": "86c14635aa7e8edb", "h": "63264b2dea", "category": "design", "feeling": "praise", "topic": "power trade mode useful", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "8715342cef13e3db", "h": "dee671123b", "category": "design", "feeling": "praise", "topic": "monitoring new ipos", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "87f2fe7e58619c6f", "h": "909129b709", "category": "design", "feeling": "praise", "topic": "positions tracking", "model": "gemini/gemini-2.5-flash"}
+{"id": "88c4be30293075f3", "h": "95ab4e145c", "category": "other", "feeling": "complaint", "topic": "app name complaint", "model": "gemini/gemini-2.5-flash"}
+{"id": "89bd62b3fbb52683", "h": "5191022bbb", "category": "design", "feeling": "praise", "topic": "convenient investment features", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "8bc85ec4f208209c", "h": "928fd196be", "category": "design", "feeling": "praise", "topic": "easy market insights", "model": "groq/openai/gpt-oss-120b"}
+{"id": "8d464abad5e8151d", "h": "f782ee9b01", "category": "design", "feeling": "praise", "topic": "ipo dedicated section", "model": "groq/openai/gpt-oss-120b"}
+{"id": "8d48153dd2a24ad8", "h": "9ee9adeb0a", "category": "design", "feeling": "praise", "topic": "research features ease", "model": "groq/openai/gpt-oss-120b"}
+{"id": "8d8b22609f27ee80", "h": "9e2bec88e7", "category": "design", "feeling": "praise", "topic": "watchlist management", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "8e7ce83dd2c6b7e9", "h": "edc1bba788", "category": "orders", "feeling": "praise", "topic": "specialised options tools", "model": "gemini/gemini-2.5-flash"}
+{"id": "8e9fbd002c18daf5", "h": "fbfa5364ca", "category": "design", "feeling": "mixed", "topic": "ui and navigation", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "8f3e2d5920165ff6", "h": "799e6992f2", "category": "design", "feeling": "praise", "topic": "transaction history", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "900fad91206c3b03", "h": "0772f13cd3", "category": "design", "feeling": "praise", "topic": "easy access research tools", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "90208434ecd91144", "h": "bb5e113619", "category": "design", "feeling": "praise", "topic": "flexible watchlists", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "918045d7d8d30e07", "h": "bf0c99fbf2", "category": "design", "feeling": "praise", "topic": "fractional investing addition", "model": "groq/openai/gpt-oss-120b"}
+{"id": "91a307d5532e4b56", "h": "ceaae5af02", "category": "design", "feeling": "praise", "topic": "analyst ratings organization", "model": "gemini/gemini-2.5-flash"}
+{"id": "91bc6746e83ecf8f", "h": "8bfe33d7d0", "category": "design", "feeling": "praise", "topic": "practical market tools", "model": "gemini/gemini-2.5-flash"}
+{"id": "92b67c8c99215b71", "h": "aecca37527", "category": "orders", "feeling": "praise", "topic": "order book status", "model": "gemini/gemini-2.5-flash"}
+{"id": "9320c9c55f9c6f65", "h": "818da356e2", "category": "design", "feeling": "praise", "topic": "portfolio details convenient", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "93611bf705f2f39e", "h": "cda46424d1", "category": "design", "feeling": "praise", "topic": "market analysis features", "model": "gemini/gemini-2.5-flash"}
+{"id": "936316697ee210ec", "h": "478c4b9e23", "category": "speed", "feeling": "praise", "topic": "live quotes without delays", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "93a9cb52d587f2b7", "h": "f3fc5c6388", "category": "design", "feeling": "praise", "topic": "stock tracking", "model": "gemini/gemini-2.5-flash"}
+{"id": "93ed9c99435c0f6a", "h": "fa9c30c7cf", "category": "design", "feeling": "praise", "topic": "investment products trading utilities", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "94920c1ffd169c14", "h": "7bf2a28803", "category": "other", "feeling": "complaint", "topic": "bad app download", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "9522edff0e6e0f2b", "h": "841e57eec9", "category": "design", "feeling": "praise", "topic": "market instruments monitoring", "model": "gemini/gemini-2.5-flash"}
+{"id": "9674861fdd5d3d84", "h": "835e442c2c", "category": "design", "feeling": "praise", "topic": "watchlist stock organization", "model": "gemini/gemini-2.5-flash"}
+{"id": "96b160e0ce4b3425", "h": "f3390c552d", "category": "design", "feeling": "praise", "topic": "trading organization", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "97085f2f02fcb900", "h": "810e6f4a67", "category": "design", "feeling": "praise", "topic": "options screeners availability", "model": "gemini/gemini-2.5-flash"}
+{"id": "990429988f1e5427", "h": "75ee81a1e8", "category": "design", "feeling": "praise", "topic": "stock market tools", "model": "gemini/gemini-2.5-flash"}
+{"id": "990a0f60528ed728", "h": "54ca8aa7c0", "category": "design", "feeling": "praise", "topic": "useful features", "model": "gemini/gemini-2.5-flash"}
+{"id": "995ddccf34c2f607", "h": "c26a4cdc19", "category": "design", "feeling": "praise", "topic": "reviewing investments", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "99d142f978014bb7", "h": "6669cdf7eb", "category": "design", "feeling": "praise", "topic": "stock discovery easier", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "9a121ff700462b59", "h": "258adb2cb2", "category": "design", "feeling": "praise", "topic": "market portfolio features", "model": "gemini/gemini-2.5-flash"}
+{"id": "9ab6a82da115bd40", "h": "b1accb9d7b", "category": "design", "feeling": "praise", "topic": "portfolio overview convenience", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "9b554248ab9dbbe7", "h": "d3d954d58e", "category": "orders", "feeling": "praise", "topic": "order placement flexibility", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "9bdf1bd733dd1673", "h": "614bb20701", "category": "design", "feeling": "praise", "topic": "stock information display", "model": "gemini/gemini-2.5-flash"}
+{"id": "9bdf6fce04ac9c9f", "h": "e9d433ae19", "category": "charges", "feeling": "praise", "topic": "transaction estimator", "model": "gemini/gemini-2.5-flash"}
+{"id": "9bf53ffe86b4f7bb", "h": "b55c3ab40f", "category": "other", "feeling": "complaint", "topic": "bad app", "model": "groq/openai/gpt-oss-120b"}
+{"id": "9c5306052547d821", "h": "3bf17f0430", "category": "design", "feeling": "praise", "topic": "p&l section useful", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "9c85ba29b9101acc", "h": "fc337561f1", "category": "orders", "feeling": "praise", "topic": "option greeks comparison", "model": "gemini/gemini-2.5-flash"}
+{"id": "9c8d14297e0e64aa", "h": "2a0474db07", "category": "design", "feeling": "praise", "topic": "options strategy", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "9d286b0884d88205", "h": "6d069b6460", "category": "mf", "feeling": "praise", "topic": "direct mutual funds", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "9e9a75c78872667f", "h": "1f3f370bad", "category": "payments", "feeling": "complaint", "topic": "poor withdrawal process", "model": "gemini/gemini-2.5-flash"}
+{"id": "9f1614b98b92ef96", "h": "d93b91dbf4", "category": "other", "feeling": "praise", "topic": "multiple features", "model": "groq/openai/gpt-oss-120b"}
+{"id": "9f7e8d869dae9667", "h": "25ce6d128d", "category": "mf", "feeling": "praise", "topic": "stock sips", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "a0c49d9252d1c8ac", "h": "f40512a7f5", "category": "mf", "feeling": "praise", "topic": "flexible us sip options", "model": "gemini/gemini-2.5-flash"}
+{"id": "a132db90bd6fe811", "h": "3d2cf60382", "category": "design", "feeling": "praise", "topic": "information access", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "a387df04387f0a5f", "h": "a7a8a64315", "category": "design", "feeling": "praise", "topic": "watchlist stock organization", "model": "gemini/gemini-2.5-flash"}
+{"id": "a465ff49c20bde0d", "h": "65d49db054", "category": "design", "feeling": "praise", "topic": "analysis tools useful", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "a4ad8a7e962a58f7", "h": "74121dbb7c", "category": "design", "feeling": "praise", "topic": "trading screen active monitoring", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "a4cc9f6604a55e9e", "h": "be05d14ac4", "category": "launches", "feeling": "praise", "topic": "other ai tool", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "a4d1ef5edcd70b34", "h": "1fafdc9039", "category": "design", "feeling": "praise", "topic": "orders displayed", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "a51305dbf70177ad", "h": "2a6c517bd7", "category": "design", "feeling": "praise", "topic": "us stocks feature", "model": "groq/openai/gpt-oss-120b"}
+{"id": "a5e105bbc171d7ef", "h": "9811701bb4", "category": "design", "feeling": "praise", "topic": "market information review", "model": "groq/openai/gpt-oss-120b"}
+{"id": "a5ec48a9c872fd2e", "h": "86fe32b671", "category": "design", "feeling": "praise", "topic": "scanner research organisation", "model": "gemini/gemini-2.5-flash"}
+{"id": "a623a7c80a85ab93", "h": "fbe607b8eb", "category": "design", "feeling": "praise", "topic": "research functionality", "model": "gemini/gemini-2.5-flash"}
+{"id": "a6381c0e6c4278d4", "h": "c0c7ff661f", "category": "design", "feeling": "praise", "topic": "practical price alerts", "model": "groq/openai/gpt-oss-120b"}
+{"id": "a827858d5056bd80", "h": "ecb485e782", "category": "design", "feeling": "praise", "topic": "dependable features", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "a8939c374eb8cf1c", "h": "6b0b11ed12", "category": "design", "feeling": "praise", "topic": "order history easier", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "a90bff14b0c87226", "h": "db7093466e", "category": "design", "feeling": "praise", "topic": "trading tools", "model": "groq/openai/gpt-oss-120b"}
+{"id": "a93104db36b20faa", "h": "bc86a75d47", "category": "design", "feeling": "praise", "topic": "easy navigation", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "a9e12b2c6cd649f4", "h": "2a6ee477e3", "category": "orders", "feeling": "complaint", "topic": "order execution", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "aa46a64b83bae87f", "h": "e0bc5db621", "category": "design", "feeling": "praise", "topic": "stock prices monitoring", "model": "gemini/gemini-2.5-flash"}
+{"id": "aa6c37b8a75fc5e9", "h": "8ac6700b8a", "category": "design", "feeling": "praise", "topic": "nice stock analysis", "model": "gemini/gemini-2.5-flash"}
+{"id": "ab59cfd736837eae", "h": "9b8409e1bd", "category": "design", "feeling": "praise", "topic": "easy order screen", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "ab754f4ff899d16e", "h": "a0b2a76721", "category": "design", "feeling": "praise", "topic": "watchlist groups", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "aba75f1201849bc3", "h": "d65f280250", "category": "orders", "feeling": "praise", "topic": "order features", "model": "groq/openai/gpt-oss-120b"}
+{"id": "abe352c9dff7be72", "h": "176db87915", "category": "orders", "feeling": "complaint", "topic": "sudden auto square off", "model": "gemini/gemini-2.5-flash"}
+{"id": "ad23c55f06ade2c8", "h": "ac07d6675a", "category": "orders", "feeling": "praise", "topic": "large order handling", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "adad60ba0eb9e49a", "h": "6c9136e6ee", "category": "payments", "feeling": "complaint", "topic": "withdrawal delay", "model": "gemini/gemini-2.5-flash"}
+{"id": "adfe7f48b074cc6b", "h": "d173ce7628", "category": "design", "feeling": "praise", "topic": "payoff view strategy", "model": "gemini/gemini-2.5-flash"}
+{"id": "af0085ee57e46f81", "h": "3bb8148dcf", "category": "design", "feeling": "praise", "topic": "greeks data analysis", "model": "gemini/gemini-2.5-flash"}
+{"id": "af17c7e94d505d35", "h": "ac5b257a26", "category": "design", "feeling": "praise", "topic": "watchlist stock research", "model": "gemini/gemini-2.5-flash"}
+{"id": "b016d96802f3eb7b", "h": "01f90ebdc9", "category": "design", "feeling": "praise", "topic": "multiple technical indicators", "model": "groq/openai/gpt-oss-120b"}
+{"id": "b0cdd9c504b355fd", "h": "291e95e0dd", "category": "design", "feeling": "praise", "topic": "exploring stocks", "model": "gemini/gemini-2.5-flash"}
+{"id": "b0f2830f7393945e", "h": "9e5a51e396", "category": "design", "feeling": "praise", "topic": "everyday trading interface", "model": "groq/openai/gpt-oss-120b"}
+{"id": "b266e4c3df17c004", "h": "a047cda2d7", "category": "design", "feeling": "praise", "topic": "option chain handy", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "b2b62465d3e16774", "h": "abeaba257f", "category": "design", "feeling": "praise", "topic": "market browsing comfortable", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "b2f207304469c765", "h": "3775f0b4cc", "category": "design", "feeling": "praise", "topic": "trader tools", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "b3517d180f17e1bd", "h": "d1ec2f9d97", "category": "mf", "feeling": "praise", "topic": "mutual fund access", "model": "groq/openai/gpt-oss-120b"}
+{"id": "b38a8832c4878663", "h": "886c0332f7", "category": "mf", "feeling": "praise", "topic": "sip options explore", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "b3d83160542a9839", "h": "4be01fae09", "category": "other", "feeling": "complaint", "topic": "fraud broker scam", "model": "gemini/gemini-2.5-flash"}
+{"id": "b5024b2b63beeaf5", "h": "bbf86d63f4", "category": "design", "feeling": "praise", "topic": "corporate action updates", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "b5056923ccd2f1dd", "h": "a8257c76b3", "category": "speed", "feeling": "praise", "topic": "works well on device", "model": "gemini/gemini-2.5-flash"}
+{"id": "b57ce7e6ef9d405d", "h": "bdab51c091", "category": "mf", "feeling": "praise", "topic": "mutual funds ipos stocks", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "b7ab32b6c985d881", "h": "a0c7ef72c5", "category": "design", "feeling": "praise", "topic": "investment categories", "model": "gemini/gemini-2.5-flash"}
+{"id": "b826f9964654a236", "h": "16014bec5a", "category": "design", "feeling": "praise", "topic": "easy to understand", "model": "gemini/gemini-2.5-flash"}
+{"id": "b89d8750f9aa528a", "h": "4fc7b4b9b0", "category": "orders", "feeling": "praise", "topic": "order history review", "model": "gemini/gemini-2.5-flash"}
+{"id": "b91b3ef15f9a509e", "h": "8f7f216e3b", "category": "launches", "feeling": "praise", "topic": "other ai tool", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "b921fb5b7670c858", "h": "0e620305f9", "category": "design", "feeling": "praise", "topic": "favourite stocks organised", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "b97e06a9dbf0d1c2", "h": "726880286c", "category": "design", "feeling": "praise", "topic": "market research tools", "model": "gemini/gemini-2.5-flash"}
+{"id": "ba366d863343acea", "h": "87862fd695", "category": "design", "feeling": "praise", "topic": "market tracking investment", "model": "gemini/gemini-2.5-flash"}
+{"id": "ba4116dd9478e0ac", "h": "b1b7c7d54b", "category": "design", "feeling": "praise", "topic": "charting options analysis", "model": "gemini/gemini-2.5-flash"}
+{"id": "ba57f832be48db85", "h": "2ddb83a2b8", "category": "speed", "feeling": "praise", "topic": "smooth interface and response", "model": "gemini/gemini-2.5-flash"}
+{"id": "ba721f7654ed0f2a", "h": "8991a772d4", "category": "design", "feeling": "praise", "topic": "open interest data", "model": "gemini/gemini-2.5-flash"}
+{"id": "ba7469e94ac9788c", "h": "f97de5a3d1", "category": "orders", "feeling": "praise", "topic": "planned trading orders", "model": "gemini/gemini-2.5-flash"}
+{"id": "bb4d3ecc23e1c97a", "h": "7ca6cbf718", "category": "design", "feeling": "praise", "topic": "easy navigating", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "bb90c4c6e124883b", "h": "daf9108f3e", "category": "design", "feeling": "praise", "topic": "stock research", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "bc23be0dd5641833", "h": "3e36edff51", "category": "design", "feeling": "praise", "topic": "stock tracking convenience", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "bc3dfc393a21529a", "h": "ff748fdb4e", "category": "design", "feeling": "praise", "topic": "order details easy", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "bc957ec1b7d033df", "h": "89c4b307f9", "category": "orders", "feeling": "complaint", "topic": "f&o activation issue", "model": "groq/openai/gpt-oss-120b"}
+{"id": "bcc734399c78307f", "h": "30a6d8bc33", "category": "orders", "feeling": "praise", "topic": "order modification and cancellation", "model": "gemini/gemini-2.5-flash"}
+{"id": "bd51e6f98cee2f2f", "h": "8a183676dd", "category": "support", "feeling": "complaint", "topic": "auto trade issue", "model": "groq/openai/gpt-oss-120b"}
+{"id": "bd5b6ca357df1362", "h": "35cda3cfc3", "category": "design", "feeling": "praise", "topic": "stock screener", "model": "groq/openai/gpt-oss-120b"}
+{"id": "bd7e8e4eb5212481", "h": "55d816206f", "category": "design", "feeling": "praise", "topic": "domestic and global markets", "model": "gemini/gemini-2.5-flash"}
+{"id": "be3dd6b7b559afa3", "h": "76fbdfed95", "category": "design", "feeling": "praise", "topic": "visible important details", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "beb63a4d5cb2e833", "h": "1f93e1fbcb", "category": "design", "feeling": "praise", "topic": "comprehensive trading tools", "model": "gemini/gemini-2.5-flash"}
+{"id": "bec487a63cd7c004", "h": "b1333920ae", "category": "mf", "feeling": "praise", "topic": "mutual fund discovery", "model": "gemini/gemini-2.5-flash"}
+{"id": "bef0456520b18200", "h": "a410466f31", "category": "other", "feeling": "praise", "topic": "good trading app", "model": "groq/openai/gpt-oss-120b"}
+{"id": "bf1ca4e96cf3b7fb", "h": "12ae1f4028", "category": "design", "feeling": "praise", "topic": "research tools useful", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "bf38c0a15919ed13", "h": "222f7db1d0", "category": "launches", "feeling": "praise", "topic": "other ai tool", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "c066ae0fa58f8abc", "h": "aa3c45e45f", "category": "design", "feeling": "praise", "topic": "option chain useful", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "c1b92e1dc27c69dc", "h": "4a5517c898", "category": "design", "feeling": "praise", "topic": "neatly arranged", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "c1be8a79b1328ad4", "h": "71ac599bbd", "category": "design", "feeling": "praise", "topic": "manageable trading interface", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "c22c33f399e5baff", "h": "f152f01788", "category": "design", "feeling": "praise", "topic": "market tracking tools", "model": "gemini/gemini-2.5-flash"}
+{"id": "c25f313b35ac4622", "h": "5ec1ffcb1e", "category": "mf", "feeling": "praise", "topic": "daily sip", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "c31cea21ee376b36", "h": "ee3042492e", "category": "design", "feeling": "complaint", "topic": "charting watchlist widget missing", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "c3cf433517cc7fd3", "h": "d6447c7175", "category": "orders", "feeling": "praise", "topic": "automated trading possibilities", "model": "gemini/gemini-2.5-flash"}
+{"id": "c3fbc0c7be672485", "h": "ad5a3d0a02", "category": "design", "feeling": "praise", "topic": "flash trade convenience", "model": "groq/openai/gpt-oss-120b"}
+{"id": "c466273e41a540b2", "h": "01b4f3d100", "category": "other", "feeling": "praise", "topic": "everyday use", "model": "gemini/gemini-2.5-flash"}
+{"id": "c4757b2349cc60d2", "h": "5bb48b8895", "category": "design", "feeling": "praise", "topic": "stock information access", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "c4ba7346802f18b7", "h": "2c8084355d", "category": "design", "feeling": "praise", "topic": "handy portfolio section", "model": "groq/openai/gpt-oss-120b"}
+{"id": "c55b1c2f3ee61f05", "h": "f1ca2ab8fb", "category": "design", "feeling": "praise", "topic": "charts market insights", "model": "gemini/gemini-2.5-flash"}
+{"id": "c6acb859dc352aaf", "h": "c58f9c91ab", "category": "launches", "feeling": "praise", "topic": "tradingcharts", "model": "gemini/gemini-2.5-flash"}
+{"id": "c6be2fa4be71d58d", "h": "7a4fec6e7e", "category": "design", "feeling": "praise", "topic": "useful charting tools", "model": "groq/openai/gpt-oss-120b"}
+{"id": "c7a024ab4c7ba21b", "h": "053720ff07", "category": "design", "feeling": "praise", "topic": "investment tracking", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "c7d237050324d244", "h": "00bcaf8164", "category": "design", "feeling": "praise", "topic": "daily stock tracking", "model": "groq/openai/gpt-oss-120b"}
+{"id": "c81dacdbad45803c", "h": "bf0a0d794c", "category": "design", "feeling": "praise", "topic": "watchlist customization", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "c828e3dfd819852a", "h": "b3f568e681", "category": "launches", "feeling": "praise", "topic": "other ai tool", "model": "gemini/gemini-2.5-flash"}
+{"id": "c83959af8cea68f8", "h": "6979cc16a3", "category": "design", "feeling": "praise", "topic": "portfolio section organization", "model": "gemini/gemini-2.5-flash"}
+{"id": "c8444a4fc681b0d6", "h": "9fa3d26df9", "category": "design", "feeling": "praise", "topic": "price alert feature", "model": "groq/openai/gpt-oss-120b"}
+{"id": "c8d94f8db13dd081", "h": "9f00def8f6", "category": "design", "feeling": "praise", "topic": "gold vault", "model": "groq/openai/gpt-oss-120b"}
+{"id": "c956371d324d5fbf", "h": "e8d98d7994", "category": "design", "feeling": "praise", "topic": "chart arrangement", "model": "gemini/gemini-2.5-flash"}
+{"id": "c9b3be9186590cd4", "h": "41966a40d7", "category": "design", "feeling": "praise", "topic": "portfolio tracking convenient", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "ca89b00a07cad06d", "h": "85da79b4ce", "category": "design", "feeling": "praise", "topic": "f&o tools", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "ca8c172603d9ffa4", "h": "7e663845ef", "category": "design", "feeling": "praise", "topic": "analysis charts", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "cb4763aae9825362", "h": "c1231ac00e", "category": "design", "feeling": "praise", "topic": "market tracking convenience", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "cb518f66ad6a6aa4", "h": "138c925260", "category": "design", "feeling": "praise", "topic": "research tools", "model": "gemini/gemini-2.5-flash"}
+{"id": "cb814358a67e4a6c", "h": "68e539ea1a", "category": "design", "feeling": "praise", "topic": "commodity derivatives", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "cb9acea4d33593fd", "h": "252b886608", "category": "design", "feeling": "praise", "topic": "investment features", "model": "groq/openai/gpt-oss-120b"}
+{"id": "cc68a3d6c60e4066", "h": "153abd9f05", "category": "design", "feeling": "praise", "topic": "multiple tools consolidation", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "cc7f9b81b4179935", "h": "05c8c33bde", "category": "design", "feeling": "praise", "topic": "clean investment dashboard", "model": "gemini/gemini-2.5-flash"}
+{"id": "cc9f3ecdc8820bd1", "h": "bbfb2068be", "category": "design", "feeling": "praise", "topic": "clean experience", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "ccba1552a1c3827f", "h": "6a0c0aa686", "category": "design", "feeling": "praise", "topic": "options analysis tools", "model": "groq/openai/gpt-oss-120b"}
+{"id": "ccc35be6b9a7a79a", "h": "a32bb717e4", "category": "orders", "feeling": "praise", "topic": "forever orders", "model": "groq/openai/gpt-oss-120b"}
+{"id": "cda621ea5609e56f", "h": "07e9c8bd7f", "category": "design", "feeling": "praise", "topic": "portfolio tools setup", "model": "gemini/gemini-2.5-flash"}
+{"id": "cdaa2d2e94f440b3", "h": "0569b8af50", "category": "design", "feeling": "praise", "topic": "order book organise information", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "cdaf8832005ac7b3", "h": "a9a1cff45b", "category": "design", "feeling": "praise", "topic": "stock analysis features", "model": "groq/openai/gpt-oss-120b"}
+{"id": "cfb28e99bf640803", "h": "9c09e81895", "category": "design", "feeling": "complaint", "topic": "chart features", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "d004066d20631807", "h": "e28ac0f5db", "category": "orders", "feeling": "complaint", "topic": "fno trading losses", "model": "gemini/gemini-2.5-flash"}
+{"id": "d02972d5f2ce6c93", "h": "527e8a4401", "category": "design", "feeling": "praise", "topic": "daily p&l overview", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "d02f19bba56539f3", "h": "d6de4d3315", "category": "design", "feeling": "praise", "topic": "simple feature exploration", "model": "groq/openai/gpt-oss-120b"}
+{"id": "d0352e30c20077fd", "h": "8bd017416f", "category": "speed", "feeling": "praise", "topic": "flash trade", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "d0b39533be7d9441", "h": "b1a29b8c77", "category": "design", "feeling": "praise", "topic": "tracking features", "model": "groq/openai/gpt-oss-120b"}
+{"id": "d0f71f30cde0766a", "h": "dba38ce12c", "category": "charges", "feeling": "complaint", "topic": "hidden charges", "model": "groq/openai/gpt-oss-120b"}
+{"id": "d10b5c27f2781883", "h": "b306e55884", "category": "design", "feeling": "praise", "topic": "us stock access", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "d15c0cfc099e48da", "h": "88ce702a71", "category": "design", "feeling": "praise", "topic": "easy daily navigation", "model": "gemini/gemini-2.5-flash"}
+{"id": "d24e946399e0af29", "h": "ba88eb7511", "category": "design", "feeling": "praise", "topic": "price alerts convenience", "model": "gemini/gemini-2.5-flash"}
+{"id": "d3417d54ba6e66d6", "h": "ec2064b4e3", "category": "design", "feeling": "complaint", "topic": "user interface", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "d35161415d66a2e4", "h": "f3409b2986", "category": "design", "feeling": "praise", "topic": "dividend feature reference", "model": "gemini/gemini-2.5-flash"}
+{"id": "d520eaf0a4df1e97", "h": "6266430cdb", "category": "charges", "feeling": "complaint", "topic": "default mtf charges interest", "model": "gemini/gemini-2.5-flash"}
+{"id": "d5e29e102aee9c37", "h": "b106df0939", "category": "design", "feeling": "praise", "topic": "charting tools analysis", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "d5f0e4533a73db54", "h": "27c686f1fe", "category": "design", "feeling": "praise", "topic": "portfolio tracking features", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "d61a83d6b9eba6d0", "h": "ad247236f4", "category": "design", "feeling": "praise", "topic": "option chain layout", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "d62a0fc6e0066a6d", "h": "a2ffcb09fd", "category": "other", "feeling": "praise", "topic": "convenient platform", "model": "gemini/gemini-2.5-flash"}
+{"id": "d66bde87ad657e81", "h": "0dc8dcfba2", "category": "design", "feeling": "praise", "topic": "charts order options", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "d69685f9fc3f6526", "h": "e4cd8777e9", "category": "launches", "feeling": "praise", "topic": "other ai tool", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "d71c5316285b445b", "h": "669479f369", "category": "design", "feeling": "praise", "topic": "trading activity review", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "d80e8358e76a291e", "h": "6ad12ae4da", "category": "design", "feeling": "praise", "topic": "market tracking", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "d85733ef75497cca", "h": "3d94b0b434", "category": "other", "feeling": "praise", "topic": "useful stock info", "model": "groq/openai/gpt-oss-120b"}
+{"id": "d93ac84499a6dea0", "h": "479ff0f4a8", "category": "design", "feeling": "praise", "topic": "quick access tools", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "d9bd7b36aceb5171", "h": "b5fdc8b15e", "category": "design", "feeling": "praise", "topic": "easy to follow layout", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "db1451f335aed881", "h": "121833ac33", "category": "design", "feeling": "praise", "topic": "charting features", "model": "groq/openai/gpt-oss-120b"}
+{"id": "db25ff1a8be4096a", "h": "05cb3b3d30", "category": "design", "feeling": "praise", "topic": "trade history logs", "model": "gemini/gemini-2.5-flash"}
+{"id": "db2d52bde3c6ab69", "h": "2e403950de", "category": "design", "feeling": "praise", "topic": "trading screen information", "model": "gemini/gemini-2.5-flash"}
+{"id": "dbcf5d4fd86a2fc6", "h": "9679a3cdcc", "category": "design", "feeling": "mixed", "topic": "additional trading indicators", "model": "groq/openai/gpt-oss-120b"}
+{"id": "dc0d2c3be33df658", "h": "31fe5c23f2", "category": "design", "feeling": "praise", "topic": "mtf estimator tool", "model": "gemini/gemini-2.5-flash"}
+{"id": "dc478177a2d30830", "h": "1aba9c4151", "category": "design", "feeling": "praise", "topic": "market research management", "model": "gemini/gemini-2.5-flash"}
+{"id": "dd1c0805a5b96c49", "h": "b729410c22", "category": "design", "feeling": "praise", "topic": "price movements review", "model": "gemini/gemini-2.5-flash"}
+{"id": "ddbb88454aff1228", "h": "e24928b70d", "category": "orders", "feeling": "praise", "topic": "iceberg plus order type", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "de11c8e3d72d0218", "h": "52c39c5e9a", "category": "design", "feeling": "praise", "topic": "trading terminal flexibility", "model": "gemini/gemini-2.5-flash"}
+{"id": "df02a9b5cb145966", "h": "178dbeb0d2", "category": "orders", "feeling": "praise", "topic": "options section features", "model": "gemini/gemini-2.5-flash"}
+{"id": "e005e13f01684789", "h": "9799742238", "category": "design", "feeling": "praise", "topic": "search bar shortcuts", "model": "gemini/gemini-2.5-flash"}
+{"id": "e0c12825407fe79c", "h": "5ba77dcbe6", "category": "design", "feeling": "praise", "topic": "asset classes sections", "model": "gemini/gemini-2.5-flash"}
+{"id": "e131db2966c09a25", "h": "5b296ab9db", "category": "design", "feeling": "praise", "topic": "trading tools flexibility", "model": "gemini/gemini-2.5-flash"}
+{"id": "e228e593b8a7629b", "h": "ae99e48f2e", "category": "design", "feeling": "praise", "topic": "stock research tools", "model": "groq/openai/gpt-oss-120b"}
+{"id": "e26241c85151cd60", "h": "7b3c8d5f28", "category": "launches", "feeling": "praise", "topic": "other ai tool", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "e2649d40828baf24", "h": "9dca642cc3", "category": "design", "feeling": "praise", "topic": "convenient portfolio management", "model": "groq/openai/gpt-oss-120b"}
+{"id": "e295d346645fbd88", "h": "2f4b7b3043", "category": "design", "feeling": "praise", "topic": "market research tools", "model": "gemini/gemini-2.5-flash"}
+{"id": "e2aff9dfd7e11d89", "h": "0219e3d9a5", "category": "design", "feeling": "praise", "topic": "corporate bonds yield", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "e33d68d35d1ea265", "h": "0a700e9b2e", "category": "design", "feeling": "praise", "topic": "market information access", "model": "gemini/gemini-2.5-flash"}
+{"id": "e458fcce49444d82", "h": "46a904f33a", "category": "orders", "feeling": "praise", "topic": "super order feature", "model": "groq/openai/gpt-oss-120b"}
+{"id": "e4b80860dd7ced10", "h": "2c772142b4", "category": "design", "feeling": "praise", "topic": "strategy builder useful", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "e4c6c7e46d031343", "h": "2b9cc76c39", "category": "design", "feeling": "praise", "topic": "holdings investment check", "model": "gemini/gemini-2.5-flash"}
+{"id": "e59526d0cf199540", "h": "ec46c23cff", "category": "design", "feeling": "praise", "topic": "watchlists feature", "model": "groq/openai/gpt-oss-120b"}
+{"id": "e621ee444f7d50d4", "h": "28c674c24b", "category": "design", "feeling": "praise", "topic": "stock scanner criteria", "model": "gemini/gemini-2.5-flash"}
+{"id": "e64cb64263a7a1d9", "h": "118147a1cf", "category": "payments", "feeling": "complaint", "topic": "withdrawal problem", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "e73dfb927d8087c9", "h": "daea897dbe", "category": "design", "feeling": "complaint", "topic": "option chain highlighting", "model": "groq/openai/gpt-oss-120b"}
+{"id": "e7e134ecc0d17a29", "h": "aaacd2afbc", "category": "design", "feeling": "praise", "topic": "investment details consolidation", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "e8daafa750c16690", "h": "042221e5bb", "category": "design", "feeling": "praise", "topic": "easier watchlist management", "model": "groq/openai/gpt-oss-120b"}
+{"id": "e911d4b984e008eb", "h": "6ace6a8c0a", "category": "launches", "feeling": "praise", "topic": "other ai tool", "model": "gemini/gemini-2.5-flash"}
+{"id": "e92eb7b488c45b38", "h": "c51106d47c", "category": "design", "feeling": "praise", "topic": "tradingview integration useful", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "e9efa4b573bf02ae", "h": "5d49a1dbc3", "category": "design", "feeling": "praise", "topic": "watchlist orders holdings", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "ea1cb91e93410277", "h": "73a235142d", "category": "design", "feeling": "praise", "topic": "investment portfolio management", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "eacb69fff3a71a01", "h": "a2c1c5899c", "category": "design", "feeling": "praise", "topic": "market scanner helpful", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "eb387564ee4205b9", "h": "348fc1e19c", "category": "design", "feeling": "praise", "topic": "research experience smooth", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "eb431ec7942b696a", "h": "ce4b27898e", "category": "design", "feeling": "praise", "topic": "holdings import and sync", "model": "gemini/gemini-2.5-flash"}
+{"id": "eb4df6005caa3153", "h": "6b2f0969d7", "category": "design", "feeling": "praise", "topic": "multiple watchlists organization", "model": "groq/openai/gpt-oss-120b"}
+{"id": "eba43d0b7793681c", "h": "84f4167d91", "category": "design", "feeling": "praise", "topic": "desktop experience flexibility", "model": "gemini/gemini-2.5-flash"}
+{"id": "eccdfa57abd19a4d", "h": "2a40ad2f01", "category": "design", "feeling": "praise", "topic": "investment details view", "model": "gemini/gemini-2.5-flash"}
+{"id": "f2090006ed4fd0fa", "h": "9aa63ccd5b", "category": "design", "feeling": "praise", "topic": "easy order information", "model": "groq/openai/gpt-oss-120b"}
+{"id": "f21aff978676d6f4", "h": "b321c793e2", "category": "design", "feeling": "praise", "topic": "interesting chart integrations", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "f265a558c43f714c", "h": "6e07374a06", "category": "design", "feeling": "praise", "topic": "useful features", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "f2ee46d280427a24", "h": "f4e5f88d85", "category": "design", "feeling": "mixed", "topic": "auction market and depth options", "model": "gemini/gemini-2.5-flash"}
+{"id": "f3be235ea569911f", "h": "9724f97df3", "category": "design", "feeling": "praise", "topic": "financial dashboard", "model": "gemini/gemini-2.5-flash"}
+{"id": "f3c28d8b292d276d", "h": "f2b2d60047", "category": "design", "feeling": "praise", "topic": "order history straightforward", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "f3f59549824ee9a0", "h": "4742526a72", "category": "charges", "feeling": "praise", "topic": "zero amc for life", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "f42989ec51ae462b", "h": "6c019387a6", "category": "orders", "feeling": "praise", "topic": "super orders instructions", "model": "gemini/gemini-2.5-flash"}
+{"id": "f48110a9529e71cc", "h": "8602bba5a1", "category": "design", "feeling": "praise", "topic": "effortless segment navigation", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "f4ad7aa1fa29da11", "h": "1fbf541812", "category": "design", "feeling": "praise", "topic": "watchlist groups organization", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "f4d4d3a404358842", "h": "bad883e4dd", "category": "design", "feeling": "praise", "topic": "tracking less tedious", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "f552099fb03053d2", "h": "8a85411e33", "category": "design", "feeling": "mixed", "topic": "too many return steps", "model": "gemini/gemini-2.5-flash"}
+{"id": "f700b72fde8eca29", "h": "27f5f37e33", "category": "design", "feeling": "praise", "topic": "price checking", "model": "gemini/gemini-2.5-flash"}
+{"id": "f76cdb0a74813253", "h": "eefeb71979", "category": "design", "feeling": "praise", "topic": "essential trading needs", "model": "gemini/gemini-2.5-flash"}
+{"id": "f8e871874899690d", "h": "db02633a2b", "category": "design", "feeling": "praise", "topic": "app improvements", "model": "groq/openai/gpt-oss-120b"}
+{"id": "f9b00d169f4b50aa", "h": "d0a0a5b4b7", "category": "other", "feeling": "praise", "topic": "best app", "model": "gemini/gemini-2.5-flash"}
+{"id": "fa7cdbb4dd208e79", "h": "4a2f3d76a2", "category": "other", "feeling": "praise", "topic": "best stock market app", "model": "groq/openai/gpt-oss-120b"}
+{"id": "fb1add9bdd1536ee", "h": "fc64d60b59", "category": "orders", "feeling": "praise", "topic": "forever orders flexibility", "model": "gemini/gemini-2.5-flash"}
+{"id": "fc043dcf2bc52510", "h": "65c48543b6", "category": "design", "feeling": "mixed", "topic": "dashboard p&l display", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "ff1f2803264bb267", "h": "16129ba96e", "category": "design", "feeling": "praise", "topic": "option chain helpful", "model": "gemini/gemini-2.5-flash-lite"}

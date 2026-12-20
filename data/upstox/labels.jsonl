@@ -1,0 +1,80 @@
+{"id": "00959843ee2b6167", "h": "d2d03ceacf", "category": "orders", "feeling": "complaint", "topic": "share transfer data error", "model": "groq/openai/gpt-oss-120b"}
+{"id": "0621dd73635801ec", "h": "6f9845d976", "category": "other", "feeling": "praise", "topic": "good app", "model": "groq/openai/gpt-oss-120b"}
+{"id": "07772ecc3e5366df", "h": "5794abcb80", "category": "other", "feeling": "praise", "topic": "best app investing", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "0d10f19d40903e28", "h": "344f369a6d", "category": "mf", "feeling": "complaint", "topic": "mf order list", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "0e561f1a315c64af", "h": "e8ea598d66", "category": "design", "feeling": "complaint", "topic": "frequent updates", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "12ecad94d0c34143", "h": "12ef91457e", "category": "design", "feeling": "complaint", "topic": "watchlist auto scroll", "model": "groq/openai/gpt-oss-120b"}
+{"id": "1886f20bdb053507", "h": "32c406f1ef", "category": "other", "feeling": "praise", "topic": "good app", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "1c6370d54456da0a", "h": "ac7bebc5e2", "category": "support", "feeling": "complaint", "topic": "referral rewards rejected", "model": "groq/openai/gpt-oss-120b"}
+{"id": "1de4d6448f9d7025", "h": "cbe6236c41", "category": "other", "feeling": "complaint", "topic": "waste app", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "1df69e39d6085025", "h": "0e5a77ad3c", "category": "design", "feeling": "mixed", "topic": "measure scale tool", "model": "groq/openai/gpt-oss-120b"}
+{"id": "1ed7a7f334d7f84c", "h": "7eb78ada2c", "category": "payments", "feeling": "complaint", "topic": "slow withdrawal", "model": "groq/openai/gpt-oss-120b"}
+{"id": "1f35cae48084b47d", "h": "c62630c7c0", "category": "support", "feeling": "complaint", "topic": "promotional emails", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "24847ed8738be368", "h": "0741a9e017", "category": "design", "feeling": "complaint", "topic": "app updates", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "27997b7b325cb0a0", "h": "ae881792ae", "category": "charges", "feeling": "complaint", "topic": "hidden charges", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "29bba33c163a9fb5", "h": "2adbefbe6b", "category": "payments", "feeling": "complaint", "topic": "money stuck", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "2c072c032f18c1a1", "h": "2f66f22ff4", "category": "other", "feeling": "praise", "topic": "good wark", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "2c5376051567cf20", "h": "6a2c719d7c", "category": "other", "feeling": "praise", "topic": "very nice app", "model": "groq/openai/gpt-oss-120b"}
+{"id": "2cd3f2a1db4cf656", "h": "ad9952480b", "category": "other", "feeling": "praise", "topic": "tata great thoughts", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "2e084e4bdea8a69a", "h": "b2156e5830", "category": "design", "feeling": "complaint", "topic": "small chart arrow", "model": "groq/openai/gpt-oss-120b"}
+{"id": "31bf3df4a7af4e8e", "h": "fb1f9b240c", "category": "design", "feeling": "praise", "topic": "user friendly app", "model": "groq/openai/gpt-oss-120b"}
+{"id": "326fd234f6959d4e", "h": "f26b7e9dba", "category": "design", "feeling": "complaint", "topic": "holding section features", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "3586570caeeac86b", "h": "c0a2bc92b6", "category": "design", "feeling": "complaint", "topic": "annoying ads", "model": "groq/openai/gpt-oss-120b"}
+{"id": "3c8d37cf15a8ed9b", "h": "8c9a239eee", "category": "support", "feeling": "complaint", "topic": "connect support team", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "429079843e84a4a1", "h": "6f038bbf94", "category": "design", "feeling": "praise", "topic": "simple interface", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "43ab39096daaf81c", "h": "cabbaa673e", "category": "charges", "feeling": "complaint", "topic": "amc charges", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "44d8326005d20787", "h": "5189bcd837", "category": "design", "feeling": "praise", "topic": "easy to use", "model": "groq/openai/gpt-oss-120b"}
+{"id": "4815832029bd8208", "h": "856e606907", "category": "speed", "feeling": "complaint", "topic": "app slow", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "484e7d82b68455dd", "h": "b75f59de14", "category": "charges", "feeling": "complaint", "topic": "amc charges", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "59b32573ef2cb579", "h": "ce04eecad8", "category": "charges", "feeling": "complaint", "topic": "hidden amc charges", "model": "groq/openai/gpt-oss-120b"}
+{"id": "5ae805dd1db2fca9", "h": "c0eaf1934f", "category": "design", "feeling": "complaint", "topic": "external funds tracking", "model": "groq/openai/gpt-oss-120b"}
+{"id": "5fb72d5b6b45ff9e", "h": "f87c874d05", "category": "design", "feeling": "complaint", "topic": "sector wise filter", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "605847b5955b397e", "h": "3bfc5a5657", "category": "design", "feeling": "praise", "topic": "easy to trade", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "63ff4d0092690de1", "h": "5349e50211", "category": "orders", "feeling": "complaint", "topic": "gtt orders failing", "model": "groq/openai/gpt-oss-120b"}
+{"id": "64be4b21a8c90458", "h": "a179e94326", "category": "design", "feeling": "praise", "topic": "easy to handle", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "67df57bc5e7fbd9c", "h": "9694045c1a", "category": "support", "feeling": "complaint", "topic": "referral reward issue", "model": "groq/openai/gpt-oss-120b"}
+{"id": "6ac675193a49c4f8", "h": "483a502989", "category": "payments", "feeling": "complaint", "topic": "withdrawal not received", "model": "groq/openai/gpt-oss-120b"}
+{"id": "6b71013c9c47edce", "h": "7261de807d", "category": "payments", "feeling": "complaint", "topic": "withdrawal delay", "model": "groq/openai/gpt-oss-120b"}
+{"id": "716d7feb8e68d7eb", "h": "4a5a5ec5bc", "category": "other", "feeling": "praise", "topic": "super app", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "71fa52189c39e19a", "h": "08ad9bf710", "category": "support", "feeling": "complaint", "topic": "poor customer care", "model": "groq/openai/gpt-oss-120b"}
+{"id": "726578d091bd6ac9", "h": "ac56ea67c0", "category": "other", "feeling": "praise", "topic": "very good app", "model": "groq/openai/gpt-oss-120b"}
+{"id": "7693f2f3fbb683b4", "h": "4022ccabd5", "category": "speed", "feeling": "complaint", "topic": "chart not opening", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "77f72450e0c0799f", "h": "7efaa515b3", "category": "other", "feeling": "mixed", "topic": "auction market tender", "model": "groq/openai/gpt-oss-120b"}
+{"id": "780f7ed5838fccad", "h": "e89191794c", "category": "other", "feeling": "praise", "topic": "convenient super features", "model": "groq/openai/gpt-oss-120b"}
+{"id": "787a4af843a52de2", "h": "061058e74f", "category": "speed", "feeling": "complaint", "topic": "something went wrong", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "7b428d661c32d5fa", "h": "f81e41ea87", "category": "design", "feeling": "complaint", "topic": "too many ads", "model": "groq/openai/gpt-oss-120b"}
+{"id": "7b851cc17da0694a", "h": "8a8764bdf2", "category": "design", "feeling": "mixed", "topic": "kill switch", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "7f4414c9c263a83b", "h": "7f2c2cb66a", "category": "other", "feeling": "mixed", "topic": "us stocks trading", "model": "groq/openai/gpt-oss-120b"}
+{"id": "823089d9b06392a7", "h": "047d9f0631", "category": "payments", "feeling": "complaint", "topic": "wallet negative balance", "model": "groq/openai/gpt-oss-120b"}
+{"id": "82c78b2f74b6e9db", "h": "6028fa3a58", "category": "charges", "feeling": "complaint", "topic": "high brokerage charges", "model": "groq/openai/gpt-oss-120b"}
+{"id": "82fe04ec73510aef", "h": "5f9a018e50", "category": "speed", "feeling": "complaint", "topic": "app crashes market", "model": "groq/openai/gpt-oss-120b"}
+{"id": "91502afbcff9c4b7", "h": "7c8096e702", "category": "payments", "feeling": "complaint", "topic": "fd query unresolved", "model": "groq/openai/gpt-oss-120b"}
+{"id": "925a4b77128efbc8", "h": "0e9016afc3", "category": "support", "feeling": "complaint", "topic": "referral reward mapping", "model": "groq/openai/gpt-oss-120b"}
+{"id": "952f8cca0b7d77b5", "h": "64b346fd63", "category": "design", "feeling": "complaint", "topic": "chart 360 ui size", "model": "groq/openai/gpt-oss-120b"}
+{"id": "9a04b9a2f8af3d39", "h": "a949e72331", "category": "design", "feeling": "praise", "topic": "easy to use", "model": "groq/openai/gpt-oss-120b"}
+{"id": "9a618019f0a9aff4", "h": "1cdcf78067", "category": "mf", "feeling": "complaint", "topic": "mutual funds chart spike", "model": "groq/openai/gpt-oss-120b"}
+{"id": "a305ce824e8cbb13", "h": "57e57d5868", "category": "speed", "feeling": "complaint", "topic": "app glitch", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "a4ad469eb84a4a2a", "h": "4b6d563056", "category": "design", "feeling": "complaint", "topic": "ui colors", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "a52c63b561a91324", "h": "1810d3541b", "category": "kyc", "feeling": "praise", "topic": "smooth verification", "model": "groq/openai/gpt-oss-120b"}
+{"id": "a73e165ecf226453", "h": "aa85ff2604", "category": "design", "feeling": "praise", "topic": "user friendly app", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "aa8653c92c9e4c2c", "h": "1ddf0ab055", "category": "speed", "feeling": "complaint", "topic": "invalid verification code", "model": "groq/openai/gpt-oss-120b"}
+{"id": "ac5546db998f2eb5", "h": "c73ac2bac5", "category": "orders", "feeling": "complaint", "topic": "f&o segment enabled", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "b18e5e4978bad424", "h": "b74ce14c0c", "category": "design", "feeling": "complaint", "topic": "not easy to use", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "b3105fcc71c1c872", "h": "5763c2162d", "category": "other", "feeling": "complaint", "topic": "very bad app", "model": "groq/openai/gpt-oss-120b"}
+{"id": "b312a6e89690fe21", "h": "b326ac2f6a", "category": "speed", "feeling": "complaint", "topic": "option chain interface", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "bc1f8e02aef61649", "h": "6e33fb8a2f", "category": "other", "feeling": "praise", "topic": "ok good", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "c22673f30b6b2c62", "h": "6778893140", "category": "other", "feeling": "complaint", "topic": "fraud app", "model": "groq/openai/gpt-oss-120b"}
+{"id": "c59d0fe05ee54b6b", "h": "f9de59ae6f", "category": "charges", "feeling": "complaint", "topic": "high brokerage", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "c66a7090e6383c99", "h": "4764c434a2", "category": "design", "feeling": "praise", "topic": "easy function", "model": "groq/openai/gpt-oss-120b"}
+{"id": "c8dc6009eee2a77d", "h": "a05d28219e", "category": "design", "feeling": "complaint", "topic": "thin marking panel", "model": "groq/openai/gpt-oss-120b"}
+{"id": "d4c52b13d78e2188", "h": "522a26b1e9", "category": "launches", "feeling": "mixed", "topic": "other ai tool", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "e3e4848425832559", "h": "a8ea968e88", "category": "design", "feeling": "praise", "topic": "app improved", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "e48c19a4ba8a47cb", "h": "da504ba11f", "category": "design", "feeling": "praise", "topic": "technical indicators improved", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "e4c0d004918373dc", "h": "d0abb50c81", "category": "other", "feeling": "praise", "topic": "best app earning", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "e65be62381b890b8", "h": "db6fa9b307", "category": "speed", "feeling": "complaint", "topic": "technical issues", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "ea6caf5331f3678c", "h": "37f33fd3ad", "category": "other", "feeling": "praise", "topic": "good experience", "model": "groq/openai/gpt-oss-120b"}
+{"id": "ea9df826c089eef9", "h": "64fff1e5b9", "category": "kyc", "feeling": "complaint", "topic": "masked bank account", "model": "groq/openai/gpt-oss-120b"}
+{"id": "f3149d60745054d8", "h": "74bd05760c", "category": "design", "feeling": "mixed", "topic": "profit gain visibility", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "fd57ccb9c1f9d54d", "h": "22ad99884c", "category": "support", "feeling": "complaint", "topic": "mobile number update", "model": "groq/openai/gpt-oss-120b"}
+{"id": "fff1d4d786bfb433", "h": "bbfd6db865", "category": "speed", "feeling": "complaint", "topic": "app not open", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "fffb7af902e17027", "h": "906130916a", "category": "other", "feeling": "praise", "topic": "stocks and ipo", "model": "gemini/gemini-2.5-flash-lite"}

@@ -2,9 +2,9 @@
  "app": "zerodha",
  "app_name": "Zerodha Kite",
  "trigger": "manual",
- "generated_at": "2026-12-20T05:50:14Z",
- "fetched": 444,
- "new_or_edited": 444,
+ "generated_at": "2026-12-20T09:29:44Z",
+ "fetched": 36,
+ "new_or_edited": 2,
  "window": {
   "start": "2026-12-12",
   "end": "2026-12-18"
@@ -254,6 +254,354 @@
   ]
  },
  "ai": {
-  "status": "not_configured"
+  "status": "ok",
+  "models": [
+   "gemini/gemini-2.5-flash",
+   "gemini/gemini-2.5-flash-lite",
+   "groq/openai/gpt-oss-120b"
+  ],
+  "coverage": {
+   "labelled": 280,
+   "eligible": 280
+  },
+  "sample": {
+   "eligible": 280,
+   "picked": 280,
+   "sampled": false
+  },
+  "other_share": 0.051,
+  "headline": "Users are frustrated with recent interface changes and persistent issues with chart loading and order execution.",
+  "categories": [
+   {
+    "key": "kyc",
+    "name": "Account opening and KYC",
+    "mentions": 2,
+    "complaints": 1,
+    "praise": 1,
+    "complaint_share": 0.006,
+    "happy_complaints": 0,
+    "rating_drag": null,
+    "topics": []
+   },
+   {
+    "key": "speed",
+    "name": "Speed and crashes",
+    "mentions": 33,
+    "complaints": 27,
+    "praise": 6,
+    "complaint_share": 0.154,
+    "happy_complaints": 3,
+    "rating_drag": 0.129,
+    "topics": [],
+    "quote": {
+     "text": "view chart kai baar khulte hi nahi, bahut time le leta hai.",
+     "stars": 2,
+     "day": "2026-11-29"
+    },
+    "summary": "App performance is inconsistent, with slow loading times, delayed prices, and charts failing to open.",
+    "idea": "Optimize chart loading to prevent infinite loops and improve responsiveness."
+   },
+   {
+    "key": "orders",
+    "name": "Orders and execution",
+    "mentions": 17,
+    "complaints": 15,
+    "praise": 2,
+    "complaint_share": 0.086,
+    "happy_complaints": 2,
+    "rating_drag": 0.075,
+    "topics": [],
+    "quote": {
+     "text": "very good aap but add TP and Sl in chart and limit orders are executed at marke price",
+     "stars": 4,
+     "day": "2026-11-24"
+    },
+    "summary": "Users want to set stop-loss and take-profit orders directly on charts and simultaneously.",
+    "idea": "Enable setting stop-loss and take-profit orders directly on charts."
+   },
+   {
+    "key": "charges",
+    "name": "Charges and fees",
+    "mentions": 12,
+    "complaints": 8,
+    "praise": 4,
+    "complaint_share": 0.046,
+    "happy_complaints": 2,
+    "rating_drag": 0.007,
+    "topics": []
+   },
+   {
+    "key": "payments",
+    "name": "Withdrawals and payments",
+    "mentions": 6,
+    "complaints": 5,
+    "praise": 1,
+    "complaint_share": 0.029,
+    "happy_complaints": 0,
+    "rating_drag": 0.036,
+    "topics": []
+   },
+   {
+    "key": "support",
+    "name": "Customer support",
+    "mentions": 25,
+    "complaints": 3,
+    "praise": 22,
+    "complaint_share": 0.017,
+    "happy_complaints": 0,
+    "rating_drag": -0.113,
+    "topics": []
+   },
+   {
+    "key": "mf",
+    "name": "Mutual funds and SIP",
+    "mentions": 2,
+    "complaints": 2,
+    "praise": 0,
+    "complaint_share": 0.011,
+    "happy_complaints": 0,
+    "rating_drag": null,
+    "topics": []
+   },
+   {
+    "key": "design",
+    "name": "Features and design",
+    "mentions": 128,
+    "complaints": 103,
+    "praise": 25,
+    "complaint_share": 0.589,
+    "happy_complaints": 36,
+    "rating_drag": 0.128,
+    "topics": [
+     {
+      "topic": "charts not loading",
+      "count": 2
+     },
+     {
+      "topic": "chart loading issue",
+      "count": 2
+     },
+     {
+      "topic": "unnecessary interface changes",
+      "count": 2
+     }
+    ],
+    "quote": {
+     "text": "I love new updates, can we put a small text note in any script saved in watchlists please",
+     "stars": 5,
+     "day": "2026-12-18"
+    },
+    "summary": "Users dislike recent interface changes, find navigation confusing, and want improved charting features.",
+    "idea": "Allow users to customize the bottom navigation bar and home tab."
+   },
+   {
+    "key": "launches",
+    "name": "AI and new launches",
+    "mentions": 5,
+    "complaints": 2,
+    "praise": 3,
+    "complaint_share": 0.011,
+    "happy_complaints": 1,
+    "rating_drag": -0.012,
+    "topics": [
+     {
+      "topic": "other ai tool",
+      "count": 2
+     }
+    ]
+   },
+   {
+    "key": "other",
+    "name": "General / other",
+    "mentions": 50,
+    "complaints": 9,
+    "praise": 41,
+    "complaint_share": 0.051,
+    "happy_complaints": 2,
+    "rating_drag": -0.228,
+    "topics": []
+   }
+  ],
+  "top_pains": [
+   {
+    "key": "design",
+    "name": "Features and design",
+    "mentions": 128,
+    "complaints": 103,
+    "praise": 25,
+    "complaint_share": 0.589,
+    "happy_complaints": 36,
+    "rating_drag": 0.128,
+    "topics": [
+     {
+      "topic": "charts not loading",
+      "count": 2
+     },
+     {
+      "topic": "chart loading issue",
+      "count": 2
+     },
+     {
+      "topic": "unnecessary interface changes",
+      "count": 2
+     }
+    ],
+    "quote": {
+     "text": "I love new updates, can we put a small text note in any script saved in watchlists please",
+     "stars": 5,
+     "day": "2026-12-18"
+    },
+    "summary": "Users dislike recent interface changes, find navigation confusing, and want improved charting features.",
+    "idea": "Allow users to customize the bottom navigation bar and home tab."
+   },
+   {
+    "key": "speed",
+    "name": "Speed and crashes",
+    "mentions": 33,
+    "complaints": 27,
+    "praise": 6,
+    "complaint_share": 0.154,
+    "happy_complaints": 3,
+    "rating_drag": 0.129,
+    "topics": [],
+    "quote": {
+     "text": "view chart kai baar khulte hi nahi, bahut time le leta hai.",
+     "stars": 2,
+     "day": "2026-11-29"
+    },
+    "summary": "App performance is inconsistent, with slow loading times, delayed prices, and charts failing to open.",
+    "idea": "Optimize chart loading to prevent infinite loops and improve responsiveness."
+   },
+   {
+    "key": "orders",
+    "name": "Orders and execution",
+    "mentions": 17,
+    "complaints": 15,
+    "praise": 2,
+    "complaint_share": 0.086,
+    "happy_complaints": 2,
+    "rating_drag": 0.075,
+    "topics": [],
+    "quote": {
+     "text": "very good aap but add TP and Sl in chart and limit orders are executed at marke price",
+     "stars": 4,
+     "day": "2026-11-24"
+    },
+    "summary": "Users want to set stop-loss and take-profit orders directly on charts and simultaneously.",
+    "idea": "Enable setting stop-loss and take-profit orders directly on charts."
+   }
+  ],
+  "launches": [
+   {
+    "name": "Kite MCP",
+    "mentions": 1,
+    "praise": 1,
+    "complaints": 0
+   },
+   {
+    "name": "Terminal mode",
+    "mentions": 1,
+    "praise": 1,
+    "complaints": 0
+   },
+   {
+    "name": "other ai tool",
+    "mentions": 3,
+    "praise": 1,
+    "complaints": 2
+   }
+  ],
+  "spike": null,
+  "ideas": [
+   {
+    "title": "Unified app experience",
+    "why": "Consolidate Kite, Coin, and Console into a single app to save user storage."
+   },
+   {
+    "title": "Enhanced chart features",
+    "why": "Improve charting tools to match competitor offerings and user expectations."
+   },
+   {
+    "title": "Order execution improvements",
+    "why": "Ensure stop-loss orders trigger reliably and allow simultaneous SL/TP placement."
+   }
+  ]
+ },
+ "category_trend": {
+  "weeks": [
+   "2026-12-18"
+  ],
+  "rows": [
+   {
+    "key": "kyc",
+    "name": "Account opening and KYC",
+    "shares": [
+     0.006
+    ]
+   },
+   {
+    "key": "speed",
+    "name": "Speed and crashes",
+    "shares": [
+     0.154
+    ]
+   },
+   {
+    "key": "orders",
+    "name": "Orders and execution",
+    "shares": [
+     0.086
+    ]
+   },
+   {
+    "key": "charges",
+    "name": "Charges and fees",
+    "shares": [
+     0.046
+    ]
+   },
+   {
+    "key": "payments",
+    "name": "Withdrawals and payments",
+    "shares": [
+     0.029
+    ]
+   },
+   {
+    "key": "support",
+    "name": "Customer support",
+    "shares": [
+     0.017
+    ]
+   },
+   {
+    "key": "mf",
+    "name": "Mutual funds and SIP",
+    "shares": [
+     0.011
+    ]
+   },
+   {
+    "key": "design",
+    "name": "Features and design",
+    "shares": [
+     0.589
+    ]
+   },
+   {
+    "key": "launches",
+    "name": "AI and new launches",
+    "shares": [
+     0.011
+    ]
+   },
+   {
+    "key": "other",
+    "name": "General / other",
+    "shares": [
+     0.051
+    ]
+   }
+  ]
  }
 }

@@ -2,9 +2,9 @@
  "app": "groww",
  "app_name": "Groww",
  "trigger": "manual",
- "generated_at": "2026-12-20T09:10:43Z",
- "fetched": 4033,
- "new_or_edited": 29,
+ "generated_at": "2026-12-20T09:20:57Z",
+ "fetched": 4034,
+ "new_or_edited": 2,
  "window": {
   "start": "2026-12-12",
   "end": "2026-12-18"
@@ -273,8 +273,7 @@
  "ai": {
   "status": "ok",
   "models": [
-   "gemini/gemini-2.5-flash",
-   "groq/openai/gpt-oss-120b"
+   "gemini/gemini-2.5-flash"
   ],
   "coverage": {
    "labelled": 591,
@@ -286,7 +285,7 @@
    "sampled": true
   },
   "other_share": 0.113,
-  "headline": "Users report challenges regarding interface adjustments, execution speed during trading, and higher brokerage fees.",
+  "headline": "Users face app crashes, high brokerage fees, and missing trading features that impact their daily investing experience.",
   "categories": [
    {
     "key": "kyc",
@@ -319,12 +318,12 @@
      }
     ],
     "quote": {
-     "text": "Today 13th january all time hang system plz make improve otherwise we'll take action against you and your team.",
-     "stars": 4,
+     "text": "Though the features are good but bugs are too many. Groww needs to hire better QA engineers.",
+     "stars": 1,
      "day": "2026-12-02"
     },
-    "summary": "Traders experience app lag, login delays, and connectivity failures during active market hours.",
-    "idea": "Upgrade server stability and fix login bugs to ensure reliable trade execution."
+    "summary": "Traders experience severe app lag, freezing, login failures, and network connection bugs.",
+    "idea": "Upgrade server capacity to stop sudden trading hours freezing."
    },
    {
     "key": "orders",
@@ -365,8 +364,8 @@
      "stars": 1,
      "day": "2026-11-27"
     },
-    "summary": "Customers complain about unexpectedly high brokerage fees and unexplained negative balances.",
-    "idea": "Review and clarify brokerage fee structures for all trading segments."
+    "summary": "Customers complain that brokerage fees and hidden deductions are too high.",
+    "idea": "Review and lower standard intraday brokerage charges for traders."
    },
    {
     "key": "payments",
@@ -430,8 +429,8 @@
      "stars": 2,
      "day": "2026-12-05"
     },
-    "summary": "Users struggle with missing watchlist insights, display scaling issues, and advanced order limitations.",
-    "idea": "Restore requested watchlist growth metrics and optimize layout scaling for mobile screens."
+    "summary": "Users miss removed watchlist growth features and request better trade tools and portfolio options.",
+    "idea": "Bring back stock growth percentage markers in watchlists."
    },
    {
     "key": "launches",
@@ -482,8 +481,8 @@
      "stars": 2,
      "day": "2026-12-05"
     },
-    "summary": "Users struggle with missing watchlist insights, display scaling issues, and advanced order limitations.",
-    "idea": "Restore requested watchlist growth metrics and optimize layout scaling for mobile screens."
+    "summary": "Users miss removed watchlist growth features and request better trade tools and portfolio options.",
+    "idea": "Bring back stock growth percentage markers in watchlists."
    },
    {
     "key": "speed",
@@ -505,12 +504,12 @@
      }
     ],
     "quote": {
-     "text": "Today 13th january all time hang system plz make improve otherwise we'll take action against you and your team.",
-     "stars": 4,
+     "text": "Though the features are good but bugs are too many. Groww needs to hire better QA engineers.",
+     "stars": 1,
      "day": "2026-12-02"
     },
-    "summary": "Traders experience app lag, login delays, and connectivity failures during active market hours.",
-    "idea": "Upgrade server stability and fix login bugs to ensure reliable trade execution."
+    "summary": "Traders experience severe app lag, freezing, login failures, and network connection bugs.",
+    "idea": "Upgrade server capacity to stop sudden trading hours freezing."
    },
    {
     "key": "charges",
@@ -540,8 +539,8 @@
      "stars": 1,
      "day": "2026-11-27"
     },
-    "summary": "Customers complain about unexpectedly high brokerage fees and unexplained negative balances.",
-    "idea": "Review and clarify brokerage fee structures for all trading segments."
+    "summary": "Customers complain that brokerage fees and hidden deductions are too high.",
+    "idea": "Review and lower standard intraday brokerage charges for traders."
    }
   ],
   "launches": [
@@ -585,16 +584,16 @@
   "spike": null,
   "ideas": [
    {
-    "title": "Optimize Trade Execution Speed",
-    "why": "Prevent trading losses by reducing app lag and fixing login server failures."
+    "title": "Enhance Order Execution Speed",
+    "why": "Fix server lag so users can trade without losing money during market hours."
    },
    {
-    "title": "Refine Fee Transparency",
-    "why": "Address user complaints by clearly showing all applicable brokerage charges before order placement."
+    "title": "Revise Brokerage Fee Structure",
+    "why": "Lower transaction charges to retain active users moving to competing platforms."
    },
    {
-    "title": "Enhance Scalper Mode Features",
-    "why": "Add monetary profit and loss displays to help traders manage risk better."
+    "title": "Restore Watchlist Growth Metrics",
+    "why": "Add back percentage growth indicators in watchlists to improve the user interface."
    }
   ]
  },
