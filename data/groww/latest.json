@@ -2,9 +2,9 @@
  "app": "groww",
  "app_name": "Groww",
  "trigger": "manual",
- "generated_at": "2026-12-20T09:20:57Z",
- "fetched": 4034,
- "new_or_edited": 2,
+ "generated_at": "2026-12-20T10:07:38Z",
+ "fetched": 4030,
+ "new_or_edited": 21,
  "window": {
   "start": "2026-12-12",
   "end": "2026-12-18"
@@ -285,7 +285,7 @@
    "sampled": true
   },
   "other_share": 0.113,
-  "headline": "Users face app crashes, high brokerage fees, and missing trading features that impact their daily investing experience.",
+  "headline": "Users report serious concerns regarding app speed during live market hours, unexpected fee structures, and missing UI elements.",
   "categories": [
    {
     "key": "kyc",
@@ -322,8 +322,8 @@
      "stars": 1,
      "day": "2026-12-02"
     },
-    "summary": "Traders experience severe app lag, freezing, login failures, and network connection bugs.",
-    "idea": "Upgrade server capacity to stop sudden trading hours freezing."
+    "summary": "Traders experience severe app hanging, login failures, and network connectivity bugs during peak hours.",
+    "idea": "Upgrade server capacity and optimize network switching logic to prevent login lags."
    },
    {
     "key": "orders",
@@ -364,8 +364,8 @@
      "stars": 1,
      "day": "2026-11-27"
     },
-    "summary": "Customers complain that brokerage fees and hidden deductions are too high.",
-    "idea": "Review and lower standard intraday brokerage charges for traders."
+    "summary": "Customers complain about unexpectedly high brokerage fees and mysterious negative balance deductions.",
+    "idea": "Display a clear brokerage fee breakdown before every trade execution to improve transparency."
    },
    {
     "key": "payments",
@@ -429,8 +429,8 @@
      "stars": 2,
      "day": "2026-12-05"
     },
-    "summary": "Users miss removed watchlist growth features and request better trade tools and portfolio options.",
-    "idea": "Bring back stock growth percentage markers in watchlists."
+    "summary": "Users miss removed features like watchlists, struggle with display scaling, and request better order customization tools.",
+    "idea": "Bring back missing watchlist details and let traders set stop loss values in currency amounts."
    },
    {
     "key": "launches",
@@ -481,8 +481,8 @@
      "stars": 2,
      "day": "2026-12-05"
     },
-    "summary": "Users miss removed watchlist growth features and request better trade tools and portfolio options.",
-    "idea": "Bring back stock growth percentage markers in watchlists."
+    "summary": "Users miss removed features like watchlists, struggle with display scaling, and request better order customization tools.",
+    "idea": "Bring back missing watchlist details and let traders set stop loss values in currency amounts."
    },
    {
     "key": "speed",
@@ -508,8 +508,8 @@
      "stars": 1,
      "day": "2026-12-02"
     },
-    "summary": "Traders experience severe app lag, freezing, login failures, and network connection bugs.",
-    "idea": "Upgrade server capacity to stop sudden trading hours freezing."
+    "summary": "Traders experience severe app hanging, login failures, and network connectivity bugs during peak hours.",
+    "idea": "Upgrade server capacity and optimize network switching logic to prevent login lags."
    },
    {
     "key": "charges",
@@ -539,8 +539,8 @@
      "stars": 1,
      "day": "2026-11-27"
     },
-    "summary": "Customers complain that brokerage fees and hidden deductions are too high.",
-    "idea": "Review and lower standard intraday brokerage charges for traders."
+    "summary": "Customers complain about unexpectedly high brokerage fees and mysterious negative balance deductions.",
+    "idea": "Display a clear brokerage fee breakdown before every trade execution to improve transparency."
    }
   ],
   "launches": [
@@ -584,16 +584,12 @@
   "spike": null,
   "ideas": [
    {
-    "title": "Enhance Order Execution Speed",
-    "why": "Fix server lag so users can trade without losing money during market hours."
+    "title": "Transparent Fee Display",
+    "why": "Show exact brokerage and tax charges prior to order placement."
    },
    {
-    "title": "Revise Brokerage Fee Structure",
-    "why": "Lower transaction charges to retain active users moving to competing platforms."
-   },
-   {
-    "title": "Restore Watchlist Growth Metrics",
-    "why": "Add back percentage growth indicators in watchlists to improve the user interface."
+    "title": "Enhanced Trading Tools",
+    "why": "Add currency value targets and stock range filters for active traders."
    }
   ]
  },

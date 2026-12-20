@@ -2,59 +2,45 @@
  "app": "dhan",
  "app_name": "Dhan",
  "trigger": "manual",
- "generated_at": "2026-12-20T05:50:29Z",
- "fetched": 3792,
- "new_or_edited": 3792,
+ "generated_at": "2026-12-20T10:09:16Z",
+ "fetched": 3797,
+ "new_or_edited": 0,
  "window": {
-  "start": "2026-12-11",
-  "end": "2026-12-17"
+  "start": "2026-12-12",
+  "end": "2026-12-18"
  },
- "data_through": "2026-12-17",
+ "data_through": "2026-12-18",
  "topic_window": {
-  "start": "2026-11-20",
-  "end": "2026-12-17"
+  "start": "2026-11-21",
+  "end": "2026-12-18"
  },
  "summary": {
-  "reviews": 1798,
-  "avg_rating": 4.91,
+  "reviews": 2203,
+  "avg_rating": 4.92,
   "stars": {
-   "1": 26,
-   "2": 4,
-   "3": 13,
-   "4": 21,
-   "5": 1734
+   "1": 29,
+   "2": 5,
+   "3": 14,
+   "4": 18,
+   "5": 2137
   },
-  "one_star_share": 0.014,
-  "happy_share": 0.976
+  "one_star_share": 0.013,
+  "happy_share": 0.978
  },
  "baseline": {
-  "reviews": 1508,
-  "avg_rating": 4.58,
+  "reviews": 1592,
+  "avg_rating": 4.59,
   "stars": {
-   "1": 117,
-   "2": 25,
-   "3": 18,
-   "4": 53,
-   "5": 1295
+   "1": 119,
+   "2": 26,
+   "3": 19,
+   "4": 61,
+   "5": 1367
   },
-  "one_star_share": 0.078,
-  "happy_share": 0.894
+  "one_star_share": 0.075,
+  "happy_share": 0.897
  },
  "days": [
-  {
-   "day": "2026-12-11",
-   "reviews": 84,
-   "avg_rating": 4.75,
-   "stars": {
-    "1": 2,
-    "2": 1,
-    "3": 1,
-    "4": 8,
-    "5": 72
-   },
-   "one_star_share": 0.024,
-   "happy_share": 0.952
-  },
   {
    "day": "2026-12-12",
    "reviews": 301,
@@ -138,6 +124,20 @@
    },
    "one_star_share": 0.006,
    "happy_share": 0.991
+  },
+  {
+   "day": "2026-12-18",
+   "reviews": 489,
+   "avg_rating": 4.93,
+   "stars": {
+    "1": 5,
+    "2": 2,
+    "3": 2,
+    "4": 5,
+    "5": 475
+   },
+   "one_star_share": 0.01,
+   "happy_share": 0.982
   }
  ],
  "unusual_days": [
@@ -189,7 +189,7 @@
    "one_star_share": 0.014,
    "happy_share": 0.976,
    "reasons": [
-    "207 reviews vs usual 62"
+    "207 reviews vs usual 63"
    ]
   },
   {
@@ -206,7 +206,7 @@
    "one_star_share": 0.019,
    "happy_share": 0.973,
    "reasons": [
-    "522 reviews vs usual 62"
+    "522 reviews vs usual 63"
    ]
   },
   {
@@ -223,78 +223,95 @@
    "one_star_share": 0.006,
    "happy_share": 0.991,
    "reasons": [
-    "348 reviews vs usual 62"
+    "348 reviews vs usual 63"
+   ]
+  },
+  {
+   "day": "2026-12-18",
+   "reviews": 489,
+   "avg_rating": 4.93,
+   "stars": {
+    "1": 5,
+    "2": 2,
+    "3": 2,
+    "4": 5,
+    "5": 475
+   },
+   "one_star_share": 0.01,
+   "happy_share": 0.982,
+   "reasons": [
+    "489 reviews vs usual 63"
    ]
   }
  ],
  "weekly_trend": [
   {
-   "week_ending": "2026-11-26",
-   "reviews": 246,
-   "avg_rating": 4.46,
+   "week_ending": "2026-11-27",
+   "reviews": 221,
+   "avg_rating": 4.49,
    "stars": {
-    "1": 22,
-    "2": 6,
-    "3": 6,
-    "4": 14,
-    "5": 198
+    "1": 18,
+    "2": 7,
+    "3": 5,
+    "4": 9,
+    "5": 182
    },
-   "one_star_share": 0.089,
+   "one_star_share": 0.081,
+   "happy_share": 0.864
+  },
+  {
+   "week_ending": "2026-12-04",
+   "reviews": 319,
+   "avg_rating": 4.45,
+   "stars": {
+    "1": 33,
+    "2": 7,
+    "3": 4,
+    "4": 14,
+    "5": 261
+   },
+   "one_star_share": 0.103,
    "happy_share": 0.862
   },
   {
-   "week_ending": "2026-12-03",
-   "reviews": 312,
-   "avg_rating": 4.5,
+   "week_ending": "2026-12-11",
+   "reviews": 456,
+   "avg_rating": 4.69,
    "stars": {
-    "1": 28,
+    "1": 22,
     "2": 8,
     "3": 4,
-    "4": 13,
-    "5": 259
+    "4": 23,
+    "5": 399
    },
-   "one_star_share": 0.09,
-   "happy_share": 0.872
+   "one_star_share": 0.048,
+   "happy_share": 0.925
   },
   {
-   "week_ending": "2026-12-10",
-   "reviews": 431,
-   "avg_rating": 4.65,
+   "week_ending": "2026-12-18",
+   "reviews": 2203,
+   "avg_rating": 4.92,
    "stars": {
-    "1": 27,
-    "2": 7,
-    "3": 3,
+    "1": 29,
+    "2": 5,
+    "3": 14,
     "4": 18,
-    "5": 376
+    "5": 2137
    },
-   "one_star_share": 0.063,
-   "happy_share": 0.914
-  },
-  {
-   "week_ending": "2026-12-17",
-   "reviews": 1798,
-   "avg_rating": 4.91,
-   "stars": {
-    "1": 26,
-    "2": 4,
-    "3": 13,
-    "4": 21,
-    "5": 1734
-   },
-   "one_star_share": 0.014,
-   "happy_share": 0.976
+   "one_star_share": 0.013,
+   "happy_share": 0.978
   }
  ],
- "with_text": 1777,
+ "with_text": 2144,
  "signals": {
   "campaign": {
    "flag": true,
-   "duplicate_share": 0.239
+   "duplicate_share": 0.228
   },
   "replies": {
-   "reviews": 112,
-   "rate": 0.902,
-   "median_hours": 57.6
+   "reviews": 109,
+   "rate": 0.872,
+   "median_hours": 55.7
   },
   "rivals": [
    {
@@ -339,6 +356,355 @@
   ]
  },
  "ai": {
-  "status": "not_configured"
+  "status": "ok",
+  "models": [
+   "gemini/gemini-2.5-flash",
+   "gemini/gemini-2.5-flash-lite"
+  ],
+  "coverage": {
+   "labelled": 619,
+   "eligible": 619
+  },
+  "sample": {
+   "eligible": 2583,
+   "picked": 619,
+   "sampled": true
+  },
+  "other_share": 0.128,
+  "headline": "Users face significant friction with cluttered interface designs, slow withdrawal processing times, and unpredictable order execution.",
+  "categories": [
+   {
+    "key": "kyc",
+    "name": "Account opening and KYC",
+    "mentions": 3,
+    "complaints": 3,
+    "praise": 0,
+    "complaint_share": 0.077,
+    "happy_complaints": 0,
+    "rating_drag": null,
+    "topics": []
+   },
+   {
+    "key": "speed",
+    "name": "Speed and crashes",
+    "mentions": 7,
+    "complaints": 2,
+    "praise": 5,
+    "complaint_share": 0.051,
+    "happy_complaints": 0,
+    "rating_drag": 0.01,
+    "topics": []
+   },
+   {
+    "key": "orders",
+    "name": "Orders and execution",
+    "mentions": 33,
+    "complaints": 5,
+    "praise": 28,
+    "complaint_share": 0.128,
+    "happy_complaints": 0,
+    "rating_drag": 0.025,
+    "topics": [
+     {
+      "topic": "order execution",
+      "count": 2
+     }
+    ],
+    "quote": {
+     "text": "I cancelled my order at night but they execute it in morning without any update. Totally fraud company. Not giving my payment as also I request sebi to fine them.",
+     "stars": 1,
+     "day": "2026-12-07"
+    },
+    "summary": "Users encounter confusion with order placement, delayed executions, and unexpected trade behaviors.",
+    "idea": "Improve order processing clarity and give users better control over execution."
+   },
+   {
+    "key": "charges",
+    "name": "Charges and fees",
+    "mentions": 8,
+    "complaints": 2,
+    "praise": 6,
+    "complaint_share": 0.051,
+    "happy_complaints": 0,
+    "rating_drag": 0.01,
+    "topics": []
+   },
+   {
+    "key": "payments",
+    "name": "Withdrawals and payments",
+    "mentions": 6,
+    "complaints": 6,
+    "praise": 0,
+    "complaint_share": 0.154,
+    "happy_complaints": 1,
+    "rating_drag": 0.03,
+    "topics": [
+     {
+      "topic": "withdrawal delay",
+      "count": 3
+     }
+    ],
+    "quote": {
+     "text": "Their service is terrible. They do not process payment withdrawals on time. They cause a lot of trouble when it comes to transferring payments.",
+     "stars": 1,
+     "day": "2026-12-12"
+    },
+    "summary": "Users experience frustrating delays and complicated processes when attempting to withdraw their funds.",
+    "idea": "Streamline the withdrawal workflow to enable faster and more reliable payouts."
+   },
+   {
+    "key": "support",
+    "name": "Customer support",
+    "mentions": 3,
+    "complaints": 3,
+    "praise": 0,
+    "complaint_share": 0.077,
+    "happy_complaints": 1,
+    "rating_drag": null,
+    "topics": []
+   },
+   {
+    "key": "mf",
+    "name": "Mutual funds and SIP",
+    "mentions": 13,
+    "complaints": 0,
+    "praise": 13,
+    "complaint_share": 0.0,
+    "happy_complaints": 0,
+    "rating_drag": -0.002,
+    "topics": []
+   },
+   {
+    "key": "design",
+    "name": "Features and design",
+    "mentions": 509,
+    "complaints": 13,
+    "praise": 496,
+    "complaint_share": 0.333,
+    "happy_complaints": 5,
+    "rating_drag": -0.69,
+    "topics": [],
+    "quote": {
+     "text": "Lifetime investment vs lifetime earning P&L should be part of the dashboard. Once that is done I will change this to 5 stars",
+     "stars": 4,
+     "day": "2026-12-11"
+    },
+    "summary": "Users report that the interface feels cluttered and hazy, making navigation and chart analysis difficult.",
+    "idea": "Simplify the layout and clean up the visual hierarchy for better usability."
+   },
+   {
+    "key": "launches",
+    "name": "AI and new launches",
+    "mentions": 13,
+    "complaints": 0,
+    "praise": 13,
+    "complaint_share": 0.0,
+    "happy_complaints": 0,
+    "rating_drag": -0.003,
+    "topics": []
+   },
+   {
+    "key": "other",
+    "name": "General / other",
+    "mentions": 24,
+    "complaints": 5,
+    "praise": 19,
+    "complaint_share": 0.128,
+    "happy_complaints": 0,
+    "rating_drag": 0.024,
+    "topics": []
+   }
+  ],
+  "top_pains": [
+   {
+    "key": "design",
+    "name": "Features and design",
+    "mentions": 509,
+    "complaints": 13,
+    "praise": 496,
+    "complaint_share": 0.333,
+    "happy_complaints": 5,
+    "rating_drag": -0.69,
+    "topics": [],
+    "quote": {
+     "text": "Lifetime investment vs lifetime earning P&L should be part of the dashboard. Once that is done I will change this to 5 stars",
+     "stars": 4,
+     "day": "2026-12-11"
+    },
+    "summary": "Users report that the interface feels cluttered and hazy, making navigation and chart analysis difficult.",
+    "idea": "Simplify the layout and clean up the visual hierarchy for better usability."
+   },
+   {
+    "key": "payments",
+    "name": "Withdrawals and payments",
+    "mentions": 6,
+    "complaints": 6,
+    "praise": 0,
+    "complaint_share": 0.154,
+    "happy_complaints": 1,
+    "rating_drag": 0.03,
+    "topics": [
+     {
+      "topic": "withdrawal delay",
+      "count": 3
+     }
+    ],
+    "quote": {
+     "text": "Their service is terrible. They do not process payment withdrawals on time. They cause a lot of trouble when it comes to transferring payments.",
+     "stars": 1,
+     "day": "2026-12-12"
+    },
+    "summary": "Users experience frustrating delays and complicated processes when attempting to withdraw their funds.",
+    "idea": "Streamline the withdrawal workflow to enable faster and more reliable payouts."
+   },
+   {
+    "key": "orders",
+    "name": "Orders and execution",
+    "mentions": 33,
+    "complaints": 5,
+    "praise": 28,
+    "complaint_share": 0.128,
+    "happy_complaints": 0,
+    "rating_drag": 0.025,
+    "topics": [
+     {
+      "topic": "order execution",
+      "count": 2
+     }
+    ],
+    "quote": {
+     "text": "I cancelled my order at night but they execute it in morning without any update. Totally fraud company. Not giving my payment as also I request sebi to fine them.",
+     "stars": 1,
+     "day": "2026-12-07"
+    },
+    "summary": "Users encounter confusion with order placement, delayed executions, and unexpected trade behaviors.",
+    "idea": "Improve order processing clarity and give users better control over execution."
+   }
+  ],
+  "launches": [
+   {
+    "name": "Fuzz",
+    "mentions": 0,
+    "praise": 0,
+    "complaints": 0
+   },
+   {
+    "name": "TradingCharts",
+    "mentions": 1,
+    "praise": 1,
+    "complaints": 0
+   },
+   {
+    "name": "other ai tool",
+    "mentions": 12,
+    "praise": 12,
+    "complaints": 0
+   }
+  ],
+  "spike": {
+   "day": "2026-12-18",
+   "label": "Fri 18 Dec",
+   "reasons": [
+    "489 reviews vs usual 63"
+   ],
+   "top_categories": [
+    {
+     "name": "Features and design",
+     "complaints": 3
+    },
+    {
+     "name": "Withdrawals and payments",
+     "complaints": 1
+    }
+   ],
+   "summary": "On the unusual day, users struggled with missing portfolio purchase dates and requested capital limit controls."
+  },
+  "ideas": [
+   {
+    "title": "Declutter Main Interface",
+    "why": "Reduce visual noise and reorganize key buttons to make navigation intuitive."
+   },
+   {
+    "title": "Fast Withdrawal System",
+    "why": "Optimize backend payment processing to ensure timely and hassle-free money transfers."
+   }
+  ]
+ },
+ "category_trend": {
+  "weeks": [
+   "2026-12-18"
+  ],
+  "rows": [
+   {
+    "key": "kyc",
+    "name": "Account opening and KYC",
+    "shares": [
+     0.077
+    ]
+   },
+   {
+    "key": "speed",
+    "name": "Speed and crashes",
+    "shares": [
+     0.051
+    ]
+   },
+   {
+    "key": "orders",
+    "name": "Orders and execution",
+    "shares": [
+     0.128
+    ]
+   },
+   {
+    "key": "charges",
+    "name": "Charges and fees",
+    "shares": [
+     0.051
+    ]
+   },
+   {
+    "key": "payments",
+    "name": "Withdrawals and payments",
+    "shares": [
+     0.154
+    ]
+   },
+   {
+    "key": "support",
+    "name": "Customer support",
+    "shares": [
+     0.077
+    ]
+   },
+   {
+    "key": "mf",
+    "name": "Mutual funds and SIP",
+    "shares": [
+     0.0
+    ]
+   },
+   {
+    "key": "design",
+    "name": "Features and design",
+    "shares": [
+     0.333
+    ]
+   },
+   {
+    "key": "launches",
+    "name": "AI and new launches",
+    "shares": [
+     0.0
+    ]
+   },
+   {
+    "key": "other",
+    "name": "General / other",
+    "shares": [
+     0.128
+    ]
+   }
+  ]
  }
 }

@@ -8,7 +8,7 @@
    "accent": "#00D09C",
    "ok": true,
    "data_through": "2026-12-18",
-   "generated_at": "2026-12-20T09:10:43Z",
+   "generated_at": "2026-12-20T10:07:38Z",
    "summary": {
     "reviews": 810,
     "avg_rating": 4.46,
@@ -157,7 +157,22 @@
      ]
     }
    ],
-   "better": []
+   "better": [
+    {
+     "category": "speed",
+     "share": 0.143,
+     "rival": "Dhan",
+     "rival_short": "Dhan",
+     "rival_share": 0.051
+    },
+    {
+     "category": "charges",
+     "share": 0.134,
+     "rival": "Zerodha Kite",
+     "rival_short": "Kite",
+     "rival_share": 0.046
+    }
+   ]
   },
   {
    "key": "angelone",
@@ -166,7 +181,7 @@
    "accent": "#3D5AFE",
    "ok": true,
    "data_through": "2026-12-18",
-   "generated_at": "2026-12-20T05:50:11Z",
+   "generated_at": "2026-12-20T10:08:14Z",
    "summary": {
     "reviews": 427,
     "avg_rating": 4.05,
@@ -225,11 +240,37 @@
      ]
     }
    ],
-   "ai_ok": false,
-   "shares": {},
-   "drag": {},
-   "pains": [],
-   "other_share": null,
+   "ai_ok": true,
+   "shares": {
+    "kyc": 0.012,
+    "speed": 0.278,
+    "orders": 0.098,
+    "charges": 0.165,
+    "payments": 0.034,
+    "support": 0.061,
+    "mf": 0.009,
+    "design": 0.229,
+    "launches": 0.006,
+    "other": 0.107
+   },
+   "drag": {
+    "kyc": 0.004,
+    "speed": 0.261,
+    "orders": 0.052,
+    "charges": 0.148,
+    "payments": 0.02,
+    "support": 0.041,
+    "mf": -0.007,
+    "design": -0.089,
+    "launches": null,
+    "other": -0.57
+   },
+   "pains": [
+    "speed",
+    "design",
+    "charges"
+   ],
+   "other_share": 0.107,
    "topic_window": {
     "start": "2026-11-21",
     "end": "2026-12-18"
@@ -301,7 +342,22 @@
      ]
     }
    ],
-   "better": []
+   "better": [
+    {
+     "category": "speed",
+     "share": 0.278,
+     "rival": "Dhan",
+     "rival_short": "Dhan",
+     "rival_share": 0.051
+    },
+    {
+     "category": "charges",
+     "share": 0.165,
+     "rival": "Zerodha Kite",
+     "rival_short": "Kite",
+     "rival_share": 0.046
+    }
+   ]
   },
   {
    "key": "zerodha",
@@ -310,7 +366,7 @@
    "accent": "#387ED1",
    "ok": true,
    "data_through": "2026-12-18",
-   "generated_at": "2026-12-20T05:50:14Z",
+   "generated_at": "2026-12-20T10:08:17Z",
    "summary": {
     "reviews": 108,
     "avg_rating": 3.26,
@@ -356,11 +412,37 @@
     }
    ],
    "unusual_days": [],
-   "ai_ok": false,
-   "shares": {},
-   "drag": {},
-   "pains": [],
-   "other_share": null,
+   "ai_ok": true,
+   "shares": {
+    "kyc": 0.006,
+    "speed": 0.154,
+    "orders": 0.086,
+    "charges": 0.046,
+    "payments": 0.029,
+    "support": 0.017,
+    "mf": 0.011,
+    "design": 0.589,
+    "launches": 0.011,
+    "other": 0.051
+   },
+   "drag": {
+    "kyc": null,
+    "speed": 0.129,
+    "orders": 0.075,
+    "charges": 0.007,
+    "payments": 0.036,
+    "support": -0.113,
+    "mf": null,
+    "design": 0.128,
+    "launches": -0.012,
+    "other": -0.228
+   },
+   "pains": [
+    "design",
+    "speed",
+    "orders"
+   ],
+   "other_share": 0.051,
    "topic_window": {
     "start": "2026-11-21",
     "end": "2026-12-18"
@@ -416,7 +498,22 @@
      "quotes": []
     }
    ],
-   "better": []
+   "better": [
+    {
+     "category": "design",
+     "share": 0.589,
+     "rival": "Angel One",
+     "rival_short": "Angel",
+     "rival_share": 0.229
+    },
+    {
+     "category": "speed",
+     "share": 0.154,
+     "rival": "Dhan",
+     "rival_short": "Dhan",
+     "rival_share": 0.051
+    }
+   ]
   },
   {
    "key": "upstox",
@@ -425,7 +522,7 @@
    "accent": "#5A298B",
    "ok": true,
    "data_through": "2026-12-18",
-   "generated_at": "2026-12-20T05:50:14Z",
+   "generated_at": "2026-12-20T10:08:19Z",
    "summary": {
     "reviews": 98,
     "avg_rating": 3.6,
@@ -471,11 +568,37 @@
     }
    ],
    "unusual_days": [],
-   "ai_ok": false,
-   "shares": {},
-   "drag": {},
-   "pains": [],
-   "other_share": null,
+   "ai_ok": true,
+   "shares": {
+    "kyc": 0.022,
+    "speed": 0.157,
+    "orders": 0.082,
+    "charges": 0.172,
+    "payments": 0.075,
+    "support": 0.082,
+    "mf": 0.022,
+    "design": 0.269,
+    "launches": 0.007,
+    "other": 0.112
+   },
+   "drag": {
+    "kyc": null,
+    "speed": 0.085,
+    "orders": 0.055,
+    "charges": 0.213,
+    "payments": 0.066,
+    "support": 0.1,
+    "mf": null,
+    "design": -0.269,
+    "launches": null,
+    "other": -0.376
+   },
+   "pains": [
+    "design",
+    "charges",
+    "speed"
+   ],
+   "other_share": 0.112,
    "topic_window": {
     "start": "2026-11-21",
     "end": "2026-12-18"
@@ -537,7 +660,22 @@
      ]
     }
    ],
-   "better": []
+   "better": [
+    {
+     "category": "charges",
+     "share": 0.172,
+     "rival": "Zerodha Kite",
+     "rival_short": "Kite",
+     "rival_share": 0.046
+    },
+    {
+     "category": "speed",
+     "share": 0.157,
+     "rival": "Dhan",
+     "rival_short": "Dhan",
+     "rival_share": 0.051
+    }
+   ]
   },
   {
    "key": "dhan",
@@ -545,50 +683,50 @@
    "short": "Dhan",
    "accent": "#5B4CF0",
    "ok": true,
-   "data_through": "2026-12-17",
-   "generated_at": "2026-12-20T05:50:29Z",
+   "data_through": "2026-12-18",
+   "generated_at": "2026-12-20T10:09:16Z",
    "summary": {
-    "reviews": 1798,
-    "avg_rating": 4.91,
+    "reviews": 2203,
+    "avg_rating": 4.92,
     "stars": {
-     "1": 26,
-     "2": 4,
-     "3": 13,
-     "4": 21,
-     "5": 1734
+     "1": 29,
+     "2": 5,
+     "3": 14,
+     "4": 18,
+     "5": 2137
     },
-    "one_star_share": 0.014,
-    "happy_share": 0.976
+    "one_star_share": 0.013,
+    "happy_share": 0.978
    },
    "baseline": {
-    "reviews": 1508,
-    "avg_rating": 4.58,
+    "reviews": 1592,
+    "avg_rating": 4.59,
     "stars": {
-     "1": 117,
-     "2": 25,
-     "3": 18,
-     "4": 53,
-     "5": 1295
+     "1": 119,
+     "2": 26,
+     "3": 19,
+     "4": 61,
+     "5": 1367
     },
-    "one_star_share": 0.078,
-    "happy_share": 0.894
+    "one_star_share": 0.075,
+    "happy_share": 0.897
    },
    "weekly_trend": [
     {
-     "week_ending": "2026-11-26",
-     "avg_rating": 4.46
+     "week_ending": "2026-11-27",
+     "avg_rating": 4.49
     },
     {
-     "week_ending": "2026-12-03",
-     "avg_rating": 4.5
+     "week_ending": "2026-12-04",
+     "avg_rating": 4.45
     },
     {
-     "week_ending": "2026-12-10",
-     "avg_rating": 4.65
+     "week_ending": "2026-12-11",
+     "avg_rating": 4.69
     },
     {
-     "week_ending": "2026-12-17",
-     "avg_rating": 4.91
+     "week_ending": "2026-12-18",
+     "avg_rating": 4.92
     }
    ],
    "unusual_days": [
@@ -607,39 +745,71 @@
     {
      "day": "2026-12-14",
      "reasons": [
-      "207 reviews vs usual 62"
+      "207 reviews vs usual 63"
      ]
     },
     {
      "day": "2026-12-16",
      "reasons": [
-      "522 reviews vs usual 62"
+      "522 reviews vs usual 63"
      ]
     },
     {
      "day": "2026-12-17",
      "reasons": [
-      "348 reviews vs usual 62"
+      "348 reviews vs usual 63"
+     ]
+    },
+    {
+     "day": "2026-12-18",
+     "reasons": [
+      "489 reviews vs usual 63"
      ]
     }
    ],
-   "ai_ok": false,
-   "shares": {},
-   "drag": {},
-   "pains": [],
-   "other_share": null,
+   "ai_ok": true,
+   "shares": {
+    "kyc": 0.077,
+    "speed": 0.051,
+    "orders": 0.128,
+    "charges": 0.051,
+    "payments": 0.154,
+    "support": 0.077,
+    "mf": 0.0,
+    "design": 0.333,
+    "launches": 0.0,
+    "other": 0.128
+   },
+   "drag": {
+    "kyc": null,
+    "speed": 0.01,
+    "orders": 0.025,
+    "charges": 0.01,
+    "payments": 0.03,
+    "support": null,
+    "mf": -0.002,
+    "design": -0.69,
+    "launches": -0.003,
+    "other": 0.024
+   },
+   "pains": [
+    "design",
+    "payments",
+    "orders"
+   ],
+   "other_share": 0.128,
    "topic_window": {
-    "start": "2026-11-20",
-    "end": "2026-12-17"
+    "start": "2026-11-21",
+    "end": "2026-12-18"
    },
    "campaign": {
     "flag": true,
-    "duplicate_share": 0.239
+    "duplicate_share": 0.228
    },
    "replies": {
-    "reviews": 112,
-    "rate": 0.902,
-    "median_hours": 57.6
+    "reviews": 109,
+    "rate": 0.872,
+    "median_hours": 55.7
    },
    "rivals": [
     {
@@ -682,7 +852,22 @@
      ]
     }
    ],
-   "better": []
+   "better": [
+    {
+     "category": "design",
+     "share": 0.333,
+     "rival": "Angel One",
+     "rival_short": "Angel",
+     "rival_share": 0.229
+    },
+    {
+     "category": "payments",
+     "share": 0.154,
+     "rival": "Zerodha Kite",
+     "rival_short": "Kite",
+     "rival_share": 0.029
+    }
+   ]
   }
  ]
 }

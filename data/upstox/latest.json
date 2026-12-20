@@ -2,9 +2,9 @@
  "app": "upstox",
  "app_name": "Upstox",
  "trigger": "manual",
- "generated_at": "2026-12-20T05:50:14Z",
- "fetched": 392,
- "new_or_edited": 392,
+ "generated_at": "2026-12-20T10:08:19Z",
+ "fetched": 38,
+ "new_or_edited": 2,
  "window": {
   "start": "2026-12-12",
   "end": "2026-12-18"
@@ -260,6 +260,338 @@
   ]
  },
  "ai": {
-  "status": "not_configured"
+  "status": "ok",
+  "models": [
+   "gemini/gemini-2.5-flash"
+  ],
+  "coverage": {
+   "labelled": 193,
+   "eligible": 193
+  },
+  "sample": {
+   "eligible": 193,
+   "picked": 193,
+   "sampled": false
+  },
+  "other_share": 0.112,
+  "headline": "Users express strong dissatisfaction with recent UI updates, unexpected fee deductions, and persistent app performance lags.",
+  "categories": [
+   {
+    "key": "kyc",
+    "name": "Account opening and KYC",
+    "mentions": 4,
+    "complaints": 3,
+    "praise": 1,
+    "complaint_share": 0.022,
+    "happy_complaints": 0,
+    "rating_drag": null,
+    "topics": []
+   },
+   {
+    "key": "speed",
+    "name": "Speed and crashes",
+    "mentions": 21,
+    "complaints": 21,
+    "praise": 0,
+    "complaint_share": 0.157,
+    "happy_complaints": 5,
+    "rating_drag": 0.085,
+    "topics": [],
+    "quote": {
+     "text": "what you have done in your latest update, us stock is not working properly. make it hot fix about your functionality",
+     "stars": 1,
+     "day": "2026-12-08"
+    },
+    "summary": "App crashes, loading failures on charts, and sudden freezing during trading sessions disrupt users.",
+    "idea": "Optimize chart loading performance and resolve recurring session freezing issues."
+   },
+   {
+    "key": "orders",
+    "name": "Orders and execution",
+    "mentions": 12,
+    "complaints": 11,
+    "praise": 1,
+    "complaint_share": 0.082,
+    "happy_complaints": 2,
+    "rating_drag": 0.055,
+    "topics": []
+   },
+   {
+    "key": "charges",
+    "name": "Charges and fees",
+    "mentions": 23,
+    "complaints": 23,
+    "praise": 0,
+    "complaint_share": 0.172,
+    "happy_complaints": 1,
+    "rating_drag": 0.213,
+    "topics": [
+     {
+      "topic": "high brokerage charges",
+      "count": 2
+     },
+     {
+      "topic": "amc charges",
+      "count": 2
+     }
+    ],
+    "quote": {
+     "text": "worst and worst app brokerage is too high please don't install this app",
+     "stars": 1,
+     "day": "2026-12-01"
+    },
+    "summary": "Traders complain about high brokerage costs and unexpected charges for account maintenance and bank links.",
+    "idea": "Display all applicable transaction and account fees transparently before order execution."
+   },
+   {
+    "key": "payments",
+    "name": "Withdrawals and payments",
+    "mentions": 12,
+    "complaints": 10,
+    "praise": 2,
+    "complaint_share": 0.075,
+    "happy_complaints": 0,
+    "rating_drag": 0.066,
+    "topics": []
+   },
+   {
+    "key": "support",
+    "name": "Customer support",
+    "mentions": 11,
+    "complaints": 11,
+    "praise": 0,
+    "complaint_share": 0.082,
+    "happy_complaints": 0,
+    "rating_drag": 0.1,
+    "topics": [
+     {
+      "topic": "referral reward issue",
+      "count": 2
+     },
+     {
+      "topic": "poor customer support",
+      "count": 2
+     }
+    ]
+   },
+   {
+    "key": "mf",
+    "name": "Mutual funds and SIP",
+    "mentions": 3,
+    "complaints": 3,
+    "praise": 0,
+    "complaint_share": 0.022,
+    "happy_complaints": 1,
+    "rating_drag": null,
+    "topics": []
+   },
+   {
+    "key": "design",
+    "name": "Features and design",
+    "mentions": 59,
+    "complaints": 36,
+    "praise": 23,
+    "complaint_share": 0.269,
+    "happy_complaints": 13,
+    "rating_drag": -0.269,
+    "topics": [],
+    "quote": {
+     "text": "Why does this app keep evolving backwards, with every update you downgrade what was good. First UI, now changed the GTT orders to pathetic process.",
+     "stars": 1,
+     "day": "2026-12-18"
+    },
+    "summary": "Users report that recent UI updates made order placement, charts, and option chains overly complicated.",
+    "idea": "Simplify order placement flows and restore user-preferred layout options."
+   },
+   {
+    "key": "launches",
+    "name": "AI and new launches",
+    "mentions": 1,
+    "complaints": 1,
+    "praise": 0,
+    "complaint_share": 0.007,
+    "happy_complaints": 0,
+    "rating_drag": null,
+    "topics": []
+   },
+   {
+    "key": "other",
+    "name": "General / other",
+    "mentions": 47,
+    "complaints": 15,
+    "praise": 32,
+    "complaint_share": 0.112,
+    "happy_complaints": 3,
+    "rating_drag": -0.376,
+    "topics": []
+   }
+  ],
+  "top_pains": [
+   {
+    "key": "design",
+    "name": "Features and design",
+    "mentions": 59,
+    "complaints": 36,
+    "praise": 23,
+    "complaint_share": 0.269,
+    "happy_complaints": 13,
+    "rating_drag": -0.269,
+    "topics": [],
+    "quote": {
+     "text": "Why does this app keep evolving backwards, with every update you downgrade what was good. First UI, now changed the GTT orders to pathetic process.",
+     "stars": 1,
+     "day": "2026-12-18"
+    },
+    "summary": "Users report that recent UI updates made order placement, charts, and option chains overly complicated.",
+    "idea": "Simplify order placement flows and restore user-preferred layout options."
+   },
+   {
+    "key": "charges",
+    "name": "Charges and fees",
+    "mentions": 23,
+    "complaints": 23,
+    "praise": 0,
+    "complaint_share": 0.172,
+    "happy_complaints": 1,
+    "rating_drag": 0.213,
+    "topics": [
+     {
+      "topic": "high brokerage charges",
+      "count": 2
+     },
+     {
+      "topic": "amc charges",
+      "count": 2
+     }
+    ],
+    "quote": {
+     "text": "worst and worst app brokerage is too high please don't install this app",
+     "stars": 1,
+     "day": "2026-12-01"
+    },
+    "summary": "Traders complain about high brokerage costs and unexpected charges for account maintenance and bank links.",
+    "idea": "Display all applicable transaction and account fees transparently before order execution."
+   },
+   {
+    "key": "speed",
+    "name": "Speed and crashes",
+    "mentions": 21,
+    "complaints": 21,
+    "praise": 0,
+    "complaint_share": 0.157,
+    "happy_complaints": 5,
+    "rating_drag": 0.085,
+    "topics": [],
+    "quote": {
+     "text": "what you have done in your latest update, us stock is not working properly. make it hot fix about your functionality",
+     "stars": 1,
+     "day": "2026-12-08"
+    },
+    "summary": "App crashes, loading failures on charts, and sudden freezing during trading sessions disrupt users.",
+    "idea": "Optimize chart loading performance and resolve recurring session freezing issues."
+   }
+  ],
+  "launches": [
+   {
+    "name": "Trading Copilot",
+    "mentions": 0,
+    "praise": 0,
+    "complaints": 0
+   },
+   {
+    "name": "other ai tool",
+    "mentions": 1,
+    "praise": 0,
+    "complaints": 1
+   }
+  ],
+  "spike": null,
+  "ideas": [
+   {
+    "title": "Improve UI feedback channels",
+    "why": "Gather direct user feedback before rolling out major interface changes."
+   },
+   {
+    "title": "Transparent fee dashboard",
+    "why": "Help users easily view and understand all levied charges and account fees."
+   }
+  ]
+ },
+ "category_trend": {
+  "weeks": [
+   "2026-12-18"
+  ],
+  "rows": [
+   {
+    "key": "kyc",
+    "name": "Account opening and KYC",
+    "shares": [
+     0.022
+    ]
+   },
+   {
+    "key": "speed",
+    "name": "Speed and crashes",
+    "shares": [
+     0.157
+    ]
+   },
+   {
+    "key": "orders",
+    "name": "Orders and execution",
+    "shares": [
+     0.082
+    ]
+   },
+   {
+    "key": "charges",
+    "name": "Charges and fees",
+    "shares": [
+     0.172
+    ]
+   },
+   {
+    "key": "payments",
+    "name": "Withdrawals and payments",
+    "shares": [
+     0.075
+    ]
+   },
+   {
+    "key": "support",
+    "name": "Customer support",
+    "shares": [
+     0.082
+    ]
+   },
+   {
+    "key": "mf",
+    "name": "Mutual funds and SIP",
+    "shares": [
+     0.022
+    ]
+   },
+   {
+    "key": "design",
+    "name": "Features and design",
+    "shares": [
+     0.269
+    ]
+   },
+   {
+    "key": "launches",
+    "name": "AI and new launches",
+    "shares": [
+     0.007
+    ]
+   },
+   {
+    "key": "other",
+    "name": "General / other",
+    "shares": [
+     0.112
+    ]
+   }
+  ]
  }
 }

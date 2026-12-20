@@ -2,9 +2,9 @@
  "app": "zerodha",
  "app_name": "Zerodha Kite",
  "trigger": "manual",
- "generated_at": "2026-12-20T09:29:44Z",
- "fetched": 36,
- "new_or_edited": 2,
+ "generated_at": "2026-12-20T10:08:17Z",
+ "fetched": 28,
+ "new_or_edited": 0,
  "window": {
   "start": "2026-12-12",
   "end": "2026-12-18"
@@ -256,9 +256,7 @@
  "ai": {
   "status": "ok",
   "models": [
-   "gemini/gemini-2.5-flash",
-   "gemini/gemini-2.5-flash-lite",
-   "groq/openai/gpt-oss-120b"
+   "gemini/gemini-2.5-flash"
   ],
   "coverage": {
    "labelled": 280,
@@ -270,7 +268,7 @@
    "sampled": false
   },
   "other_share": 0.051,
-  "headline": "Users are frustrated with recent interface changes and persistent issues with chart loading and order execution.",
+  "headline": "Users experienced frustrating interface redesigns, recurring chart loading failures, and critical missing order execution features this week.",
   "categories": [
    {
     "key": "kyc",
@@ -298,8 +296,8 @@
      "stars": 2,
      "day": "2026-11-29"
     },
-    "summary": "App performance is inconsistent, with slow loading times, delayed prices, and charts failing to open.",
-    "idea": "Optimize chart loading to prevent infinite loops and improve responsiveness."
+    "summary": "Traders face severe delays, frozen prices, and charts that frequently fail to load properly.",
+    "idea": "Optimize data streaming servers to resolve lagging option prices and chart loading failures."
    },
    {
     "key": "orders",
@@ -316,8 +314,8 @@
      "stars": 4,
      "day": "2026-11-24"
     },
-    "summary": "Users want to set stop-loss and take-profit orders directly on charts and simultaneously.",
-    "idea": "Enable setting stop-loss and take-profit orders directly on charts."
+    "summary": "Traders experienced financial losses because charts lack direct stop loss and target placement options.",
+    "idea": "Enable direct chart trading with simultaneous stop loss and target order placement features."
    },
    {
     "key": "charges",
@@ -391,8 +389,8 @@
      "stars": 5,
      "day": "2026-12-18"
     },
-    "summary": "Users dislike recent interface changes, find navigation confusing, and want improved charting features.",
-    "idea": "Allow users to customize the bottom navigation bar and home tab."
+    "summary": "Users struggle with recent interface changes, broken chart timelines, and the lack of a single unified app.",
+    "idea": "Roll back confusing navigation updates and add settings to customize bottom toolbars."
    },
    {
     "key": "launches",
@@ -451,8 +449,8 @@
      "stars": 5,
      "day": "2026-12-18"
     },
-    "summary": "Users dislike recent interface changes, find navigation confusing, and want improved charting features.",
-    "idea": "Allow users to customize the bottom navigation bar and home tab."
+    "summary": "Users struggle with recent interface changes, broken chart timelines, and the lack of a single unified app.",
+    "idea": "Roll back confusing navigation updates and add settings to customize bottom toolbars."
    },
    {
     "key": "speed",
@@ -469,8 +467,8 @@
      "stars": 2,
      "day": "2026-11-29"
     },
-    "summary": "App performance is inconsistent, with slow loading times, delayed prices, and charts failing to open.",
-    "idea": "Optimize chart loading to prevent infinite loops and improve responsiveness."
+    "summary": "Traders face severe delays, frozen prices, and charts that frequently fail to load properly.",
+    "idea": "Optimize data streaming servers to resolve lagging option prices and chart loading failures."
    },
    {
     "key": "orders",
@@ -487,8 +485,8 @@
      "stars": 4,
      "day": "2026-11-24"
     },
-    "summary": "Users want to set stop-loss and take-profit orders directly on charts and simultaneously.",
-    "idea": "Enable setting stop-loss and take-profit orders directly on charts."
+    "summary": "Traders experienced financial losses because charts lack direct stop loss and target placement options.",
+    "idea": "Enable direct chart trading with simultaneous stop loss and target order placement features."
    }
   ],
   "launches": [
@@ -514,16 +512,12 @@
   "spike": null,
   "ideas": [
    {
-    "title": "Unified app experience",
-    "why": "Consolidate Kite, Coin, and Console into a single app to save user storage."
+    "title": "Unified Ecosystem App",
+    "why": "Combine all broker services into one application to save mobile storage space."
    },
    {
-    "title": "Enhanced chart features",
-    "why": "Improve charting tools to match competitor offerings and user expectations."
-   },
-   {
-    "title": "Order execution improvements",
-    "why": "Ensure stop-loss orders trigger reliably and allow simultaneous SL/TP placement."
+    "title": "Advanced Chart Trading",
+    "why": "Allow traders to place bracket orders and target exits directly on charts."
    }
   ]
  },

@@ -2,9 +2,9 @@
  "app": "angelone",
  "app_name": "Angel One",
  "trigger": "manual",
- "generated_at": "2026-12-20T09:21:40Z",
+ "generated_at": "2026-12-20T10:08:14Z",
  "fetched": 161,
- "new_or_edited": 24,
+ "new_or_edited": 6,
  "window": {
   "start": "2026-12-12",
   "end": "2026-12-18"
@@ -307,8 +307,7 @@
  "ai": {
   "status": "ok",
   "models": [
-   "gemini/gemini-2.5-flash",
-   "groq/openai/gpt-oss-120b"
+   "gemini/gemini-2.5-flash"
   ],
   "coverage": {
    "labelled": 551,
@@ -320,7 +319,7 @@
    "sampled": false
   },
   "other_share": 0.107,
-  "headline": "Users face severe app slowdowns during high market volatility, alongside rising complaints about high delivery brokerage and tablet crashes.",
+  "headline": "Users report frustrating app speeds, unexpected fee deductions, and feature requests during high volatility market sessions.",
   "categories": [
    {
     "key": "kyc",
@@ -361,8 +360,8 @@
      "stars": 2,
      "day": "2026-12-08"
     },
-    "summary": "Users report app freezing, slow chart loading, and delayed order exits during high market volatility.",
-    "idea": "Optimize order execution pathways and reduce chart loading latency during high volatility events."
+    "summary": "Users face severe app freezing and slow loading times during high market volatility, causing missed exits and financial losses.",
+    "idea": "Optimize core trading workflows to ensure instant execution during high volatility periods."
    },
    {
     "key": "orders",
@@ -403,8 +402,8 @@
      "stars": 1,
      "day": "2026-12-08"
     },
-    "summary": "Investors express frustration over high delivery brokerage fees and unexpected deductions on transactions.",
-    "idea": "Display clear fee breakdowns before order placement to improve pricing transparency."
+    "summary": "Customers complain about unexpectedly high brokerage fees, delivery charges, and confusing deductions eating into their profits.",
+    "idea": "Provide clear and transparent fee breakdowns before order placement."
    },
    {
     "key": "payments",
@@ -459,8 +458,8 @@
      "stars": 4,
      "day": "2026-12-16"
     },
-    "summary": "Traders struggle with removed features, persistent notifications, and lack of proper tablet optimization.",
-    "idea": "Restore quick gainers lists and optimize layout scaling specifically for tablet devices."
+    "summary": "Traders request better tablet optimization, improved chart scrolling, and the return of removed top gainers lists.",
+    "idea": "Redesign tablet layouts and restore quick access to top gainer lists."
    },
    {
     "key": "launches",
@@ -532,8 +531,8 @@
      "stars": 2,
      "day": "2026-12-08"
     },
-    "summary": "Users report app freezing, slow chart loading, and delayed order exits during high market volatility.",
-    "idea": "Optimize order execution pathways and reduce chart loading latency during high volatility events."
+    "summary": "Users face severe app freezing and slow loading times during high market volatility, causing missed exits and financial losses.",
+    "idea": "Optimize core trading workflows to ensure instant execution during high volatility periods."
    },
    {
     "key": "design",
@@ -550,8 +549,8 @@
      "stars": 4,
      "day": "2026-12-16"
     },
-    "summary": "Traders struggle with removed features, persistent notifications, and lack of proper tablet optimization.",
-    "idea": "Restore quick gainers lists and optimize layout scaling specifically for tablet devices."
+    "summary": "Traders request better tablet optimization, improved chart scrolling, and the return of removed top gainers lists.",
+    "idea": "Redesign tablet layouts and restore quick access to top gainer lists."
    },
    {
     "key": "charges",
@@ -581,8 +580,8 @@
      "stars": 1,
      "day": "2026-12-08"
     },
-    "summary": "Investors express frustration over high delivery brokerage fees and unexpected deductions on transactions.",
-    "idea": "Display clear fee breakdowns before order placement to improve pricing transparency."
+    "summary": "Customers complain about unexpectedly high brokerage fees, delivery charges, and confusing deductions eating into their profits.",
+    "idea": "Provide clear and transparent fee breakdowns before order placement."
    }
   ],
   "launches": [
@@ -615,20 +614,20 @@
      "complaints": 3
     }
    ],
-   "summary": "On the unusual day, users faced severe app outages, delayed loan disbursements, and intense frustration with persistent ads."
+   "summary": "Users reported severe app failures, frozen positions, and stuck loan processing disbursements on the unusual day."
   },
   "ideas": [
    {
-    "title": "Optimize Speed for Volatile Markets",
-    "why": "Ensure fast order execution and smooth chart rendering when market traffic peaks."
+    "title": "Enhance Order Execution Speed",
+    "why": "Prevent app freezes and delays during high volatility so users can exit trades reliably."
    },
    {
-    "title": "Refine Tablet Layout and Features",
-    "why": "Improve screen utilization and bring back missing dashboard lists for better usability."
+    "title": "Simplify Fee Transparency",
+    "why": "Display exact brokerage and delivery charges upfront to reduce customer complaints about hidden costs."
    },
    {
-    "title": "Transparent Fee Display",
-    "why": "Show exact brokerage and tax amounts clearly prior to final trade confirmation."
+    "title": "Optimize Tablet Experience",
+    "why": "Fix crashing and scaling issues on tablets to improve usability for large screen traders."
    }
   ]
  },
