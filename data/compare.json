@@ -8,7 +8,7 @@
    "accent": "#00D09C",
    "ok": true,
    "data_through": "2026-12-18",
-   "generated_at": "2026-12-20T05:50:09Z",
+   "generated_at": "2026-12-20T09:10:43Z",
    "summary": {
     "reviews": 810,
     "avg_rating": 4.46,
@@ -54,11 +54,37 @@
     }
    ],
    "unusual_days": [],
-   "ai_ok": false,
-   "shares": {},
-   "drag": {},
-   "pains": [],
-   "other_share": null,
+   "ai_ok": true,
+   "shares": {
+    "kyc": 0.046,
+    "speed": 0.143,
+    "orders": 0.13,
+    "charges": 0.134,
+    "payments": 0.071,
+    "support": 0.084,
+    "mf": 0.025,
+    "design": 0.231,
+    "launches": 0.021,
+    "other": 0.113
+   },
+   "drag": {
+    "kyc": 0.037,
+    "speed": 0.099,
+    "orders": 0.1,
+    "charges": 0.089,
+    "payments": 0.065,
+    "support": 0.073,
+    "mf": -0.008,
+    "design": -0.136,
+    "launches": 0.002,
+    "other": -0.567
+   },
+   "pains": [
+    "design",
+    "speed",
+    "charges"
+   ],
+   "other_share": 0.113,
    "topic_window": {
     "start": "2026-11-21",
     "end": "2026-12-18"

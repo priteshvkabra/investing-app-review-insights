@@ -2,9 +2,9 @@
  "app": "groww",
  "app_name": "Groww",
  "trigger": "manual",
- "generated_at": "2026-12-20T05:50:09Z",
- "fetched": 4030,
- "new_or_edited": 4030,
+ "generated_at": "2026-12-20T09:10:43Z",
+ "fetched": 4033,
+ "new_or_edited": 29,
  "window": {
   "start": "2026-12-12",
   "end": "2026-12-18"
@@ -271,6 +271,408 @@
   ]
  },
  "ai": {
-  "status": "not_configured"
+  "status": "ok",
+  "models": [
+   "gemini/gemini-2.5-flash",
+   "groq/openai/gpt-oss-120b"
+  ],
+  "coverage": {
+   "labelled": 591,
+   "eligible": 591
+  },
+  "sample": {
+   "eligible": 1082,
+   "picked": 591,
+   "sampled": true
+  },
+  "other_share": 0.113,
+  "headline": "Users report challenges regarding interface adjustments, execution speed during trading, and higher brokerage fees.",
+  "categories": [
+   {
+    "key": "kyc",
+    "name": "Account opening and KYC",
+    "mentions": 12,
+    "complaints": 11,
+    "praise": 1,
+    "complaint_share": 0.046,
+    "happy_complaints": 1,
+    "rating_drag": 0.037,
+    "topics": []
+   },
+   {
+    "key": "speed",
+    "name": "Speed and crashes",
+    "mentions": 41,
+    "complaints": 34,
+    "praise": 7,
+    "complaint_share": 0.143,
+    "happy_complaints": 7,
+    "rating_drag": 0.099,
+    "topics": [
+     {
+      "topic": "app not opening",
+      "count": 3
+     },
+     {
+      "topic": "login failure",
+      "count": 2
+     }
+    ],
+    "quote": {
+     "text": "Today 13th january all time hang system plz make improve otherwise we'll take action against you and your team.",
+     "stars": 4,
+     "day": "2026-12-02"
+    },
+    "summary": "Traders experience app lag, login delays, and connectivity failures during active market hours.",
+    "idea": "Upgrade server stability and fix login bugs to ensure reliable trade execution."
+   },
+   {
+    "key": "orders",
+    "name": "Orders and execution",
+    "mentions": 38,
+    "complaints": 31,
+    "praise": 7,
+    "complaint_share": 0.13,
+    "happy_complaints": 5,
+    "rating_drag": 0.1,
+    "topics": []
+   },
+   {
+    "key": "charges",
+    "name": "Charges and fees",
+    "mentions": 37,
+    "complaints": 32,
+    "praise": 5,
+    "complaint_share": 0.134,
+    "happy_complaints": 9,
+    "rating_drag": 0.089,
+    "topics": [
+     {
+      "topic": "high charges",
+      "count": 5
+     },
+     {
+      "topic": "high brokerage charges",
+      "count": 3
+     },
+     {
+      "topic": "high brokerage fees",
+      "count": 2
+     }
+    ],
+    "quote": {
+     "text": "very bad app, too much expensive, charges are high, They use AI Kind of logic, Buy price immediately drop after buying, Do not use it.",
+     "stars": 1,
+     "day": "2026-11-27"
+    },
+    "summary": "Customers complain about unexpectedly high brokerage fees and unexplained negative balances.",
+    "idea": "Review and clarify brokerage fee structures for all trading segments."
+   },
+   {
+    "key": "payments",
+    "name": "Withdrawals and payments",
+    "mentions": 21,
+    "complaints": 17,
+    "praise": 4,
+    "complaint_share": 0.071,
+    "happy_complaints": 1,
+    "rating_drag": 0.065,
+    "topics": [
+     {
+      "topic": "withdrawal delay",
+      "count": 2
+     }
+    ]
+   },
+   {
+    "key": "support",
+    "name": "Customer support",
+    "mentions": 29,
+    "complaints": 20,
+    "praise": 9,
+    "complaint_share": 0.084,
+    "happy_complaints": 2,
+    "rating_drag": 0.073,
+    "topics": [
+     {
+      "topic": "poor customer service",
+      "count": 2
+     },
+     {
+      "topic": "no customer support",
+      "count": 2
+     }
+    ]
+   },
+   {
+    "key": "mf",
+    "name": "Mutual funds and SIP",
+    "mentions": 19,
+    "complaints": 6,
+    "praise": 13,
+    "complaint_share": 0.025,
+    "happy_complaints": 2,
+    "rating_drag": -0.008,
+    "topics": []
+   },
+   {
+    "key": "design",
+    "name": "Features and design",
+    "mentions": 140,
+    "complaints": 55,
+    "praise": 85,
+    "complaint_share": 0.231,
+    "happy_complaints": 28,
+    "rating_drag": -0.136,
+    "topics": [],
+    "quote": {
+     "text": "Earlier, the app had a feature where I could see all the publicly listed companies and track their share performance. But it's not there anymore.",
+     "stars": 2,
+     "day": "2026-12-05"
+    },
+    "summary": "Users struggle with missing watchlist insights, display scaling issues, and advanced order limitations.",
+    "idea": "Restore requested watchlist growth metrics and optimize layout scaling for mobile screens."
+   },
+   {
+    "key": "launches",
+    "name": "AI and new launches",
+    "mentions": 6,
+    "complaints": 5,
+    "praise": 1,
+    "complaint_share": 0.021,
+    "happy_complaints": 3,
+    "rating_drag": 0.002,
+    "topics": [
+     {
+      "topic": "us stocks",
+      "count": 5
+     }
+    ]
+   },
+   {
+    "key": "other",
+    "name": "General / other",
+    "mentions": 248,
+    "complaints": 27,
+    "praise": 221,
+    "complaint_share": 0.113,
+    "happy_complaints": 8,
+    "rating_drag": -0.567,
+    "topics": [
+     {
+      "topic": "good overall",
+      "count": 3
+     }
+    ]
+   }
+  ],
+  "top_pains": [
+   {
+    "key": "design",
+    "name": "Features and design",
+    "mentions": 140,
+    "complaints": 55,
+    "praise": 85,
+    "complaint_share": 0.231,
+    "happy_complaints": 28,
+    "rating_drag": -0.136,
+    "topics": [],
+    "quote": {
+     "text": "Earlier, the app had a feature where I could see all the publicly listed companies and track their share performance. But it's not there anymore.",
+     "stars": 2,
+     "day": "2026-12-05"
+    },
+    "summary": "Users struggle with missing watchlist insights, display scaling issues, and advanced order limitations.",
+    "idea": "Restore requested watchlist growth metrics and optimize layout scaling for mobile screens."
+   },
+   {
+    "key": "speed",
+    "name": "Speed and crashes",
+    "mentions": 41,
+    "complaints": 34,
+    "praise": 7,
+    "complaint_share": 0.143,
+    "happy_complaints": 7,
+    "rating_drag": 0.099,
+    "topics": [
+     {
+      "topic": "app not opening",
+      "count": 3
+     },
+     {
+      "topic": "login failure",
+      "count": 2
+     }
+    ],
+    "quote": {
+     "text": "Today 13th january all time hang system plz make improve otherwise we'll take action against you and your team.",
+     "stars": 4,
+     "day": "2026-12-02"
+    },
+    "summary": "Traders experience app lag, login delays, and connectivity failures during active market hours.",
+    "idea": "Upgrade server stability and fix login bugs to ensure reliable trade execution."
+   },
+   {
+    "key": "charges",
+    "name": "Charges and fees",
+    "mentions": 37,
+    "complaints": 32,
+    "praise": 5,
+    "complaint_share": 0.134,
+    "happy_complaints": 9,
+    "rating_drag": 0.089,
+    "topics": [
+     {
+      "topic": "high charges",
+      "count": 5
+     },
+     {
+      "topic": "high brokerage charges",
+      "count": 3
+     },
+     {
+      "topic": "high brokerage fees",
+      "count": 2
+     }
+    ],
+    "quote": {
+     "text": "very bad app, too much expensive, charges are high, They use AI Kind of logic, Buy price immediately drop after buying, Do not use it.",
+     "stars": 1,
+     "day": "2026-11-27"
+    },
+    "summary": "Customers complain about unexpectedly high brokerage fees and unexplained negative balances.",
+    "idea": "Review and clarify brokerage fee structures for all trading segments."
+   }
+  ],
+  "launches": [
+   {
+    "name": "GR-1",
+    "mentions": 0,
+    "praise": 0,
+    "complaints": 0
+   },
+   {
+    "name": "MF Prime",
+    "mentions": 0,
+    "praise": 0,
+    "complaints": 0
+   },
+   {
+    "name": "AI Insights",
+    "mentions": 0,
+    "praise": 0,
+    "complaints": 0
+   },
+   {
+    "name": "US stocks",
+    "mentions": 5,
+    "praise": 0,
+    "complaints": 5
+   },
+   {
+    "name": "Bonds",
+    "mentions": 0,
+    "praise": 0,
+    "complaints": 0
+   },
+   {
+    "name": "other ai tool",
+    "mentions": 1,
+    "praise": 1,
+    "complaints": 0
+   }
+  ],
+  "spike": null,
+  "ideas": [
+   {
+    "title": "Optimize Trade Execution Speed",
+    "why": "Prevent trading losses by reducing app lag and fixing login server failures."
+   },
+   {
+    "title": "Refine Fee Transparency",
+    "why": "Address user complaints by clearly showing all applicable brokerage charges before order placement."
+   },
+   {
+    "title": "Enhance Scalper Mode Features",
+    "why": "Add monetary profit and loss displays to help traders manage risk better."
+   }
+  ]
+ },
+ "category_trend": {
+  "weeks": [
+   "2026-12-18"
+  ],
+  "rows": [
+   {
+    "key": "kyc",
+    "name": "Account opening and KYC",
+    "shares": [
+     0.046
+    ]
+   },
+   {
+    "key": "speed",
+    "name": "Speed and crashes",
+    "shares": [
+     0.143
+    ]
+   },
+   {
+    "key": "orders",
+    "name": "Orders and execution",
+    "shares": [
+     0.13
+    ]
+   },
+   {
+    "key": "charges",
+    "name": "Charges and fees",
+    "shares": [
+     0.134
+    ]
+   },
+   {
+    "key": "payments",
+    "name": "Withdrawals and payments",
+    "shares": [
+     0.071
+    ]
+   },
+   {
+    "key": "support",
+    "name": "Customer support",
+    "shares": [
+     0.084
+    ]
+   },
+   {
+    "key": "mf",
+    "name": "Mutual funds and SIP",
+    "shares": [
+     0.025
+    ]
+   },
+   {
+    "key": "design",
+    "name": "Features and design",
+    "shares": [
+     0.231
+    ]
+   },
+   {
+    "key": "launches",
+    "name": "AI and new launches",
+    "shares": [
+     0.021
+    ]
+   },
+   {
+    "key": "other",
+    "name": "General / other",
+    "shares": [
+     0.113
+    ]
+   }
+  ]
  }
 }
