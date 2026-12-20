@@ -54,7 +54,7 @@ def test_dated_quotes_are_skipped():
 
 def test_quote_prefers_pure_complaint():
     from pipeline.insights import pick_quote
-    rows = [{"id": "a", "text": "I love new updates but please add a small note to each watchlist item", "thumbs": 9, "stars": 4, "at": "2026-12-10T00:00:00+00:00"},
-            {"id": "b", "text": "the new update broke charts and order placement is now slow and confusing", "thumbs": 1, "stars": 1, "at": "2026-12-11T00:00:00+00:00"}]
+    rows = [{"id": "a", "text": "I love new updates but please add a small note to each watchlist item", "thumbs": 9, "stars": 4, "at": "2026-12-10T00:00:00Z"},
+            {"id": "b", "text": "the new update broke charts and order placement is now slow and confusing", "thumbs": 1, "stars": 1, "at": "2026-12-11T00:00:00Z"}]
     labels = {"a": {"category": "design", "feeling": "mixed"}, "b": {"category": "design", "feeling": "complaint"}}
     assert pick_quote(rows, labels, "design")["text"].startswith("the new update")
