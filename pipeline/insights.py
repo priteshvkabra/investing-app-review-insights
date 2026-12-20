@@ -7,7 +7,7 @@ import random
 import re
 from collections import Counter
 
-from pipeline import classify, llm
+from pipeline import classify, llm, signals
 from pipeline.metrics import ist_day
 
 COMPLAINT = {"complaint", "mixed"}
@@ -17,6 +17,7 @@ COMPLAINT = {"complaint", "mixed"}
 
 def category_table(rows: list[dict], labels: dict) -> list[dict]:
     cats = classify.categories()["categories"]
+    drag = signals.rating_drag(rows, labels, [c["key"] for c in cats])
     lab_rows = [(r, labels[r["id"]]) for r in rows if r["id"] in labels and classify.eligible(r)]
     all_complaints = sum(1 for _, l in lab_rows if l["feeling"] in COMPLAINT) or 1
     out = []
@@ -31,6 +32,7 @@ def category_table(rows: list[dict], labels: dict) -> list[dict]:
             "praise": sum(1 for _, l in mine if l["feeling"] == "praise"),
             "complaint_share": round(len(comp) / all_complaints, 3),
             "happy_complaints": sum(1 for r, _ in comp if r["stars"] >= 4),
+            "rating_drag": drag[c["key"]],
             "topics": [{"topic": t, "count": n} for t, n in topics if n >= 2],
         })
     return out
@@ -64,7 +66,7 @@ def pick_quote(rows, labels, category: str) -> dict | None:
         if not lab or lab["category"] != category or lab["feeling"] not in COMPLAINT:
             continue
         words = len(r["text"].split())
-        if 8 <= words <= 30 and "[removed]" not in r["text"]:
+        if 8 <= words <= 30 and "[removed]" not in r["text"] and signals.safe_quote(r["text"]):
             cands.append(r)
     if not cands:
         return None
@@ -104,7 +106,7 @@ def samples(rows, labels, category, n=12):
     return [r["text"][:300] for r in pick[:n]]
 
 
-def write(app: dict, rows, labels, pains, spike) -> tuple[dict, str]:
+def write(app: dict, rows, labels, pains, spike, spike_rows=None) -> tuple[dict, str]:
     blocks = []
     for p in pains:
         topics = ", ".join(t["topic"] for t in p["topics"]) or "various"
@@ -112,7 +114,7 @@ def write(app: dict, rows, labels, pains, spike) -> tuple[dict, str]:
         blocks.append(f'Pain point key "{p["key"]}" ({p["name"]}). Common topics: {topics}.\n  Reviews:\n{quotes}')
     spike_block = "None."
     if spike:
-        texts = [r["text"][:300] for r in rows if ist_day(r["at"]) == spike["day"]
+        texts = [r["text"][:300] for r in (spike_rows or rows) if ist_day(r["at"]) == spike["day"]
                  and labels.get(r["id"], {}).get("feeling") in COMPLAINT][:15]
         spike_block = f"Unusual day {spike['day']}. Complaints that day:\n" + "\n".join(f"  - {t}" for t in texts)
 

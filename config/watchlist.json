@@ -1,15 +1,10 @@
 {
   "focus": "groww",
   "apps": [
-    {"key": "groww", "name": "Groww", "short": "Groww", "play_id": "com.nextbillion.groww", "accent": "#00D09C",
-     "launches": ["GR-1", "MF Prime", "AI Insights", "US stocks", "Bonds"]},
-    {"key": "angelone", "name": "Angel One", "short": "Angel", "play_id": "com.msf.angelmobile", "accent": "#3D5AFE",
-     "launches": ["Ask Angel"]},
-    {"key": "zerodha", "name": "Zerodha Kite", "short": "Kite", "play_id": "com.zerodha.kite3", "accent": "#387ED1",
-     "launches": ["Kite MCP", "Terminal mode"]},
-    {"key": "upstox", "name": "Upstox", "short": "Upstox", "play_id": "in.upstox.app", "accent": "#5A298B",
-     "launches": ["Trading Copilot"]},
-    {"key": "dhan", "name": "Dhan", "short": "Dhan", "play_id": "com.dhan.live", "accent": "#5B4CF0",
-     "launches": ["Fuzz", "TradingCharts"]}
+    {"key": "groww", "name": "Groww", "short": "Groww", "play_id": "com.nextbillion.groww", "accent": "#00D09C", "launches": ["GR-1", "MF Prime", "AI Insights", "US stocks", "Bonds"], "aliases": ["groww"]},
+    {"key": "angelone", "name": "Angel One", "short": "Angel", "play_id": "com.msf.angelmobile", "accent": "#3D5AFE", "launches": ["Ask Angel"], "aliases": ["angel one", "angelone", "angel broking", "angel"]},
+    {"key": "zerodha", "name": "Zerodha Kite", "short": "Kite", "play_id": "com.zerodha.kite3", "accent": "#387ED1", "launches": ["Kite MCP", "Terminal mode"], "aliases": ["zerodha", "kite"]},
+    {"key": "upstox", "name": "Upstox", "short": "Upstox", "play_id": "in.upstox.app", "accent": "#5A298B", "launches": ["Trading Copilot"], "aliases": ["upstox"]},
+    {"key": "dhan", "name": "Dhan", "short": "Dhan", "play_id": "com.dhan.live", "accent": "#5B4CF0", "launches": ["Fuzz", "TradingCharts"], "aliases": ["dhan"]}
   ]
 }

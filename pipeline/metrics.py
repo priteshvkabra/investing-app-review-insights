@@ -5,6 +5,7 @@ from statistics import mean, pstdev
 
 IST = timezone(timedelta(hours=5, minutes=30))
 BASELINE_DAYS = 28
+TOPIC_DAYS = 28        # topics use 4 weeks, so apps with few reviews still give a steady picture
 MIN_DAY_REVIEWS = 20      # too few reviews in a day is noise, not a signal
 
 
@@ -49,17 +50,28 @@ def by_day(rows):
     return days
 
 
+def _stats(days: list[dict]):
+    return (mean(b["one_star_share"] for b in days), pstdev(b["one_star_share"] for b in days),
+            mean(b["avg_rating"] for b in days), pstdev(b["avg_rating"] for b in days),
+            mean(b["reviews"] for b in days), pstdev(b["reviews"] for b in days))
+
+
 def unusual_days(window_rows, baseline_rows) -> list[dict]:
-    """Flag a day whose 1-star share, rating or volume is far from the 4 weeks before."""
-    base = [summarise(v) for v in by_day(baseline_rows).values()]
-    base = [b for b in base if b["reviews"] >= 10]
-    if len(base) < 14:
-        return []   # not enough history yet to judge
-    s_mean, s_sd = mean(b["one_star_share"] for b in base), pstdev(b["one_star_share"] for b in base)
-    r_mean, r_sd = mean(b["avg_rating"] for b in base), pstdev(b["avg_rating"] for b in base)
-    n_mean, n_sd = mean(b["reviews"] for b in base), pstdev(b["reviews"] for b in base)
+    """Flag a day whose 1-star share, rating or volume is far from normal.
+    Weekdays are compared with weekdays and weekends with weekends: markets are shut at
+    the weekend, and fewer, different people write reviews then."""
+    base = {"weekday": [], "weekend": []}
+    for day, rows in by_day(baseline_rows).items():
+        s = summarise(rows)
+        if s["reviews"] >= 10:
+            base["weekend" if datetime.fromisoformat(day).weekday() >= 5 else "weekday"].append(s)
     out = []
     for day, rows in sorted(by_day(window_rows).items()):
+        kind = "weekend" if datetime.fromisoformat(day).weekday() >= 5 else "weekday"
+        ref = base[kind]
+        if len(ref) < (6 if kind == "weekend" else 14):
+            continue   # not enough history of this kind of day yet
+        s_mean, s_sd, r_mean, r_sd, n_mean, n_sd = _stats(ref)
         s = summarise(rows)
         if s["reviews"] < MIN_DAY_REVIEWS:
             continue
@@ -102,6 +114,8 @@ def build(store: dict) -> dict:
     return {
         "window": {"start": start.date().isoformat(), "end": (end - timedelta(days=1)).date().isoformat()},
         "data_through": (end - timedelta(days=1)).date().isoformat(),
+        "topic_window": {"start": (end - timedelta(days=TOPIC_DAYS)).date().isoformat(),
+                         "end": (end - timedelta(days=1)).date().isoformat()},
         "summary": summarise(win),
         "baseline": summarise(base),
         "days": days,

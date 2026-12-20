@@ -22,7 +22,11 @@ def build() -> dict:
                 "unusual_days": [{"day": u["day"], "reasons": u["reasons"]} for u in rep["unusual_days"]],
                 "ai_ok": ai.get("status") == "ok" and ai["coverage"]["labelled"] >= MIN_LABELLED,
                 "shares": {c["key"]: c["complaint_share"] for c in ai.get("categories", [])},
+                "drag": {c["key"]: c.get("rating_drag") for c in ai.get("categories", [])},
                 "pains": [p["key"] for p in ai.get("top_pains", [])],
+                "other_share": ai.get("other_share"),
+                "topic_window": rep.get("topic_window"),
+                **{k: (rep.get("signals") or {}).get(k) for k in ("campaign", "replies", "rivals")},
             })
         apps.append(entry)
     for a in apps:

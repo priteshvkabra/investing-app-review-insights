@@ -60,11 +60,13 @@
     const s = rep.summary, b = rep.baseline, ai = rep.ai || {}, aiOk = ai.status === 'ok';
     $('title').textContent = `What ${rep.app_name} users said this week`;
     $('meta').textContent = `Play Store reviews, ${day(rep.window.start)} to ${day(rep.window.end, true)} · updated ${when(rep.generated_at)}`;
-    for (const id of ['stats-wrap', 'spike-block', 'compare-block', 'trend-block', 'btn-share']) show(id, true);
+    for (const id of ['stats-wrap', 'spike-block', 'compare-block', 'rivals-block', 'trend-block', 'btn-share']) show(id, true);
 
     const notes = [];
     if (status && status.ok === false) notes.push(`The last update, on ${when(status.last_attempt)}, failed. This is the last good report.`);
     if (!aiOk) notes.push('AI summaries are not switched on yet, so this page shows the numbers only.');
+    const camp = rep.signals && rep.signals.campaign;
+    if (camp && camp.flag) notes.push(`Possible review campaign: ${pct(camp.duplicate_share)} of this week's longer reviews are word-for-word copies. Topics count each copied text once.`);
     $('notice').hidden = !notes.length;
     $('notice').textContent = notes.join(' ');
 
@@ -88,18 +90,24 @@
     }
     renderSpikes(rep, aiOk ? ai.spike : null);
     renderCompare();
+    renderRivals();
     drawTrend();
     $('page').setAttribute('aria-busy', 'false');
   }
 
   function renderPains(ai) {
     const better = Object.fromEntries((focus.better || []).map((x) => [x.category, x]));
+    const smp = ai.sample || {};
+    let note = `From the last 4 weeks: ${num(ai.coverage.labelled)} reviews with text${smp.sampled ? `, a random sample of the ${num(smp.eligible)} written` : ''}. Complaints include the unhappy part of 4 and 5 star reviews.`;
+    if (ai.other_share > 0.25) note += ` ${pct(ai.other_share)} of complaints fit no topic, so the topic list may be missing one.`;
+    $('pains-note').textContent = note;
     $('pains').innerHTML = ai.top_pains.length ? ai.top_pains.map((p, i) => {
       const r = better[p.key];
       return `<article class="card">
         <div class="card-head"><span class="card-title">${i + 1}. ${esc(p.name)}</span>
           <span class="card-nums">${p.complaints} complaints · ${pct(p.complaint_share)} of all</span></div>
         <p>${esc(p.summary)}</p>
+        ${p.rating_drag >= 0.01 ? `<p class="topics">Costs the app about ${p.rating_drag.toFixed(2)} stars in its average rating${p.happy_complaints ? ` · ${p.happy_complaints} from 4–5 star users` : ''}</p>` : ''}
         ${p.quote ? `<blockquote class="quote">“${esc(p.quote.text)}”<small>${p.quote.stars}-star review, ${day(p.quote.day)}</small></blockquote>` : ''}
         ${r ? `<p class="rival"><b>${esc(r.rival)} does better here:</b> ${pct(r.rival_share)} of its complaints, against ${pct(r.share)}.</p>` : ''}
         <p class="idea">${esc(p.idea)}</p>
@@ -140,21 +148,44 @@
 
   function renderCompare() {
     const apps = ordered().filter((a) => a.summary);
-    if (!apps.some((a) => a.ai_ok)) {
-      $('compare').innerHTML = '<p class="empty">The comparison appears once AI summaries are switched on.</p>';
-      return;
-    }
-    const head = apps.map((a, i) => `<th class="num${i === 0 ? ' focus' : ''}">${esc(a.short)}</th>`).join('');
+    const topicRows = apps.some((a) => a.ai_ok);
     const cell = (a, i, v) => `<td class="num${i === 0 ? ' focus' : ''}">${v}</td>`;
+    const head = apps.map((a, i) => `<th class="num${i === 0 ? ' focus' : ''}">${esc(a.short)}${a.campaign && a.campaign.flag ? '*' : ''}</th>`).join('');
+    const rep = (a) => a.replies || {};
+    const replyRate = apps.map((a, i) => cell(a, i, pct(rep(a).rate))).join('');
+    const replyTime = apps.map((a, i) => cell(a, i, rep(a).median_hours == null ? '–' : rep(a).median_hours < 48 ? `${Math.round(rep(a).median_hours)} h` : `${Math.round(rep(a).median_hours / 24)} d`)).join('');
+    const flagged = apps.filter((a) => a.campaign && a.campaign.flag).map((a) => a.name);
     const reviews = apps.map((a, i) => cell(a, i, num(a.summary.reviews))).join('');
     const rating = apps.map((a, i) => cell(a, i, a.summary.avg_rating.toFixed(2))).join('');
-    const rows = CATEGORIES.map(([key, name, short]) => `<tr><td>${label2(name, short)}</td>${apps.map((a, i) =>
+    const rows = !topicRows ? '' : CATEGORIES.map(([key, name, short]) => `<tr><td>${label2(name, short)}</td>${apps.map((a, i) =>
       a.ai_ok ? `<td class="num${i === 0 ? ' focus' : ''}">${pct(a.shares[key])}</td>` : '<td class="num na">–</td>').join('')}</tr>`).join('');
     $('compare').innerHTML = `<div class="card table-card"><table class="matrix">
       <thead><tr><th></th>${head}</tr></thead>
       <tbody><tr><td>${label2('Reviews this week', 'Reviews')}</td>${reviews}</tr>
-        <tr><td>${label2('Average rating', 'Rating')}</td>${rating}</tr>${rows}</tbody></table></div>
-      <p class="fine">Apps with few reviews swing more from week to week. A dash means too few reviews to split by topic.</p>`;
+        <tr><td>${label2('Average rating', 'Rating')}</td>${rating}</tr>
+        <tr><td>${label2('Replies to 1–2 star reviews', 'Replies')}</td>${replyRate}</tr>
+        <tr><td>${label2('Time to reply (median)', 'Reply time')}</td>${replyTime}</tr>${rows}</tbody></table></div>
+      <p class="fine">Apps with few reviews swing more from week to week. A dash means too few reviews to measure.${flagged.length ? ` * Possible review campaign this week: ${esc(flagged.join(', '))}.` : ''}</p>`;
+  }
+
+  function renderRivals() {
+    // One compact card per direction: counts in a small table, then at most two quotes, switching talk first.
+    const card = (title, list, label) => {
+      if (!list.length) return '';
+      const quotes = list.slice().sort((a, b) => b.x.switching - a.x.switching)
+        .flatMap((o) => o.x.quotes.map((q) => ({ ...q, from: o.from }))).slice(0, 2);
+      return `<div class="card table-card"><p class="others">${esc(title)}</p><table>
+        <thead><tr><th>${label}</th><th class="num">Reviews</th><th class="num">About switching</th></tr></thead>
+        <tbody>${list.map((o) => `<tr><td>${esc(o.name)}</td><td class="num">${o.x.reviews}</td><td class="num">${o.x.switching}</td></tr>`).join('')}</tbody></table>
+        ${quotes.map((q) => `<blockquote class="quote">“${esc(q.text)}”<small>${q.stars}-star review of ${esc(q.from)}, ${day(q.day)}</small></blockquote>`).join('')}</div>`;
+    };
+    const mine = (focus.rivals || []).filter((x) => x.reviews > 0).map((x) => ({ name: x.name, x, from: focus.name }));
+    const aboutUs = comp.apps.filter((a) => a.key !== focus.key)
+      .map((a) => ({ name: a.name, x: (a.rivals || []).find((x) => x.rival === focus.key), from: a.name }))
+      .filter((o) => o.x && o.x.reviews > 0).sort((a, b) => b.x.reviews - a.x.reviews);
+    const html = card(`In ${focus.name} reviews, users name these apps`, mine, 'App named')
+      + card(`In rivals' reviews, users name ${focus.name}`, aboutUs, 'Reviews of');
+    $('rivals').innerHTML = html || '<p class="empty">No reviews named a rival in the last 4 weeks.</p>';
   }
 
   function drawTrend() {
@@ -191,7 +222,7 @@
     $('page').setAttribute('aria-busy', 'false');
     $('meta').textContent = message;
     $('notice').hidden = true;
-    for (const id of ['stats-wrap', 'lead', 'pains-block', 'spike-block', 'compare-block', 'trend-block', 'launches-block', 'ideas-block', 'btn-brief', 'btn-share']) show(id, false);
+    for (const id of ['stats-wrap', 'lead', 'pains-block', 'spike-block', 'compare-block', 'rivals-block', 'trend-block', 'launches-block', 'ideas-block', 'btn-brief', 'btn-share']) show(id, false);
   }
 
   let resizeTimer;

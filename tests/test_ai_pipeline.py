@@ -15,8 +15,10 @@ TEXTS = [(1, "Withdrawal stuck for three days and no update from the app at all"
          (4, "The GR-1 ai assistant is useful but sometimes wrong"),
          (5, "nice"), (3, "Mutual fund SIP setup was easy but NAV shows late")]
 WATCHLIST = {"focus": "groww", "apps": [
-    {"key": "groww", "name": "Groww", "short": "Groww", "play_id": "g", "accent": "#00D09C", "launches": ["GR-1"]},
-    {"key": "kite", "name": "Zerodha Kite", "short": "Kite", "play_id": "k", "accent": "#387ED1", "launches": []}]}
+    {"key": "groww", "name": "Groww", "short": "Groww", "play_id": "g", "accent": "#00D09C", "launches": ["GR-1"],
+     "aliases": ["groww"]},
+    {"key": "kite", "name": "Zerodha Kite", "short": "Kite", "play_id": "k", "accent": "#387ED1", "launches": [],
+     "aliases": ["zerodha", "kite"]}]}
 
 
 def fake_store(skip_support=False):
@@ -27,7 +29,9 @@ def fake_store(skip_support=False):
                 continue
             at = (NOW - timedelta(days=d, minutes=i * 7)).strftime("%Y-%m-%dT%H:%M:%SZ")
             rid = f"{d}-{i}"
-            s[rid] = {"id": rid, "at": at, "stars": stars, "text": f"{text} {i % 3}", "version": None, "thumbs": i % 4}
+            body = text if stars == 5 and len(text.split()) < 3 else f"{text}, day {d} note {i}"
+            s[rid] = {"id": rid, "at": at, "stars": stars, "text": body, "version": None, "thumbs": i % 4,
+                      "replied": i % 2 == 0, "replied_at": at if i % 2 == 0 else None}
     return s
 
 
@@ -105,7 +109,7 @@ def test_labels_are_cached(env, monkeypatch):
     counting = lambda m, p: calls.append("labels" if '"labels"' in p else "write") or fake_call(m, p)
     monkeypatch.setattr(llm, "CALLERS", {"groq": counting, "gemini": counting})
     run.main()
-    # Only the focus app's stability check re-labels (2 batches); nothing else is labelled again.
+    # Only the focus app's stability check re-labels its 50 reviews; nothing else is labelled again.
     assert calls.count("labels") == 2
 
 

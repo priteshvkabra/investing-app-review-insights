@@ -21,6 +21,11 @@ def period(report) -> str:
     return f"{d(report['window']['start'])} to {d(report['window']['end'])}"
 
 
+def topic_period(report) -> str:
+    tw = report.get("topic_window") or report["window"]
+    return f"{d(tw['start'])} to {d(tw['end'])}"
+
+
 def stats_line(report) -> str:
     s = report["summary"]
     return f"{s['reviews']:,} reviews · average {s['avg_rating']:.2f} · {pct(s['one_star_share'])} 1-star"
@@ -28,6 +33,8 @@ def stats_line(report) -> str:
 
 def pain_numbers(p, better: list | None = None) -> str:
     out = f"{p['complaints']} complaints · {pct(p['complaint_share'])} of all"
+    if (p.get("rating_drag") or 0) >= 0.01:
+        out += f" · costs {p['rating_drag']:.2f} stars"
     rival = next((b for b in better or [] if b["category"] == p["key"]), None)
     if rival:
         out += f" · {rival['rival_short']} {pct(rival['rival_share'])}"

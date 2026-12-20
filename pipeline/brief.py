@@ -11,7 +11,7 @@ import tempfile
 from pathlib import Path
 
 from pipeline.paths import ROOT, watchlist
-from pipeline.present import h, pain_numbers, pct, period
+from pipeline.present import h, pain_numbers, pct, period, topic_period
 
 FONT = (ROOT / "site" / "fonts" / "inter.woff2").as_uri()
 
@@ -36,7 +36,7 @@ h2 {{ font-size: 16px; font-weight: 600; color: #262A3F; padding-bottom: 8px; bo
 .item + .item {{ margin-top: 12px; }}
 .row {{ display: flex; justify-content: space-between; align-items: baseline; gap: 16px; }}
 .name {{ font-weight: 600; color: #262A3F; }}
-.nums {{ font-size: 12px; color: #7C7E8C; white-space: nowrap; }}
+.nums {{ font-size: 12px; color: #7C7E8C; text-align: right; }}
 body.compact {{ font-size: 12px; }}
 body.compact .lead {{ font-size: 14px; }}
 body.compact .page {{ gap: 8px; }}
@@ -67,6 +67,8 @@ def html(report: dict, compact: bool = False, better: list | None = None) -> str
              f'<div>{h(sp["summary"])}</div></div>') if sp else \
         '<div>No unusual days. Daily ratings stayed close to the four weeks before.</div>'
     rival_note = " Rival figures are that app's share of its own complaints in the same category." if better else ""
+    smp = ai.get("sample") or {}
+    sample_note = f", a random sample of {smp['eligible']:,}" if smp.get("sampled") else ""
     ideas = "".join(f'<div class="item"><span class="name">{h(x["title"])}.</span> {h(x["why"])}</div>' for x in ai["ideas"])
     return f"""<!DOCTYPE html><html><head><meta charset="utf-8"><style>{css(accent_for(report))}</style></head><body class="{'compact' if compact else ''}"><div class="page">
 <div class="top"><div class="brand"><div class="mark"></div>Review Pulse</div><div>{h(period(report))} {report['window']['end'][:4]}</div></div>
@@ -77,10 +79,10 @@ def html(report: dict, compact: bool = False, better: list | None = None) -> str
 <div class="stat"><b>{pct(s['one_star_share'])}</b><span>1-star reviews</span></div>
 <div class="stat"><b>{pct(s['happy_share'])}</b><span>4 or 5 stars</span></div></div></div>
 <div class="lead">{h(ai['headline'])}</div>
-<div><h2>Top 3 pain points</h2>{pains}</div>
+<div><h2>Top 3 pain points, {h(topic_period(report))}</h2>{pains}</div>
 <div><h2>Unusual day</h2>{spike}</div>
 <div><h2>Product ideas</h2>{ideas}</div>
-<div class="foot">Sample: {s['reviews']:,} reviews, of which {ai['coverage']['labelled']:,} had enough text to categorise.{rival_note} Every number is computed in code; every quote is word for word.
+<div class="foot">This week: {s['reviews']:,} reviews. Pain points: {ai['coverage']['labelled']:,} reviews with text from the last 4 weeks{sample_note}, each copied text counted once.{rival_note} Every number is computed in code; every quote is word for word.
 Unofficial, built on public Play Store reviews. Review Pulse by Pritesh Vijay Kabra.</div>
 </div></body></html>"""
 

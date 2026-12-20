@@ -6,11 +6,16 @@ Every week, the Play Store reviews of India's five biggest investing apps become
 
 Apps: Groww (default), Angel One, Zerodha Kite, Upstox and Dhan. Pick any of them and it becomes "you"; the other four become the rivals.
 
+## Why it exists next to Play Console
+
+Play Console already summarises an app's own English reviews over nine generic topics, and benchmarks it against its whole Play category. It cannot show finance topics (withdrawals, KYC, charges, F&O orders, SIPs), named rivals topic by topic, why users switch between apps, or how fast rivals reply. Review Pulse is that outside-in view.
+
 ## What you get
 
-- **What hurts most**: the top 3 pain points, each with a real complaint count, a word-for-word quote, the rival that does better there, and a product idea.
-- **Unusual days**: a day when the 1-star share, rating or review count is far from the 4 weeks before, at your app or a rival's.
-- **How the five apps compare**: rating and each topic's share of complaints, side by side.
+- **What hurts most** (last 4 weeks): the top 3 pain points, each with a complaint count, how many stars it costs the average rating, a word-for-word quote, the rival that does better there, and a product idea.
+- **Unusual days**: a day far from normal (weekdays against weekdays, weekends against weekends), at your app or a rival's.
+- **How the five apps compare**: reviews, rating, replies to 1 and 2 star reviews, median reply time, and each topic's share of complaints.
+- **What users say about rivals**: reviews that name another app, with switching talk and real quotes.
 - **Rating by week**, **AI and new launches** (GR-1, Ask Angel, Fuzz and others) and **product ideas**.
 - **A one-page PDF brief** for any app, and a **Share** button that only opens the visitor's own apps.
 
@@ -20,12 +25,14 @@ Apps: Groww (default), Angel One, Zerodha Kite, Upstox and Dhan. Pick any of the
 Every Monday 08:07 IST, or Run workflow in GitHub Actions, for each app:
   1. Fetch new Play Store reviews          google-play-scraper
   2. Remove personal details               emails, phones, UPI, PAN, IDs; review IDs hashed
-  3. Compute every number in code          ratings, shares, unusual days
-  4. Label each review once                10 fixed topics + praise / complaint / mixed (Groq, Gemini backup)
+  3. Compute every number in code          ratings, shares, unusual days, replies, rival mentions, campaigns
+  4. Label each review once                10 fixed topics + praise / complaint / mixed, last 4 weeks (Groq, Gemini backup)
   5. Pick quotes in code                   checked word for word against the reviews
   6. Write summaries and ideas             Gemini, Groq backup; any digit is rejected
 Then once: compare the apps, make the PDFs, email the weekly summary, publish to the site.
 ```
+
+**Fairness rules.** Copied reviews count once in topics, and an app with word-for-word copies in 3% or more of its longer reviews is flagged as a possible campaign. Apps with many reviews use a stable random sample of 600 per 4 weeks. Public quotes skip abuse and anything that looks like a name.
 
 **Trust rules.** Numbers come only from code. A quote that is not word for word in the reviews fails the run. Personal details are removed before any AI call. Complaints count whatever the stars, so "5 stars, but withdrawals are slow" is a withdrawals complaint.
 
@@ -39,6 +46,8 @@ Then once: compare the apps, make the PDFs, email the weekly summary, publish to
 - The Play Store shows reviews about a day late, so each report ends at the last complete day.
 - Only reviews with three or more words are put into topics; every review counts in the ratings.
 - Rival comparisons use each app's share of its own complaints, so they compare focus, not volume.
+- Reviews that name a rival are few (a handful per rival per month), so treat them as quotes to read, not a trend.
+- Reply rates skip the last 3 days, since a review needs time to get a reply.
 - Names typed in a review are only removed after phrases like "my name is".
 
 ## Repo map

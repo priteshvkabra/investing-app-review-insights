@@ -22,7 +22,7 @@ from datetime import date, datetime, timezone
 os.environ["TZ"] = "UTC"
 time.tzset()
 
-from pipeline import brief, classify, compare, emailer, fetch, insights, llm, metrics, store  # noqa: E402
+from pipeline import brief, classify, compare, emailer, fetch, insights, llm, metrics, signals, store  # noqa: E402
 from pipeline.metrics import ist_day  # noqa: E402
 from pipeline.paths import DATA, app_config, app_dir, load_json, save_json, watchlist  # noqa: E402
 
@@ -51,21 +51,50 @@ def category_trend(app_key: str, current: dict) -> dict:
     return {"weeks": [w["data_through"] for w in weeks], "rows": rows}
 
 
-def add_ai(app: dict, report: dict, reviews: dict, stability: bool):
-    start, end = report["window"]["start"], report["window"]["end"]
-    rows = [r for r in reviews.values() if start <= ist_day(r["at"]) <= end]
-    labels, models = classify.label(app, rows)
+LABEL_CAP = 600   # most reviews labelled per app per 4 weeks; larger apps use a stable random sample
+
+
+def topic_rows(report: dict, reviews: dict) -> tuple[list[dict], dict]:
+    """The reviews used for topics: last 4 weeks, each repeated text once, at most LABEL_CAP with text."""
+    tw = report["topic_window"]
+    rows = signals.dedupe([r for r in reviews.values() if tw["start"] <= ist_day(r["at"]) <= tw["end"]])
     eligible = [r for r in rows if classify.eligible(r)]
+    rate = min(1.0, LABEL_CAP / len(eligible)) if eligible else 1.0
+    picked = [r for r in eligible if signals.in_sample(r["id"], rate)]
+    return picked, {"eligible": len(eligible), "picked": len(picked), "sampled": rate < 1}
+
+
+def code_signals(app: dict, report: dict, reviews: dict) -> dict:
+    """Signals that need no AI, so they work even before the AI keys are added."""
+    tw = report["topic_window"]
+    rows = [r for r in reviews.values() if tw["start"] <= ist_day(r["at"]) <= tw["end"]]
+    week = [r for r in rows if report["window"]["start"] <= ist_day(r["at"]) <= report["window"]["end"]]
+    return {
+        "campaign": signals.campaign(week),
+        "replies": signals.replies(rows, report["data_through"]),
+        "rivals": signals.rival_mentions(signals.dedupe(rows), app, watchlist()["apps"]),
+    }
+
+
+def add_ai(app: dict, report: dict, reviews: dict, stability: bool):
+    rows, sample = topic_rows(report, reviews)
+    labels, models = classify.label(app, rows)
+    eligible = rows
     table = insights.category_table(rows, labels)
     pains = insights.top_pains(table)
     for p in pains:
         p["quote"] = insights.pick_quote(rows, labels, p["key"])
 
-    spike = None
+    spike, spike_rows = None, []
     if report["unusual_days"]:
         u = report["unusual_days"][-1]
+        # The unusual day is labelled in full (up to 200), not sampled, so its story is complete.
+        spike_rows = [r for r in signals.dedupe(r for r in reviews.values() if ist_day(r["at"]) == u["day"])
+                      if classify.eligible(r)][:200]
+        labels, more = classify.label(app, spike_rows)
+        models |= more
         counts = {}
-        for r in rows:
+        for r in spike_rows:
             lab = labels.get(r["id"])
             if ist_day(r["at"]) == u["day"] and lab and lab["feeling"] in insights.COMPLAINT and lab["category"] != "other":
                 counts[lab["category"]] = counts.get(lab["category"], 0) + 1
@@ -74,7 +103,7 @@ def add_ai(app: dict, report: dict, reviews: dict, stability: bool):
                  "top_categories": [{"name": names[k], "complaints": n}
                                     for k, n in sorted(counts.items(), key=lambda x: -x[1])[:2]]}
 
-    text, write_model = insights.write(app, rows, labels, pains, spike)
+    text, write_model = insights.write(app, rows, labels, pains, spike, spike_rows)
     by_key = {p["key"]: p for p in text["pains"]}
     for p in pains:
         p["summary"], p["idea"] = by_key[p["key"]]["summary"], by_key[p["key"]]["idea"]
@@ -86,6 +115,8 @@ def add_ai(app: dict, report: dict, reviews: dict, stability: bool):
         "status": "ok",
         "models": sorted(models | {write_model}),
         "coverage": {"labelled": sum(1 for r in eligible if r["id"] in labels), "eligible": len(eligible)},
+        "sample": sample,
+        "other_share": next((c["complaint_share"] for c in table if c["key"] == "other"), None),
         "headline": text["headline"],
         "categories": table,
         "top_pains": pains,
@@ -101,13 +132,17 @@ def run_app(app_key: str, trigger: str, focus: str) -> dict:
     app = app_config(app_key)
     folder = app_dir(app_key)
     reviews = store.load_all(app_key)
-    fresh = fetch.fetch_since(app["play_id"], fetch.default_since(store.newest_at(reviews)))
+    newest = store.newest_at(reviews)
+    recent = [r for r in reviews.values() if newest and r["at"] >= newest[:8]]   # this month's stored reviews
+    backfill = any("replied" not in r for r in recent)                          # stored before reply status was kept
+    fresh = fetch.fetch_since(app["play_id"], fetch.default_since(newest, backfill))
     changed = store.upsert(app_key, reviews, fresh)
     report = {
         "app": app["key"], "app_name": app["name"], "trigger": trigger,
         "generated_at": now_iso(), "fetched": len(fresh), "new_or_edited": changed,
         **metrics.build(reviews),
     }
+    report["signals"] = code_signals(app, report, reviews)
     spot = None
     if llm.configured():
         report["ai"], spot = add_ai(app, report, reviews, stability=app_key == focus)

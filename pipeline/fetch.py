@@ -33,17 +33,25 @@ def _page(play_id, token):
     raise FetchError(f"Play Store fetch failed after {RETRIES} tries: {last!r}")
 
 
+def _utc(dt):
+    if dt is None:
+        return None
+    if dt.tzinfo is None:          # the scraper gives machine-local time; runs are pinned to UTC
+        dt = dt.replace(tzinfo=timezone.utc)
+    return dt.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
 def to_record(r: dict) -> dict:
-    at = r["at"]
-    if at.tzinfo is None:          # the scraper gives machine-local time; runners use UTC
-        at = at.replace(tzinfo=timezone.utc)
+    replied_at = _utc(r.get("repliedAt"))
     return {
         "id": review_key(r["reviewId"]),
-        "at": at.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "at": _utc(r["at"]),
         "stars": int(r["score"]),
         "text": scrub((r.get("content") or "").strip()),
         "version": r.get("reviewCreatedVersion") or r.get("appVersion"),
         "thumbs": int(r.get("thumbsUpCount") or 0),
+        "replied": bool(r.get("replyContent")),     # whether the company replied; the reply text is not kept
+        "replied_at": replied_at,
     }
 
 
@@ -64,9 +72,9 @@ def fetch_since(play_id: str, since: datetime) -> list[dict]:
     return out
 
 
-def default_since(newest_stored: str | None) -> datetime:
+def default_since(newest_stored: str | None, needs_backfill: bool = False) -> datetime:
     now = datetime.now(timezone.utc)
-    if newest_stored is None:
-        return now - timedelta(days=36)   # first run: 5 weeks, enough for a 4-week baseline
+    if newest_stored is None or needs_backfill:
+        return now - timedelta(days=36)   # 5 weeks: enough for a 4-week baseline, or to add a new field
     newest = datetime.strptime(newest_stored, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
     return newest - timedelta(days=2)     # small overlap catches edited reviews

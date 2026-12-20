@@ -93,14 +93,20 @@ def weekly(comp: dict, site_url: str) -> tuple[str, str, str]:
     cells = "".join(
         f'<tr><td style="padding:8px 0;border-top:1px solid {LINE};">{h(a["name"])}</td>'
         f'<td align="right" style="padding:8px 0;border-top:1px solid {LINE};">{a["summary"]["avg_rating"]:.2f}</td>'
-        f'<td align="right" style="padding:8px 0 8px 16px;border-top:1px solid {LINE};">{pct(a["summary"]["one_star_share"])}</td></tr>'
+        f'<td align="right" style="padding:8px 0 8px 16px;border-top:1px solid {LINE};">{pct(a["summary"]["one_star_share"])}</td>'
+        f'<td align="right" style="padding:8px 0 8px 16px;border-top:1px solid {LINE};">{pct((a.get("replies") or {}).get("rate"))}</td></tr>'
         for a in comp["apps"] if a.get("summary"))
     rows.append(f'<tr><td style="padding:8px 0 24px;"><div style="font-weight:600;color:{INK_STRONG};padding-bottom:8px;">All five apps this week</div>'
                 f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="font-size:14px;font-variant-numeric:tabular-nums;">'
                 f'<tr><td style="color:{MUTED};font-size:12px;padding-bottom:4px;">App</td><td align="right" style="color:{MUTED};font-size:12px;">Rating</td>'
-                f'<td align="right" style="color:{MUTED};font-size:12px;">1-star</td></tr>{cells}</table></td></tr>')
+                f'<td align="right" style="color:{MUTED};font-size:12px;">1-star</td>'
+                f'<td align="right" style="color:{MUTED};font-size:12px;">Replies to bad reviews</td></tr>{cells}</table></td></tr>')
     text += ["All five apps:"] + [f"- {a['name']}: {a['summary']['avg_rating']:.2f}, {pct(a['summary']['one_star_share'])} 1-star"
                                   for a in comp["apps"] if a.get("summary")]
+    campaigns = [a["name"] for a in comp["apps"] if (a.get("campaign") or {}).get("flag")]
+    if campaigns:
+        rows.append(f'<tr><td style="padding-bottom:16px;font-size:14px;">Possible review campaign this week: {h(", ".join(campaigns))}. Their copied reviews count once in topics.</td></tr>')
+        text += ["", "Possible review campaign this week: " + ", ".join(campaigns)]
     flags = [f"{a['name']} on {d(u['day'])}" for a in comp["apps"] if a["key"] != focus["key"] for u in a.get("unusual_days", [])]
     if flags:
         rows.append(f'<tr><td style="padding-bottom:24px;font-size:14px;">Unusual days at rivals: {h(", ".join(flags))}.</td></tr>')
