@@ -7,6 +7,7 @@ an answer that fails the check counts as a failure and the next try runs.
 import json
 import os
 import re
+import sys
 import time
 import urllib.error
 import urllib.request
@@ -86,6 +87,8 @@ def ask_json(task: str, prompt: str, validate, pause: float = 0) -> tuple[dict, 
             try:
                 obj = _parse(CALLERS[step["provider"]](step["model"], prompt))
                 validate(obj)
+                if errors:                      # a backup answered: say why the first choice did not
+                    print(redact(f"NOTE {task} used {name} after: " + " | ".join(errors[-4:])), file=sys.stderr)
                 if pause:
                     time.sleep(pause)
                 return obj, name

@@ -59,6 +59,11 @@ def launch_table(rows, labels, launches: list[str]) -> list[dict]:
 
 # ---------- quotes (code picks, so they are always word for word) ----------
 
+# A quote that names a date ("13th January", "yesterday") reads as stale or confusing next to the report's own dates.
+_DATED = re.compile(r"\b(jan|feb|mar|apr|may|jun|jul|aug|sep|sept|oct|nov|dec)[a-z]*\b\.?\s*\d|\d+(st|nd|rd|th)?\s+"
+                    r"(jan|feb|mar|apr|jun|jul|aug|sep|sept|oct|nov|dec)[a-z]*\b|\b(yesterday|today|tomorrow|last week)\b", re.I)
+
+
 def pick_quote(rows, labels, category: str) -> dict | None:
     cands = []
     for r in rows:
@@ -66,7 +71,8 @@ def pick_quote(rows, labels, category: str) -> dict | None:
         if not lab or lab["category"] != category or lab["feeling"] not in COMPLAINT:
             continue
         words = len(r["text"].split())
-        if 8 <= words <= 30 and "[removed]" not in r["text"] and signals.safe_quote(r["text"]):
+        if 8 <= words <= 30 and "[removed]" not in r["text"] and signals.safe_quote(r["text"]) \
+                and not _DATED.search(r["text"]):
             cands.append(r)
     if not cands:
         return None

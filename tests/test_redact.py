@@ -44,3 +44,9 @@ def test_failed_call_error_has_no_key(monkeypatch):
         text = str(e)
     assert FAKE not in text and "gsk_anothersecretvalue" not in text
     assert "HTTP 403 bad key [hidden]" in text
+
+
+def test_dated_quotes_are_skipped():
+    from pipeline.insights import _DATED
+    assert _DATED.search("Today 13th january all time hang") and _DATED.search("Dec 5 withdrawal stuck")
+    assert not _DATED.search("I may switch soon, charges are high on 2 orders")
