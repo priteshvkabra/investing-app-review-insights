@@ -2,7 +2,6 @@
 from datetime import date
 from html import escape
 
-GREEN = "#00D09C"
 INK = "#44475B"
 INK_STRONG = "#262A3F"
 MUTED = "#7C7E8C"
@@ -27,9 +26,12 @@ def stats_line(report) -> str:
     return f"{s['reviews']:,} reviews · average {s['avg_rating']:.2f} · {pct(s['one_star_share'])} 1-star"
 
 
-def pain_numbers(p) -> str:
-    out = f"{p['complaints']} complaints · {pct(p['complaint_share'])} of all complaints"
-    if p["happy_complaints"]:
+def pain_numbers(p, better: list | None = None) -> str:
+    out = f"{p['complaints']} complaints · {pct(p['complaint_share'])} of all"
+    rival = next((b for b in better or [] if b["category"] == p["key"]), None)
+    if rival:
+        out += f" · {rival['rival_short']} {pct(rival['rival_share'])}"
+    elif p["happy_complaints"]:
         out += f" · {p['happy_complaints']} from 4–5 star users"
     return out
 

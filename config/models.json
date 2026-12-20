@@ -1,7 +1,8 @@
 {
-  "_note": "Tried in order. If a model is retired, change its name here; no code change needed.",
+  "_note": "Tried in order. Each Groq model has its own free daily limit. If a model is retired, change its name here.",
   "classify": [
     {"provider": "groq", "model": "llama-3.3-70b-versatile"},
+    {"provider": "groq", "model": "openai/gpt-oss-120b"},
     {"provider": "gemini", "model": "gemini-2.5-flash"},
     {"provider": "gemini", "model": "gemini-2.5-flash-lite"}
   ],

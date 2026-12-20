@@ -162,17 +162,18 @@ Return only JSON:
 
 # ---------- spot check (for the reliability gate) ----------
 
-def spot_check(app, rows, labels, seed: str, n: int = 50) -> str:
+def spot_check(app, rows, labels, seed: str, n: int = 50, stability: bool = True) -> str:
     pool = [r for r in rows if r["id"] in labels and classify.eligible(r)]
     pick = random.Random(seed).sample(pool, min(n, len(pool)))
     agree, fresh = None, {}
-    try:   # label the same reviews again, ignoring the cache, to measure stability
-        for i in range(0, len(pick), classify.BATCH):
-            new, _ = classify.label_batch(app, pick[i:i + classify.BATCH])
-            fresh.update({x["id"]: x for x in new})
-        agree = sum(1 for r in pick if fresh[r["id"]]["category"] == labels[r["id"]]["category"])
-    except Exception as e:
-        print(f"Stability re-label skipped: {e}")
+    if stability:   # label the same reviews again, ignoring the cache, to measure stability
+        try:
+            for i in range(0, len(pick), classify.BATCH):
+                new, _ = classify.label_batch(app, pick[i:i + classify.BATCH])
+                fresh.update({x["id"]: x for x in new})
+            agree = sum(1 for r in pick if fresh[r["id"]]["category"] == labels[r["id"]]["category"])
+        except Exception as e:
+            print(f"Stability re-label skipped: {e}")
     lines = [f"# Category spot check: {app['name']}", "",
              f"{len(pick)} random reviews from the week to {seed}. Mark each row right or wrong; the target is at least 45 of 50.", ""]
     if agree is not None:

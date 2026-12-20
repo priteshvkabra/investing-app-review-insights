@@ -9,7 +9,7 @@ import smtplib
 import urllib.request
 from email.message import EmailMessage
 
-from pipeline.present import GREEN, INK, INK_STRONG, LINE, MUTED, h, pain_numbers, period, stats_line
+from pipeline.present import INK, INK_STRONG, LINE, MUTED, d, h, pain_numbers, pct, period, stats_line
 
 FONT = "Inter, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
 
@@ -65,9 +65,13 @@ def _wrap(title: str, inner: str) -> str:
 </table></td></tr></table></body></html>"""
 
 
-def weekly(report: dict, site_url: str) -> tuple[str, str, str]:
+def weekly(comp: dict, site_url: str) -> tuple[str, str, str]:
+    """One email for the week: the focus app in full, then every app side by side."""
+    from pipeline.paths import app_dir, load_json
+    focus = next(a for a in comp["apps"] if a["key"] == comp["focus"])
+    report = load_json(app_dir(focus["key"]) / "latest.json")
     ai = report.get("ai") or {}
-    subject = f"{report['app_name']} reviews, {period(report)}: average {report['summary']['avg_rating']:.2f}"
+    subject = f"Review Pulse, {period(report)}: {report['app_name']} {report['summary']['avg_rating']:.2f}"
     rows = [f'<tr><td style="padding-bottom:8px;font-size:20px;font-weight:600;color:{INK_STRONG};">{h(report["app_name"])} reviews, {h(period(report))}</td></tr>',
             f'<tr><td style="padding-bottom:24px;font-size:14px;color:{MUTED};">{h(stats_line(report))}</td></tr>']
     text = [subject, stats_line(report), ""]
@@ -75,30 +79,46 @@ def weekly(report: dict, site_url: str) -> tuple[str, str, str]:
         rows.append(f'<tr><td style="padding-bottom:24px;">{h(ai["headline"])}</td></tr>')
         text += [ai["headline"], ""]
         for i, p in enumerate(ai["top_pains"], 1):
+            nums = pain_numbers(p, focus.get("better"))
             rows.append(f'<tr><td style="padding-bottom:16px;"><div style="font-weight:600;color:{INK_STRONG};">{i}. {h(p["name"])}</div>'
-                        f'<div style="font-size:14px;color:{MUTED};">{h(pain_numbers(p))}</div>'
-                        f'<div style="padding-top:4px;">{h(p["summary"])}</div></td></tr>')
-            text += [f"{i}. {p['name']}: {pain_numbers(p)}", p["summary"], ""]
+                        f'<div style="font-size:14px;color:{MUTED};">{h(nums)}</div><div style="padding-top:4px;">{h(p["summary"])}</div></td></tr>')
+            text += [f"{i}. {p['name']}: {nums}", p["summary"], ""]
         if ai.get("spike"):
             sp = ai["spike"]
-            rows.append(f'<tr><td style="padding-bottom:16px;"><div style="font-weight:600;color:{INK_STRONG};">Unusual day: {h(sp["label"])}</div>'
-                        f'<div>{h(sp["summary"])}</div></td></tr>')
+            rows.append(f'<tr><td style="padding-bottom:16px;"><div style="font-weight:600;color:{INK_STRONG};">Unusual day: {h(sp["label"])}</div><div>{h(sp["summary"])}</div></td></tr>')
             text += [f"Unusual day: {sp['label']}. {sp['summary']}", ""]
     else:
-        rows.append(f'<tr><td style="padding-bottom:24px;">The AI summary is not set up yet, so this email has the numbers only.</td></tr>')
+        rows.append('<tr><td style="padding-bottom:24px;">The AI summary is not set up yet, so this email has the numbers only.</td></tr>')
+
+    cells = "".join(
+        f'<tr><td style="padding:8px 0;border-top:1px solid {LINE};">{h(a["name"])}</td>'
+        f'<td align="right" style="padding:8px 0;border-top:1px solid {LINE};">{a["summary"]["avg_rating"]:.2f}</td>'
+        f'<td align="right" style="padding:8px 0 8px 16px;border-top:1px solid {LINE};">{pct(a["summary"]["one_star_share"])}</td></tr>'
+        for a in comp["apps"] if a.get("summary"))
+    rows.append(f'<tr><td style="padding:8px 0 24px;"><div style="font-weight:600;color:{INK_STRONG};padding-bottom:8px;">All five apps this week</div>'
+                f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="font-size:14px;font-variant-numeric:tabular-nums;">'
+                f'<tr><td style="color:{MUTED};font-size:12px;padding-bottom:4px;">App</td><td align="right" style="color:{MUTED};font-size:12px;">Rating</td>'
+                f'<td align="right" style="color:{MUTED};font-size:12px;">1-star</td></tr>{cells}</table></td></tr>')
+    text += ["All five apps:"] + [f"- {a['name']}: {a['summary']['avg_rating']:.2f}, {pct(a['summary']['one_star_share'])} 1-star"
+                                  for a in comp["apps"] if a.get("summary")]
+    flags = [f"{a['name']} on {d(u['day'])}" for a in comp["apps"] if a["key"] != focus["key"] for u in a.get("unusual_days", [])]
+    if flags:
+        rows.append(f'<tr><td style="padding-bottom:24px;font-size:14px;">Unusual days at rivals: {h(", ".join(flags))}.</td></tr>')
+        text += ["", "Unusual days at rivals: " + ", ".join(flags)]
     if site_url:
-        rows.append(f'<tr><td style="padding:8px 0 24px;"><a href="{h(site_url)}" style="display:inline-block;background:{GREEN};color:#FFFFFF;'
-                    f'font-weight:600;font-size:16px;text-decoration:none;padding:12px 24px;border-radius:8px;">Open the full report</a></td></tr>')
-        text += [f"Full report: {site_url}"]
+        rows.append(f'<tr><td style="padding:8px 0 24px;"><a href="{h(site_url)}" style="display:inline-block;background:{focus["accent"]};color:#FFFFFF;'
+                    f'font-weight:600;font-size:16px;text-decoration:none;padding:12px 24px;border-radius:999px;">Open the full report</a></td></tr>')
+        text += ["", f"Full report: {site_url}"]
     return subject, _wrap(subject, "\n".join(rows)), "\n".join(text)
 
 
-def failure(app_name: str, error: str, last_good: str | None, run_url: str) -> tuple[str, str, str]:
-    subject = f"{app_name} review report failed"
-    kept = f"The site still shows the last good report, from {last_good[:10]}." if last_good else "There is no earlier report to show yet."
+def failure(failures: list[str], run_url: str) -> tuple[str, str, str]:
+    subject = "Review Pulse: part of this week's run failed"
+    items = "".join(f"<li style=\"padding-bottom:8px;\">{h(f[:300])}</li>" for f in failures)
     rows = [f'<tr><td style="padding-bottom:16px;font-size:20px;font-weight:600;color:{INK_STRONG};">{h(subject)}</td></tr>',
-            f'<tr><td style="padding-bottom:16px;">{h(kept)} Nothing was overwritten.</td></tr>',
-            f'<tr><td style="padding-bottom:16px;font-size:14px;color:{MUTED};">Reason: {h(error[:400])}</td></tr>']
+            '<tr><td style="padding-bottom:16px;">For these apps, the site keeps showing the last good report. Nothing was overwritten.</td></tr>',
+            f'<tr><td style="padding-bottom:16px;font-size:14px;color:{MUTED};"><ul style="margin:0;padding-left:20px;">{items}</ul></td></tr>']
     if run_url:
         rows.append(f'<tr><td style="padding-bottom:24px;"><a href="{h(run_url)}" style="color:#00875F;font-weight:600;">See the run on GitHub</a></td></tr>')
-    return subject, _wrap(subject, "\n".join(rows)), f"{subject}\n{kept}\nReason: {error}\n{run_url}"
+    text = "\n".join([subject, "The site keeps the last good report for these apps:"] + failures + [run_url])
+    return subject, _wrap(subject, "\n".join(rows)), text

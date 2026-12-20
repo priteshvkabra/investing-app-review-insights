@@ -5,7 +5,7 @@ from pipeline import brief
 LONG = " ".join(["Users"] + ["cannot"] * 20 + ["withdraw."])
 IDEA = " ".join(["Show"] + ["clear"] * 14 + ["status."])
 REPORT = {
-    "app_name": "Groww", "window": {"start": "2026-12-12", "end": "2026-12-18"}, "baseline_label": "previous four weeks",
+    "app": "groww", "app_name": "Groww", "window": {"start": "2026-12-12", "end": "2026-12-18"},
     "summary": {"reviews": 810, "avg_rating": 4.46, "one_star_share": 0.088, "happy_share": 0.872},
     "ai": {"headline": LONG, "coverage": {"labelled": 299, "eligible": 299},
            "top_pains": [{"name": f"Pain {i}", "complaints": 20, "complaint_share": 0.2, "happy_complaints": 2,

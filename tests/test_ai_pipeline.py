@@ -3,7 +3,7 @@ from datetime import datetime, timedelta, timezone
 
 import pytest
 
-from pipeline import classify, fetch, insights, llm, run, store
+from pipeline import classify, compare, fetch, insights, llm, paths, run, store
 from tests.fake_llm import fake_call
 
 NOW = datetime(2026, 12, 21, 3, 0, tzinfo=timezone.utc)
@@ -14,55 +14,99 @@ TEXTS = [(1, "Withdrawal stuck for three days and no update from the app at all"
          (1, "App is slow and crashes every morning when market opens"),
          (4, "The GR-1 ai assistant is useful but sometimes wrong"),
          (5, "nice"), (3, "Mutual fund SIP setup was easy but NAV shows late")]
+WATCHLIST = {"focus": "groww", "apps": [
+    {"key": "groww", "name": "Groww", "short": "Groww", "play_id": "g", "accent": "#00D09C", "launches": ["GR-1"]},
+    {"key": "kite", "name": "Zerodha Kite", "short": "Kite", "play_id": "k", "accent": "#387ED1", "launches": []}]}
 
 
-def fake_store():
+def fake_store(skip_support=False):
     s = {}
     for d in range(1, 36):
         for i, (stars, text) in enumerate(TEXTS * 3):
+            if skip_support and "support" in text:
+                continue
             at = (NOW - timedelta(days=d, minutes=i * 7)).strftime("%Y-%m-%dT%H:%M:%SZ")
             rid = f"{d}-{i}"
-            s[rid] = {"id": rid, "at": at, "stars": stars, "text": f"{text} {i % 3}" if stars != 5 or i else text,
-                      "version": None, "thumbs": i % 4}
+            s[rid] = {"id": rid, "at": at, "stars": stars, "text": f"{text} {i % 3}", "version": None, "thumbs": i % 4}
     return s
 
 
 @pytest.fixture
 def env(tmp_path, monkeypatch):
-    for mod in (run, store, classify):
+    monkeypatch.setattr(paths, "DATA", tmp_path)
+    monkeypatch.setattr(run, "DATA", tmp_path)
+    for mod in (run, store, classify, compare):
         monkeypatch.setattr(mod, "app_dir", lambda key: tmp_path / key)
+    monkeypatch.setattr(paths, "watchlist", lambda: WATCHLIST)
+    for mod in (run, compare):
+        monkeypatch.setattr(mod, "watchlist", lambda: WATCHLIST)
     monkeypatch.setattr(llm, "CALLERS", {"groq": fake_call, "gemini": fake_call})
     monkeypatch.setattr(classify, "PAUSE", 0)
     monkeypatch.setenv("GROQ_API_KEY", "test")
-    monkeypatch.delenv("ALERT_EMAIL", raising=False)
-    monkeypatch.setattr(run.brief, "make_pdf", lambda report, out: out.write_bytes(b"%PDF-fake"))
-    data = fake_store()
-    monkeypatch.setattr(store, "load_all", lambda key: dict(data))
-    monkeypatch.setattr(fetch, "fetch_since", lambda pid, since: list(data.values())[:5])
+    for k in ("ALERT_EMAIL", "SMTP_USER", "BREVO_API_KEY"):
+        monkeypatch.delenv(k, raising=False)
+    monkeypatch.setattr(run.brief, "make_pdf", lambda report, out, better=None: out.write_bytes(b"%PDF-fake"))
+    stores = {"groww": fake_store(), "kite": fake_store(skip_support=True)}
+    monkeypatch.setattr(store, "load_all", lambda key: dict(stores[key]))
+    monkeypatch.setattr(fetch, "fetch_since", lambda pid, since: [{"id": "x"}])
     monkeypatch.setattr(store, "upsert", lambda *a, **k: 0)
+    monkeypatch.setattr("sys.argv", ["run", "--trigger", "schedule"])
     return tmp_path
 
 
-def test_full_run_with_ai(env):
-    report, problems = run.run("groww", "schedule")
-    ai = report["ai"]
-    assert ai["status"] == "ok" and problems == []
-    assert ai["coverage"]["labelled"] == ai["coverage"]["eligible"] > 0
-    assert len(ai["top_pains"]) == 3 and all(p["quote"] for p in ai["top_pains"])
-    assert sum(c["complaint_share"] for c in ai["categories"]) == pytest.approx(1, abs=0.02)
-    saved = json.loads((env / "groww" / "latest.json").read_text())
-    assert saved["ai"]["headline"] == ai["headline"]
-    assert (env / "groww" / "spotcheck.md").read_text().count("\n| ") >= 50
+def test_full_run_for_all_apps(env):
+    assert run.main() == 0
+    for key in ("groww", "kite"):
+        rep = json.loads((env / key / "latest.json").read_text())
+        ai = rep["ai"]
+        assert ai["status"] == "ok" and ai["coverage"]["labelled"] == ai["coverage"]["eligible"] > 0
+        assert len(ai["top_pains"]) == 3 and all(p["quote"] for p in ai["top_pains"])
+        assert sum(c["complaint_share"] for c in ai["categories"]) == pytest.approx(1, abs=0.02)
+        assert (env / key / "brief.pdf").exists()
+    assert "Stability" in (env / "groww" / "spotcheck.md").read_text()
+    assert "Stability" not in (env / "kite" / "spotcheck.md").read_text()
+    comp = json.loads((env / "compare.json").read_text())
+    groww = next(a for a in comp["apps"] if a["key"] == "groww")
+    # Kite has no reviews about the refund ticket, so it clearly does better on payments.
+    assert any(b["category"] == "payments" and b["rival"] == "Zerodha Kite" for b in groww["better"])
+
+
+def test_one_app_failing_keeps_its_last_report_and_runs_the_rest(env, monkeypatch):
+    run.main()
+    before = (env / "groww" / "latest.json").read_text()
+    real = run.run_app
+
+    def flaky(key, trigger, focus):
+        if key == "groww":
+            raise fetch.FetchError("simulated Play Store outage")
+        return real(key, trigger, focus)
+
+    monkeypatch.setattr(run, "run_app", flaky)
+    assert run.main() == 1
+    assert (env / "groww" / "latest.json").read_text() == before
+    status = json.loads((env / "groww" / "status.json").read_text())
+    assert status["ok"] is False and "simulated" in status["last_error"]
+    assert json.loads((env / "kite" / "status.json").read_text())["ok"] is True
+
+
+def test_model_failure_keeps_last_report(env, monkeypatch):
+    run.main()
+    before = (env / "groww" / "latest.json").read_text()
+    monkeypatch.setattr(llm, "CALLERS", {"groq": lambda m, p: "not json", "gemini": lambda m, p: "{}"})
+    monkeypatch.setattr(llm.time, "sleep", lambda s: None)
+    monkeypatch.setattr(classify, "load_labels", lambda key: {})     # force fresh labelling
+    assert run.main() == 1
+    assert (env / "groww" / "latest.json").read_text() == before
 
 
 def test_labels_are_cached(env, monkeypatch):
-    run.run("groww", "manual")
+    run.main()
     calls = []
-    monkeypatch.setattr(llm, "CALLERS", {"groq": lambda m, p: calls.append(1) or fake_call(m, p),
-                                         "gemini": lambda m, p: calls.append(1) or fake_call(m, p)})
-    run.run("groww", "manual")
-    classify_calls = len(calls) - 1 - 2      # one writing call, two spot-check re-label batches
-    assert classify_calls == 0
+    counting = lambda m, p: calls.append("labels" if '"labels"' in p else "write") or fake_call(m, p)
+    monkeypatch.setattr(llm, "CALLERS", {"groq": counting, "gemini": counting})
+    run.main()
+    # Only the focus app's stability check re-labels (2 batches); nothing else is labelled again.
+    assert calls.count("labels") == 2
 
 
 def test_ai_numbers_are_rejected():
@@ -74,11 +118,3 @@ def test_ai_numbers_are_rejected():
 def test_invented_quote_fails():
     with pytest.raises(ValueError):
         insights.verify_quotes(["a quote nobody wrote"], {"a": {"text": "real text"}})
-
-
-def test_bad_ai_answer_falls_back_then_fails(monkeypatch):
-    monkeypatch.setattr(llm, "CALLERS", {"groq": lambda m, p: "not json", "gemini": lambda m, p: "{}"})
-    monkeypatch.setattr(llm.time, "sleep", lambda s: None)
-    monkeypatch.setenv("GROQ_API_KEY", "x"); monkeypatch.setenv("GEMINI_API_KEY", "y")
-    with pytest.raises(llm.LLMError):
-        llm.ask_json("classify", "prompt", lambda o: o["labels"])

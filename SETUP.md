@@ -1,6 +1,6 @@
 # Setup: the only steps left for you
 
-Everything else is built. These steps add your keys and put the site online. Never paste a key into a chat or a file.
+Everything else is built. These steps add your keys and put the site online. There is no GitHub token to create. Never paste a key into a chat or a file.
 
 ## 1. AI keys in GitHub (needed for summaries)
 
@@ -33,16 +33,8 @@ Emails go to that Gmail address. To send them somewhere else, add `ALERT_EMAIL` 
 4. Copy your site link, for example `https://review-pulse.vercel.app`.
 5. Back in GitHub (step 1's page), open the **Variables** tab → **New repository variable**: name `SITE_URL`, value your site link. The weekly email uses it.
 
-## 4. Turn on the Refresh button
+## 4. First run
 
-1. On github.com, tap your photo → **Settings** → **Developer settings** → **Personal access tokens** → **Fine-grained tokens** → **Generate new token**.
-2. Name `review-pulse-refresh`. Choose the longest expiry offered and note the date.
-3. **Repository access**: **Only select repositories** → `Groww-app-review-insights`.
-4. **Permissions** → **Repository permissions** → **Actions**: **Read and write**. Leave everything else as it is.
-5. Tap **Generate token** and copy it.
-6. In Vercel: your project → **Settings** → **Environment Variables** → add `GITHUB_TOKEN` with the token, then **Save**.
-7. **Deployments** → the top one → **⋯** → **Redeploy**.
+GitHub → **Actions** → **Weekly review report** → **Run workflow** → **Run workflow**. It covers all five apps and takes about 15 minutes. Then open the site, and open `data/groww/spotcheck.md` in the repo to check the 50 categories.
 
-## 5. First run
-
-GitHub → **Actions** → **Weekly review report** → **Run workflow** → **Run workflow**. It takes about 4 minutes. Then open the site, and open `data/groww/spotcheck.md` in the repo to check the 50 categories.
+To run again later, use the same button. Runs also happen on their own every Monday at 08:07 IST.

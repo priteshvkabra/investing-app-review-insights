@@ -14,9 +14,8 @@
   --muted: #7C7E8C;
   --line: #E9E9EB;
   --surface: #F7F8FA;
-  --green: #00D09C;
-  --green-ink: #00875F;
-  --tint: #EBFAF5;
+  --accent: #00D09C;    /* the company in focus; set from config/watchlist.json */
+  --accent-ink: color-mix(in srgb, var(--accent) 62%, #000);
   --bg: #FFFFFF;
   --skeleton: #F0F1F3;
   --col: 760px;
@@ -28,13 +27,13 @@
 :root[data-theme="dark"] {
   color-scheme: dark;
   --bg: #121318; --ink: #C9CBD3; --ink-strong: #EEEFF2; --muted: #8E909B;
-  --line: #2A2C34; --surface: #1B1D23; --green-ink: #3DDBAE; --tint: #123A2F; --skeleton: #1E2027;
+  --line: #2A2C34; --surface: #1B1D23; --accent-ink: color-mix(in srgb, var(--accent) 55%, #fff); --skeleton: #1E2027;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     color-scheme: dark;
     --bg: #121318; --ink: #C9CBD3; --ink-strong: #EEEFF2; --muted: #8E909B;
-    --line: #2A2C34; --surface: #1B1D23; --green-ink: #3DDBAE; --tint: #123A2F; --skeleton: #1E2027;
+    --line: #2A2C34; --surface: #1B1D23; --accent-ink: color-mix(in srgb, var(--accent) 55%, #fff); --skeleton: #1E2027;
   }
 }
 
@@ -62,9 +61,9 @@ body {
 }
 
 button, input { font: inherit; color: inherit; }
-a { color: var(--green-ink); text-decoration: none; font-weight: 500; }
+a { color: var(--accent-ink); text-decoration: none; font-weight: 500; }
 a:hover { text-decoration: underline; }
-:focus-visible { outline: 2px solid var(--green-ink); outline-offset: 2px; border-radius: 8px; }
+:focus-visible { outline: 2px solid var(--accent-ink); outline-offset: 2px; border-radius: 8px; }
 [hidden] { display: none !important; }
 
 /* ---------- Header (as in Mutual Fund Assistant) ---------- */
@@ -114,7 +113,6 @@ h2 { font-size: 20px; line-height: 1.3; font-weight: 600; color: var(--ink-stron
 }
 .btn:hover { background: var(--surface); text-decoration: none; }
 .btn:disabled { color: var(--muted); cursor: default; background: var(--bg); }
-.btn.primary { background: var(--green); border-color: var(--green); color: #FFFFFF; }
 
 .share-panel { margin-top: 16px; }
 .share-row { display: flex; flex-wrap: wrap; gap: 8px; }
@@ -126,10 +124,20 @@ h2 { font-size: 20px; line-height: 1.3; font-weight: 600; color: var(--ink-stron
 .chip:hover { background: var(--surface); text-decoration: none; }
 .fine { margin-top: 8px; font-size: 12px; color: var(--muted); }
 
-.progress { margin-top: 16px; }
-.progress-text { font-size: 14px; color: var(--ink); }
-.bar { margin-top: 8px; height: 4px; border-radius: 999px; background: var(--line); overflow: hidden; }
-.bar span { display: block; height: 100%; width: 0; background: var(--green); transition: width 1s linear; }
+
+/* ---------- Company switcher (the one dropdown on the page) ---------- */
+
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.switcher { position: relative; display: inline-flex; align-items: center; margin-bottom: 16px; }
+.switcher select {
+  appearance: none; -webkit-appearance: none; height: 40px; padding: 0 40px 0 16px;
+  border: 1px solid var(--line); border-radius: 999px; background: var(--bg);
+  font-size: 16px; font-weight: 500; color: var(--ink-strong); cursor: pointer;
+}
+.switcher select:hover { background: var(--surface); }
+.switcher::before { content: ''; position: absolute; left: 16px; width: 8px; height: 8px; border-radius: 50%; background: var(--accent); pointer-events: none; }
+.switcher select { padding-left: 32px; }
+.switcher svg { position: absolute; right: 16px; width: 16px; height: 16px; fill: none; stroke: var(--muted); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; pointer-events: none; }
 
 /* ---------- Numbers ---------- */
 
@@ -154,7 +162,7 @@ h2 { font-size: 20px; line-height: 1.3; font-weight: 600; color: var(--ink-stron
 .quote { border-left: 2px solid var(--line); padding-left: 16px; color: var(--muted); font-size: 14px; }
 .quote small { display: block; margin-top: 4px; font-size: 12px; }
 .card .idea { display: flex; gap: 8px; font-size: 16px; color: var(--ink-strong); }
-.card .idea::before { content: ''; flex: none; width: 8px; height: 8px; border-radius: 50%; background: var(--green); margin-top: 8px; }
+.card .idea::before { content: ''; flex: none; width: 8px; height: 8px; border-radius: 50%; background: var(--accent); margin-top: 8px; }
 .card .topics { font-size: 14px; color: var(--muted); }
 .empty { font-size: 16px; color: var(--muted); }
 
@@ -163,15 +171,25 @@ th { text-align: left; font-weight: 500; color: var(--muted); font-size: 12px; p
 td { padding: 12px 0; border-bottom: 1px solid var(--line); color: var(--ink-strong); vertical-align: middle; }
 tr:last-child td { border-bottom: 0; }
 th.num, td.num { text-align: right; padding-left: 16px; white-space: nowrap; }
-.share-bar { display: block; height: 4px; margin-top: 8px; border-radius: 999px; background: var(--line); }
-.share-bar span { display: block; height: 100%; border-radius: 999px; background: var(--green); }
 .table-card { padding: 16px 24px 8px; }
+.rival { font-size: 14px; color: var(--ink); }
+.rival b { font-weight: 600; color: var(--ink-strong); }
+.matrix th.focus, .matrix td.focus { color: var(--accent-ink); font-weight: 600; }
+.matrix td.na { color: var(--muted); }
+.matrix .short { display: none; }
+.legend { display: flex; flex-wrap: wrap; gap: 8px 16px; font-size: 12px; color: var(--muted); }
+.legend span { display: inline-flex; align-items: center; gap: 8px; }
+.legend i { width: 12px; height: 2px; background: var(--muted); opacity: 0.6; }
+.legend .focus { color: var(--ink-strong); font-weight: 500; }
+.legend .focus i { background: var(--accent); opacity: 1; height: 3px; }
+.others { font-size: 14px; color: var(--muted); }
 
 .chart svg { display: block; width: 100%; height: 168px; overflow: visible; }
 .chart { min-height: 168px; }
 .chart .axis { stroke: var(--line); stroke-width: 1; }
-.chart .line { fill: none; stroke: var(--green); stroke-width: 2; }
-.chart .dot { fill: var(--bg); stroke: var(--green); stroke-width: 2; }
+.chart .line { fill: none; stroke: var(--accent); stroke-width: 2.5; }
+.chart .rival-line { fill: none; stroke: var(--muted); stroke-width: 1.5; opacity: 0.45; }
+.chart .dot { fill: var(--bg); stroke: var(--accent); stroke-width: 2; }
 .chart text { font-size: 12px; fill: var(--muted); font-family: inherit; }
 .chart .val { fill: var(--ink-strong); font-weight: 500; }
 
@@ -202,9 +220,13 @@ th.num, td.num { text-align: right; padding-left: 16px; white-space: nowrap; }
   .lead { font-size: 16px; min-height: 48px; }
   .card { padding: 16px; }
   .table-card { padding: 8px 16px 0; }
+  .matrix { font-size: 12px; }
+  .matrix th.num, .matrix td.num { padding-left: 4px; }
+  .matrix .long { display: none; }
+  .matrix .short { display: inline; }
 }
 
 @media (prefers-reduced-motion: reduce) {
   .sk, .sk-card { animation: none; }
-  .theme-toggle svg, .bar span, .theme-label { transition: none; }
+  .theme-toggle svg, .theme-label { transition: none; }
 }

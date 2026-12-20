@@ -3,26 +3,26 @@ name: Weekly review report
 on:
   schedule:
     - cron: "37 2 * * 1"        # Monday 08:07 IST
-  workflow_dispatch:            # the Run button in the Actions tab, and the site's Refresh button
+  workflow_dispatch:            # the Run workflow button in the Actions tab
     inputs:
       app:
-        description: "App key from config/watchlist.json"
-        default: "groww"
+        description: "all, or one app key from config/watchlist.json"
+        default: "all"
 
 permissions:
   contents: write
 
 concurrency:
-  group: report-${{ inputs.app || 'groww' }}
+  group: weekly-report
   cancel-in-progress: false
 
 jobs:
   report:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 45
     env:
       TZ: UTC
-      APP: ${{ inputs.app || 'groww' }}
+      APP: ${{ inputs.app || 'all' }}
       TRIGGER: ${{ github.event_name == 'schedule' && 'schedule' || 'manual' }}
       GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -38,7 +38,7 @@ jobs:
           python-version: "3.12"
           cache: pip
       - run: pip install -r requirements.txt
-      - run: python -m pytest -q tests && node --test tests/refresh.test.js
+      - run: python -m pytest -q tests
       - name: Run report
         id: run
         continue-on-error: true

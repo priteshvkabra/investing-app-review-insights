@@ -13,4 +13,5 @@ for dir in data/*/; do
     if [ -f "$dir$f" ]; then cp "$dir$f" "dist/data/$app/"; fi
   done
 done
+cp data/compare.json dist/data/ 2>/dev/null || echo "No comparison yet"
 echo "Built site for: $(ls dist/data)"
