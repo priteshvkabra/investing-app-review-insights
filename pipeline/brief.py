@@ -71,7 +71,7 @@ def html(report: dict, compact: bool = False, better: list | None = None) -> str
     sample_note = f", a random sample of {smp['eligible']:,}" if smp.get("sampled") else ""
     ideas = "".join(f'<div class="item"><span class="name">{h(x["title"])}.</span> {h(x["why"])}</div>' for x in ai["ideas"])
     return f"""<!DOCTYPE html><html><head><meta charset="utf-8"><style>{css(accent_for(report))}</style></head><body class="{'compact' if compact else ''}"><div class="page">
-<div class="top"><div class="brand"><div class="mark"></div>Review Pulse</div><div>{h(period(report))} {report['window']['end'][:4]}</div></div>
+<div class="top"><div class="brand"><div class="mark"></div>Investing App Review Insights</div><div>{h(period(report))} {report['window']['end'][:4]}</div></div>
 <div><h1>{h(report['app_name'])}: what users told us this week</h1>
 <div class="sub">From public Play Store reviews, {h(period(report))}</div>
 <div class="stats"><div class="stat"><b>{s['reviews']:,}</b><span>Reviews</span></div>
@@ -83,7 +83,7 @@ def html(report: dict, compact: bool = False, better: list | None = None) -> str
 <div><h2>Unusual day</h2>{spike}</div>
 <div><h2>Product ideas</h2>{ideas}</div>
 <div class="foot">This week: {s['reviews']:,} reviews. Pain points: {ai['coverage']['labelled']:,} reviews with text from the last 4 weeks{sample_note}, each copied text counted once.{rival_note} Every number is computed in code; every quote is word for word.
-Unofficial, built on public Play Store reviews. Review Pulse by Pritesh Vijay Kabra.</div>
+Unofficial, built on public Play Store reviews. Investing App Review Insights by Pritesh Vijay Kabra.</div>
 </div></body></html>"""
 
 

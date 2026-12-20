@@ -1,4 +1,4 @@
-// Review Pulse: reads the published JSON and draws the page for the company in focus.
+// Investing App Review Insights: reads the published JSON and draws the page for the company in focus.
 (() => {
   const $ = (id) => document.getElementById(id);
   const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -35,7 +35,7 @@
     const url = new URL(location.href);
     if (focus.key === comp.focus) url.searchParams.delete('app'); else url.searchParams.set('app', focus.key);
     history.replaceState(null, '', url);
-    document.title = `Review Pulse: what ${focus.name} users said this week`;
+    document.title = `What ${focus.name} users said this week · Investing App Review Insights`;
     $('share-panel').hidden = true;
     $('btn-share').setAttribute('aria-expanded', 'false');
   }
@@ -241,7 +241,7 @@
     $('share-wa').href = `https://wa.me/?text=${encodeURIComponent(`${text} ${url}`)}`;
     $('share-li').href = `https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(url)}`;
     $('share-x').href = `https://x.com/intent/post?text=${encodeURIComponent(text)}&url=${encodeURIComponent(url)}`;
-    $('share-mail').href = `mailto:?subject=${encodeURIComponent(`Review Pulse: ${focus.name} this week`)}&body=${encodeURIComponent(`${text}\n\n${url}`)}`;
+    $('share-mail').href = `mailto:?subject=${encodeURIComponent(`What ${focus.name} users said this week`)}&body=${encodeURIComponent(`${text}\n\n${url}`)}`;
     $('share-native').hidden = !navigator.share;
     $('share-native').onclick = () => navigator.share({ title: document.title, text, url }).catch(() => {});
     $('share-copy').onclick = async () => {

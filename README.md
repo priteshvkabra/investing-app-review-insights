@@ -1,4 +1,4 @@
-# Review Pulse
+# Investing App Review Insights
 
 Every week, the Play Store reviews of India's five biggest investing apps become a one-page answer to three questions: what is hurting users most, where does a rival do better, and what should the product team build next.
 
@@ -8,7 +8,7 @@ Apps: Groww (default), Angel One, Zerodha Kite, Upstox and Dhan. Pick any of the
 
 ## Why it exists next to Play Console
 
-Play Console already summarises an app's own English reviews over nine generic topics, and benchmarks it against its whole Play category. It cannot show finance topics (withdrawals, KYC, charges, F&O orders, SIPs), named rivals topic by topic, why users switch between apps, or how fast rivals reply. Review Pulse is that outside-in view.
+Play Console already summarises an app's own English reviews over nine generic topics, and benchmarks it against its whole Play category. It cannot show finance topics (withdrawals, KYC, charges, F&O orders, SIPs), named rivals topic by topic, why users switch between apps, or how fast rivals reply. This project is that outside-in view.
 
 ## What you get
 

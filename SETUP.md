@@ -18,7 +18,7 @@ On github.com in a browser (the mobile app can't do this):
 ## 2. Gmail for your weekly and alert emails
 
 1. Go to **myaccount.google.com** → **Security** and turn on **2-Step Verification** if it's off.
-2. Search for **App passwords** at the top, name it `Review Pulse`, tap **Create**, and copy the 16 letters.
+2. Search for **App passwords** at the top, name it `Investing App Review Insights`, tap **Create**, and copy the 16 letters.
 3. Add two more repository secrets, the same way as in step 1:
    - `SMTP_USER`: your Gmail address
    - `SMTP_PASSWORD`: the 16 letters, without spaces
@@ -29,9 +29,8 @@ Emails go to that Gmail address. To send them somewhere else, add `ALERT_EMAIL` 
 
 1. On **vercel.com**, tap **Add New** → **Project**, find `investing-app-review-insights`, then tap **Import**.
 2. Leave every setting as it is (`vercel.json` already has them), then tap **Deploy**.
-3. Optional: in **Settings** → **General**, rename the project to `review-pulse` for a shorter link.
-4. Copy your site link, for example `https://review-pulse.vercel.app`.
-5. Back in GitHub (step 1's page), open the **Variables** tab → **New repository variable**: name `SITE_URL`, value your site link. The weekly email uses it.
+3. Copy your site link, for example `https://investing-app-review-insights.vercel.app`.
+4. Back in GitHub (step 1's page), open the **Variables** tab → **New repository variable**: name `SITE_URL`, value your site link. The weekly email uses it.
 
 ## 4. First run
 

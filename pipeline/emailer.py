@@ -31,7 +31,7 @@ def send(subject: str, html: str, text: str) -> str:
     if user and pw:
         try:
             msg = EmailMessage()
-            msg["Subject"], msg["From"], msg["To"] = subject, f"Review Pulse <{user}>", to
+            msg["Subject"], msg["From"], msg["To"] = subject, f"Investing App Review Insights <{user}>", to
             msg.set_content(text)
             msg.add_alternative(html, subtype="html")
             with smtplib.SMTP_SSL("smtp.gmail.com", 465, timeout=30) as s:
@@ -43,7 +43,7 @@ def send(subject: str, html: str, text: str) -> str:
     key = os.environ.get("BREVO_API_KEY")
     if key:
         try:
-            body = {"sender": {"name": "Review Pulse", "email": user or to}, "to": [{"email": to}],
+            body = {"sender": {"name": "Investing App Review Insights", "email": user or to}, "to": [{"email": to}],
                     "subject": subject, "htmlContent": html, "textContent": text}
             req = urllib.request.Request("https://api.brevo.com/v3/smtp/email", data=json.dumps(body).encode(),
                                          headers={"api-key": key, "content-type": "application/json"}, method="POST")
@@ -61,7 +61,7 @@ def _wrap(title: str, inner: str) -> str:
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#FFFFFF;"><tr><td align="center" style="padding:24px 16px;">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:560px;font-family:{FONT};color:{INK};font-size:16px;line-height:1.5;">
 {inner}
-<tr><td style="padding-top:24px;border-top:1px solid {LINE};font-size:12px;color:{MUTED};">Review Pulse by Pritesh Vijay Kabra. Unofficial, built on public Play Store reviews.</td></tr>
+<tr><td style="padding-top:24px;border-top:1px solid {LINE};font-size:12px;color:{MUTED};">Investing App Review Insights by Pritesh Vijay Kabra. Unofficial, built on public Play Store reviews.</td></tr>
 </table></td></tr></table></body></html>"""
 
 
@@ -71,7 +71,7 @@ def weekly(comp: dict, site_url: str) -> tuple[str, str, str]:
     focus = next(a for a in comp["apps"] if a["key"] == comp["focus"])
     report = load_json(app_dir(focus["key"]) / "latest.json")
     ai = report.get("ai") or {}
-    subject = f"Review Pulse, {period(report)}: {report['app_name']} {report['summary']['avg_rating']:.2f}"
+    subject = f"{report['app_name']} reviews, {period(report)}: average {report['summary']['avg_rating']:.2f}"
     rows = [f'<tr><td style="padding-bottom:8px;font-size:20px;font-weight:600;color:{INK_STRONG};">{h(report["app_name"])} reviews, {h(period(report))}</td></tr>',
             f'<tr><td style="padding-bottom:24px;font-size:14px;color:{MUTED};">{h(stats_line(report))}</td></tr>']
     text = [subject, stats_line(report), ""]
@@ -119,7 +119,7 @@ def weekly(comp: dict, site_url: str) -> tuple[str, str, str]:
 
 
 def failure(failures: list[str], run_url: str) -> tuple[str, str, str]:
-    subject = "Review Pulse: part of this week's run failed"
+    subject = "Investing App Review Insights: part of this week's run failed"
     items = "".join(f"<li style=\"padding-bottom:8px;\">{h(f[:300])}</li>" for f in failures)
     rows = [f'<tr><td style="padding-bottom:16px;font-size:20px;font-weight:600;color:{INK_STRONG};">{h(subject)}</td></tr>',
             '<tr><td style="padding-bottom:16px;">For these apps, the site keeps showing the last good report. Nothing was overwritten.</td></tr>',

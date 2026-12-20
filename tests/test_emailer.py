@@ -18,9 +18,9 @@ def test_weekly_email_covers_focus_and_rivals(tmp_path, monkeypatch):
     (tmp_path / "groww").mkdir()
     (tmp_path / "groww" / "latest.json").write_text(json.dumps(REPORT))
     monkeypatch.setattr(paths, "app_dir", lambda key: tmp_path / key)
-    subject, html, text = emailer.weekly(COMP, "https://review-pulse.vercel.app")
-    assert "Groww 4.46" in subject and "&lt;worry&gt;" in html and "<worry>" not in html
-    assert "Kite 8%" in text and "Zerodha Kite on 14 Dec" in text and "https://review-pulse.vercel.app" in html
+    subject, html, text = emailer.weekly(COMP, "https://investing-app-review-insights.vercel.app")
+    assert "average 4.46" in subject and "&lt;worry&gt;" in html and "<worry>" not in html
+    assert "Kite 8%" in text and "Zerodha Kite on 14 Dec" in text and "https://investing-app-review-insights.vercel.app" in html
 
 
 def test_failure_email_lists_apps_and_says_nothing_was_overwritten():
