@@ -76,7 +76,9 @@ def pick_quote(rows, labels, category: str) -> dict | None:
             cands.append(r)
     if not cands:
         return None
-    best = sorted(cands, key=lambda r: (-r["thumbs"], abs(len(r["text"].split()) - 22), r["at"]))[0]
+    # A pure complaint shows the pain best; a "mixed" review often opens with praise.
+    best = sorted(cands, key=lambda r: (labels[r["id"]]["feeling"] != "complaint", -r["thumbs"],
+                                        abs(len(r["text"].split()) - 22), r["at"]))[0]
     return {"text": best["text"], "stars": best["stars"], "day": ist_day(best["at"])}
 
 
