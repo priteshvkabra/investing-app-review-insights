@@ -12,6 +12,7 @@ import urllib.error
 import urllib.request
 
 from pipeline.paths import CONFIG, load_json
+from pipeline.redact import env, redact
 
 
 class LLMError(RuntimeError):
@@ -24,13 +25,14 @@ class MissingKey(LLMError):
 
 def _post(url, headers, body):
     req = urllib.request.Request(url, data=json.dumps(body).encode(), method="POST",
-                                 headers={"Content-Type": "application/json", **headers})
+                                 headers={"Content-Type": "application/json",
+                                          "User-Agent": "investing-app-review-insights/1.0", **headers})
     with urllib.request.urlopen(req, timeout=120) as r:
         return json.loads(r.read())
 
 
 def _groq(model, prompt):
-    key = os.environ.get("GROQ_API_KEY")
+    key = env("GROQ_API_KEY")
     if not key:
         raise MissingKey("GROQ_API_KEY is not set")
     data = _post("https://api.groq.com/openai/v1/chat/completions", {"Authorization": f"Bearer {key}"}, {
@@ -40,7 +42,7 @@ def _groq(model, prompt):
 
 
 def _gemini(model, prompt):
-    key = os.environ.get("GEMINI_API_KEY")
+    key = env("GEMINI_API_KEY")
     if not key:
         raise MissingKey("GEMINI_API_KEY is not set")
     data = _post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
@@ -50,11 +52,23 @@ def _gemini(model, prompt):
     return "".join(p.get("text", "") for p in data["candidates"][0]["content"]["parts"])
 
 
+def _reason(e) -> str:
+    """The provider's short explanation of an HTTP error, keys removed."""
+    try:
+        body = e.read().decode("utf-8", "replace")
+        msg = json.loads(body).get("error", body) if body.strip().startswith("{") else body
+        if isinstance(msg, dict):
+            msg = msg.get("message", "")
+        return redact(" ".join(str(msg).split()))[:120]
+    except Exception:
+        return ""
+
+
 CALLERS = {"groq": _groq, "gemini": _gemini}   # tests swap these for fakes
 
 
 def configured() -> bool:
-    return bool(os.environ.get("GROQ_API_KEY") or os.environ.get("GEMINI_API_KEY"))
+    return bool(env("GROQ_API_KEY") or env("GEMINI_API_KEY"))
 
 
 def _parse(text: str):
@@ -79,12 +93,12 @@ def ask_json(task: str, prompt: str, validate, pause: float = 0) -> tuple[dict, 
                 errors.append(str(e))
                 break
             except urllib.error.HTTPError as e:
-                errors.append(f"{name}: HTTP {e.code}")
+                errors.append(f"{name}: HTTP {e.code} {_reason(e)}".strip())
                 if e.code in (400, 401, 403, 404):
                     break                       # bad key or retired model: try the next one
                 retry_after = e.headers.get("retry-after") if e.headers else None
                 time.sleep(min(float(retry_after or 0) or 15 * (attempt + 1), 60))
             except Exception as e:              # bad JSON, failed check, network
-                errors.append(f"{name}: {str(e)[:160]}")
+                errors.append(f"{name}: {redact(e)[:160]}")
                 time.sleep(2)
-    raise LLMError("Every model failed. " + " | ".join(errors[-6:]))
+    raise LLMError(redact("Every model failed. " + " | ".join(errors[-6:])))

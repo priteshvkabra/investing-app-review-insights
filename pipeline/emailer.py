@@ -4,11 +4,12 @@ Gmail SMTP with an App Password first; Brevo's free API as the fallback.
 Ported from the old phase6/email_sender.py with the order fixed.
 """
 import json
-import os
 import smtplib
 import urllib.request
+
 from email.message import EmailMessage
 
+from pipeline.redact import env, redact
 from pipeline.present import INK, INK_STRONG, LINE, MUTED, d, h, pain_numbers, pct, period, stats_line
 
 FONT = "Inter, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
@@ -16,17 +17,17 @@ FONT = "Inter, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
 
 def recipient() -> str:
     """ALERT_EMAIL if set, otherwise the Gmail address itself."""
-    return os.environ.get("ALERT_EMAIL") or os.environ.get("SMTP_USER") or ""
+    return env("ALERT_EMAIL") or env("SMTP_USER")
 
 
 def configured() -> bool:
     return bool(recipient() and (
-        (os.environ.get("SMTP_USER") and os.environ.get("SMTP_PASSWORD")) or os.environ.get("BREVO_API_KEY")))
+        (env("SMTP_USER") and env("SMTP_PASSWORD")) or env("BREVO_API_KEY")))
 
 
 def send(subject: str, html: str, text: str) -> str:
     to = recipient()
-    user, pw = os.environ.get("SMTP_USER"), os.environ.get("SMTP_PASSWORD")
+    user, pw = env("SMTP_USER"), env("SMTP_PASSWORD")
     errors = []
     if user and pw:
         try:
@@ -39,18 +40,19 @@ def send(subject: str, html: str, text: str) -> str:
                 s.send_message(msg)
             return "gmail"
         except Exception as e:
-            errors.append(f"Gmail: {e}")
-    key = os.environ.get("BREVO_API_KEY")
+            errors.append(f"Gmail: {redact(e)}")
+    key = env("BREVO_API_KEY")
     if key:
         try:
             body = {"sender": {"name": "Investing App Review Insights", "email": user or to}, "to": [{"email": to}],
                     "subject": subject, "htmlContent": html, "textContent": text}
             req = urllib.request.Request("https://api.brevo.com/v3/smtp/email", data=json.dumps(body).encode(),
-                                         headers={"api-key": key, "content-type": "application/json"}, method="POST")
+                                         headers={"api-key": key, "content-type": "application/json",
+                                                  "user-agent": "investing-app-review-insights/1.0"}, method="POST")
             urllib.request.urlopen(req, timeout=30).read()
             return "brevo"
         except Exception as e:
-            errors.append(f"Brevo: {e}")
+            errors.append(f"Brevo: {redact(e)}")
     raise RuntimeError("Email not sent. " + " | ".join(errors))
 
 

@@ -25,6 +25,7 @@ time.tzset()
 from pipeline import brief, classify, compare, emailer, fetch, insights, llm, metrics, signals, store  # noqa: E402
 from pipeline.metrics import ist_day  # noqa: E402
 from pipeline.paths import DATA, app_config, app_dir, load_json, save_json, watchlist  # noqa: E402
+from pipeline.redact import redact  # noqa: E402
 
 
 def now_iso():
@@ -179,10 +180,11 @@ def main():
             print(f"OK {key}: fetched {rep['fetched']}, {s['reviews']} reviews, avg {s['avg_rating']}, "
                   f"unusual days {len(rep['unusual_days'])}, AI {rep['ai']['status']}")
         except Exception as e:
-            status.update(ok=False, last_error=f"{type(e).__name__}: {e}"[:500])
-            failures.append(f"{app_config(key)['name']}: {e}")
-            traceback.print_exc()
-            print(f"FAILED {key}: {e}. Its last good report was kept.", file=sys.stderr)
+            err = redact(e)
+            status.update(ok=False, last_error=f"{type(e).__name__}: {err}"[:500])
+            failures.append(f"{app_config(key)['name']}: {err}")
+            print(redact(traceback.format_exc()), file=sys.stderr)
+            print(f"FAILED {key}: {err}. Its last good report was kept.", file=sys.stderr)
         save_json(status_path, status)
 
     # Once for all apps: comparison, PDFs, email.
@@ -194,14 +196,14 @@ def main():
             try:
                 brief.make_pdf(rep, app_dir(a["key"]) / "brief.pdf", a["better"])
             except Exception as e:
-                problems.append(f"{a['name']} PDF: {e}")
+                problems.append(f"{a['name']} PDF: {redact(e)}")
 
     if emailer.configured():
         try:
             if failures:
                 emailer.send(*emailer.failure(failures, run_url()))
             if args.trigger == "schedule":
-                emailer.send(*emailer.weekly(comp, os.environ.get("SITE_URL", "")))
+                emailer.send(*emailer.weekly(comp, os.environ.get("SITE_URL", "").strip()))
         except Exception as e:
             problems.append(f"Email: {e}")
 
