@@ -165,7 +165,7 @@
         <tr><td>${label2('Average rating', 'Rating')}</td>${rating}</tr>
         <tr><td>${label2('Replies to 1–2 star reviews', 'Replies')}</td>${replyRate}</tr>
         <tr><td>${label2('Time to reply (median)', 'Reply time')}</td>${replyTime}</tr>${rows}</tbody></table></div>
-      <p class="fine">Apps with few reviews swing more from week to week. A dash means too few reviews to measure.${flagged.length ? ` * Possible review campaign this week: ${esc(flagged.join(', '))}.` : ''}</p>`;
+      <p class="fine">Apps with few reviews swing more from week to week. A dash means too few reviews to measure. Replies within minutes are usually automatic, so speed is not the same as help.${flagged.length ? ` * Possible review campaign this week: ${esc(flagged.join(', '))}.` : ''}</p>`;
   }
 
   function renderRivals() {
