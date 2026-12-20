@@ -2,9 +2,9 @@
  "app": "upstox",
  "app_name": "Upstox",
  "trigger": "manual",
- "generated_at": "2026-12-20T10:08:19Z",
+ "generated_at": "2026-12-20T10:16:21Z",
  "fetched": 38,
- "new_or_edited": 2,
+ "new_or_edited": 0,
  "window": {
   "start": "2026-12-12",
   "end": "2026-12-18"
@@ -274,7 +274,7 @@
    "sampled": false
   },
   "other_share": 0.112,
-  "headline": "Users express strong dissatisfaction with recent UI updates, unexpected fee deductions, and persistent app performance lags.",
+  "headline": "Users are struggling with recent interface updates, unexpected account charges, and performance instability during trading hours.",
   "categories": [
    {
     "key": "kyc",
@@ -302,8 +302,8 @@
      "stars": 1,
      "day": "2026-12-08"
     },
-    "summary": "App crashes, loading failures on charts, and sudden freezing during trading sessions disrupt users.",
-    "idea": "Optimize chart loading performance and resolve recurring session freezing issues."
+    "summary": "App crashes, loading failures, and lagging charts are disrupting live trading and causing user distress.",
+    "idea": "Optimize app stability, fix chart loading errors, and resolve sudden freezing issues during market hours."
    },
    {
     "key": "orders",
@@ -340,8 +340,8 @@
      "stars": 1,
      "day": "2026-12-01"
     },
-    "summary": "Traders complain about high brokerage costs and unexpected charges for account maintenance and bank links.",
-    "idea": "Display all applicable transaction and account fees transparently before order execution."
+    "summary": "Customers report frustration regarding high brokerage fees and unexpected charges applied to their accounts.",
+    "idea": "Provide clear upfront fee breakdowns and review account maintenance and bank linking charges."
    },
    {
     "key": "payments",
@@ -400,8 +400,8 @@
      "stars": 1,
      "day": "2026-12-18"
     },
-    "summary": "Users report that recent UI updates made order placement, charts, and option chains overly complicated.",
-    "idea": "Simplify order placement flows and restore user-preferred layout options."
+    "summary": "Traders find the updated user interface and order placement screens overly complicated and difficult to navigate.",
+    "idea": "Restore previous layout options and simplify the order placement and chart marking tools."
    },
    {
     "key": "launches",
@@ -442,8 +442,8 @@
      "stars": 1,
      "day": "2026-12-18"
     },
-    "summary": "Users report that recent UI updates made order placement, charts, and option chains overly complicated.",
-    "idea": "Simplify order placement flows and restore user-preferred layout options."
+    "summary": "Traders find the updated user interface and order placement screens overly complicated and difficult to navigate.",
+    "idea": "Restore previous layout options and simplify the order placement and chart marking tools."
    },
    {
     "key": "charges",
@@ -469,8 +469,8 @@
      "stars": 1,
      "day": "2026-12-01"
     },
-    "summary": "Traders complain about high brokerage costs and unexpected charges for account maintenance and bank links.",
-    "idea": "Display all applicable transaction and account fees transparently before order execution."
+    "summary": "Customers report frustration regarding high brokerage fees and unexpected charges applied to their accounts.",
+    "idea": "Provide clear upfront fee breakdowns and review account maintenance and bank linking charges."
    },
    {
     "key": "speed",
@@ -487,8 +487,8 @@
      "stars": 1,
      "day": "2026-12-08"
     },
-    "summary": "App crashes, loading failures on charts, and sudden freezing during trading sessions disrupt users.",
-    "idea": "Optimize chart loading performance and resolve recurring session freezing issues."
+    "summary": "App crashes, loading failures, and lagging charts are disrupting live trading and causing user distress.",
+    "idea": "Optimize app stability, fix chart loading errors, and resolve sudden freezing issues during market hours."
    }
   ],
   "launches": [
@@ -508,12 +508,16 @@
   "spike": null,
   "ideas": [
    {
-    "title": "Improve UI feedback channels",
-    "why": "Gather direct user feedback before rolling out major interface changes."
+    "title": "Introduce Classic UI Mode",
+    "why": "Allow users to switch back to the simpler, preferred previous interface layout."
    },
    {
-    "title": "Transparent fee dashboard",
-    "why": "Help users easily view and understand all levied charges and account fees."
+    "title": "Transparent Fee Dashboard",
+    "why": "Build a clear page showing all applicable brokerage, DP, and maintenance charges."
+   },
+   {
+    "title": "Performance and Stability Pass",
+    "why": "Prioritize bug fixes to eliminate app crashes and ensure reliable chart loading."
    }
   ]
  },

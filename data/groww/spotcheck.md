@@ -2,7 +2,7 @@
 
 50 random reviews from the week to 2026-12-18. Mark each row right or wrong; the target is at least 45 of 50.
 
-Stability: labelling the same 50 reviews again gave the same category for 43 of 50.
+Stability: labelling the same 50 reviews again gave the same category for 42 of 50.
 
 | # | Stars | Review | Category | Feeling | Topic | Right? |
 |---|---|---|---|---|---|---|

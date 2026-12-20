@@ -2,9 +2,9 @@
  "app": "groww",
  "app_name": "Groww",
  "trigger": "manual",
- "generated_at": "2026-12-20T10:07:38Z",
+ "generated_at": "2026-12-20T10:15:53Z",
  "fetched": 4030,
- "new_or_edited": 21,
+ "new_or_edited": 4,
  "window": {
   "start": "2026-12-12",
   "end": "2026-12-18"
@@ -285,7 +285,7 @@
    "sampled": true
   },
   "other_share": 0.113,
-  "headline": "Users report serious concerns regarding app speed during live market hours, unexpected fee structures, and missing UI elements.",
+  "headline": "Users report challenges regarding interface adjustments, execution speed during trading hours, and elevated brokerage fees.",
   "categories": [
    {
     "key": "kyc",
@@ -322,8 +322,8 @@
      "stars": 1,
      "day": "2026-12-02"
     },
-    "summary": "Traders experience severe app hanging, login failures, and network connectivity bugs during peak hours.",
-    "idea": "Upgrade server capacity and optimize network switching logic to prevent login lags."
+    "summary": "Traders experience frequent app crashes, login failures, and severe execution lag during peak hours.",
+    "idea": "Upgrade server capacity and optimize login flows to eliminate execution lag during peak market hours."
    },
    {
     "key": "orders",
@@ -364,8 +364,8 @@
      "stars": 1,
      "day": "2026-11-27"
     },
-    "summary": "Customers complain about unexpectedly high brokerage fees and mysterious negative balance deductions.",
-    "idea": "Display a clear brokerage fee breakdown before every trade execution to improve transparency."
+    "summary": "Many customers express frustration over unexpected negative balances and high brokerage fees.",
+    "idea": "Revise brokerage fee structures and provide clearer upfront breakdowns of all applicable charges."
    },
    {
     "key": "payments",
@@ -429,8 +429,8 @@
      "stars": 2,
      "day": "2026-12-05"
     },
-    "summary": "Users miss removed features like watchlists, struggle with display scaling, and request better order customization tools.",
-    "idea": "Bring back missing watchlist details and let traders set stop loss values in currency amounts."
+    "summary": "Users want better display scaling, expanded trading tools, and regional language support.",
+    "idea": "Add regional language options and improve display scaling across various mobile device models."
    },
    {
     "key": "launches",
@@ -481,8 +481,8 @@
      "stars": 2,
      "day": "2026-12-05"
     },
-    "summary": "Users miss removed features like watchlists, struggle with display scaling, and request better order customization tools.",
-    "idea": "Bring back missing watchlist details and let traders set stop loss values in currency amounts."
+    "summary": "Users want better display scaling, expanded trading tools, and regional language support.",
+    "idea": "Add regional language options and improve display scaling across various mobile device models."
    },
    {
     "key": "speed",
@@ -508,8 +508,8 @@
      "stars": 1,
      "day": "2026-12-02"
     },
-    "summary": "Traders experience severe app hanging, login failures, and network connectivity bugs during peak hours.",
-    "idea": "Upgrade server capacity and optimize network switching logic to prevent login lags."
+    "summary": "Traders experience frequent app crashes, login failures, and severe execution lag during peak hours.",
+    "idea": "Upgrade server capacity and optimize login flows to eliminate execution lag during peak market hours."
    },
    {
     "key": "charges",
@@ -539,8 +539,8 @@
      "stars": 1,
      "day": "2026-11-27"
     },
-    "summary": "Customers complain about unexpectedly high brokerage fees and mysterious negative balance deductions.",
-    "idea": "Display a clear brokerage fee breakdown before every trade execution to improve transparency."
+    "summary": "Many customers express frustration over unexpected negative balances and high brokerage fees.",
+    "idea": "Revise brokerage fee structures and provide clearer upfront breakdowns of all applicable charges."
    }
   ],
   "launches": [
@@ -584,12 +584,16 @@
   "spike": null,
   "ideas": [
    {
-    "title": "Transparent Fee Display",
-    "why": "Show exact brokerage and tax charges prior to order placement."
+    "title": "Optimize Trading Execution Speed",
+    "why": "Prevent app crashes and latency during high volume trading sessions."
    },
    {
-    "title": "Enhanced Trading Tools",
-    "why": "Add currency value targets and stock range filters for active traders."
+    "title": "Enhance Fee Transparency",
+    "why": "Display clear charge breakdowns before order placement to reduce user confusion."
+   },
+   {
+    "title": "Refine User Interface Tools",
+    "why": "Add requested customisation options and improve layout responsiveness on mobile screens."
    }
   ]
  },

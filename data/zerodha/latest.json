@@ -2,7 +2,7 @@
  "app": "zerodha",
  "app_name": "Zerodha Kite",
  "trigger": "manual",
- "generated_at": "2026-12-20T10:08:17Z",
+ "generated_at": "2026-12-20T10:16:19Z",
  "fetched": 28,
  "new_or_edited": 0,
  "window": {
@@ -268,7 +268,7 @@
    "sampled": false
   },
   "other_share": 0.051,
-  "headline": "Users experienced frustrating interface redesigns, recurring chart loading failures, and critical missing order execution features this week.",
+  "headline": "Users experienced frustrating interface redesigns, delayed charts, and execution issues with stop-loss orders this week.",
   "categories": [
    {
     "key": "kyc",
@@ -296,8 +296,8 @@
      "stars": 2,
      "day": "2026-11-29"
     },
-    "summary": "Traders face severe delays, frozen prices, and charts that frequently fail to load properly.",
-    "idea": "Optimize data streaming servers to resolve lagging option prices and chart loading failures."
+    "summary": "Traders report that charts fail to load, option prices lag, and app performance slows down significantly.",
+    "idea": "Optimize chart loading performance and stabilize real-time data feeds for option prices."
    },
    {
     "key": "orders",
@@ -310,12 +310,12 @@
     "rating_drag": 0.075,
     "topics": [],
     "quote": {
-     "text": "very good aap but add TP and Sl in chart and limit orders are executed at marke price",
-     "stars": 4,
-     "day": "2026-11-24"
+     "text": "lost money in fno, whats the point of using this app if it can't make us money on its own, totally waste",
+     "stars": 1,
+     "day": "2026-12-05"
     },
-    "summary": "Traders experienced financial losses because charts lack direct stop loss and target placement options.",
-    "idea": "Enable direct chart trading with simultaneous stop loss and target order placement features."
+    "summary": "Traders struggle because charts lack direct bracket orders and stop-loss triggers occasionally fail to execute properly.",
+    "idea": "Add direct stop-loss and target placement features straight onto the interactive charts."
    },
    {
     "key": "charges",
@@ -385,12 +385,12 @@
      }
     ],
     "quote": {
-     "text": "I love new updates, can we put a small text note in any script saved in watchlists please",
-     "stars": 5,
-     "day": "2026-12-18"
+     "text": "worst update. traders depend on muscle memory to take swift action in crucial moments during trading. the new update changed the layout of the tabs. completely unacceptable.",
+     "stars": 1,
+     "day": "2026-12-12"
     },
-    "summary": "Users struggle with recent interface changes, broken chart timelines, and the lack of a single unified app.",
-    "idea": "Roll back confusing navigation updates and add settings to customize bottom toolbars."
+    "summary": "Users dislike recent interface changes, find bottom navigation confusing, and struggle with chart loading loops.",
+    "idea": "Roll back recent confusing navigation changes and let users customize the bottom bar."
    },
    {
     "key": "launches",
@@ -445,12 +445,12 @@
      }
     ],
     "quote": {
-     "text": "I love new updates, can we put a small text note in any script saved in watchlists please",
-     "stars": 5,
-     "day": "2026-12-18"
+     "text": "worst update. traders depend on muscle memory to take swift action in crucial moments during trading. the new update changed the layout of the tabs. completely unacceptable.",
+     "stars": 1,
+     "day": "2026-12-12"
     },
-    "summary": "Users struggle with recent interface changes, broken chart timelines, and the lack of a single unified app.",
-    "idea": "Roll back confusing navigation updates and add settings to customize bottom toolbars."
+    "summary": "Users dislike recent interface changes, find bottom navigation confusing, and struggle with chart loading loops.",
+    "idea": "Roll back recent confusing navigation changes and let users customize the bottom bar."
    },
    {
     "key": "speed",
@@ -467,8 +467,8 @@
      "stars": 2,
      "day": "2026-11-29"
     },
-    "summary": "Traders face severe delays, frozen prices, and charts that frequently fail to load properly.",
-    "idea": "Optimize data streaming servers to resolve lagging option prices and chart loading failures."
+    "summary": "Traders report that charts fail to load, option prices lag, and app performance slows down significantly.",
+    "idea": "Optimize chart loading performance and stabilize real-time data feeds for option prices."
    },
    {
     "key": "orders",
@@ -481,12 +481,12 @@
     "rating_drag": 0.075,
     "topics": [],
     "quote": {
-     "text": "very good aap but add TP and Sl in chart and limit orders are executed at marke price",
-     "stars": 4,
-     "day": "2026-11-24"
+     "text": "lost money in fno, whats the point of using this app if it can't make us money on its own, totally waste",
+     "stars": 1,
+     "day": "2026-12-05"
     },
-    "summary": "Traders experienced financial losses because charts lack direct stop loss and target placement options.",
-    "idea": "Enable direct chart trading with simultaneous stop loss and target order placement features."
+    "summary": "Traders struggle because charts lack direct bracket orders and stop-loss triggers occasionally fail to execute properly.",
+    "idea": "Add direct stop-loss and target placement features straight onto the interactive charts."
    }
   ],
   "launches": [
@@ -512,12 +512,12 @@
   "spike": null,
   "ideas": [
    {
-    "title": "Unified Ecosystem App",
-    "why": "Combine all broker services into one application to save mobile storage space."
+    "title": "Unified App Architecture",
+    "why": "Consolidate multiple platform apps into a single seamless experience to save phone storage."
    },
    {
-    "title": "Advanced Chart Trading",
-    "why": "Allow traders to place bracket orders and target exits directly on charts."
+    "title": "Enhanced Chart Trading",
+    "why": "Introduce direct stop-loss and take-profit execution tools directly on charts for traders."
    }
   ]
  },

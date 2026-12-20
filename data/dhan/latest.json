@@ -2,9 +2,9 @@
  "app": "dhan",
  "app_name": "Dhan",
  "trigger": "manual",
- "generated_at": "2026-12-20T10:09:16Z",
+ "generated_at": "2026-12-20T10:16:32Z",
  "fetched": 3797,
- "new_or_edited": 0,
+ "new_or_edited": 1,
  "window": {
   "start": "2026-12-12",
   "end": "2026-12-18"
@@ -358,7 +358,6 @@
  "ai": {
   "status": "ok",
   "models": [
-   "gemini/gemini-2.5-flash",
    "gemini/gemini-2.5-flash-lite"
   ],
   "coverage": {
@@ -371,7 +370,7 @@
    "sampled": true
   },
   "other_share": 0.128,
-  "headline": "Users face significant friction with cluttered interface designs, slow withdrawal processing times, and unpredictable order execution.",
+  "headline": "Users are requesting more trading indicators and a cleaner, more intuitive app interface.",
   "categories": [
    {
     "key": "kyc",
@@ -415,8 +414,8 @@
      "stars": 1,
      "day": "2026-12-07"
     },
-    "summary": "Users encounter confusion with order placement, delayed executions, and unexpected trade behaviors.",
-    "idea": "Improve order processing clarity and give users better control over execution."
+    "summary": "Users experience issues with order execution and unclear policies leading to unexpected losses.",
+    "idea": "Improve order execution clarity and ensure timely updates for all order statuses."
    },
    {
     "key": "charges",
@@ -449,8 +448,8 @@
      "stars": 1,
      "day": "2026-12-12"
     },
-    "summary": "Users experience frustrating delays and complicated processes when attempting to withdraw their funds.",
-    "idea": "Streamline the withdrawal workflow to enable faster and more reliable payouts."
+    "summary": "Withdrawal processing times are too long, causing significant user frustration and distrust.",
+    "idea": "Expedite withdrawal processing to match industry standards for faster payouts."
    },
    {
     "key": "support",
@@ -485,12 +484,12 @@
     "rating_drag": -0.69,
     "topics": [],
     "quote": {
-     "text": "Lifetime investment vs lifetime earning P&L should be part of the dashboard. Once that is done I will change this to 5 stars",
-     "stars": 4,
-     "day": "2026-12-11"
+     "text": "Please add an option to draw a completely straight line on the chart in the mobile app.",
+     "stars": 5,
+     "day": "2026-12-10"
     },
-    "summary": "Users report that the interface feels cluttered and hazy, making navigation and chart analysis difficult.",
-    "idea": "Simplify the layout and clean up the visual hierarchy for better usability."
+    "summary": "Users want more specific trading indicators and a cleaner, more user-friendly interface.",
+    "idea": "Add requested technical indicators like MTF moving average and VWAP bands."
    },
    {
     "key": "launches",
@@ -527,12 +526,12 @@
     "rating_drag": -0.69,
     "topics": [],
     "quote": {
-     "text": "Lifetime investment vs lifetime earning P&L should be part of the dashboard. Once that is done I will change this to 5 stars",
-     "stars": 4,
-     "day": "2026-12-11"
+     "text": "Please add an option to draw a completely straight line on the chart in the mobile app.",
+     "stars": 5,
+     "day": "2026-12-10"
     },
-    "summary": "Users report that the interface feels cluttered and hazy, making navigation and chart analysis difficult.",
-    "idea": "Simplify the layout and clean up the visual hierarchy for better usability."
+    "summary": "Users want more specific trading indicators and a cleaner, more user-friendly interface.",
+    "idea": "Add requested technical indicators like MTF moving average and VWAP bands."
    },
    {
     "key": "payments",
@@ -554,8 +553,8 @@
      "stars": 1,
      "day": "2026-12-12"
     },
-    "summary": "Users experience frustrating delays and complicated processes when attempting to withdraw their funds.",
-    "idea": "Streamline the withdrawal workflow to enable faster and more reliable payouts."
+    "summary": "Withdrawal processing times are too long, causing significant user frustration and distrust.",
+    "idea": "Expedite withdrawal processing to match industry standards for faster payouts."
    },
    {
     "key": "orders",
@@ -577,8 +576,8 @@
      "stars": 1,
      "day": "2026-12-07"
     },
-    "summary": "Users encounter confusion with order placement, delayed executions, and unexpected trade behaviors.",
-    "idea": "Improve order processing clarity and give users better control over execution."
+    "summary": "Users experience issues with order execution and unclear policies leading to unexpected losses.",
+    "idea": "Improve order execution clarity and ensure timely updates for all order statuses."
    }
   ],
   "launches": [
@@ -617,16 +616,20 @@
      "complaints": 1
     }
    ],
-   "summary": "On the unusual day, users struggled with missing portfolio purchase dates and requested capital limit controls."
+   "summary": "Users requested a daily capital limit feature and expressed frustration with the withdrawal cancellation process."
   },
   "ideas": [
    {
-    "title": "Declutter Main Interface",
-    "why": "Reduce visual noise and reorganize key buttons to make navigation intuitive."
+    "title": "Improve Option Chain display",
+    "why": "Clearly show ATM, OTM, and ITM strike prices for better trading decisions."
    },
    {
-    "title": "Fast Withdrawal System",
-    "why": "Optimize backend payment processing to ensure timely and hassle-free money transfers."
+    "title": "Simplify UI and navigation",
+    "why": "Make the app more user-friendly by decluttering the interface and improving layout."
+   },
+   {
+    "title": "Add charting watchlist widget",
+    "why": "Allow users to easily monitor their preferred stocks directly on the chart."
    }
   ]
  },
