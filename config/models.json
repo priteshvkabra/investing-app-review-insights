@@ -1,14 +1,13 @@
 {
-  "_note": "Tried in order. Each Groq model has its own free daily limit. If a model is retired, change its name here.",
+  "_note": "Tried in order; all free tiers. Checked 20 Dec 2026: Groq retired llama-3.3-70b-versatile on 16 Aug 2026. If a model is retired, the run log says 'NOTE ... HTTP 404': change its name here.",
   "classify": [
-    {"provider": "groq", "model": "llama-3.3-70b-versatile"},
-    {"provider": "groq", "model": "openai/gpt-oss-120b"},
     {"provider": "gemini", "model": "gemini-2.5-flash"},
-    {"provider": "gemini", "model": "gemini-2.5-flash-lite"}
+    {"provider": "gemini", "model": "gemini-2.5-flash-lite"},
+    {"provider": "groq", "model": "openai/gpt-oss-120b"}
   ],
   "write": [
     {"provider": "gemini", "model": "gemini-2.5-flash"},
     {"provider": "gemini", "model": "gemini-2.5-flash-lite"},
-    {"provider": "groq", "model": "llama-3.3-70b-versatile"}
+    {"provider": "groq", "model": "openai/gpt-oss-120b"}
   ]
 }

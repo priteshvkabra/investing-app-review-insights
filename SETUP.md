@@ -34,6 +34,6 @@ Emails go to that Gmail address. To send them somewhere else, add `ALERT_EMAIL` 
 
 ## 4. First run
 
-GitHub → **Actions** → **Weekly review report** → **Run workflow** → **Run workflow**. It covers all five apps. The first run takes about 20 minutes, because it sorts 4 weeks of reviews; later runs take about 10. Then open the site, and open `data/groww/spotcheck.md` in the repo to check the 50 categories.
+GitHub → **Actions** → **Weekly review report** → **Run workflow** → **Run workflow**. It covers all five apps. The first run can take up to an hour, because it sorts 4 weeks of reviews on free AI tiers; later runs take about 10 to 15 minutes. If a run stops partway, run it again: finished work is saved and reused. Then open the site, and open `data/groww/spotcheck.md` in the repo to check the 50 categories.
 
 To run again later, use the same button. Runs also happen on their own every Monday at 08:07 IST.

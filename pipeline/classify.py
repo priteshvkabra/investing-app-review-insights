@@ -10,8 +10,8 @@ import json
 from pipeline import llm
 from pipeline.paths import CONFIG, app_dir, load_json
 
-BATCH = 40
-PAUSE = 12      # seconds between batches, to stay under Groq's free tokens-per-minute
+BATCH = 25
+PAUSE = 7       # seconds between batches, to stay under the free requests-per-minute limits
 
 
 def categories() -> dict:
