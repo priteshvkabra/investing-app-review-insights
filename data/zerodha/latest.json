@@ -2,14 +2,18 @@
  "app": "zerodha",
  "app_name": "Zerodha Kite",
  "trigger": "manual",
- "generated_at": "2026-12-20T04:54:27Z",
- "fetched": 445,
- "new_or_edited": 445,
+ "generated_at": "2026-12-20T05:50:14Z",
+ "fetched": 444,
+ "new_or_edited": 444,
  "window": {
   "start": "2026-12-12",
   "end": "2026-12-18"
  },
  "data_through": "2026-12-18",
+ "topic_window": {
+  "start": "2026-11-21",
+  "end": "2026-12-18"
+ },
  "summary": {
   "reviews": 108,
   "avg_rating": 3.26,
@@ -196,6 +200,59 @@
   }
  ],
  "with_text": 94,
+ "signals": {
+  "campaign": {
+   "flag": false,
+   "duplicate_share": 0.0
+  },
+  "replies": {
+   "reviews": 81,
+   "rate": 0.963,
+   "median_hours": 23.0
+  },
+  "rivals": [
+   {
+    "rival": "dhan",
+    "name": "Dhan",
+    "reviews": 11,
+    "switching": 1,
+    "quotes": []
+   },
+   {
+    "rival": "groww",
+    "name": "Groww",
+    "reviews": 9,
+    "switching": 1,
+    "quotes": [
+     {
+      "text": "I really like the UI experience. It feels much better, and there are no ads. Compared to Groww, it also doesn't ask for unnecessary app permissions on Android.",
+      "stars": 5,
+      "day": "2026-12-12"
+     }
+    ]
+   },
+   {
+    "rival": "angelone",
+    "name": "Angel One",
+    "reviews": 2,
+    "switching": 0,
+    "quotes": [
+     {
+      "text": "The India's most inaccurate candle formation app. if you have, you can compare with Groww, Angelone, Dhan. Features in kite, I agree. but coming to index chart, worst",
+      "stars": 1,
+      "day": "2026-12-18"
+     }
+    ]
+   },
+   {
+    "rival": "upstox",
+    "name": "Upstox",
+    "reviews": 1,
+    "switching": 0,
+    "quotes": []
+   }
+  ]
+ },
  "ai": {
   "status": "not_configured"
  }

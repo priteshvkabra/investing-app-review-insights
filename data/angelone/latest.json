@@ -2,14 +2,18 @@
  "app": "angelone",
  "app_name": "Angel One",
  "trigger": "manual",
- "generated_at": "2026-12-20T04:54:26Z",
- "fetched": 1762,
- "new_or_edited": 1762,
+ "generated_at": "2026-12-20T05:50:11Z",
+ "fetched": 1764,
+ "new_or_edited": 1764,
  "window": {
   "start": "2026-12-12",
   "end": "2026-12-18"
  },
  "data_through": "2026-12-18",
+ "topic_window": {
+  "start": "2026-11-21",
+  "end": "2026-12-18"
+ },
  "summary": {
   "reviews": 427,
   "avg_rating": 4.05,
@@ -151,7 +155,7 @@
    "one_star_share": 0.119,
    "happy_share": 0.881,
    "reasons": [
-    "84 reviews vs usual 47"
+    "84 reviews vs usual 51"
    ]
   },
   {
@@ -168,7 +172,7 @@
    "one_star_share": 0.143,
    "happy_share": 0.798,
    "reasons": [
-    "84 reviews vs usual 47"
+    "84 reviews vs usual 51"
    ]
   }
  ],
@@ -231,6 +235,75 @@
   }
  ],
  "with_text": 179,
+ "signals": {
+  "campaign": {
+   "flag": false,
+   "duplicate_share": 0.0
+  },
+  "replies": {
+   "reviews": 276,
+   "rate": 1.0,
+   "median_hours": 0.2
+  },
+  "rivals": [
+   {
+    "rival": "groww",
+    "name": "Groww",
+    "reviews": 4,
+    "switching": 0,
+    "quotes": [
+     {
+      "text": "sab se bekar ise badiya to groww app hai",
+      "stars": 1,
+      "day": "2026-12-07"
+     },
+     {
+      "text": "app need drastically change slow charts loading difficult to understand navigation you have to see new apps like sahi lemon they are very simple and fast. or better provide new app like groww",
+      "stars": 1,
+      "day": "2026-11-27"
+     }
+    ]
+   },
+   {
+    "rival": "zerodha",
+    "name": "Zerodha Kite",
+    "reviews": 3,
+    "switching": 0,
+    "quotes": [
+     {
+      "text": "Would recommend Kite for long term investing as Angel has brokerage charges for delivery orders. Also now they are defaulting to Intraday fir new orders. new scam",
+      "stars": 1,
+      "day": "2026-12-08"
+     },
+     {
+      "text": "not able to change bank, not able to done any app request poor service, zerodha kite is the best",
+      "stars": 1,
+      "day": "2026-12-06"
+     }
+    ]
+   },
+   {
+    "rival": "upstox",
+    "name": "Upstox",
+    "reviews": 1,
+    "switching": 0,
+    "quotes": []
+   },
+   {
+    "rival": "dhan",
+    "name": "Dhan",
+    "reviews": 1,
+    "switching": 0,
+    "quotes": [
+     {
+      "text": "privious chart nahi hota just 5 months nahi wrost dhan better then this",
+      "stars": 1,
+      "day": "2026-12-11"
+     }
+    ]
+   }
+  ]
+ },
  "ai": {
   "status": "not_configured"
  }

@@ -2,14 +2,18 @@
  "app": "groww",
  "app_name": "Groww",
  "trigger": "manual",
- "generated_at": "2026-12-20T04:54:24Z",
- "fetched": 263,
- "new_or_edited": 26,
+ "generated_at": "2026-12-20T05:50:09Z",
+ "fetched": 4030,
+ "new_or_edited": 4030,
  "window": {
   "start": "2026-12-12",
   "end": "2026-12-18"
  },
  "data_through": "2026-12-18",
+ "topic_window": {
+  "start": "2026-11-21",
+  "end": "2026-12-18"
+ },
  "summary": {
   "reviews": 810,
   "avg_rating": 4.46,
@@ -196,6 +200,76 @@
   }
  ],
  "with_text": 299,
+ "signals": {
+  "campaign": {
+   "flag": false,
+   "duplicate_share": 0.0
+  },
+  "replies": {
+   "reviews": 286,
+   "rate": 1.0,
+   "median_hours": 0.1
+  },
+  "rivals": [
+   {
+    "rival": "zerodha",
+    "name": "Zerodha Kite",
+    "reviews": 6,
+    "switching": 3,
+    "quotes": [
+     {
+      "text": "Everything is okay and user friendly but brokerage and pricing is on higher side compared to Zerodha. I don't understand what's that groww DP charges, when there is CDSL.",
+      "stars": 4,
+      "day": "2026-12-02"
+     }
+    ]
+   },
+   {
+    "rival": "dhan",
+    "name": "Dhan",
+    "reviews": 3,
+    "switching": 0,
+    "quotes": [
+     {
+      "text": "haishki candal very slow plz fix problems live price not haikin ashi candal very slow ur chart am use dhan best broker groww chart very slow trading view",
+      "stars": 1,
+      "day": "2026-11-26"
+     }
+    ]
+   },
+   {
+    "rival": "angelone",
+    "name": "Angel One",
+    "reviews": 2,
+    "switching": 1,
+    "quotes": [
+     {
+      "text": "perfect. fast and with a kill switch. switched over from AngelOne and I am loving it.",
+      "stars": 5,
+      "day": "2026-12-09"
+     }
+    ]
+   },
+   {
+    "rival": "upstox",
+    "name": "Upstox",
+    "reviews": 2,
+    "switching": 0,
+    "quotes": [
+     {
+      "text": "it is best platform for biggeners.any one can use it wisely while angle and upstox have many features so begginers got problem for understanding.",
+      "stars": 5,
+      "day": "2026-11-29"
+     },
+     {
+      "text": "change ur layout like upstox. it's very difficult in navigation.. in 1 word .. not user friendly",
+      "stars": 1,
+      "day": "2026-12-15"
+     }
+    ]
+   }
+  ]
+ },
  "ai": {
   "status": "not_configured"
  }

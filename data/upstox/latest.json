@@ -2,14 +2,18 @@
  "app": "upstox",
  "app_name": "Upstox",
  "trigger": "manual",
- "generated_at": "2026-12-20T04:54:33Z",
- "fetched": 391,
- "new_or_edited": 391,
+ "generated_at": "2026-12-20T05:50:14Z",
+ "fetched": 392,
+ "new_or_edited": 392,
  "window": {
   "start": "2026-12-12",
   "end": "2026-12-18"
  },
  "data_through": "2026-12-18",
+ "topic_window": {
+  "start": "2026-11-21",
+  "end": "2026-12-18"
+ },
  "summary": {
   "reviews": 98,
   "avg_rating": 3.6,
@@ -196,6 +200,65 @@
   }
  ],
  "with_text": 57,
+ "signals": {
+  "campaign": {
+   "flag": false,
+   "duplicate_share": 0.0
+  },
+  "replies": {
+   "reviews": 100,
+   "rate": 0.99,
+   "median_hours": 0.3
+  },
+  "rivals": [
+   {
+    "rival": "groww",
+    "name": "Groww",
+    "reviews": 2,
+    "switching": 0,
+    "quotes": []
+   },
+   {
+    "rival": "zerodha",
+    "name": "Zerodha Kite",
+    "reviews": 2,
+    "switching": 1,
+    "quotes": [
+     {
+      "text": "high brokerages on equity delivery purchase compare to zerodha. so I request to upstox team to set the brokerages chages nil on equity delivery purchase like zerodha",
+      "stars": 1,
+      "day": "2026-12-04"
+     }
+    ]
+   },
+   {
+    "rival": "angelone",
+    "name": "Angel One",
+    "reviews": 1,
+    "switching": 0,
+    "quotes": [
+     {
+      "text": "very bad app - hard to use, hard to find commodity current value, confusing app angel one is much better in this area but angel does not show real time data faster and slow",
+      "stars": 1,
+      "day": "2026-12-12"
+     }
+    ]
+   },
+   {
+    "rival": "dhan",
+    "name": "Dhan",
+    "reviews": 1,
+    "switching": 0,
+    "quotes": [
+     {
+      "text": "Tradingview charts on your Platform r very very OLD pls check FYERS,DHAN & GROW for TRADINGVIEW charts",
+      "stars": 4,
+      "day": "2026-12-16"
+     }
+    ]
+   }
+  ]
+ },
  "ai": {
   "status": "not_configured"
  }

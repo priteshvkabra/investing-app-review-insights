@@ -2,14 +2,18 @@
  "app": "dhan",
  "app_name": "Dhan",
  "trigger": "manual",
- "generated_at": "2026-12-20T04:54:37Z",
- "fetched": 3795,
- "new_or_edited": 3795,
+ "generated_at": "2026-12-20T05:50:29Z",
+ "fetched": 3792,
+ "new_or_edited": 3792,
  "window": {
   "start": "2026-12-11",
   "end": "2026-12-17"
  },
  "data_through": "2026-12-17",
+ "topic_window": {
+  "start": "2026-11-20",
+  "end": "2026-12-17"
+ },
  "summary": {
   "reviews": 1798,
   "avg_rating": 4.91,
@@ -151,7 +155,7 @@
    "one_star_share": 0.017,
    "happy_share": 0.977,
    "reasons": [
-    "301 reviews vs usual 56"
+    "301 reviews vs usual 42"
    ]
   },
   {
@@ -168,7 +172,7 @@
    "one_star_share": 0.0,
    "happy_share": 0.99,
    "reasons": [
-    "198 reviews vs usual 56"
+    "198 reviews vs usual 42"
    ]
   },
   {
@@ -185,7 +189,7 @@
    "one_star_share": 0.014,
    "happy_share": 0.976,
    "reasons": [
-    "207 reviews vs usual 56"
+    "207 reviews vs usual 62"
    ]
   },
   {
@@ -202,7 +206,7 @@
    "one_star_share": 0.019,
    "happy_share": 0.973,
    "reasons": [
-    "522 reviews vs usual 56"
+    "522 reviews vs usual 62"
    ]
   },
   {
@@ -219,7 +223,7 @@
    "one_star_share": 0.006,
    "happy_share": 0.991,
    "reasons": [
-    "348 reviews vs usual 56"
+    "348 reviews vs usual 62"
    ]
   }
  ],
@@ -282,6 +286,58 @@
   }
  ],
  "with_text": 1777,
+ "signals": {
+  "campaign": {
+   "flag": true,
+   "duplicate_share": 0.239
+  },
+  "replies": {
+   "reviews": 112,
+   "rate": 0.902,
+   "median_hours": 57.6
+  },
+  "rivals": [
+   {
+    "rival": "groww",
+    "name": "Groww",
+    "reviews": 4,
+    "switching": 0,
+    "quotes": [
+     {
+      "text": "Why can't you send statements via email within few minutes while Groww does the same within few seconds? Very bad experience. Also very poor user interface for US stocks.",
+      "stars": 1,
+      "day": "2026-12-03"
+     }
+    ]
+   },
+   {
+    "rival": "zerodha",
+    "name": "Zerodha Kite",
+    "reviews": 4,
+    "switching": 2,
+    "quotes": [
+     {
+      "text": "maximum Zerodha user will shift to DHAN , if you do one Update- change chart by one click fron same watchlist ,,as Kite app... I wish we will see the update soon ,",
+      "stars": 2,
+      "day": "2026-12-03"
+     }
+    ]
+   },
+   {
+    "rival": "upstox",
+    "name": "Upstox",
+    "reviews": 1,
+    "switching": 0,
+    "quotes": [
+     {
+      "text": "kya aapki aape sahi upstox k jese ai analysis or jeera cotton or usdinr me trade hota h",
+      "stars": 1,
+      "day": "2026-12-03"
+     }
+    ]
+   }
+  ]
+ },
  "ai": {
   "status": "not_configured"
  }

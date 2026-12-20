@@ -8,7 +8,7 @@
    "accent": "#00D09C",
    "ok": true,
    "data_through": "2026-12-18",
-   "generated_at": "2026-12-20T04:54:24Z",
+   "generated_at": "2026-12-20T05:50:09Z",
    "summary": {
     "reviews": 810,
     "avg_rating": 4.46,
@@ -56,7 +56,81 @@
    "unusual_days": [],
    "ai_ok": false,
    "shares": {},
+   "drag": {},
    "pains": [],
+   "other_share": null,
+   "topic_window": {
+    "start": "2026-11-21",
+    "end": "2026-12-18"
+   },
+   "campaign": {
+    "flag": false,
+    "duplicate_share": 0.0
+   },
+   "replies": {
+    "reviews": 286,
+    "rate": 1.0,
+    "median_hours": 0.1
+   },
+   "rivals": [
+    {
+     "rival": "zerodha",
+     "name": "Zerodha Kite",
+     "reviews": 6,
+     "switching": 3,
+     "quotes": [
+      {
+       "text": "Everything is okay and user friendly but brokerage and pricing is on higher side compared to Zerodha. I don't understand what's that groww DP charges, when there is CDSL.",
+       "stars": 4,
+       "day": "2026-12-02"
+      }
+     ]
+    },
+    {
+     "rival": "dhan",
+     "name": "Dhan",
+     "reviews": 3,
+     "switching": 0,
+     "quotes": [
+      {
+       "text": "haishki candal very slow plz fix problems live price not haikin ashi candal very slow ur chart am use dhan best broker groww chart very slow trading view",
+       "stars": 1,
+       "day": "2026-11-26"
+      }
+     ]
+    },
+    {
+     "rival": "angelone",
+     "name": "Angel One",
+     "reviews": 2,
+     "switching": 1,
+     "quotes": [
+      {
+       "text": "perfect. fast and with a kill switch. switched over from AngelOne and I am loving it.",
+       "stars": 5,
+       "day": "2026-12-09"
+      }
+     ]
+    },
+    {
+     "rival": "upstox",
+     "name": "Upstox",
+     "reviews": 2,
+     "switching": 0,
+     "quotes": [
+      {
+       "text": "it is best platform for biggeners.any one can use it wisely while angle and upstox have many features so begginers got problem for understanding.",
+       "stars": 5,
+       "day": "2026-11-29"
+      },
+      {
+       "text": "change ur layout like upstox. it's very difficult in navigation.. in 1 word .. not user friendly",
+       "stars": 1,
+       "day": "2026-12-15"
+      }
+     ]
+    }
+   ],
    "better": []
   },
   {
@@ -66,7 +140,7 @@
    "accent": "#3D5AFE",
    "ok": true,
    "data_through": "2026-12-18",
-   "generated_at": "2026-12-20T04:54:26Z",
+   "generated_at": "2026-12-20T05:50:11Z",
    "summary": {
     "reviews": 427,
     "avg_rating": 4.05,
@@ -115,19 +189,92 @@
     {
      "day": "2026-12-15",
      "reasons": [
-      "84 reviews vs usual 47"
+      "84 reviews vs usual 51"
      ]
     },
     {
      "day": "2026-12-18",
      "reasons": [
-      "84 reviews vs usual 47"
+      "84 reviews vs usual 51"
      ]
     }
    ],
    "ai_ok": false,
    "shares": {},
+   "drag": {},
    "pains": [],
+   "other_share": null,
+   "topic_window": {
+    "start": "2026-11-21",
+    "end": "2026-12-18"
+   },
+   "campaign": {
+    "flag": false,
+    "duplicate_share": 0.0
+   },
+   "replies": {
+    "reviews": 276,
+    "rate": 1.0,
+    "median_hours": 0.2
+   },
+   "rivals": [
+    {
+     "rival": "groww",
+     "name": "Groww",
+     "reviews": 4,
+     "switching": 0,
+     "quotes": [
+      {
+       "text": "sab se bekar ise badiya to groww app hai",
+       "stars": 1,
+       "day": "2026-12-07"
+      },
+      {
+       "text": "app need drastically change slow charts loading difficult to understand navigation you have to see new apps like sahi lemon they are very simple and fast. or better provide new app like groww",
+       "stars": 1,
+       "day": "2026-11-27"
+      }
+     ]
+    },
+    {
+     "rival": "zerodha",
+     "name": "Zerodha Kite",
+     "reviews": 3,
+     "switching": 0,
+     "quotes": [
+      {
+       "text": "Would recommend Kite for long term investing as Angel has brokerage charges for delivery orders. Also now they are defaulting to Intraday fir new orders. new scam",
+       "stars": 1,
+       "day": "2026-12-08"
+      },
+      {
+       "text": "not able to change bank, not able to done any app request poor service, zerodha kite is the best",
+       "stars": 1,
+       "day": "2026-12-06"
+      }
+     ]
+    },
+    {
+     "rival": "upstox",
+     "name": "Upstox",
+     "reviews": 1,
+     "switching": 0,
+     "quotes": []
+    },
+    {
+     "rival": "dhan",
+     "name": "Dhan",
+     "reviews": 1,
+     "switching": 0,
+     "quotes": [
+      {
+       "text": "privious chart nahi hota just 5 months nahi wrost dhan better then this",
+       "stars": 1,
+       "day": "2026-12-11"
+      }
+     ]
+    }
+   ],
    "better": []
   },
   {
@@ -137,7 +284,7 @@
    "accent": "#387ED1",
    "ok": true,
    "data_through": "2026-12-18",
-   "generated_at": "2026-12-20T04:54:27Z",
+   "generated_at": "2026-12-20T05:50:14Z",
    "summary": {
     "reviews": 108,
     "avg_rating": 3.26,
@@ -185,7 +332,64 @@
    "unusual_days": [],
    "ai_ok": false,
    "shares": {},
+   "drag": {},
    "pains": [],
+   "other_share": null,
+   "topic_window": {
+    "start": "2026-11-21",
+    "end": "2026-12-18"
+   },
+   "campaign": {
+    "flag": false,
+    "duplicate_share": 0.0
+   },
+   "replies": {
+    "reviews": 81,
+    "rate": 0.963,
+    "median_hours": 23.0
+   },
+   "rivals": [
+    {
+     "rival": "dhan",
+     "name": "Dhan",
+     "reviews": 11,
+     "switching": 1,
+     "quotes": []
+    },
+    {
+     "rival": "groww",
+     "name": "Groww",
+     "reviews": 9,
+     "switching": 1,
+     "quotes": [
+      {
+       "text": "I really like the UI experience. It feels much better, and there are no ads. Compared to Groww, it also doesn't ask for unnecessary app permissions on Android.",
+       "stars": 5,
+       "day": "2026-12-12"
+      }
+     ]
+    },
+    {
+     "rival": "angelone",
+     "name": "Angel One",
+     "reviews": 2,
+     "switching": 0,
+     "quotes": [
+      {
+       "text": "The India's most inaccurate candle formation app. if you have, you can compare with Groww, Angelone, Dhan. Features in kite, I agree. but coming to index chart, worst",
+       "stars": 1,
+       "day": "2026-12-18"
+      }
+     ]
+    },
+    {
+     "rival": "upstox",
+     "name": "Upstox",
+     "reviews": 1,
+     "switching": 0,
+     "quotes": []
+    }
+   ],
    "better": []
   },
   {
@@ -195,7 +399,7 @@
    "accent": "#5A298B",
    "ok": true,
    "data_through": "2026-12-18",
-   "generated_at": "2026-12-20T04:54:33Z",
+   "generated_at": "2026-12-20T05:50:14Z",
    "summary": {
     "reviews": 98,
     "avg_rating": 3.6,
@@ -243,7 +447,70 @@
    "unusual_days": [],
    "ai_ok": false,
    "shares": {},
+   "drag": {},
    "pains": [],
+   "other_share": null,
+   "topic_window": {
+    "start": "2026-11-21",
+    "end": "2026-12-18"
+   },
+   "campaign": {
+    "flag": false,
+    "duplicate_share": 0.0
+   },
+   "replies": {
+    "reviews": 100,
+    "rate": 0.99,
+    "median_hours": 0.3
+   },
+   "rivals": [
+    {
+     "rival": "groww",
+     "name": "Groww",
+     "reviews": 2,
+     "switching": 0,
+     "quotes": []
+    },
+    {
+     "rival": "zerodha",
+     "name": "Zerodha Kite",
+     "reviews": 2,
+     "switching": 1,
+     "quotes": [
+      {
+       "text": "high brokerages on equity delivery purchase compare to zerodha. so I request to upstox team to set the brokerages chages nil on equity delivery purchase like zerodha",
+       "stars": 1,
+       "day": "2026-12-04"
+      }
+     ]
+    },
+    {
+     "rival": "angelone",
+     "name": "Angel One",
+     "reviews": 1,
+     "switching": 0,
+     "quotes": [
+      {
+       "text": "very bad app - hard to use, hard to find commodity current value, confusing app angel one is much better in this area but angel does not show real time data faster and slow",
+       "stars": 1,
+       "day": "2026-12-12"
+      }
+     ]
+    },
+    {
+     "rival": "dhan",
+     "name": "Dhan",
+     "reviews": 1,
+     "switching": 0,
+     "quotes": [
+      {
+       "text": "Tradingview charts on your Platform r very very OLD pls check FYERS,DHAN & GROW for TRADINGVIEW charts",
+       "stars": 4,
+       "day": "2026-12-16"
+      }
+     ]
+    }
+   ],
    "better": []
   },
   {
@@ -253,7 +520,7 @@
    "accent": "#5B4CF0",
    "ok": true,
    "data_through": "2026-12-17",
-   "generated_at": "2026-12-20T04:54:37Z",
+   "generated_at": "2026-12-20T05:50:29Z",
    "summary": {
     "reviews": 1798,
     "avg_rating": 4.91,
@@ -302,37 +569,93 @@
     {
      "day": "2026-12-12",
      "reasons": [
-      "301 reviews vs usual 56"
+      "301 reviews vs usual 42"
      ]
     },
     {
      "day": "2026-12-13",
      "reasons": [
-      "198 reviews vs usual 56"
+      "198 reviews vs usual 42"
      ]
     },
     {
      "day": "2026-12-14",
      "reasons": [
-      "207 reviews vs usual 56"
+      "207 reviews vs usual 62"
      ]
     },
     {
      "day": "2026-12-16",
      "reasons": [
-      "522 reviews vs usual 56"
+      "522 reviews vs usual 62"
      ]
     },
     {
      "day": "2026-12-17",
      "reasons": [
-      "348 reviews vs usual 56"
+      "348 reviews vs usual 62"
      ]
     }
    ],
    "ai_ok": false,
    "shares": {},
+   "drag": {},
    "pains": [],
+   "other_share": null,
+   "topic_window": {
+    "start": "2026-11-20",
+    "end": "2026-12-17"
+   },
+   "campaign": {
+    "flag": true,
+    "duplicate_share": 0.239
+   },
+   "replies": {
+    "reviews": 112,
+    "rate": 0.902,
+    "median_hours": 57.6
+   },
+   "rivals": [
+    {
+     "rival": "groww",
+     "name": "Groww",
+     "reviews": 4,
+     "switching": 0,
+     "quotes": [
+      {
+       "text": "Why can't you send statements via email within few minutes while Groww does the same within few seconds? Very bad experience. Also very poor user interface for US stocks.",
+       "stars": 1,
+       "day": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "rival": "zerodha",
+     "name": "Zerodha Kite",
+     "reviews": 4,
+     "switching": 2,
+     "quotes": [
+      {
+       "text": "maximum Zerodha user will shift to DHAN , if you do one Update- change chart by one click fron same watchlist ,,as Kite app... I wish we will see the update soon ,",
+       "stars": 2,
+       "day": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "rival": "upstox",
+     "name": "Upstox",
+     "reviews": 1,
+     "switching": 0,
+     "quotes": [
+      {
+       "text": "kya aapki aape sahi upstox k jese ai analysis or jeera cotton or usdinr me trade hota h",
+       "stars": 1,
+       "day": "2026-12-03"
+      }
+     ]
+    }
+   ],
    "better": []
   }
  ]
