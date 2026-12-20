@@ -1,7 +1,7 @@
 """Phase 2: put every app's latest report side by side. All numbers come from the reports (code)."""
 from pipeline.paths import app_dir, load_json, watchlist
 
-MIN_LABELLED = 50      # an app needs this many categorised reviews before it is compared
+MIN_LABELLED = 30      # an app needs this many categorised reviews before it is compared
 CLEAR_GAP = 0.05       # five points of complaint share counts as clearly better
 
 

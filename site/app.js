@@ -145,12 +145,16 @@
       return;
     }
     const head = apps.map((a, i) => `<th class="num${i === 0 ? ' focus' : ''}">${esc(a.short)}</th>`).join('');
-    const rating = apps.map((a, i) => `<td class="num${i === 0 ? ' focus' : ''}">${a.summary.avg_rating.toFixed(2)}</td>`).join('');
+    const cell = (a, i, v) => `<td class="num${i === 0 ? ' focus' : ''}">${v}</td>`;
+    const reviews = apps.map((a, i) => cell(a, i, num(a.summary.reviews))).join('');
+    const rating = apps.map((a, i) => cell(a, i, a.summary.avg_rating.toFixed(2))).join('');
     const rows = CATEGORIES.map(([key, name, short]) => `<tr><td>${label2(name, short)}</td>${apps.map((a, i) =>
       a.ai_ok ? `<td class="num${i === 0 ? ' focus' : ''}">${pct(a.shares[key])}</td>` : '<td class="num na">–</td>').join('')}</tr>`).join('');
     $('compare').innerHTML = `<div class="card table-card"><table class="matrix">
       <thead><tr><th></th>${head}</tr></thead>
-      <tbody><tr><td>${label2('Average rating', 'Rating')}</td>${rating}</tr>${rows}</tbody></table></div>`;
+      <tbody><tr><td>${label2('Reviews this week', 'Reviews')}</td>${reviews}</tr>
+        <tr><td>${label2('Average rating', 'Rating')}</td>${rating}</tr>${rows}</tbody></table></div>
+      <p class="fine">Apps with few reviews swing more from week to week. A dash means too few reviews to split by topic.</p>`;
   }
 
   function drawTrend() {
