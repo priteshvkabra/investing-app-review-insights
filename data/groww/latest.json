@@ -1,60 +1,46 @@
 {
  "app": "groww",
  "app_name": "Groww",
- "trigger": "manual",
- "generated_at": "2026-12-20T10:15:53Z",
- "fetched": 4030,
- "new_or_edited": 4,
+ "trigger": "schedule",
+ "generated_at": "2026-12-21T09:35:28Z",
+ "fetched": 4025,
+ "new_or_edited": 101,
  "window": {
-  "start": "2026-12-12",
-  "end": "2026-12-18"
+  "start": "2026-12-13",
+  "end": "2026-12-19"
  },
- "data_through": "2026-12-18",
+ "data_through": "2026-12-19",
  "topic_window": {
-  "start": "2026-11-21",
-  "end": "2026-12-18"
+  "start": "2026-11-22",
+  "end": "2026-12-19"
  },
  "summary": {
-  "reviews": 810,
+  "reviews": 816,
   "avg_rating": 4.46,
   "stars": {
-   "1": 71,
+   "1": 73,
    "2": 10,
-   "3": 23,
-   "4": 76,
-   "5": 630
+   "3": 24,
+   "4": 74,
+   "5": 635
   },
-  "one_star_share": 0.088,
-  "happy_share": 0.872
+  "one_star_share": 0.089,
+  "happy_share": 0.869
  },
  "baseline": {
-  "reviews": 3215,
+  "reviews": 3209,
   "avg_rating": 4.47,
   "stars": {
-   "1": 296,
-   "2": 42,
-   "3": 73,
-   "4": 255,
-   "5": 2549
+   "1": 291,
+   "2": 41,
+   "3": 74,
+   "4": 263,
+   "5": 2540
   },
-  "one_star_share": 0.092,
-  "happy_share": 0.872
+  "one_star_share": 0.091,
+  "happy_share": 0.873
  },
  "days": [
-  {
-   "day": "2026-12-12",
-   "reviews": 87,
-   "avg_rating": 4.47,
-   "stars": {
-    "1": 7,
-    "2": 0,
-    "3": 3,
-    "4": 12,
-    "5": 65
-   },
-   "one_star_share": 0.08,
-   "happy_share": 0.885
-  },
   {
    "day": "2026-12-13",
    "reviews": 78,
@@ -138,65 +124,93 @@
    },
    "one_star_share": 0.08,
    "happy_share": 0.864
+  },
+  {
+   "day": "2026-12-19",
+   "reviews": 93,
+   "avg_rating": 4.42,
+   "stars": {
+    "1": 9,
+    "2": 0,
+    "3": 4,
+    "4": 10,
+    "5": 70
+   },
+   "one_star_share": 0.097,
+   "happy_share": 0.86
   }
  ],
  "unusual_days": [],
  "weekly_trend": [
   {
-   "week_ending": "2026-11-27",
-   "reviews": 760,
-   "avg_rating": 4.51,
+   "week_ending": "2026-11-21",
+   "reviews": 838,
+   "avg_rating": 4.47,
    "stars": {
-    "1": 58,
-    "2": 9,
+    "1": 78,
+    "2": 11,
     "3": 21,
-    "4": 68,
-    "5": 604
+    "4": 60,
+    "5": 668
    },
-   "one_star_share": 0.076,
-   "happy_share": 0.884
+   "one_star_share": 0.093,
+   "happy_share": 0.869
   },
   {
-   "week_ending": "2026-12-04",
-   "reviews": 801,
-   "avg_rating": 4.44,
+   "week_ending": "2026-11-28",
+   "reviews": 753,
+   "avg_rating": 4.5,
    "stars": {
-    "1": 76,
-    "2": 14,
+    "1": 62,
+    "2": 8,
+    "3": 21,
+    "4": 63,
+    "5": 599
+   },
+   "one_star_share": 0.082,
+   "happy_share": 0.879
+  },
+  {
+   "week_ending": "2026-12-05",
+   "reviews": 800,
+   "avg_rating": 4.45,
+   "stars": {
+    "1": 75,
+    "2": 15,
     "3": 16,
     "4": 67,
-    "5": 628
+    "5": 627
    },
-   "one_star_share": 0.095,
+   "one_star_share": 0.094,
    "happy_share": 0.868
   },
   {
-   "week_ending": "2026-12-11",
-   "reviews": 812,
-   "avg_rating": 4.49,
+   "week_ending": "2026-12-12",
+   "reviews": 818,
+   "avg_rating": 4.47,
    "stars": {
-    "1": 75,
-    "2": 8,
-    "3": 14,
-    "4": 64,
-    "5": 651
+    "1": 76,
+    "2": 7,
+    "3": 16,
+    "4": 73,
+    "5": 646
    },
-   "one_star_share": 0.092,
-   "happy_share": 0.881
+   "one_star_share": 0.093,
+   "happy_share": 0.879
   },
   {
-   "week_ending": "2026-12-18",
-   "reviews": 810,
+   "week_ending": "2026-12-19",
+   "reviews": 816,
    "avg_rating": 4.46,
    "stars": {
-    "1": 71,
+    "1": 73,
     "2": 10,
-    "3": 23,
-    "4": 76,
-    "5": 630
+    "3": 24,
+    "4": 74,
+    "5": 635
    },
-   "one_star_share": 0.088,
-   "happy_share": 0.872
+   "one_star_share": 0.089,
+   "happy_share": 0.869
   }
  ],
  "with_text": 299,
@@ -206,7 +220,7 @@
    "duplicate_share": 0.0
   },
   "replies": {
-   "reviews": 286,
+   "reviews": 293,
    "rate": 1.0,
    "median_hours": 0.1
   },
@@ -227,13 +241,31 @@
    {
     "rival": "dhan",
     "name": "Dhan",
-    "reviews": 3,
+    "reviews": 4,
     "switching": 0,
     "quotes": [
      {
       "text": "haishki candal very slow plz fix problems live price not haikin ashi candal very slow ur chart am use dhan best broker groww chart very slow trading view",
       "stars": 1,
       "day": "2026-11-26"
+     }
+    ]
+   },
+   {
+    "rival": "upstox",
+    "name": "Upstox",
+    "reviews": 3,
+    "switching": 0,
+    "quotes": [
+     {
+      "text": "it is best platform for biggeners.any one can use it wisely while angle and upstox have many features so begginers got problem for understanding.",
+      "stars": 5,
+      "day": "2026-11-29"
+     },
+     {
+      "text": "change ur layout like upstox. it's very difficult in navigation.. in 1 word .. not user friendly",
+      "stars": 1,
+      "day": "2026-12-15"
      }
     ]
    },
@@ -249,24 +281,6 @@
       "day": "2026-12-09"
      }
     ]
-   },
-   {
-    "rival": "upstox",
-    "name": "Upstox",
-    "reviews": 2,
-    "switching": 0,
-    "quotes": [
-     {
-      "text": "it is best platform for biggeners.any one can use it wisely while angle and upstox have many features so begginers got problem for understanding.",
-      "stars": 5,
-      "day": "2026-11-29"
-     },
-     {
-      "text": "change ur layout like upstox. it's very difficult in navigation.. in 1 word .. not user friendly",
-      "stars": 1,
-      "day": "2026-12-15"
-     }
-    ]
    }
   ]
  },
@@ -276,16 +290,16 @@
    "gemini/gemini-2.5-flash"
   ],
   "coverage": {
-   "labelled": 591,
-   "eligible": 591
+   "labelled": 592,
+   "eligible": 592
   },
   "sample": {
    "eligible": 1082,
-   "picked": 591,
+   "picked": 592,
    "sampled": true
   },
-  "other_share": 0.113,
-  "headline": "Users report challenges regarding interface adjustments, execution speed during trading hours, and elevated brokerage fees.",
+  "other_share": 0.111,
+  "headline": "Users face high brokerage fees, app lag during high-frequency trading, and missing portfolio tracking features.",
   "categories": [
    {
     "key": "kyc",
@@ -293,7 +307,7 @@
     "mentions": 12,
     "complaints": 11,
     "praise": 1,
-    "complaint_share": 0.046,
+    "complaint_share": 0.045,
     "happy_complaints": 1,
     "rating_drag": 0.037,
     "topics": []
@@ -304,7 +318,7 @@
     "mentions": 41,
     "complaints": 34,
     "praise": 7,
-    "complaint_share": 0.143,
+    "complaint_share": 0.14,
     "happy_complaints": 7,
     "rating_drag": 0.099,
     "topics": [
@@ -322,29 +336,29 @@
      "stars": 1,
      "day": "2026-12-02"
     },
-    "summary": "Traders experience frequent app crashes, login failures, and severe execution lag during peak hours.",
-    "idea": "Upgrade server capacity and optimize login flows to eliminate execution lag during peak market hours."
+    "summary": "Users experience frequent app crashes, login failures, and execution lag during critical trading hours.",
+    "idea": "Optimize server response times and strengthen QA testing protocols before rolling out updates."
    },
    {
     "key": "orders",
     "name": "Orders and execution",
-    "mentions": 38,
-    "complaints": 31,
+    "mentions": 37,
+    "complaints": 30,
     "praise": 7,
-    "complaint_share": 0.13,
+    "complaint_share": 0.123,
     "happy_complaints": 5,
-    "rating_drag": 0.1,
+    "rating_drag": 0.093,
     "topics": []
    },
    {
     "key": "charges",
     "name": "Charges and fees",
-    "mentions": 37,
-    "complaints": 32,
-    "praise": 5,
-    "complaint_share": 0.134,
+    "mentions": 40,
+    "complaints": 34,
+    "praise": 6,
+    "complaint_share": 0.14,
     "happy_complaints": 9,
-    "rating_drag": 0.089,
+    "rating_drag": 0.093,
     "topics": [
      {
       "topic": "high charges",
@@ -352,7 +366,7 @@
      },
      {
       "topic": "high brokerage charges",
-      "count": 3
+      "count": 4
      },
      {
       "topic": "high brokerage fees",
@@ -364,18 +378,18 @@
      "stars": 1,
      "day": "2026-11-27"
     },
-    "summary": "Many customers express frustration over unexpected negative balances and high brokerage fees.",
-    "idea": "Revise brokerage fee structures and provide clearer upfront breakdowns of all applicable charges."
+    "summary": "Users feel that current brokerage and activation charges are unusually high compared to competitors.",
+    "idea": "Review and restructure brokerage fee tiers to improve competitiveness and customer trust."
    },
    {
     "key": "payments",
     "name": "Withdrawals and payments",
-    "mentions": 21,
-    "complaints": 17,
+    "mentions": 22,
+    "complaints": 18,
     "praise": 4,
-    "complaint_share": 0.071,
+    "complaint_share": 0.074,
     "happy_complaints": 1,
-    "rating_drag": 0.065,
+    "rating_drag": 0.07,
     "topics": [
      {
       "topic": "withdrawal delay",
@@ -389,7 +403,7 @@
     "mentions": 29,
     "complaints": 20,
     "praise": 9,
-    "complaint_share": 0.084,
+    "complaint_share": 0.082,
     "happy_complaints": 2,
     "rating_drag": 0.073,
     "topics": [
@@ -417,20 +431,25 @@
    {
     "key": "design",
     "name": "Features and design",
-    "mentions": 140,
-    "complaints": 55,
-    "praise": 85,
-    "complaint_share": 0.231,
-    "happy_complaints": 28,
-    "rating_drag": -0.136,
-    "topics": [],
+    "mentions": 144,
+    "complaints": 58,
+    "praise": 86,
+    "complaint_share": 0.239,
+    "happy_complaints": 30,
+    "rating_drag": -0.149,
+    "topics": [
+     {
+      "topic": "improve charts",
+      "count": 2
+     }
+    ],
     "quote": {
      "text": "Earlier, the app had a feature where I could see all the publicly listed companies and track their share performance. But it's not there anymore.",
      "stars": 2,
      "day": "2026-12-05"
     },
-    "summary": "Users want better display scaling, expanded trading tools, and regional language support.",
-    "idea": "Add regional language options and improve display scaling across various mobile device models."
+    "summary": "Users want better financial details, advanced charts, improved scalper modes, and customized portfolio viewing options.",
+    "idea": "Add dedicated research tabs, SL and TP currency views, and persistent portfolio filters."
    },
    {
     "key": "launches",
@@ -451,12 +470,12 @@
    {
     "key": "other",
     "name": "General / other",
-    "mentions": 248,
+    "mentions": 242,
     "complaints": 27,
-    "praise": 221,
-    "complaint_share": 0.113,
+    "praise": 215,
+    "complaint_share": 0.111,
     "happy_complaints": 8,
-    "rating_drag": -0.567,
+    "rating_drag": -0.541,
     "topics": [
      {
       "topic": "good overall",
@@ -469,20 +488,56 @@
    {
     "key": "design",
     "name": "Features and design",
-    "mentions": 140,
-    "complaints": 55,
-    "praise": 85,
-    "complaint_share": 0.231,
-    "happy_complaints": 28,
-    "rating_drag": -0.136,
-    "topics": [],
+    "mentions": 144,
+    "complaints": 58,
+    "praise": 86,
+    "complaint_share": 0.239,
+    "happy_complaints": 30,
+    "rating_drag": -0.149,
+    "topics": [
+     {
+      "topic": "improve charts",
+      "count": 2
+     }
+    ],
     "quote": {
      "text": "Earlier, the app had a feature where I could see all the publicly listed companies and track their share performance. But it's not there anymore.",
      "stars": 2,
      "day": "2026-12-05"
     },
-    "summary": "Users want better display scaling, expanded trading tools, and regional language support.",
-    "idea": "Add regional language options and improve display scaling across various mobile device models."
+    "summary": "Users want better financial details, advanced charts, improved scalper modes, and customized portfolio viewing options.",
+    "idea": "Add dedicated research tabs, SL and TP currency views, and persistent portfolio filters."
+   },
+   {
+    "key": "charges",
+    "name": "Charges and fees",
+    "mentions": 40,
+    "complaints": 34,
+    "praise": 6,
+    "complaint_share": 0.14,
+    "happy_complaints": 9,
+    "rating_drag": 0.093,
+    "topics": [
+     {
+      "topic": "high charges",
+      "count": 5
+     },
+     {
+      "topic": "high brokerage charges",
+      "count": 4
+     },
+     {
+      "topic": "high brokerage fees",
+      "count": 2
+     }
+    ],
+    "quote": {
+     "text": "very bad app, too much expensive, charges are high, They use AI Kind of logic, Buy price immediately drop after buying, Do not use it.",
+     "stars": 1,
+     "day": "2026-11-27"
+    },
+    "summary": "Users feel that current brokerage and activation charges are unusually high compared to competitors.",
+    "idea": "Review and restructure brokerage fee tiers to improve competitiveness and customer trust."
    },
    {
     "key": "speed",
@@ -490,7 +545,7 @@
     "mentions": 41,
     "complaints": 34,
     "praise": 7,
-    "complaint_share": 0.143,
+    "complaint_share": 0.14,
     "happy_complaints": 7,
     "rating_drag": 0.099,
     "topics": [
@@ -508,39 +563,8 @@
      "stars": 1,
      "day": "2026-12-02"
     },
-    "summary": "Traders experience frequent app crashes, login failures, and severe execution lag during peak hours.",
-    "idea": "Upgrade server capacity and optimize login flows to eliminate execution lag during peak market hours."
-   },
-   {
-    "key": "charges",
-    "name": "Charges and fees",
-    "mentions": 37,
-    "complaints": 32,
-    "praise": 5,
-    "complaint_share": 0.134,
-    "happy_complaints": 9,
-    "rating_drag": 0.089,
-    "topics": [
-     {
-      "topic": "high charges",
-      "count": 5
-     },
-     {
-      "topic": "high brokerage charges",
-      "count": 3
-     },
-     {
-      "topic": "high brokerage fees",
-      "count": 2
-     }
-    ],
-    "quote": {
-     "text": "very bad app, too much expensive, charges are high, They use AI Kind of logic, Buy price immediately drop after buying, Do not use it.",
-     "stars": 1,
-     "day": "2026-11-27"
-    },
-    "summary": "Many customers express frustration over unexpected negative balances and high brokerage fees.",
-    "idea": "Revise brokerage fee structures and provide clearer upfront breakdowns of all applicable charges."
+    "summary": "Users experience frequent app crashes, login failures, and execution lag during critical trading hours.",
+    "idea": "Optimize server response times and strengthen QA testing protocols before rolling out updates."
    }
   ],
   "launches": [
@@ -584,64 +608,64 @@
   "spike": null,
   "ideas": [
    {
-    "title": "Optimize Trading Execution Speed",
-    "why": "Prevent app crashes and latency during high volume trading sessions."
+    "title": "Introduce competitive brokerage tiers",
+    "why": "Reduce trader churn by aligning fees with market standards."
    },
    {
-    "title": "Enhance Fee Transparency",
-    "why": "Display clear charge breakdowns before order placement to reduce user confusion."
+    "title": "Enhance charting and order tools",
+    "why": "Provide drag and drop target lines and real-time profit amounts."
    },
    {
-    "title": "Refine User Interface Tools",
-    "why": "Add requested customisation options and improve layout responsiveness on mobile screens."
+    "title": "Upgrade login and server stability",
+    "why": "Prevent execution lag and login failures during market peaks."
    }
   ]
  },
  "category_trend": {
   "weeks": [
-   "2026-12-18"
+   "2026-12-19"
   ],
   "rows": [
    {
     "key": "kyc",
     "name": "Account opening and KYC",
     "shares": [
-     0.046
+     0.045
     ]
    },
    {
     "key": "speed",
     "name": "Speed and crashes",
     "shares": [
-     0.143
+     0.14
     ]
    },
    {
     "key": "orders",
     "name": "Orders and execution",
     "shares": [
-     0.13
+     0.123
     ]
    },
    {
     "key": "charges",
     "name": "Charges and fees",
     "shares": [
-     0.134
+     0.14
     ]
    },
    {
     "key": "payments",
     "name": "Withdrawals and payments",
     "shares": [
-     0.071
+     0.074
     ]
    },
    {
     "key": "support",
     "name": "Customer support",
     "shares": [
-     0.084
+     0.082
     ]
    },
    {
@@ -655,7 +679,7 @@
     "key": "design",
     "name": "Features and design",
     "shares": [
-     0.231
+     0.239
     ]
    },
    {
@@ -669,7 +693,7 @@
     "key": "other",
     "name": "General / other",
     "shares": [
-     0.113
+     0.111
     ]
    }
   ]

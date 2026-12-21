@@ -1,60 +1,46 @@
 {
  "app": "dhan",
  "app_name": "Dhan",
- "trigger": "manual",
- "generated_at": "2026-12-20T10:16:32Z",
- "fetched": 3797,
- "new_or_edited": 1,
+ "trigger": "schedule",
+ "generated_at": "2026-12-21T09:38:45Z",
+ "fetched": 3773,
+ "new_or_edited": 485,
  "window": {
-  "start": "2026-12-12",
-  "end": "2026-12-18"
+  "start": "2026-12-13",
+  "end": "2026-12-19"
  },
- "data_through": "2026-12-18",
+ "data_through": "2026-12-19",
  "topic_window": {
-  "start": "2026-11-21",
-  "end": "2026-12-18"
+  "start": "2026-11-22",
+  "end": "2026-12-19"
  },
  "summary": {
-  "reviews": 2203,
-  "avg_rating": 4.92,
+  "reviews": 2057,
+  "avg_rating": 4.93,
   "stars": {
-   "1": 29,
+   "1": 24,
    "2": 5,
-   "3": 14,
+   "3": 12,
    "4": 18,
-   "5": 2137
+   "5": 1998
   },
-  "one_star_share": 0.013,
-  "happy_share": 0.978
+  "one_star_share": 0.012,
+  "happy_share": 0.98
  },
  "baseline": {
-  "reviews": 1592,
-  "avg_rating": 4.59,
+  "reviews": 1880,
+  "avg_rating": 4.65,
   "stars": {
-   "1": 119,
-   "2": 26,
-   "3": 19,
-   "4": 61,
-   "5": 1367
+   "1": 122,
+   "2": 25,
+   "3": 21,
+   "4": 62,
+   "5": 1650
   },
-  "one_star_share": 0.075,
-  "happy_share": 0.897
+  "one_star_share": 0.065,
+  "happy_share": 0.911
  },
  "days": [
-  {
-   "day": "2026-12-12",
-   "reviews": 301,
-   "avg_rating": 4.91,
-   "stars": {
-    "1": 5,
-    "2": 0,
-    "3": 2,
-    "4": 2,
-    "5": 292
-   },
-   "one_star_share": 0.017,
-   "happy_share": 0.977
-  },
   {
    "day": "2026-12-13",
    "reviews": 198,
@@ -138,43 +124,23 @@
    },
    "one_star_share": 0.01,
    "happy_share": 0.982
-  }
- ],
- "unusual_days": [
-  {
-   "day": "2026-12-12",
-   "reviews": 301,
-   "avg_rating": 4.91,
-   "stars": {
-    "1": 5,
-    "2": 0,
-    "3": 2,
-    "4": 2,
-    "5": 292
-   },
-   "one_star_share": 0.017,
-   "happy_share": 0.977,
-   "reasons": [
-    "301 reviews vs usual 42"
-   ]
   },
   {
-   "day": "2026-12-13",
-   "reviews": 198,
-   "avg_rating": 4.97,
+   "day": "2026-12-19",
+   "reviews": 155,
+   "avg_rating": 4.99,
    "stars": {
     "1": 0,
     "2": 0,
-    "3": 2,
+    "3": 0,
     "4": 2,
-    "5": 194
+    "5": 153
    },
    "one_star_share": 0.0,
-   "happy_share": 0.99,
-   "reasons": [
-    "198 reviews vs usual 42"
-   ]
-  },
+   "happy_share": 1.0
+  }
+ ],
+ "unusual_days": [
   {
    "day": "2026-12-14",
    "reviews": 207,
@@ -246,72 +212,86 @@
  ],
  "weekly_trend": [
   {
-   "week_ending": "2026-11-27",
-   "reviews": 221,
-   "avg_rating": 4.49,
+   "week_ending": "2026-11-21",
+   "reviews": 615,
+   "avg_rating": 4.65,
    "stars": {
-    "1": 18,
-    "2": 7,
-    "3": 5,
-    "4": 9,
-    "5": 182
+    "1": 44,
+    "2": 3,
+    "3": 6,
+    "4": 17,
+    "5": 545
    },
-   "one_star_share": 0.081,
-   "happy_share": 0.864
+   "one_star_share": 0.072,
+   "happy_share": 0.914
   },
   {
-   "week_ending": "2026-12-04",
-   "reviews": 319,
-   "avg_rating": 4.45,
-   "stars": {
-    "1": 33,
-    "2": 7,
-    "3": 4,
-    "4": 14,
-    "5": 261
-   },
-   "one_star_share": 0.103,
-   "happy_share": 0.862
-  },
-  {
-   "week_ending": "2026-12-11",
-   "reviews": 456,
-   "avg_rating": 4.69,
+   "week_ending": "2026-11-28",
+   "reviews": 238,
+   "avg_rating": 4.46,
    "stars": {
     "1": 22,
     "2": 8,
-    "3": 4,
-    "4": 23,
-    "5": 399
+    "3": 5,
+    "4": 6,
+    "5": 197
    },
-   "one_star_share": 0.048,
-   "happy_share": 0.925
+   "one_star_share": 0.092,
+   "happy_share": 0.853
   },
   {
-   "week_ending": "2026-12-18",
-   "reviews": 2203,
-   "avg_rating": 4.92,
+   "week_ending": "2026-12-05",
+   "reviews": 302,
+   "avg_rating": 4.38,
    "stars": {
-    "1": 29,
-    "2": 5,
-    "3": 14,
-    "4": 18,
-    "5": 2137
+    "1": 36,
+    "2": 6,
+    "3": 4,
+    "4": 17,
+    "5": 239
    },
-   "one_star_share": 0.013,
-   "happy_share": 0.978
+   "one_star_share": 0.119,
+   "happy_share": 0.848
+  },
+  {
+   "week_ending": "2026-12-12",
+   "reviews": 725,
+   "avg_rating": 4.81,
+   "stars": {
+    "1": 20,
+    "2": 8,
+    "3": 6,
+    "4": 22,
+    "5": 669
+   },
+   "one_star_share": 0.028,
+   "happy_share": 0.953
+  },
+  {
+   "week_ending": "2026-12-19",
+   "reviews": 2057,
+   "avg_rating": 4.93,
+   "stars": {
+    "1": 24,
+    "2": 5,
+    "3": 12,
+    "4": 18,
+    "5": 1998
+   },
+   "one_star_share": 0.012,
+   "happy_share": 0.98
   }
  ],
- "with_text": 2144,
+ "with_text": 2000,
  "signals": {
   "campaign": {
    "flag": true,
-   "duplicate_share": 0.228
+   "duplicate_share": 0.224
   },
   "replies": {
-   "reviews": 109,
-   "rate": 0.872,
-   "median_hours": 55.7
+   "reviews": 120,
+   "rate": 0.858,
+   "median_hours": 55.0
   },
   "rivals": [
    {
@@ -358,19 +338,19 @@
  "ai": {
   "status": "ok",
   "models": [
-   "gemini/gemini-2.5-flash-lite"
+   "gemini/gemini-2.5-flash"
   ],
   "coverage": {
-   "labelled": 619,
-   "eligible": 619
+   "labelled": 624,
+   "eligible": 624
   },
   "sample": {
-   "eligible": 2583,
-   "picked": 619,
+   "eligible": 2700,
+   "picked": 624,
    "sampled": true
   },
-  "other_share": 0.128,
-  "headline": "Users are requesting more trading indicators and a cleaner, more intuitive app interface.",
+  "other_share": 0.132,
+  "headline": "Users want simpler layouts, faster withdrawals, and better charting and order execution controls.",
   "categories": [
    {
     "key": "kyc",
@@ -378,7 +358,7 @@
     "mentions": 3,
     "complaints": 3,
     "praise": 0,
-    "complaint_share": 0.077,
+    "complaint_share": 0.079,
     "happy_complaints": 0,
     "rating_drag": null,
     "topics": []
@@ -389,7 +369,7 @@
     "mentions": 7,
     "complaints": 2,
     "praise": 5,
-    "complaint_share": 0.051,
+    "complaint_share": 0.053,
     "happy_complaints": 0,
     "rating_drag": 0.01,
     "topics": []
@@ -397,12 +377,12 @@
    {
     "key": "orders",
     "name": "Orders and execution",
-    "mentions": 33,
-    "complaints": 5,
+    "mentions": 32,
+    "complaints": 4,
     "praise": 28,
-    "complaint_share": 0.128,
+    "complaint_share": 0.105,
     "happy_complaints": 0,
-    "rating_drag": 0.025,
+    "rating_drag": 0.019,
     "topics": [
      {
       "topic": "order execution",
@@ -414,8 +394,8 @@
      "stars": 1,
      "day": "2026-12-07"
     },
-    "summary": "Users experience issues with order execution and unclear policies leading to unexpected losses.",
-    "idea": "Improve order execution clarity and ensure timely updates for all order statuses."
+    "summary": "Users experience unexpected order executions, pending trade issues, and trouble activating segments.",
+    "idea": "Improve order execution reliability and make segment activation flows work smoothly."
    },
    {
     "key": "charges",
@@ -423,7 +403,7 @@
     "mentions": 8,
     "complaints": 2,
     "praise": 6,
-    "complaint_share": 0.051,
+    "complaint_share": 0.053,
     "happy_complaints": 0,
     "rating_drag": 0.01,
     "topics": []
@@ -431,10 +411,10 @@
    {
     "key": "payments",
     "name": "Withdrawals and payments",
-    "mentions": 6,
+    "mentions": 7,
     "complaints": 6,
-    "praise": 0,
-    "complaint_share": 0.154,
+    "praise": 1,
+    "complaint_share": 0.158,
     "happy_complaints": 1,
     "rating_drag": 0.03,
     "topics": [
@@ -448,8 +428,8 @@
      "stars": 1,
      "day": "2026-12-12"
     },
-    "summary": "Withdrawal processing times are too long, causing significant user frustration and distrust.",
-    "idea": "Expedite withdrawal processing to match industry standards for faster payouts."
+    "summary": "Users face severe delays and complicated steps when trying to withdraw their funds.",
+    "idea": "Streamline the withdrawal process to enable faster payouts and clearer button placement."
    },
    {
     "key": "support",
@@ -457,7 +437,7 @@
     "mentions": 3,
     "complaints": 3,
     "praise": 0,
-    "complaint_share": 0.077,
+    "complaint_share": 0.079,
     "happy_complaints": 1,
     "rating_drag": null,
     "topics": []
@@ -465,9 +445,9 @@
    {
     "key": "mf",
     "name": "Mutual funds and SIP",
-    "mentions": 13,
+    "mentions": 14,
     "complaints": 0,
-    "praise": 13,
+    "praise": 14,
     "complaint_share": 0.0,
     "happy_complaints": 0,
     "rating_drag": -0.002,
@@ -476,27 +456,27 @@
    {
     "key": "design",
     "name": "Features and design",
-    "mentions": 509,
+    "mentions": 516,
     "complaints": 13,
-    "praise": 496,
-    "complaint_share": 0.333,
+    "praise": 503,
+    "complaint_share": 0.342,
     "happy_complaints": 5,
-    "rating_drag": -0.69,
+    "rating_drag": -0.679,
     "topics": [],
     "quote": {
      "text": "Please add an option to draw a completely straight line on the chart in the mobile app.",
      "stars": 5,
      "day": "2026-12-10"
     },
-    "summary": "Users want more specific trading indicators and a cleaner, more user-friendly interface.",
-    "idea": "Add requested technical indicators like MTF moving average and VWAP bands."
+    "summary": "Users report cluttered interfaces, complex menus, missing chart indicators, and unclear options chain markers.",
+    "idea": "Simplify the interface layout and add requested chart indicators and option chain labels."
    },
    {
     "key": "launches",
     "name": "AI and new launches",
-    "mentions": 13,
+    "mentions": 12,
     "complaints": 0,
-    "praise": 13,
+    "praise": 12,
     "complaint_share": 0.0,
     "happy_complaints": 0,
     "rating_drag": -0.003,
@@ -505,12 +485,12 @@
    {
     "key": "other",
     "name": "General / other",
-    "mentions": 24,
+    "mentions": 22,
     "complaints": 5,
-    "praise": 19,
-    "complaint_share": 0.128,
+    "praise": 17,
+    "complaint_share": 0.132,
     "happy_complaints": 0,
-    "rating_drag": 0.024,
+    "rating_drag": 0.025,
     "topics": []
    }
   ],
@@ -518,28 +498,28 @@
    {
     "key": "design",
     "name": "Features and design",
-    "mentions": 509,
+    "mentions": 516,
     "complaints": 13,
-    "praise": 496,
-    "complaint_share": 0.333,
+    "praise": 503,
+    "complaint_share": 0.342,
     "happy_complaints": 5,
-    "rating_drag": -0.69,
+    "rating_drag": -0.679,
     "topics": [],
     "quote": {
      "text": "Please add an option to draw a completely straight line on the chart in the mobile app.",
      "stars": 5,
      "day": "2026-12-10"
     },
-    "summary": "Users want more specific trading indicators and a cleaner, more user-friendly interface.",
-    "idea": "Add requested technical indicators like MTF moving average and VWAP bands."
+    "summary": "Users report cluttered interfaces, complex menus, missing chart indicators, and unclear options chain markers.",
+    "idea": "Simplify the interface layout and add requested chart indicators and option chain labels."
    },
    {
     "key": "payments",
     "name": "Withdrawals and payments",
-    "mentions": 6,
+    "mentions": 7,
     "complaints": 6,
-    "praise": 0,
-    "complaint_share": 0.154,
+    "praise": 1,
+    "complaint_share": 0.158,
     "happy_complaints": 1,
     "rating_drag": 0.03,
     "topics": [
@@ -553,18 +533,18 @@
      "stars": 1,
      "day": "2026-12-12"
     },
-    "summary": "Withdrawal processing times are too long, causing significant user frustration and distrust.",
-    "idea": "Expedite withdrawal processing to match industry standards for faster payouts."
+    "summary": "Users face severe delays and complicated steps when trying to withdraw their funds.",
+    "idea": "Streamline the withdrawal process to enable faster payouts and clearer button placement."
    },
    {
     "key": "orders",
     "name": "Orders and execution",
-    "mentions": 33,
-    "complaints": 5,
+    "mentions": 32,
+    "complaints": 4,
     "praise": 28,
-    "complaint_share": 0.128,
+    "complaint_share": 0.105,
     "happy_complaints": 0,
-    "rating_drag": 0.025,
+    "rating_drag": 0.019,
     "topics": [
      {
       "topic": "order execution",
@@ -576,8 +556,8 @@
      "stars": 1,
      "day": "2026-12-07"
     },
-    "summary": "Users experience issues with order execution and unclear policies leading to unexpected losses.",
-    "idea": "Improve order execution clarity and ensure timely updates for all order statuses."
+    "summary": "Users experience unexpected order executions, pending trade issues, and trouble activating segments.",
+    "idea": "Improve order execution reliability and make segment activation flows work smoothly."
    }
   ],
   "launches": [
@@ -595,8 +575,8 @@
    },
    {
     "name": "other ai tool",
-    "mentions": 12,
-    "praise": 12,
+    "mentions": 11,
+    "praise": 11,
     "complaints": 0
    }
   ],
@@ -616,68 +596,68 @@
      "complaints": 1
     }
    ],
-   "summary": "Users requested a daily capital limit feature and expressed frustration with the withdrawal cancellation process."
+   "summary": "Users reported missing purchase dates in reports, withdrawal cancellation issues, and requested capital limit controls."
   },
   "ideas": [
    {
-    "title": "Improve Option Chain display",
-    "why": "Clearly show ATM, OTM, and ITM strike prices for better trading decisions."
+    "title": "Clean Up User Interface",
+    "why": "Reduce clutter and simplify navigation so traders can find features faster."
    },
    {
-    "title": "Simplify UI and navigation",
-    "why": "Make the app more user-friendly by decluttering the interface and improving layout."
+    "title": "Speed Up Fund Withdrawals",
+    "why": "Ensure quick payout processing to resolve major user frustration and complaints."
    },
    {
-    "title": "Add charting watchlist widget",
-    "why": "Allow users to easily monitor their preferred stocks directly on the chart."
+    "title": "Add Daily Capital Limits",
+    "why": "Help traders control risk by capping daily intraday and options usage."
    }
   ]
  },
  "category_trend": {
   "weeks": [
-   "2026-12-18"
+   "2026-12-19"
   ],
   "rows": [
    {
     "key": "kyc",
     "name": "Account opening and KYC",
     "shares": [
-     0.077
+     0.079
     ]
    },
    {
     "key": "speed",
     "name": "Speed and crashes",
     "shares": [
-     0.051
+     0.053
     ]
    },
    {
     "key": "orders",
     "name": "Orders and execution",
     "shares": [
-     0.128
+     0.105
     ]
    },
    {
     "key": "charges",
     "name": "Charges and fees",
     "shares": [
-     0.051
+     0.053
     ]
    },
    {
     "key": "payments",
     "name": "Withdrawals and payments",
     "shares": [
-     0.154
+     0.158
     ]
    },
    {
     "key": "support",
     "name": "Customer support",
     "shares": [
-     0.077
+     0.079
     ]
    },
    {
@@ -691,7 +671,7 @@
     "key": "design",
     "name": "Features and design",
     "shares": [
-     0.333
+     0.342
     ]
    },
    {
@@ -705,7 +685,7 @@
     "key": "other",
     "name": "General / other",
     "shares": [
-     0.128
+     0.132
     ]
    }
   ]

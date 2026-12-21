@@ -1,56 +1,56 @@
 # Category spot check: Angel One
 
-50 random reviews from the week to 2026-12-18. Mark each row right or wrong; the target is at least 45 of 50.
+50 random reviews from the week to 2026-12-19. Mark each row right or wrong; the target is at least 45 of 50.
 
 | # | Stars | Review | Category | Feeling | Topic | Right? |
 |---|---|---|---|---|---|---|
-| 1 | 1 | worst trading app | General / other | complaint | worst trading app | |
-| 2 | 1 | Marathi bhasha madhe taiyar kara app | Features and design | complaint | marathi language support | |
-| 3 | 3 | expiry date Stop Loss not allowed | Orders and execution | complaint | expiry date stop loss | |
-| 4 | 5 | very easy to use | Features and design | praise | easy to use | |
-| 5 | 5 | best investment aap | General / other | praise | best investment app | |
-| 6 | 5 | One of the best app | General / other | praise | best app | |
-| 7 | 1 | otp submit issue when stock sell | Speed and crashes | complaint | otp submit issue | |
-| 8 | 1 | bad experience 😢 | General / other | complaint | bad experience | |
-| 9 | 2 | no happy 😁 | General / other | complaint | not happy | |
-| 10 | 1 | Enterface of commodity is too hard to understand plz don't download worst app | Features and design | complaint | hard interface | |
-| 11 | 1 | not easy, it's always typical | Features and design | complaint | not easy typical app | |
-| 12 | 1 | this app totly frod broker dont install . this app not given real time data and debit my money sum assured 4pack 8thousend . going to uninstall and claim age... | Withdrawals and payments | complaint | fake data and debit money | |
-| 13 | 1 | Heavy brokerage charges I don't recommend any one now for angel broking | Charges and fees | complaint | heavy brokerage charges | |
-| 14 | 2 | I don't know what's wrong with their processor it's not even loading in a minute It's taking longer than other applications . charts are not loading fast, if... | Speed and crashes | complaint | slow loading and charts | |
-| 15 | 5 | best application for share market | General / other | praise | best application | |
-| 16 | 1 | absolutely one of the worst apps for a broker | General / other | complaint | worst app for broker | |
-| 17 | 3 | ऐप्स अच्छी है पर न्यू अपडेट आने के बाद पुराने चार्ट ओपन नहीं हो रहे हैं कई बार. और कभी कभी बीचमे स्लो भी हो जाती है | Speed and crashes | mixed | slow app and chart issues | |
-| 18 | 4 | Angel one application mein kitne stock holding mein hai vah figure dekhna chahie Aisa new update lai ye sir. | Features and design | mixed | stock holding figure view | |
-| 19 | 5 | thank you for solving my issue 👍🏻 | Customer support | praise | issue solved | |
-| 20 | 1 | not good app | General / other | complaint | not good app | |
-| 21 | 5 | all thinks are nice except the features of fixed limits on buying of shares of one company 222 only is not good reast is okay | Features and design | mixed | fixed buying limits | |
-| 22 | 4 | at the time buy -sale stop loss option not show | Orders and execution | complaint | stop loss option missing | |
-| 23 | 5 | Nice angel one aap treding on | Features and design | praise | nice trading app | |
-| 24 | 5 | Undoubtedly, Angel One is a very old and trustworthy app, but I have a small suggestion. It would be great if the app's Portfolio tab could be made a bit mor... | Features and design | mixed | portfolio tab design | |
-| 25 | 2 | Too much Push notifications... Really frustrating. Why too much push notifications regarding Loan offers, sell without TPIN, mutual funds? ... Worst experien... | Features and design | complaint | too much push notifications | |
-| 26 | 4 | Excellent Trading Platform | General / other | praise | excellent trading platform | |
-| 27 | 5 | nice but nothing. | General / other | mixed | nice but nothing | |
-| 28 | 1 | Worst App for Intraday trading, Chatrs never gets loaded | Speed and crashes | complaint | charts not loading | |
-| 29 | 1 | don't refer anyone, they not give any reward for referral | General / other | complaint | no referral reward | |
-| 30 | 4 | It's so good | General / other | praise | good app | |
-| 31 | 2 | needs an option of managing multiple demat account | Features and design | complaint | multiple demat accounts | |
-| 32 | 5 | bahut sundar mujhe bahut achha lg rha hai apke sath Sikh rha hu ..... radhe Krishna 🌹 | General / other | praise | good app learning | |
-| 33 | 1 | fraud application, This application settled profit in zero against your trade in profit on expiry so please avoid this application for trading in index option | Orders and execution | complaint | zero profit settlement | |
-| 34 | 1 | high charges compared to other platforms. recommendation especially intraday failed 90% | Charges and fees | complaint | high charges | |
-| 35 | 4 | transaction charge mujhe jyada lgta hai kyo | Charges and fees | complaint | high transaction charge | |
-| 36 | 5 | best app hai groww se | General / other | praise | best app | |
-| 37 | 4 | good 👍👍👍 aap best platform best jankari and marketing | General / other | praise | good platform | |
-| 38 | 5 | we love the application of the angel one app lovely... | General / other | praise | lovely application | |
-| 39 | 3 | removed most traded and high volume option | Features and design | complaint | high volume option | |
-| 40 | 5 | okay 👍 nice 🙂 | General / other | praise | nice app | |
-| 41 | 1 | Delivery charges for small quantity makes trade difficult for small investors. | Charges and fees | complaint | high delivery charges | |
-| 42 | 5 | As an active trader and long-term investor on the Angel One platform, I am writing to request the restoration of the Sector Heatmap feature. Over the past fe... | Features and design | mixed | missing sector heatmap feature | |
-| 43 | 1 | Poor application. though the user interface is friendly..it lags and delays release of payment. This application is designed with lot of glitches.. they fetc... | Withdrawals and payments | complaint | payment release delay | |
-| 44 | 1 | very slow process | Speed and crashes | complaint | very slow process | |
-| 45 | 4 | can we have analyze for positions at the same place where we have option chain currently I have to place going into the options section whis is not ui friendly | Features and design | mixed | position analyze ui | |
-| 46 | 5 | best aap for trading | General / other | praise | best app for trading | |
-| 47 | 5 | Your app is very good but there is a problem, after selling the item, if you purchase it again then it gets carried forward in the same, carry forward should... | Orders and execution | mixed | carry forward issue | |
-| 48 | 3 | chart opening problem | Features and design | complaint | chart opening problem | |
-| 49 | 1 | sir aap ka 2017 se app use kar rah hu ab aap ka app auto sell kar rah hai or profit chal hai or sell karte hai to auto loss bata rah hai aap ka app hack hai ... | Orders and execution | complaint | auto sell issue | |
-| 50 | 4 | angle one me trade karna aur mutual fund me investment karna bahut asan hai | Mutual funds and SIP | praise | trading and mf investment | |
+| 1 | 1 | very slow chart showing | Speed and crashes | complaint | slow chart loading | |
+| 2 | 5 | Tracks portfolio well | Features and design | praise | portfolio tracking | |
+| 3 | 1 | The biggest drawback of using Angel One is - it has no option to set Stoploss in Amount (Rupees), we can only set Stoploss in points and percentage I request... | Features and design | complaint | stoploss in amount | |
+| 4 | 3 | need simple scalping interface for option trading. like the other brokers are providing | Features and design | complaint | simple scalping interface needed | |
+| 5 | 5 | लय भारी 🤗🤗 | General / other | praise | good app | |
+| 6 | 5 | good aap for treading | General / other | praise | good app for trading | |
+| 7 | 5 | very very nice and perfect 👌 | General / other | praise | perfect app | |
+| 8 | 1 | this aap is too good than other aap | General / other | praise | good app | |
+| 9 | 1 | more lossing with brokerages I want to deleated this app | Charges and fees | complaint | brokerage loss deletion | |
+| 10 | 2 | totally support for FII DII ,not for retailers | Orders and execution | complaint | retailer support | |
+| 11 | 1 | this dec 2026 yout app is not working even after updated .. yout help centre is also not working | Speed and crashes | complaint | app not working | |
+| 12 | 1 | buy or sell percentage add karo | Features and design | complaint | add buy sell percentage | |
+| 13 | 5 | supar angel One | General / other | praise | super angel one | |
+| 14 | 3 | plz ad pinscrp option | Features and design | praise | add pinscrp option | |
+| 15 | 1 | sab se bekar ise badiya to groww app hai | General / other | complaint | worst app | |
+| 16 | 1 | internet rates are very high | Charges and fees | complaint | high interest rates | |
+| 17 | 1 | not working properly | Speed and crashes | complaint | not working properly | |
+| 18 | 5 | plz improve the trading terminal, like auto set SL tp every trade | Orders and execution | mixed | auto stop loss take profit | |
+| 19 | 5 | best application for share market | General / other | praise | best application | |
+| 20 | 1 | I can't open symball that i tap on , wrong symball opens... whyyy ? | Orders and execution | complaint | wrong symbol opens | |
+| 21 | 1 | chart iq nhi he | Features and design | complaint | chart iq missing | |
+| 22 | 1 | Really worst service from Angel one nowadays. If u guys call from this app. It is not connected to customer care and they are won't give proper answer blindl... | Customer support | complaint | poor customer support service | |
+| 23 | 1 | not good apps , isme Sirf time waste or paseo ko fassa kar rakhna h isse acha ap ghar me lao wo thik h | General / other | complaint | waste of time | |
+| 24 | 2 | Crashing on Samsung Galaxy Tab S10 Lite | Speed and crashes | complaint | crashing on tablet | |
+| 25 | 1 | chor hai, hum ne 169 per silver mini 162000 ka ce liya tha 184. pahuch or application ne sell nhi karne diya jab wo premium 26 hua tho sell ho gya 😭 Bhaut lo... | Orders and execution | complaint | sell order blocked | |
+| 26 | 5 | very Great 👍 | General / other | praise | great app | |
+| 27 | 1 | very poor payment system | Withdrawals and payments | complaint | poor payment system | |
+| 28 | 4 | Please provide basket feature for commodity options trading. | Features and design | complaint | missing basket feature | |
+| 29 | 3 | removed most traded and high volume option | Features and design | complaint | high volume option | |
+| 30 | 1 | adding stock in watch list during market hours takes years to load many of the trade missed and loss incurred loading charts Also takes lot of time | Speed and crashes | complaint | slow watchlist and chart loading | |
+| 31 | 1 | extra trade charge | Charges and fees | complaint | extra trade charge | |
+| 32 | 4 | amazing, best UI and UX , easy to use , dam good , rotate and touch the cloud 🌨️ ( who knows - knows ) | Features and design | praise | best ui and ux | |
+| 33 | 1 | After I logged in, I'm getting a lot of OTPs, even though no one really logged in, and I don't know what the issue is. | Speed and crashes | complaint | unwanted otps on login | |
+| 34 | 1 | No proper trade platform | Orders and execution | complaint | improper trade platform | |
+| 35 | 5 | best app hai groww se | General / other | praise | best app | |
+| 36 | 5 | best app for investing... | General / other | praise | best app for investing | |
+| 37 | 1 | pathetic application it's taking too much glitch and not updates the real time price specially in f&I | Speed and crashes | complaint | glitches and real time price | |
+| 38 | 5 | trading good platform | General / other | praise | good trading platform | |
+| 39 | 5 | This app is best among the other apps. I personally use this app for 4 years and it's really good experience. 👍 | General / other | praise | best app | |
+| 40 | 5 | very nice broker | General / other | praise | very nice broker | |
+| 41 | 2 | investment in bonds is not available on application | Features and design | complaint | bonds investment missing | |
+| 42 | 1 | tab me ye to open bhi nhi ho raha hai , even i tried to login from Google in tab but didn't open only for mobile app , company need to work on this | Speed and crashes | complaint | tablet login failure | |
+| 43 | 3 | App needs to be optimised for tablets too. The choice of ordering stocks as per % change in price is not saved till it is changed by user. This is irritating... | Features and design | mixed | tablet optimization and ui | |
+| 44 | 5 | very nice excellent | General / other | praise | very nice app | |
+| 45 | 5 | very nice 👍 | General / other | praise | very nice app | |
+| 46 | 5 | amazing app best among the top stock brokers of india, their refer and earn program is the best | General / other | praise | amazing broker app | |
+| 47 | 1 | AI features not available | AI and new launches | complaint | other ai tool | |
+| 48 | 5 | very good trading app Lowest brokerage services evrything | Charges and fees | praise | lowest brokerage | |
+| 49 | 5 | supar AAP h | General / other | praise | super app | |
+| 50 | 3 | this app was working so much lack plz check what's wrong was it. | Speed and crashes | complaint | app lagging | |

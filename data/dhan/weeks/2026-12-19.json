@@ -1,0 +1,693 @@
+{
+ "app": "dhan",
+ "app_name": "Dhan",
+ "trigger": "schedule",
+ "generated_at": "2026-12-21T09:38:45Z",
+ "fetched": 3773,
+ "new_or_edited": 485,
+ "window": {
+  "start": "2026-12-13",
+  "end": "2026-12-19"
+ },
+ "data_through": "2026-12-19",
+ "topic_window": {
+  "start": "2026-11-22",
+  "end": "2026-12-19"
+ },
+ "summary": {
+  "reviews": 2057,
+  "avg_rating": 4.93,
+  "stars": {
+   "1": 24,
+   "2": 5,
+   "3": 12,
+   "4": 18,
+   "5": 1998
+  },
+  "one_star_share": 0.012,
+  "happy_share": 0.98
+ },
+ "baseline": {
+  "reviews": 1880,
+  "avg_rating": 4.65,
+  "stars": {
+   "1": 122,
+   "2": 25,
+   "3": 21,
+   "4": 62,
+   "5": 1650
+  },
+  "one_star_share": 0.065,
+  "happy_share": 0.911
+ },
+ "days": [
+  {
+   "day": "2026-12-13",
+   "reviews": 198,
+   "avg_rating": 4.97,
+   "stars": {
+    "1": 0,
+    "2": 0,
+    "3": 2,
+    "4": 2,
+    "5": 194
+   },
+   "one_star_share": 0.0,
+   "happy_share": 0.99
+  },
+  {
+   "day": "2026-12-14",
+   "reviews": 207,
+   "avg_rating": 4.91,
+   "stars": {
+    "1": 3,
+    "2": 1,
+    "3": 1,
+    "4": 2,
+    "5": 200
+   },
+   "one_star_share": 0.014,
+   "happy_share": 0.976
+  },
+  {
+   "day": "2026-12-15",
+   "reviews": 138,
+   "avg_rating": 4.81,
+   "stars": {
+    "1": 4,
+    "2": 1,
+    "3": 3,
+    "4": 1,
+    "5": 129
+   },
+   "one_star_share": 0.029,
+   "happy_share": 0.942
+  },
+  {
+   "day": "2026-12-16",
+   "reviews": 522,
+   "avg_rating": 4.9,
+   "stars": {
+    "1": 10,
+    "2": 1,
+    "3": 3,
+    "4": 4,
+    "5": 504
+   },
+   "one_star_share": 0.019,
+   "happy_share": 0.973
+  },
+  {
+   "day": "2026-12-17",
+   "reviews": 348,
+   "avg_rating": 4.97,
+   "stars": {
+    "1": 2,
+    "2": 0,
+    "3": 1,
+    "4": 2,
+    "5": 343
+   },
+   "one_star_share": 0.006,
+   "happy_share": 0.991
+  },
+  {
+   "day": "2026-12-18",
+   "reviews": 489,
+   "avg_rating": 4.93,
+   "stars": {
+    "1": 5,
+    "2": 2,
+    "3": 2,
+    "4": 5,
+    "5": 475
+   },
+   "one_star_share": 0.01,
+   "happy_share": 0.982
+  },
+  {
+   "day": "2026-12-19",
+   "reviews": 155,
+   "avg_rating": 4.99,
+   "stars": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 2,
+    "5": 153
+   },
+   "one_star_share": 0.0,
+   "happy_share": 1.0
+  }
+ ],
+ "unusual_days": [
+  {
+   "day": "2026-12-14",
+   "reviews": 207,
+   "avg_rating": 4.91,
+   "stars": {
+    "1": 3,
+    "2": 1,
+    "3": 1,
+    "4": 2,
+    "5": 200
+   },
+   "one_star_share": 0.014,
+   "happy_share": 0.976,
+   "reasons": [
+    "207 reviews vs usual 63"
+   ]
+  },
+  {
+   "day": "2026-12-16",
+   "reviews": 522,
+   "avg_rating": 4.9,
+   "stars": {
+    "1": 10,
+    "2": 1,
+    "3": 3,
+    "4": 4,
+    "5": 504
+   },
+   "one_star_share": 0.019,
+   "happy_share": 0.973,
+   "reasons": [
+    "522 reviews vs usual 63"
+   ]
+  },
+  {
+   "day": "2026-12-17",
+   "reviews": 348,
+   "avg_rating": 4.97,
+   "stars": {
+    "1": 2,
+    "2": 0,
+    "3": 1,
+    "4": 2,
+    "5": 343
+   },
+   "one_star_share": 0.006,
+   "happy_share": 0.991,
+   "reasons": [
+    "348 reviews vs usual 63"
+   ]
+  },
+  {
+   "day": "2026-12-18",
+   "reviews": 489,
+   "avg_rating": 4.93,
+   "stars": {
+    "1": 5,
+    "2": 2,
+    "3": 2,
+    "4": 5,
+    "5": 475
+   },
+   "one_star_share": 0.01,
+   "happy_share": 0.982,
+   "reasons": [
+    "489 reviews vs usual 63"
+   ]
+  }
+ ],
+ "weekly_trend": [
+  {
+   "week_ending": "2026-11-21",
+   "reviews": 615,
+   "avg_rating": 4.65,
+   "stars": {
+    "1": 44,
+    "2": 3,
+    "3": 6,
+    "4": 17,
+    "5": 545
+   },
+   "one_star_share": 0.072,
+   "happy_share": 0.914
+  },
+  {
+   "week_ending": "2026-11-28",
+   "reviews": 238,
+   "avg_rating": 4.46,
+   "stars": {
+    "1": 22,
+    "2": 8,
+    "3": 5,
+    "4": 6,
+    "5": 197
+   },
+   "one_star_share": 0.092,
+   "happy_share": 0.853
+  },
+  {
+   "week_ending": "2026-12-05",
+   "reviews": 302,
+   "avg_rating": 4.38,
+   "stars": {
+    "1": 36,
+    "2": 6,
+    "3": 4,
+    "4": 17,
+    "5": 239
+   },
+   "one_star_share": 0.119,
+   "happy_share": 0.848
+  },
+  {
+   "week_ending": "2026-12-12",
+   "reviews": 725,
+   "avg_rating": 4.81,
+   "stars": {
+    "1": 20,
+    "2": 8,
+    "3": 6,
+    "4": 22,
+    "5": 669
+   },
+   "one_star_share": 0.028,
+   "happy_share": 0.953
+  },
+  {
+   "week_ending": "2026-12-19",
+   "reviews": 2057,
+   "avg_rating": 4.93,
+   "stars": {
+    "1": 24,
+    "2": 5,
+    "3": 12,
+    "4": 18,
+    "5": 1998
+   },
+   "one_star_share": 0.012,
+   "happy_share": 0.98
+  }
+ ],
+ "with_text": 2000,
+ "signals": {
+  "campaign": {
+   "flag": true,
+   "duplicate_share": 0.224
+  },
+  "replies": {
+   "reviews": 120,
+   "rate": 0.858,
+   "median_hours": 55.0
+  },
+  "rivals": [
+   {
+    "rival": "groww",
+    "name": "Groww",
+    "reviews": 4,
+    "switching": 0,
+    "quotes": [
+     {
+      "text": "Why can't you send statements via email within few minutes while Groww does the same within few seconds? Very bad experience. Also very poor user interface for US stocks.",
+      "stars": 1,
+      "day": "2026-12-03"
+     }
+    ]
+   },
+   {
+    "rival": "zerodha",
+    "name": "Zerodha Kite",
+    "reviews": 4,
+    "switching": 2,
+    "quotes": [
+     {
+      "text": "maximum Zerodha user will shift to DHAN , if you do one Update- change chart by one click fron same watchlist ,,as Kite app... I wish we will see the update soon ,",
+      "stars": 2,
+      "day": "2026-12-03"
+     }
+    ]
+   },
+   {
+    "rival": "upstox",
+    "name": "Upstox",
+    "reviews": 1,
+    "switching": 0,
+    "quotes": [
+     {
+      "text": "kya aapki aape sahi upstox k jese ai analysis or jeera cotton or usdinr me trade hota h",
+      "stars": 1,
+      "day": "2026-12-03"
+     }
+    ]
+   }
+  ]
+ },
+ "ai": {
+  "status": "ok",
+  "models": [
+   "gemini/gemini-2.5-flash"
+  ],
+  "coverage": {
+   "labelled": 624,
+   "eligible": 624
+  },
+  "sample": {
+   "eligible": 2700,
+   "picked": 624,
+   "sampled": true
+  },
+  "other_share": 0.132,
+  "headline": "Users want simpler layouts, faster withdrawals, and better charting and order execution controls.",
+  "categories": [
+   {
+    "key": "kyc",
+    "name": "Account opening and KYC",
+    "mentions": 3,
+    "complaints": 3,
+    "praise": 0,
+    "complaint_share": 0.079,
+    "happy_complaints": 0,
+    "rating_drag": null,
+    "topics": []
+   },
+   {
+    "key": "speed",
+    "name": "Speed and crashes",
+    "mentions": 7,
+    "complaints": 2,
+    "praise": 5,
+    "complaint_share": 0.053,
+    "happy_complaints": 0,
+    "rating_drag": 0.01,
+    "topics": []
+   },
+   {
+    "key": "orders",
+    "name": "Orders and execution",
+    "mentions": 32,
+    "complaints": 4,
+    "praise": 28,
+    "complaint_share": 0.105,
+    "happy_complaints": 0,
+    "rating_drag": 0.019,
+    "topics": [
+     {
+      "topic": "order execution",
+      "count": 2
+     }
+    ],
+    "quote": {
+     "text": "I cancelled my order at night but they execute it in morning without any update. Totally fraud company. Not giving my payment as also I request sebi to fine them.",
+     "stars": 1,
+     "day": "2026-12-07"
+    },
+    "summary": "Users experience unexpected order executions, pending trade issues, and trouble activating segments.",
+    "idea": "Improve order execution reliability and make segment activation flows work smoothly."
+   },
+   {
+    "key": "charges",
+    "name": "Charges and fees",
+    "mentions": 8,
+    "complaints": 2,
+    "praise": 6,
+    "complaint_share": 0.053,
+    "happy_complaints": 0,
+    "rating_drag": 0.01,
+    "topics": []
+   },
+   {
+    "key": "payments",
+    "name": "Withdrawals and payments",
+    "mentions": 7,
+    "complaints": 6,
+    "praise": 1,
+    "complaint_share": 0.158,
+    "happy_complaints": 1,
+    "rating_drag": 0.03,
+    "topics": [
+     {
+      "topic": "withdrawal delay",
+      "count": 3
+     }
+    ],
+    "quote": {
+     "text": "Their service is terrible. They do not process payment withdrawals on time. They cause a lot of trouble when it comes to transferring payments.",
+     "stars": 1,
+     "day": "2026-12-12"
+    },
+    "summary": "Users face severe delays and complicated steps when trying to withdraw their funds.",
+    "idea": "Streamline the withdrawal process to enable faster payouts and clearer button placement."
+   },
+   {
+    "key": "support",
+    "name": "Customer support",
+    "mentions": 3,
+    "complaints": 3,
+    "praise": 0,
+    "complaint_share": 0.079,
+    "happy_complaints": 1,
+    "rating_drag": null,
+    "topics": []
+   },
+   {
+    "key": "mf",
+    "name": "Mutual funds and SIP",
+    "mentions": 14,
+    "complaints": 0,
+    "praise": 14,
+    "complaint_share": 0.0,
+    "happy_complaints": 0,
+    "rating_drag": -0.002,
+    "topics": []
+   },
+   {
+    "key": "design",
+    "name": "Features and design",
+    "mentions": 516,
+    "complaints": 13,
+    "praise": 503,
+    "complaint_share": 0.342,
+    "happy_complaints": 5,
+    "rating_drag": -0.679,
+    "topics": [],
+    "quote": {
+     "text": "Please add an option to draw a completely straight line on the chart in the mobile app.",
+     "stars": 5,
+     "day": "2026-12-10"
+    },
+    "summary": "Users report cluttered interfaces, complex menus, missing chart indicators, and unclear options chain markers.",
+    "idea": "Simplify the interface layout and add requested chart indicators and option chain labels."
+   },
+   {
+    "key": "launches",
+    "name": "AI and new launches",
+    "mentions": 12,
+    "complaints": 0,
+    "praise": 12,
+    "complaint_share": 0.0,
+    "happy_complaints": 0,
+    "rating_drag": -0.003,
+    "topics": []
+   },
+   {
+    "key": "other",
+    "name": "General / other",
+    "mentions": 22,
+    "complaints": 5,
+    "praise": 17,
+    "complaint_share": 0.132,
+    "happy_complaints": 0,
+    "rating_drag": 0.025,
+    "topics": []
+   }
+  ],
+  "top_pains": [
+   {
+    "key": "design",
+    "name": "Features and design",
+    "mentions": 516,
+    "complaints": 13,
+    "praise": 503,
+    "complaint_share": 0.342,
+    "happy_complaints": 5,
+    "rating_drag": -0.679,
+    "topics": [],
+    "quote": {
+     "text": "Please add an option to draw a completely straight line on the chart in the mobile app.",
+     "stars": 5,
+     "day": "2026-12-10"
+    },
+    "summary": "Users report cluttered interfaces, complex menus, missing chart indicators, and unclear options chain markers.",
+    "idea": "Simplify the interface layout and add requested chart indicators and option chain labels."
+   },
+   {
+    "key": "payments",
+    "name": "Withdrawals and payments",
+    "mentions": 7,
+    "complaints": 6,
+    "praise": 1,
+    "complaint_share": 0.158,
+    "happy_complaints": 1,
+    "rating_drag": 0.03,
+    "topics": [
+     {
+      "topic": "withdrawal delay",
+      "count": 3
+     }
+    ],
+    "quote": {
+     "text": "Their service is terrible. They do not process payment withdrawals on time. They cause a lot of trouble when it comes to transferring payments.",
+     "stars": 1,
+     "day": "2026-12-12"
+    },
+    "summary": "Users face severe delays and complicated steps when trying to withdraw their funds.",
+    "idea": "Streamline the withdrawal process to enable faster payouts and clearer button placement."
+   },
+   {
+    "key": "orders",
+    "name": "Orders and execution",
+    "mentions": 32,
+    "complaints": 4,
+    "praise": 28,
+    "complaint_share": 0.105,
+    "happy_complaints": 0,
+    "rating_drag": 0.019,
+    "topics": [
+     {
+      "topic": "order execution",
+      "count": 2
+     }
+    ],
+    "quote": {
+     "text": "I cancelled my order at night but they execute it in morning without any update. Totally fraud company. Not giving my payment as also I request sebi to fine them.",
+     "stars": 1,
+     "day": "2026-12-07"
+    },
+    "summary": "Users experience unexpected order executions, pending trade issues, and trouble activating segments.",
+    "idea": "Improve order execution reliability and make segment activation flows work smoothly."
+   }
+  ],
+  "launches": [
+   {
+    "name": "Fuzz",
+    "mentions": 0,
+    "praise": 0,
+    "complaints": 0
+   },
+   {
+    "name": "TradingCharts",
+    "mentions": 1,
+    "praise": 1,
+    "complaints": 0
+   },
+   {
+    "name": "other ai tool",
+    "mentions": 11,
+    "praise": 11,
+    "complaints": 0
+   }
+  ],
+  "spike": {
+   "day": "2026-12-18",
+   "label": "Fri 18 Dec",
+   "reasons": [
+    "489 reviews vs usual 63"
+   ],
+   "top_categories": [
+    {
+     "name": "Features and design",
+     "complaints": 3
+    },
+    {
+     "name": "Withdrawals and payments",
+     "complaints": 1
+    }
+   ],
+   "summary": "Users reported missing purchase dates in reports, withdrawal cancellation issues, and requested capital limit controls."
+  },
+  "ideas": [
+   {
+    "title": "Clean Up User Interface",
+    "why": "Reduce clutter and simplify navigation so traders can find features faster."
+   },
+   {
+    "title": "Speed Up Fund Withdrawals",
+    "why": "Ensure quick payout processing to resolve major user frustration and complaints."
+   },
+   {
+    "title": "Add Daily Capital Limits",
+    "why": "Help traders control risk by capping daily intraday and options usage."
+   }
+  ]
+ },
+ "category_trend": {
+  "weeks": [
+   "2026-12-19"
+  ],
+  "rows": [
+   {
+    "key": "kyc",
+    "name": "Account opening and KYC",
+    "shares": [
+     0.079
+    ]
+   },
+   {
+    "key": "speed",
+    "name": "Speed and crashes",
+    "shares": [
+     0.053
+    ]
+   },
+   {
+    "key": "orders",
+    "name": "Orders and execution",
+    "shares": [
+     0.105
+    ]
+   },
+   {
+    "key": "charges",
+    "name": "Charges and fees",
+    "shares": [
+     0.053
+    ]
+   },
+   {
+    "key": "payments",
+    "name": "Withdrawals and payments",
+    "shares": [
+     0.158
+    ]
+   },
+   {
+    "key": "support",
+    "name": "Customer support",
+    "shares": [
+     0.079
+    ]
+   },
+   {
+    "key": "mf",
+    "name": "Mutual funds and SIP",
+    "shares": [
+     0.0
+    ]
+   },
+   {
+    "key": "design",
+    "name": "Features and design",
+    "shares": [
+     0.342
+    ]
+   },
+   {
+    "key": "launches",
+    "name": "AI and new launches",
+    "shares": [
+     0.0
+    ]
+   },
+   {
+    "key": "other",
+    "name": "General / other",
+    "shares": [
+     0.132
+    ]
+   }
+  ]
+ }
+}

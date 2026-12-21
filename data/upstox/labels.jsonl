@@ -44,8 +44,10 @@
 {"id": "32caad3e5af3db3a", "h": "9da1dc1634", "category": "charges", "feeling": "complaint", "topic": "high bank linking charges", "model": "gemini/gemini-2.5-flash"}
 {"id": "3412c20432f26689", "h": "5cf7eff50c", "category": "design", "feeling": "praise", "topic": "neat screen arrangement", "model": "gemini/gemini-2.5-flash"}
 {"id": "3586570caeeac86b", "h": "c0a2bc92b6", "category": "design", "feeling": "complaint", "topic": "annoying ads", "model": "groq/openai/gpt-oss-120b"}
+{"id": "361f640878d30ecd", "h": "c08a9d8ca1", "category": "design", "feeling": "praise", "topic": "learning and trading platform", "model": "gemini/gemini-2.5-flash"}
 {"id": "366e25b63375c2f8", "h": "17e2848586", "category": "design", "feeling": "complaint", "topic": "complicated ui after update", "model": "gemini/gemini-2.5-flash"}
 {"id": "37e6d6a5e3eb4799", "h": "deb06c092a", "category": "charges", "feeling": "complaint", "topic": "negative balance", "model": "gemini/gemini-2.5-flash"}
+{"id": "3bd254c191e5faf6", "h": "fa562ee635", "category": "other", "feeling": "complaint", "topic": "bad app experience", "model": "gemini/gemini-2.5-flash"}
 {"id": "3c8d37cf15a8ed9b", "h": "8c9a239eee", "category": "support", "feeling": "complaint", "topic": "connect support team", "model": "gemini/gemini-2.5-flash-lite"}
 {"id": "3d75c181a0e7e718", "h": "0aed1fc3e7", "category": "design", "feeling": "praise", "topic": "request orb indicator", "model": "gemini/gemini-2.5-flash"}
 {"id": "412791b128f7740b", "h": "b8d4461b91", "category": "orders", "feeling": "complaint", "topic": "margin facility order rejection", "model": "gemini/gemini-2.5-flash"}
@@ -57,6 +59,7 @@
 {"id": "47b66cfb546fae61", "h": "fd1bc385c1", "category": "charges", "feeling": "complaint", "topic": "high amc and overcharging", "model": "gemini/gemini-2.5-flash"}
 {"id": "4815832029bd8208", "h": "856e606907", "category": "speed", "feeling": "complaint", "topic": "app slow", "model": "gemini/gemini-2.5-flash-lite"}
 {"id": "484e7d82b68455dd", "h": "b75f59de14", "category": "charges", "feeling": "complaint", "topic": "amc charges", "model": "gemini/gemini-2.5-flash-lite"}
+{"id": "4bff0c1f94e12fc3", "h": "4e60511fe0", "category": "other", "feeling": "praise", "topic": "good app experience", "model": "gemini/gemini-2.5-flash"}
 {"id": "50663608884e0822", "h": "d6bffca125", "category": "charges", "feeling": "complaint", "topic": "high and hidden charges", "model": "gemini/gemini-2.5-flash"}
 {"id": "508a3218f21a8b38", "h": "341b458733", "category": "design", "feeling": "praise", "topic": "useful features", "model": "gemini/gemini-2.5-flash"}
 {"id": "5192567cf6029b57", "h": "a5f31c6d47", "category": "design", "feeling": "complaint", "topic": "missing weekly timeframe", "model": "gemini/gemini-2.5-flash"}
@@ -171,6 +174,7 @@
 {"id": "d8bf4ad0e049aafa", "h": "d3f2aefcb8", "category": "charges", "feeling": "complaint", "topic": "hidden charges and referral", "model": "gemini/gemini-2.5-flash"}
 {"id": "d9c31fa744f8ccdf", "h": "370d9b023b", "category": "design", "feeling": "praise", "topic": "market research and study", "model": "gemini/gemini-2.5-flash"}
 {"id": "da9bd5a3ce3bc51b", "h": "bfdaf94d12", "category": "other", "feeling": "complaint", "topic": "spam calls and data leak", "model": "gemini/gemini-2.5-flash"}
+{"id": "dccd8393c3a2590d", "h": "62ecbb1432", "category": "payments", "feeling": "complaint", "topic": "withdrawal delay", "model": "gemini/gemini-2.5-flash"}
 {"id": "ded36e25746e5c42", "h": "cac0453379", "category": "design", "feeling": "praise", "topic": "nice app design", "model": "gemini/gemini-2.5-flash"}
 {"id": "e28385576296ec61", "h": "99a70bd004", "category": "orders", "feeling": "complaint", "topic": "intraday auction execution", "model": "gemini/gemini-2.5-flash"}
 {"id": "e2f2ea85af83f6a7", "h": "e2b2f61ab0", "category": "support", "feeling": "complaint", "topic": "referral reward issue", "model": "gemini/gemini-2.5-flash"}

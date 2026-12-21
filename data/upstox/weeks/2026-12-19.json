@@ -1,0 +1,616 @@
+{
+ "app": "upstox",
+ "app_name": "Upstox",
+ "trigger": "schedule",
+ "generated_at": "2026-12-21T09:38:07Z",
+ "fetched": 47,
+ "new_or_edited": 19,
+ "window": {
+  "start": "2026-12-13",
+  "end": "2026-12-19"
+ },
+ "data_through": "2026-12-19",
+ "topic_window": {
+  "start": "2026-11-22",
+  "end": "2026-12-19"
+ },
+ "summary": {
+  "reviews": 104,
+  "avg_rating": 3.74,
+  "stars": {
+   "1": 26,
+   "2": 5,
+   "3": 1,
+   "4": 10,
+   "5": 62
+  },
+  "one_star_share": 0.25,
+  "happy_share": 0.692
+ },
+ "baseline": {
+  "reviews": 291,
+  "avg_rating": 3.24,
+  "stars": {
+   "1": 106,
+   "2": 11,
+   "3": 12,
+   "4": 31,
+   "5": 131
+  },
+  "one_star_share": 0.364,
+  "happy_share": 0.557
+ },
+ "days": [
+  {
+   "day": "2026-12-13",
+   "reviews": 6,
+   "avg_rating": 4.0,
+   "stars": {
+    "1": 1,
+    "2": 0,
+    "3": 0,
+    "4": 2,
+    "5": 3
+   },
+   "one_star_share": 0.167,
+   "happy_share": 0.833
+  },
+  {
+   "day": "2026-12-14",
+   "reviews": 10,
+   "avg_rating": 4.2,
+   "stars": {
+    "1": 2,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 8
+   },
+   "one_star_share": 0.2,
+   "happy_share": 0.8
+  },
+  {
+   "day": "2026-12-15",
+   "reviews": 10,
+   "avg_rating": 2.1,
+   "stars": {
+    "1": 6,
+    "2": 1,
+    "3": 0,
+    "4": 2,
+    "5": 1
+   },
+   "one_star_share": 0.6,
+   "happy_share": 0.3
+  },
+  {
+   "day": "2026-12-16",
+   "reviews": 21,
+   "avg_rating": 4.24,
+   "stars": {
+    "1": 3,
+    "2": 1,
+    "3": 0,
+    "4": 1,
+    "5": 16
+   },
+   "one_star_share": 0.143,
+   "happy_share": 0.81
+  },
+  {
+   "day": "2026-12-17",
+   "reviews": 24,
+   "avg_rating": 4.17,
+   "stars": {
+    "1": 4,
+    "2": 1,
+    "3": 0,
+    "4": 1,
+    "5": 18
+   },
+   "one_star_share": 0.167,
+   "happy_share": 0.792
+  },
+  {
+   "day": "2026-12-18",
+   "reviews": 22,
+   "avg_rating": 3.0,
+   "stars": {
+    "1": 9,
+    "2": 1,
+    "3": 1,
+    "4": 3,
+    "5": 8
+   },
+   "one_star_share": 0.409,
+   "happy_share": 0.5
+  },
+  {
+   "day": "2026-12-19",
+   "reviews": 11,
+   "avg_rating": 4.27,
+   "stars": {
+    "1": 1,
+    "2": 1,
+    "3": 0,
+    "4": 1,
+    "5": 8
+   },
+   "one_star_share": 0.091,
+   "happy_share": 0.818
+  }
+ ],
+ "unusual_days": [],
+ "weekly_trend": [
+  {
+   "week_ending": "2026-11-21",
+   "reviews": 80,
+   "avg_rating": 3.3,
+   "stars": {
+    "1": 27,
+    "2": 4,
+    "3": 4,
+    "4": 8,
+    "5": 37
+   },
+   "one_star_share": 0.338,
+   "happy_share": 0.562
+  },
+  {
+   "week_ending": "2026-11-28",
+   "reviews": 72,
+   "avg_rating": 3.1,
+   "stars": {
+    "1": 29,
+    "2": 2,
+    "3": 4,
+    "4": 7,
+    "5": 30
+   },
+   "one_star_share": 0.403,
+   "happy_share": 0.514
+  },
+  {
+   "week_ending": "2026-12-05",
+   "reviews": 72,
+   "avg_rating": 3.57,
+   "stars": {
+    "1": 21,
+    "2": 2,
+    "3": 3,
+    "4": 7,
+    "5": 39
+   },
+   "one_star_share": 0.292,
+   "happy_share": 0.639
+  },
+  {
+   "week_ending": "2026-12-12",
+   "reviews": 67,
+   "avg_rating": 2.97,
+   "stars": {
+    "1": 29,
+    "2": 3,
+    "3": 1,
+    "4": 9,
+    "5": 25
+   },
+   "one_star_share": 0.433,
+   "happy_share": 0.507
+  },
+  {
+   "week_ending": "2026-12-19",
+   "reviews": 104,
+   "avg_rating": 3.74,
+   "stars": {
+    "1": 26,
+    "2": 5,
+    "3": 1,
+    "4": 10,
+    "5": 62
+   },
+   "one_star_share": 0.25,
+   "happy_share": 0.692
+  }
+ ],
+ "with_text": 59,
+ "signals": {
+  "campaign": {
+   "flag": false,
+   "duplicate_share": 0.0
+  },
+  "replies": {
+   "reviews": 100,
+   "rate": 0.98,
+   "median_hours": 0.2
+  },
+  "rivals": [
+   {
+    "rival": "groww",
+    "name": "Groww",
+    "reviews": 2,
+    "switching": 0,
+    "quotes": []
+   },
+   {
+    "rival": "zerodha",
+    "name": "Zerodha Kite",
+    "reviews": 2,
+    "switching": 1,
+    "quotes": [
+     {
+      "text": "high brokerages on equity delivery purchase compare to zerodha. so I request to upstox team to set the brokerages chages nil on equity delivery purchase like zerodha",
+      "stars": 1,
+      "day": "2026-12-04"
+     }
+    ]
+   },
+   {
+    "rival": "angelone",
+    "name": "Angel One",
+    "reviews": 1,
+    "switching": 0,
+    "quotes": [
+     {
+      "text": "very bad app - hard to use, hard to find commodity current value, confusing app angel one is much better in this area but angel does not show real time data faster and slow",
+      "stars": 1,
+      "day": "2026-12-12"
+     }
+    ]
+   },
+   {
+    "rival": "dhan",
+    "name": "Dhan",
+    "reviews": 1,
+    "switching": 0,
+    "quotes": [
+     {
+      "text": "Tradingview charts on your Platform r very very OLD pls check FYERS,DHAN & GROW for TRADINGVIEW charts",
+      "stars": 4,
+      "day": "2026-12-16"
+     }
+    ]
+   }
+  ]
+ },
+ "ai": {
+  "status": "ok",
+  "models": [
+   "gemini/gemini-2.5-flash"
+  ],
+  "coverage": {
+   "labelled": 194,
+   "eligible": 194
+  },
+  "sample": {
+   "eligible": 194,
+   "picked": 194,
+   "sampled": false
+  },
+  "other_share": 0.119,
+  "headline": "Recent updates caused frustration due to complex user interfaces, unexpected fee deductions, and app crashes during trading hours.",
+  "categories": [
+   {
+    "key": "kyc",
+    "name": "Account opening and KYC",
+    "mentions": 4,
+    "complaints": 3,
+    "praise": 1,
+    "complaint_share": 0.022,
+    "happy_complaints": 0,
+    "rating_drag": null,
+    "topics": []
+   },
+   {
+    "key": "speed",
+    "name": "Speed and crashes",
+    "mentions": 21,
+    "complaints": 21,
+    "praise": 0,
+    "complaint_share": 0.157,
+    "happy_complaints": 5,
+    "rating_drag": 0.087,
+    "topics": [],
+    "quote": {
+     "text": "what you have done in your latest update, us stock is not working properly. make it hot fix about your functionality",
+     "stars": 1,
+     "day": "2026-12-08"
+    },
+    "summary": "Traders experience frequent app hangs, loading failures on charts, and connection errors during market hours.",
+    "idea": "Optimize app stability and fix chart loading bugs to prevent execution delays."
+   },
+   {
+    "key": "orders",
+    "name": "Orders and execution",
+    "mentions": 12,
+    "complaints": 11,
+    "praise": 1,
+    "complaint_share": 0.082,
+    "happy_complaints": 2,
+    "rating_drag": 0.056,
+    "topics": []
+   },
+   {
+    "key": "charges",
+    "name": "Charges and fees",
+    "mentions": 23,
+    "complaints": 23,
+    "praise": 0,
+    "complaint_share": 0.172,
+    "happy_complaints": 1,
+    "rating_drag": 0.214,
+    "topics": [
+     {
+      "topic": "high brokerage charges",
+      "count": 2
+     },
+     {
+      "topic": "amc charges",
+      "count": 2
+     }
+    ],
+    "quote": {
+     "text": "worst and worst app brokerage is too high please don't install this app",
+     "stars": 1,
+     "day": "2026-12-01"
+    },
+    "summary": "Customers express deep concern over high brokerage fees, hidden costs, and unexpected maintenance or DP charges.",
+    "idea": "Display clear fee breakdowns before every transaction and update the tariff sheet transparency."
+   },
+   {
+    "key": "payments",
+    "name": "Withdrawals and payments",
+    "mentions": 13,
+    "complaints": 11,
+    "praise": 2,
+    "complaint_share": 0.082,
+    "happy_complaints": 0,
+    "rating_drag": 0.072,
+    "topics": [
+     {
+      "topic": "withdrawal delay",
+      "count": 2
+     }
+    ]
+   },
+   {
+    "key": "support",
+    "name": "Customer support",
+    "mentions": 10,
+    "complaints": 10,
+    "praise": 0,
+    "complaint_share": 0.075,
+    "happy_complaints": 0,
+    "rating_drag": 0.091,
+    "topics": [
+     {
+      "topic": "poor customer support",
+      "count": 2
+     }
+    ]
+   },
+   {
+    "key": "mf",
+    "name": "Mutual funds and SIP",
+    "mentions": 3,
+    "complaints": 3,
+    "praise": 0,
+    "complaint_share": 0.022,
+    "happy_complaints": 1,
+    "rating_drag": null,
+    "topics": []
+   },
+   {
+    "key": "design",
+    "name": "Features and design",
+    "mentions": 59,
+    "complaints": 35,
+    "praise": 24,
+    "complaint_share": 0.261,
+    "happy_complaints": 13,
+    "rating_drag": -0.287,
+    "topics": [],
+    "quote": {
+     "text": "Why does this app keep evolving backwards, with every update you downgrade what was good. First UI, now changed the GTT orders to pathetic process.",
+     "stars": 1,
+     "day": "2026-12-18"
+    },
+    "summary": "Users struggle with complicated layout updates, especially regarding order placement screens and the option chain interface.",
+    "idea": "Roll back confusing interface changes and provide an option to use classic views."
+   },
+   {
+    "key": "launches",
+    "name": "AI and new launches",
+    "mentions": 1,
+    "complaints": 1,
+    "praise": 0,
+    "complaint_share": 0.007,
+    "happy_complaints": 0,
+    "rating_drag": null,
+    "topics": []
+   },
+   {
+    "key": "other",
+    "name": "General / other",
+    "mentions": 48,
+    "complaints": 16,
+    "praise": 32,
+    "complaint_share": 0.119,
+    "happy_complaints": 3,
+    "rating_drag": -0.364,
+    "topics": []
+   }
+  ],
+  "top_pains": [
+   {
+    "key": "design",
+    "name": "Features and design",
+    "mentions": 59,
+    "complaints": 35,
+    "praise": 24,
+    "complaint_share": 0.261,
+    "happy_complaints": 13,
+    "rating_drag": -0.287,
+    "topics": [],
+    "quote": {
+     "text": "Why does this app keep evolving backwards, with every update you downgrade what was good. First UI, now changed the GTT orders to pathetic process.",
+     "stars": 1,
+     "day": "2026-12-18"
+    },
+    "summary": "Users struggle with complicated layout updates, especially regarding order placement screens and the option chain interface.",
+    "idea": "Roll back confusing interface changes and provide an option to use classic views."
+   },
+   {
+    "key": "charges",
+    "name": "Charges and fees",
+    "mentions": 23,
+    "complaints": 23,
+    "praise": 0,
+    "complaint_share": 0.172,
+    "happy_complaints": 1,
+    "rating_drag": 0.214,
+    "topics": [
+     {
+      "topic": "high brokerage charges",
+      "count": 2
+     },
+     {
+      "topic": "amc charges",
+      "count": 2
+     }
+    ],
+    "quote": {
+     "text": "worst and worst app brokerage is too high please don't install this app",
+     "stars": 1,
+     "day": "2026-12-01"
+    },
+    "summary": "Customers express deep concern over high brokerage fees, hidden costs, and unexpected maintenance or DP charges.",
+    "idea": "Display clear fee breakdowns before every transaction and update the tariff sheet transparency."
+   },
+   {
+    "key": "speed",
+    "name": "Speed and crashes",
+    "mentions": 21,
+    "complaints": 21,
+    "praise": 0,
+    "complaint_share": 0.157,
+    "happy_complaints": 5,
+    "rating_drag": 0.087,
+    "topics": [],
+    "quote": {
+     "text": "what you have done in your latest update, us stock is not working properly. make it hot fix about your functionality",
+     "stars": 1,
+     "day": "2026-12-08"
+    },
+    "summary": "Traders experience frequent app hangs, loading failures on charts, and connection errors during market hours.",
+    "idea": "Optimize app stability and fix chart loading bugs to prevent execution delays."
+   }
+  ],
+  "launches": [
+   {
+    "name": "Trading Copilot",
+    "mentions": 0,
+    "praise": 0,
+    "complaints": 0
+   },
+   {
+    "name": "other ai tool",
+    "mentions": 1,
+    "praise": 0,
+    "complaints": 1
+   }
+  ],
+  "spike": null,
+  "ideas": [
+   {
+    "title": "Introduce Classic View Toggle",
+    "why": "Allow traders to switch back to older, simpler layouts for faster order execution."
+   },
+   {
+    "title": "Transparent Fee Notifications",
+    "why": "Notify users clearly about any upcoming maintenance charges or transaction fees beforehand."
+   },
+   {
+    "title": "Chart Performance Hotfix",
+    "why": "Resolve recurring loading and hanging issues on scalper and desktop charts immediately."
+   }
+  ]
+ },
+ "category_trend": {
+  "weeks": [
+   "2026-12-19"
+  ],
+  "rows": [
+   {
+    "key": "kyc",
+    "name": "Account opening and KYC",
+    "shares": [
+     0.022
+    ]
+   },
+   {
+    "key": "speed",
+    "name": "Speed and crashes",
+    "shares": [
+     0.157
+    ]
+   },
+   {
+    "key": "orders",
+    "name": "Orders and execution",
+    "shares": [
+     0.082
+    ]
+   },
+   {
+    "key": "charges",
+    "name": "Charges and fees",
+    "shares": [
+     0.172
+    ]
+   },
+   {
+    "key": "payments",
+    "name": "Withdrawals and payments",
+    "shares": [
+     0.082
+    ]
+   },
+   {
+    "key": "support",
+    "name": "Customer support",
+    "shares": [
+     0.075
+    ]
+   },
+   {
+    "key": "mf",
+    "name": "Mutual funds and SIP",
+    "shares": [
+     0.022
+    ]
+   },
+   {
+    "key": "design",
+    "name": "Features and design",
+    "shares": [
+     0.261
+    ]
+   },
+   {
+    "key": "launches",
+    "name": "AI and new launches",
+    "shares": [
+     0.007
+    ]
+   },
+   {
+    "key": "other",
+    "name": "General / other",
+    "shares": [
+     0.119
+    ]
+   }
+  ]
+ }
+}

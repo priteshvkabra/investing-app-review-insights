@@ -1,60 +1,46 @@
 {
  "app": "angelone",
  "app_name": "Angel One",
- "trigger": "manual",
- "generated_at": "2026-12-20T10:16:15Z",
- "fetched": 159,
- "new_or_edited": 2,
+ "trigger": "schedule",
+ "generated_at": "2026-12-21T09:36:38Z",
+ "fetched": 213,
+ "new_or_edited": 74,
  "window": {
-  "start": "2026-12-12",
-  "end": "2026-12-18"
+  "start": "2026-12-13",
+  "end": "2026-12-19"
  },
- "data_through": "2026-12-18",
+ "data_through": "2026-12-19",
  "topic_window": {
-  "start": "2026-11-21",
-  "end": "2026-12-18"
+  "start": "2026-11-22",
+  "end": "2026-12-19"
  },
  "summary": {
-  "reviews": 427,
-  "avg_rating": 4.05,
+  "reviews": 451,
+  "avg_rating": 4.11,
   "stars": {
-   "1": 71,
+   "1": 67,
    "2": 15,
-   "3": 13,
-   "4": 50,
-   "5": 278
+   "3": 18,
+   "4": 52,
+   "5": 299
   },
-  "one_star_share": 0.166,
-  "happy_share": 0.768
+  "one_star_share": 0.149,
+  "happy_share": 0.778
  },
  "baseline": {
-  "reviews": 1320,
+  "reviews": 1330,
   "avg_rating": 3.85,
   "stars": {
-   "1": 264,
-   "2": 44,
-   "3": 85,
+   "1": 268,
+   "2": 45,
+   "3": 82,
    "4": 154,
-   "5": 773
+   "5": 781
   },
-  "one_star_share": 0.2,
-  "happy_share": 0.702
+  "one_star_share": 0.202,
+  "happy_share": 0.703
  },
  "days": [
-  {
-   "day": "2026-12-12",
-   "reviews": 39,
-   "avg_rating": 3.77,
-   "stars": {
-    "1": 9,
-    "2": 2,
-    "3": 1,
-    "4": 4,
-    "5": 23
-   },
-   "one_star_share": 0.231,
-   "happy_share": 0.692
-  },
   {
    "day": "2026-12-13",
    "reviews": 32,
@@ -138,6 +124,20 @@
    },
    "one_star_share": 0.143,
    "happy_share": 0.798
+  },
+  {
+   "day": "2026-12-19",
+   "reviews": 63,
+   "avg_rating": 4.3,
+   "stars": {
+    "1": 5,
+    "2": 2,
+    "3": 6,
+    "4": 6,
+    "5": 44
+   },
+   "one_star_share": 0.079,
+   "happy_share": 0.794
   }
  ],
  "unusual_days": [
@@ -178,70 +178,84 @@
  ],
  "weekly_trend": [
   {
-   "week_ending": "2026-11-27",
-   "reviews": 349,
-   "avg_rating": 3.91,
+   "week_ending": "2026-11-21",
+   "reviews": 296,
+   "avg_rating": 3.76,
    "stars": {
-    "1": 63,
-    "2": 14,
-    "3": 20,
-    "4": 48,
-    "5": 204
+    "1": 67,
+    "2": 12,
+    "3": 15,
+    "4": 33,
+    "5": 169
    },
-   "one_star_share": 0.181,
-   "happy_share": 0.722
+   "one_star_share": 0.226,
+   "happy_share": 0.682
   },
   {
-   "week_ending": "2026-12-04",
-   "reviews": 345,
+   "week_ending": "2026-11-28",
+   "reviews": 355,
+   "avg_rating": 3.95,
+   "stars": {
+    "1": 62,
+    "2": 12,
+    "3": 22,
+    "4": 43,
+    "5": 216
+   },
+   "one_star_share": 0.175,
+   "happy_share": 0.73
+  },
+  {
+   "week_ending": "2026-12-05",
+   "reviews": 347,
    "avg_rating": 3.89,
    "stars": {
-    "1": 71,
+    "1": 70,
     "2": 7,
-    "3": 20,
-    "4": 37,
-    "5": 210
+    "3": 22,
+    "4": 40,
+    "5": 208
    },
-   "one_star_share": 0.206,
-   "happy_share": 0.716
+   "one_star_share": 0.202,
+   "happy_share": 0.715
   },
   {
-   "week_ending": "2026-12-11",
-   "reviews": 338,
-   "avg_rating": 3.81,
+   "week_ending": "2026-12-12",
+   "reviews": 332,
+   "avg_rating": 3.79,
    "stars": {
-    "1": 68,
-    "2": 13,
-    "3": 26,
+    "1": 69,
+    "2": 14,
+    "3": 23,
     "4": 38,
-    "5": 193
+    "5": 188
    },
-   "one_star_share": 0.201,
-   "happy_share": 0.683
+   "one_star_share": 0.208,
+   "happy_share": 0.681
   },
   {
-   "week_ending": "2026-12-18",
-   "reviews": 427,
-   "avg_rating": 4.05,
+   "week_ending": "2026-12-19",
+   "reviews": 451,
+   "avg_rating": 4.11,
    "stars": {
-    "1": 71,
+    "1": 67,
     "2": 15,
-    "3": 13,
-    "4": 50,
-    "5": 278
+    "3": 18,
+    "4": 52,
+    "5": 299
    },
-   "one_star_share": 0.166,
-   "happy_share": 0.768
+   "one_star_share": 0.149,
+   "happy_share": 0.778
   }
  ],
- "with_text": 179,
+ "with_text": 180,
  "signals": {
   "campaign": {
    "flag": false,
    "duplicate_share": 0.0
   },
   "replies": {
-   "reviews": 276,
+   "reviews": 280,
    "rate": 1.0,
    "median_hours": 0.2
   },
@@ -285,9 +299,15 @@
    {
     "rival": "upstox",
     "name": "Upstox",
-    "reviews": 1,
+    "reviews": 2,
     "switching": 0,
-    "quotes": []
+    "quotes": [
+     {
+      "text": "sabse ghatiya application baat baat pe negative main jata hai aur deposit amount bhi minus krta hai kuch time baad ghatiya application iss 100x upstox better hai sabse ghatiya application hai",
+      "stars": 1,
+      "day": "2026-12-19"
+     }
+    ]
    },
    {
     "rival": "dhan",
@@ -310,16 +330,16 @@
    "gemini/gemini-2.5-flash"
   ],
   "coverage": {
-   "labelled": 551,
-   "eligible": 551
+   "labelled": 549,
+   "eligible": 549
   },
   "sample": {
-   "eligible": 551,
-   "picked": 551,
+   "eligible": 549,
+   "picked": 549,
    "sampled": false
   },
-  "other_share": 0.107,
-  "headline": "Users face severe app slowdowns during high volatility, alongside rising brokerage fees and tablet optimization issues.",
+  "other_share": 0.103,
+  "headline": "Users face severe lag, high charges, and missing tablet support, requiring urgent performance and fee fixes.",
   "categories": [
    {
     "key": "kyc",
@@ -338,20 +358,20 @@
     "mentions": 99,
     "complaints": 91,
     "praise": 8,
-    "complaint_share": 0.278,
+    "complaint_share": 0.283,
     "happy_complaints": 6,
-    "rating_drag": 0.261,
+    "rating_drag": 0.271,
     "topics": [
-     {
-      "topic": "app not opening",
-      "count": 2
-     },
      {
       "topic": "app crashes on tablet",
       "count": 2
      },
      {
       "topic": "crashes on startup",
+      "count": 2
+     },
+     {
+      "topic": "app not working on tablet",
       "count": 2
      }
     ],
@@ -360,8 +380,8 @@
      "stars": 2,
      "day": "2026-12-08"
     },
-    "summary": "Users report freezing apps and delayed order execution during high market volatility, causing financial losses.",
-    "idea": "Optimize order execution speed and fix critical app freezing bugs during peak trading hours."
+    "summary": "App lagging and crashing during high market volatility causes traders severe financial losses.",
+    "idea": "Optimize charting speed and backend processing to prevent order execution delays."
    },
    {
     "key": "orders",
@@ -369,20 +389,20 @@
     "mentions": 37,
     "complaints": 32,
     "praise": 5,
-    "complaint_share": 0.098,
+    "complaint_share": 0.1,
     "happy_complaints": 6,
-    "rating_drag": 0.052,
+    "rating_drag": 0.055,
     "topics": []
    },
    {
     "key": "charges",
     "name": "Charges and fees",
-    "mentions": 56,
-    "complaints": 54,
+    "mentions": 55,
+    "complaints": 53,
     "praise": 2,
     "complaint_share": 0.165,
     "happy_complaints": 6,
-    "rating_drag": 0.148,
+    "rating_drag": 0.149,
     "topics": [
      {
       "topic": "high brokerage charges",
@@ -402,29 +422,29 @@
      "stars": 1,
      "day": "2026-12-08"
     },
-    "summary": "Customers complain about exorbitant delivery brokerage fees, hidden costs, and unexpected charges on transactions.",
-    "idea": "Simplify fee transparency and revise delivery brokerage structures to retain long term investors."
+    "summary": "Traders complain about exorbitant delivery fees, hidden costs, and unexpected brokerage deductions.",
+    "idea": "Display a transparent fee breakdown before order placement."
    },
    {
     "key": "payments",
     "name": "Withdrawals and payments",
     "mentions": 15,
-    "complaints": 11,
-    "praise": 4,
-    "complaint_share": 0.034,
+    "complaints": 10,
+    "praise": 5,
+    "complaint_share": 0.031,
     "happy_complaints": 1,
-    "rating_drag": 0.02,
+    "rating_drag": 0.014,
     "topics": []
    },
    {
     "key": "support",
     "name": "Customer support",
-    "mentions": 24,
-    "complaints": 20,
+    "mentions": 23,
+    "complaints": 19,
     "praise": 4,
-    "complaint_share": 0.061,
-    "happy_complaints": 3,
-    "rating_drag": 0.041,
+    "complaint_share": 0.059,
+    "happy_complaints": 2,
+    "rating_drag": 0.045,
     "topics": [
      {
       "topic": "poor customer service",
@@ -435,31 +455,31 @@
    {
     "key": "mf",
     "name": "Mutual funds and SIP",
-    "mentions": 5,
+    "mentions": 6,
     "complaints": 3,
-    "praise": 2,
+    "praise": 3,
     "complaint_share": 0.009,
     "happy_complaints": 1,
-    "rating_drag": -0.007,
+    "rating_drag": -0.011,
     "topics": []
    },
    {
     "key": "design",
     "name": "Features and design",
-    "mentions": 123,
-    "complaints": 75,
-    "praise": 48,
-    "complaint_share": 0.229,
+    "mentions": 121,
+    "complaints": 74,
+    "praise": 47,
+    "complaint_share": 0.231,
     "happy_complaints": 18,
-    "rating_drag": -0.089,
+    "rating_drag": -0.085,
     "topics": [],
     "quote": {
      "text": "Please provide basket feature for commodity options trading.",
      "stars": 4,
      "day": "2026-12-16"
     },
-    "summary": "Traders struggle with removed features, poor tablet layouts, excessive notifications, and missing chart indicators.",
-    "idea": "Redesign tablet layouts, restore top gainers lists, and reduce intrusive promotional push notifications."
+    "summary": "Users struggle with tablet compatibility bugs, intrusive notifications, and missing watchlist tools.",
+    "idea": "Adapt layout elements for tablets and remember user sorting choices."
    },
    {
     "key": "launches",
@@ -480,20 +500,20 @@
    {
     "key": "other",
     "name": "General / other",
-    "mentions": 183,
-    "complaints": 35,
-    "praise": 148,
-    "complaint_share": 0.107,
+    "mentions": 184,
+    "complaints": 33,
+    "praise": 151,
+    "complaint_share": 0.103,
     "happy_complaints": 4,
-    "rating_drag": -0.57,
+    "rating_drag": -0.585,
     "topics": [
-     {
-      "topic": "bad app",
-      "count": 3
-     },
      {
       "topic": "worst app",
       "count": 3
+     },
+     {
+      "topic": "bad app",
+      "count": 2
      },
      {
       "topic": "very bad app",
@@ -509,20 +529,20 @@
     "mentions": 99,
     "complaints": 91,
     "praise": 8,
-    "complaint_share": 0.278,
+    "complaint_share": 0.283,
     "happy_complaints": 6,
-    "rating_drag": 0.261,
+    "rating_drag": 0.271,
     "topics": [
-     {
-      "topic": "app not opening",
-      "count": 2
-     },
      {
       "topic": "app crashes on tablet",
       "count": 2
      },
      {
       "topic": "crashes on startup",
+      "count": 2
+     },
+     {
+      "topic": "app not working on tablet",
       "count": 2
      }
     ],
@@ -531,36 +551,36 @@
      "stars": 2,
      "day": "2026-12-08"
     },
-    "summary": "Users report freezing apps and delayed order execution during high market volatility, causing financial losses.",
-    "idea": "Optimize order execution speed and fix critical app freezing bugs during peak trading hours."
+    "summary": "App lagging and crashing during high market volatility causes traders severe financial losses.",
+    "idea": "Optimize charting speed and backend processing to prevent order execution delays."
    },
    {
     "key": "design",
     "name": "Features and design",
-    "mentions": 123,
-    "complaints": 75,
-    "praise": 48,
-    "complaint_share": 0.229,
+    "mentions": 121,
+    "complaints": 74,
+    "praise": 47,
+    "complaint_share": 0.231,
     "happy_complaints": 18,
-    "rating_drag": -0.089,
+    "rating_drag": -0.085,
     "topics": [],
     "quote": {
      "text": "Please provide basket feature for commodity options trading.",
      "stars": 4,
      "day": "2026-12-16"
     },
-    "summary": "Traders struggle with removed features, poor tablet layouts, excessive notifications, and missing chart indicators.",
-    "idea": "Redesign tablet layouts, restore top gainers lists, and reduce intrusive promotional push notifications."
+    "summary": "Users struggle with tablet compatibility bugs, intrusive notifications, and missing watchlist tools.",
+    "idea": "Adapt layout elements for tablets and remember user sorting choices."
    },
    {
     "key": "charges",
     "name": "Charges and fees",
-    "mentions": 56,
-    "complaints": 54,
+    "mentions": 55,
+    "complaints": 53,
     "praise": 2,
     "complaint_share": 0.165,
     "happy_complaints": 6,
-    "rating_drag": 0.148,
+    "rating_drag": 0.149,
     "topics": [
      {
       "topic": "high brokerage charges",
@@ -580,8 +600,8 @@
      "stars": 1,
      "day": "2026-12-08"
     },
-    "summary": "Customers complain about exorbitant delivery brokerage fees, hidden costs, and unexpected charges on transactions.",
-    "idea": "Simplify fee transparency and revise delivery brokerage structures to retain long term investors."
+    "summary": "Traders complain about exorbitant delivery fees, hidden costs, and unexpected brokerage deductions.",
+    "idea": "Display a transparent fee breakdown before order placement."
    }
   ],
   "launches": [
@@ -614,26 +634,26 @@
      "complaints": 3
     }
    ],
-   "summary": "Users experienced severe trading delays, stuck loan disbursements, and app failures accompanied by excessive advertisements."
+   "summary": "Users on the unusual day reported total app freezes, stuck loan disbursements, and excessive advertisements."
   },
   "ideas": [
    {
-    "title": "Enhance High Volatility Order Stability",
-    "why": "Prevent app freezes so traders can exit positions quickly without losing money."
-   },
-   {
-    "title": "Optimize Tablet Trading Experience",
-    "why": "Fix frequent crashes and display bugs specifically reported on tablet devices."
+    "title": "Enhance Real-time Performance",
+    "why": "Fix critical app freezes and slow chart loading to protect traders from losses."
    },
    {
     "title": "Revamp Fee Transparency",
-    "why": "Clearly display all transaction charges upfront to rebuild trust among retail investors."
+    "why": "Clearly show all applicable delivery and brokerage charges to rebuild user trust."
+   },
+   {
+    "title": "Improve Tablet Experience",
+    "why": "Fix tablet crashes and layout bugs to support large screen device users."
    }
   ]
  },
  "category_trend": {
   "weeks": [
-   "2026-12-18"
+   "2026-12-19"
   ],
   "rows": [
    {
@@ -647,14 +667,14 @@
     "key": "speed",
     "name": "Speed and crashes",
     "shares": [
-     0.278
+     0.283
     ]
    },
    {
     "key": "orders",
     "name": "Orders and execution",
     "shares": [
-     0.098
+     0.1
     ]
    },
    {
@@ -668,14 +688,14 @@
     "key": "payments",
     "name": "Withdrawals and payments",
     "shares": [
-     0.034
+     0.031
     ]
    },
    {
     "key": "support",
     "name": "Customer support",
     "shares": [
-     0.061
+     0.059
     ]
    },
    {
@@ -689,7 +709,7 @@
     "key": "design",
     "name": "Features and design",
     "shares": [
-     0.229
+     0.231
     ]
    },
    {
@@ -703,7 +723,7 @@
     "key": "other",
     "name": "General / other",
     "shares": [
-     0.107
+     0.103
     ]
    }
   ]
