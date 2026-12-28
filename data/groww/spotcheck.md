@@ -1,58 +1,58 @@
 # Category spot check: Groww
 
-50 random reviews from the week to 2026-12-19. Mark each row right or wrong; the target is at least 45 of 50.
+50 random reviews from the week to 2026-12-26. Mark each row right or wrong; the target is at least 45 of 50.
 
-Stability: labelling the same 50 reviews again gave the same category for 44 of 50.
+Stability: labelling the same 50 reviews again gave the same category for 40 of 50.
 
 | # | Stars | Review | Category | Feeling | Topic | Right? |
 |---|---|---|---|---|---|---|
-| 1 | 5 | very best app | General / other | praise | very best app | |
-| 2 | 2 | Samaj se der bhali pop bug which is reducing my login pace and going through with sebi norm to login with tpin prior taking execution is reducing investor pa... | Speed and crashes | complaint | pop up reducing pace | |
-| 3 | 5 | very nice 🙂 platform. | General / other | praise | nice platform | |
-| 4 | 5 | Nice and Simple interface 👍 | Features and design | praise | simple interface | |
-| 5 | 5 | very very best app . trading best app | General / other | praise | good overall | |
-| 6 | 5 | very useful this platform | General / other | praise | very useful platform | |
-| 7 | 5 | ट्रांसफर बहुत जल्दी होता है बहुत अच्छा | Withdrawals and payments | praise | fast money transfer | |
-| 8 | 5 | trust worthy app | General / other | praise | trustworthy app | |
-| 9 | 5 | the best of best | General / other | praise | best of best | |
-| 10 | 5 | easy and safe..my favourite app grow 🪴 | General / other | praise | good overall | |
-| 11 | 1 | pls never use this plateform for investments | General / other | complaint | bad platform | |
-| 12 | 5 | this is goodapp | General / other | praise | good app | |
-| 13 | 5 | when using mobile data it don't work in wifi.after reinstall when using wifi data then note opening mobile data.again and again need to reinstall the app ple... | Speed and crashes | complaint | wifi and mobile data issue | |
-| 14 | 5 | good app for investing one of the best in the industry and I have loved to their family. | General / other | praise | good investing app | |
-| 15 | 5 | groww is the best for investment in mutual funds and stocks and trading | Mutual funds and SIP | praise | mutual funds | |
-| 16 | 5 | so easy nice app👌 | Features and design | praise | nice and easy | |
-| 17 | 4 | Search tab and watchlists for US Stocks isn't present like how there is for Indian stocks. Can you add these features too? Otherwise the app is doing well, b... | Features and design | mixed | missing us stocks features | |
-| 18 | 5 | goo app with stock technicals and news .. best for any stage trader whether you are a beginner and expert | Features and design | praise | stock technicals and news | |
-| 19 | 5 | excellent 👌 0 | General / other | praise | excellent app | |
-| 20 | 1 | my data this broker leaking | General / other | complaint | data leak | |
-| 21 | 5 | best platform for mutual fund | Mutual funds and SIP | praise | best platform for mutual fund | |
-| 22 | 3 | Bug blocking Minor Account registration: On the "Proof of Minor's DOB" screen inside the in-app Digio WebView, tapping "Upload from files" does nothing - the... | Account opening and KYC | complaint | minor account registration bug | |
-| 23 | 1 | very very bad app | General / other | complaint | very bad app | |
-| 24 | 5 | please launch experience centres and touch points in solapur | Features and design | mixed | touch points request | |
-| 25 | 5 | very nice ☺️ I like it | General / other | praise | nice app | |
-| 26 | 5 | It is very easy to use groww and I like its interface very much... I just have one request, developers please add layout facility. | Features and design | mixed | add layout facility | |
-| 27 | 5 | best stock market app | General / other | praise | best stock market app | |
-| 28 | 5 | very good app for treding and sip | Mutual funds and SIP | praise | good for trading and sip | |
-| 29 | 5 | I like you groww | General / other | praise | likes groww | |
-| 30 | 1 | very laggy even for IQOO 15 if you have a better app than this please choose that | Speed and crashes | complaint | app laggy | |
-| 31 | 4 | I've been using Groww for more than 2 years and genuinely love its interface. However, removing the option to switch between family members' (brother/sister)... | Features and design | mixed | family switch removal | |
-| 32 | 5 | one of the best app for investing no Account Mantnancr Charges isliye mujhe best laga | Charges and fees | praise | no account maintenance charges | |
-| 33 | 1 | Groww app is downloading but not installing in my phone.i tried to fix the problem by clearing cache data and checking storage.my phone has storage but app i... | Speed and crashes | complaint | app not installing | |
-| 34 | 5 | User friendly App | Features and design | praise | user friendly app | |
-| 35 | 3 | Though the app has been easy to navigate however it was been crashing a lot recently and I haven't been able to access for 3 days now. please look into it. | Speed and crashes | complaint | crashing a lot | |
-| 36 | 4 | Chart ko aur improve Karen upstox or Sahi ki tarah | Features and design | mixed | improve charts | |
-| 37 | 2 | its not working so many times I tried why? | Speed and crashes | complaint | not working | |
-| 38 | 5 | learn with groww | General / other | praise | learn with groww | |
-| 39 | 3 | Hi Groww Team, I've been using the Family Account feature to manage my brother's and sister's accounts, but in the recent update the relationship options "Br... | Features and design | complaint | missing family relationship options | |
-| 40 | 3 | app interface aur jyada behtar hona chahie my opening | Features and design | mixed | improve interface | |
-| 41 | 5 | to good 💯 | General / other | praise | too good | |
-| 42 | 5 | easy to get | Features and design | praise | easy to use | |
-| 43 | 5 | good and first | Speed and crashes | praise | fast app | |
-| 44 | 4 | Goos interface... Easy to use... | Features and design | praise | easy interface | |
-| 45 | 5 | good experience specially on mutual funds | Mutual funds and SIP | praise | good mutual funds | |
-| 46 | 1 | do not clik on loan option. it will redirect to five loan application which is fraud. after taking all kyc documents and financial data they will provide not... | General / other | complaint | fraud loan | |
-| 47 | 1 | worst application last one month 5 minutes chart 📉📈 not available in stock | Features and design | complaint | missing 5 minute chart | |
-| 48 | 5 | ye app bhut mast hai | General / other | praise | very great app | |
-| 49 | 1 | kindly improve UI and UX design | Features and design | complaint | improve ui and ux | |
-| 50 | 2 | grow app wallet money 💰 is missing in this app | Withdrawals and payments | complaint | missing wallet | |
+| 1 | 5 | 2022 best app | General / other | praise | best app | |
+| 2 | 1 | this is waste app...profit giving 10 % loss giving 30% ...scam with profit..there is NO geniune trading...check with F & O trading | Orders and execution | complaint | fno trading losses | |
+| 3 | 1 | charge jyada hai | Charges and fees | complaint | charges are too high | |
+| 4 | 5 | I have been use the app since three years. UI is very simple no issue | Features and design | praise | simple ui | |
+| 5 | 1 | it doesn't allow to take buy some options 😭 | Orders and execution | complaint | cannot buy options | |
+| 6 | 5 | best the best | General / other | praise | best app | |
+| 7 | 5 | good and easy | Features and design | praise | easy interface | |
+| 8 | 4 | The recent updates, historical XIRR tracking, and portfolio customisation options are fantastic! Two suggestions: Please add an option to remember the select... | Features and design | mixed | portfolio customisation | |
+| 9 | 5 | excellent app easy to operate | Features and design | praise | easy operation | |
+| 10 | 2 | I would like to share my feedback regarding Groww. The app sometimes responds slowly, and during F&O, orders are not executed at the expected price while ent... | Orders and execution | mixed | execution delay in f&o | |
+| 11 | 1 | angel one is more better than groww, angel give refferal rewards More than 2000 and refferal rewards is zero. | General / other | complaint | low referral rewards | |
+| 12 | 5 | Experience Just Like a Wow | General / other | praise | wow experience | |
+| 13 | 5 | I started investing let's see how is it | General / other | praise | general praise | |
+| 14 | 2 | suddenly why did you change your policy I can't use my brother's account in my device?? | Account opening and KYC | complaint | device account policy | |
+| 15 | 1 | not working properly always hand when do trading. 😡 use other app if you want smooth experience.... otherwise as you wish 👍 | Speed and crashes | complaint | app hanging during trading | |
+| 16 | 5 | great experience, support is perfect and their charges are transparent, though there are better options in the market in terms of charges but groww stand out... | Customer support | praise | good support | |
+| 17 | 5 | bahut hi sunder | General / other | praise | good experience | |
+| 18 | 3 | Hi Groww Team, I've been using the Family Account feature to manage my brother's and sister's accounts, but in the recent update the relationship options "Br... | Features and design | complaint | missing family relationship options | |
+| 19 | 5 | very good app for trade share market. | General / other | praise | good trading app | |
+| 20 | 2 | note use is apps | General / other | complaint | vague complaint | |
+| 21 | 4 | खुप छान सोप पध्दतीने वापरता येते का यात Bit coin Shar 100 गुंतवणूक सुविधा निर्माण व्हावी ही विनंती आहे | Features and design | praise | easy to use | |
+| 22 | 4 | Dear team kindly add brother option if possible in add family feature . | Features and design | mixed | add family feature option | |
+| 23 | 5 | great place to invest. | General / other | praise | great place to invest | |
+| 24 | 5 | Very easy and simple methard translations and withdraws | Withdrawals and payments | praise | easy transactions and withdrawals | |
+| 25 | 5 | so easy to operate | Features and design | praise | easy to operate | |
+| 26 | 4 | good sugession, right way and quick response | Customer support | praise | quick response | |
+| 27 | 5 | Groww is a great investment app. I have a humble request: Please add a simple Halal / Shariah-compliant filter for stocks and mutual funds. Many Muslim inves... | Features and design | mixed | halal filter request | |
+| 28 | 5 | I think work more in chart please... | Features and design | mixed | chart improvement | |
+| 29 | 3 | to buy the US stocks, forex conversion is only permitted to some banks I have Union Bank SBI none of them are not allowed yet | AI and new launches | complaint | us stocks | |
+| 30 | 5 | trusted and easy to use 👍 | Features and design | praise | easy to use | |
+| 31 | 5 | good very good | General / other | praise | very good | |
+| 32 | 1 | Worst trading experience ever! Groww's pathetic F&O execution system, irresponsible support and unacceptable grievance handling have cost me money. THREE sep... | Orders and execution | complaint | f and o execution system | |
+| 33 | 1 | Why can't we add a brother or sister in the switch option? I don't like this. Groww should give this option as my brother is ready to share his portfolio. | Features and design | complaint | missing family portfolio switch option | |
+| 34 | 5 | one of the best app for investors. | General / other | praise | best app for investors | |
+| 35 | 5 | Market Leadership (Pros): Groww has become India’s #1 stockbroker in terms of active clients, surpassing Zerodha. It holds a massive market share, particular... | General / other | praise | good overall | |
+| 36 | 5 | Good app for trading | General / other | praise | good for trading | |
+| 37 | 5 | easy to invest | General / other | praise | easy to invest | |
+| 38 | 5 | savings best app..!! | General / other | praise | savings best app | |
+| 39 | 1 | country 's no 1 Daku | General / other | complaint | negative feedback | |
+| 40 | 1 | Though the features are good but bugs are too many. Groww needs to hire better QA engineers. | Speed and crashes | complaint | too many bugs | |
+| 41 | 1 | so much confusioning aap | Features and design | complaint | confusing app | |
+| 42 | 5 | Good App for Stock with Accurate information | General / other | praise | accurate stock info | |
+| 43 | 5 | good UI with fast response, and the order placing also good. charges slightly reduce or stay even if other broker increases theirs l | Orders and execution | praise | good order execution and fees | |
+| 44 | 5 | easy to trade with this | Features and design | praise | easy trading | |
+| 45 | 1 | my data this broker leaking | General / other | complaint | data leak | |
+| 46 | 5 | The app makes investment details very easy to understand, and its user-friendly interface makes handling investments simple and convenient. Excellent experie... | Features and design | praise | easy to understand interface | |
+| 47 | 5 | i think is a very grateful trading app f | General / other | praise | trading app | |
+| 48 | 5 | thank you Groww | General / other | praise | thank you groww | |
+| 49 | 5 | Very Good App I Will Always Trade In This App | Orders and execution | praise | good trading app | |
+| 50 | 5 | best of trediing | Orders and execution | praise | best for trading | |

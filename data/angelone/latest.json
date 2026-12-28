@@ -2,180 +2,145 @@
  "app": "angelone",
  "app_name": "Angel One",
  "trigger": "schedule",
- "generated_at": "2026-12-21T09:36:38Z",
- "fetched": 213,
- "new_or_edited": 74,
+ "generated_at": "2026-12-28T10:20:24Z",
+ "fetched": 574,
+ "new_or_edited": 467,
  "window": {
-  "start": "2026-12-13",
-  "end": "2026-12-19"
+  "start": "2026-12-20",
+  "end": "2026-12-26"
  },
- "data_through": "2026-12-19",
+ "data_through": "2026-12-26",
  "topic_window": {
-  "start": "2026-11-22",
-  "end": "2026-12-19"
+  "start": "2026-11-29",
+  "end": "2026-12-26"
  },
  "summary": {
-  "reviews": 451,
-  "avg_rating": 4.11,
+  "reviews": 441,
+  "avg_rating": 4.1,
   "stars": {
-   "1": 67,
-   "2": 15,
-   "3": 18,
-   "4": 52,
-   "5": 299
+   "1": 61,
+   "2": 12,
+   "3": 30,
+   "4": 58,
+   "5": 280
   },
-  "one_star_share": 0.149,
-  "happy_share": 0.778
+  "one_star_share": 0.138,
+  "happy_share": 0.766
  },
  "baseline": {
-  "reviews": 1330,
-  "avg_rating": 3.85,
+  "reviews": 1483,
+  "avg_rating": 3.95,
   "stars": {
-   "1": 268,
-   "2": 45,
-   "3": 82,
-   "4": 154,
-   "5": 781
+   "1": 267,
+   "2": 48,
+   "3": 85,
+   "4": 172,
+   "5": 911
   },
-  "one_star_share": 0.202,
-  "happy_share": 0.703
+  "one_star_share": 0.18,
+  "happy_share": 0.73
  },
  "days": [
   {
-   "day": "2026-12-13",
-   "reviews": 32,
-   "avg_rating": 4.34,
+   "day": "2026-12-20",
+   "reviews": 52,
+   "avg_rating": 4.27,
    "stars": {
-    "1": 3,
-    "2": 2,
-    "3": 1,
-    "4": 1,
-    "5": 25
-   },
-   "one_star_share": 0.094,
-   "happy_share": 0.812
-  },
-  {
-   "day": "2026-12-14",
-   "reviews": 58,
-   "avg_rating": 3.88,
-   "stars": {
-    "1": 13,
-    "2": 1,
-    "3": 2,
-    "4": 6,
-    "5": 36
-   },
-   "one_star_share": 0.224,
-   "happy_share": 0.724
-  },
-  {
-   "day": "2026-12-15",
-   "reviews": 84,
-   "avg_rating": 4.4,
-   "stars": {
-    "1": 10,
+    "1": 5,
     "2": 0,
-    "3": 0,
+    "3": 4,
     "4": 10,
-    "5": 64
+    "5": 33
    },
-   "one_star_share": 0.119,
-   "happy_share": 0.881
+   "one_star_share": 0.096,
+   "happy_share": 0.827
   },
   {
-   "day": "2026-12-16",
-   "reviews": 60,
-   "avg_rating": 3.83,
-   "stars": {
-    "1": 11,
-    "2": 5,
-    "3": 1,
-    "4": 9,
-    "5": 34
-   },
-   "one_star_share": 0.183,
-   "happy_share": 0.717
-  },
-  {
-   "day": "2026-12-17",
+   "day": "2026-12-21",
    "reviews": 70,
-   "avg_rating": 3.89,
+   "avg_rating": 4.23,
    "stars": {
-    "1": 13,
+    "1": 9,
+    "2": 1,
+    "3": 3,
+    "4": 9,
+    "5": 48
+   },
+   "one_star_share": 0.129,
+   "happy_share": 0.814
+  },
+  {
+   "day": "2026-12-22",
+   "reviews": 76,
+   "avg_rating": 3.97,
+   "stars": {
+    "1": 14,
+    "2": 1,
+    "3": 7,
+    "4": 5,
+    "5": 49
+   },
+   "one_star_share": 0.184,
+   "happy_share": 0.711
+  },
+  {
+   "day": "2026-12-23",
+   "reviews": 68,
+   "avg_rating": 4.03,
+   "stars": {
+    "1": 8,
+    "2": 5,
+    "3": 4,
+    "4": 11,
+    "5": 40
+   },
+   "one_star_share": 0.118,
+   "happy_share": 0.75
+  },
+  {
+   "day": "2026-12-24",
+   "reviews": 65,
+   "avg_rating": 3.98,
+   "stars": {
+    "1": 12,
     "2": 2,
-    "3": 6,
+    "3": 2,
     "4": 8,
     "5": 41
    },
-   "one_star_share": 0.186,
-   "happy_share": 0.7
+   "one_star_share": 0.185,
+   "happy_share": 0.754
   },
   {
-   "day": "2026-12-18",
-   "reviews": 84,
-   "avg_rating": 4.13,
+   "day": "2026-12-25",
+   "reviews": 56,
+   "avg_rating": 4.14,
    "stars": {
-    "1": 12,
-    "2": 3,
-    "3": 2,
-    "4": 12,
-    "5": 55
-   },
-   "one_star_share": 0.143,
-   "happy_share": 0.798
-  },
-  {
-   "day": "2026-12-19",
-   "reviews": 63,
-   "avg_rating": 4.3,
-   "stars": {
-    "1": 5,
+    "1": 6,
     "2": 2,
-    "3": 6,
-    "4": 6,
-    "5": 44
+    "3": 5,
+    "4": 8,
+    "5": 35
    },
-   "one_star_share": 0.079,
-   "happy_share": 0.794
-  }
- ],
- "unusual_days": [
-  {
-   "day": "2026-12-15",
-   "reviews": 84,
-   "avg_rating": 4.4,
-   "stars": {
-    "1": 10,
-    "2": 0,
-    "3": 0,
-    "4": 10,
-    "5": 64
-   },
-   "one_star_share": 0.119,
-   "happy_share": 0.881,
-   "reasons": [
-    "84 reviews vs usual 51"
-   ]
+   "one_star_share": 0.107,
+   "happy_share": 0.768
   },
   {
-   "day": "2026-12-18",
-   "reviews": 84,
-   "avg_rating": 4.13,
+   "day": "2026-12-26",
+   "reviews": 54,
+   "avg_rating": 4.11,
    "stars": {
-    "1": 12,
-    "2": 3,
-    "3": 2,
-    "4": 12,
-    "5": 55
+    "1": 7,
+    "2": 1,
+    "3": 5,
+    "4": 7,
+    "5": 34
    },
-   "one_star_share": 0.143,
-   "happy_share": 0.798,
-   "reasons": [
-    "84 reviews vs usual 51"
-   ]
+   "one_star_share": 0.13,
+   "happy_share": 0.759
   }
  ],
+ "unusual_days": [],
  "weekly_trend": [
   {
    "week_ending": "2026-11-21",
@@ -235,48 +200,51 @@
   },
   {
    "week_ending": "2026-12-19",
-   "reviews": 451,
-   "avg_rating": 4.11,
+   "reviews": 449,
+   "avg_rating": 4.12,
    "stars": {
-    "1": 67,
+    "1": 66,
     "2": 15,
     "3": 18,
-    "4": 52,
+    "4": 51,
     "5": 299
    },
-   "one_star_share": 0.149,
-   "happy_share": 0.778
+   "one_star_share": 0.147,
+   "happy_share": 0.78
+  },
+  {
+   "week_ending": "2026-12-26",
+   "reviews": 441,
+   "avg_rating": 4.1,
+   "stars": {
+    "1": 61,
+    "2": 12,
+    "3": 30,
+    "4": 58,
+    "5": 280
+   },
+   "one_star_share": 0.138,
+   "happy_share": 0.766
   }
  ],
- "with_text": 180,
+ "with_text": 148,
  "signals": {
   "campaign": {
    "flag": false,
    "duplicate_share": 0.0
   },
   "replies": {
-   "reviews": 280,
+   "reviews": 285,
    "rate": 1.0,
-   "median_hours": 0.2
+   "median_hours": 0.1
   },
   "rivals": [
    {
     "rival": "groww",
     "name": "Groww",
     "reviews": 4,
-    "switching": 0,
-    "quotes": [
-     {
-      "text": "sab se bekar ise badiya to groww app hai",
-      "stars": 1,
-      "day": "2026-12-07"
-     },
-     {
-      "text": "app need drastically change slow charts loading difficult to understand navigation you have to see new apps like sahi lemon they are very simple and fast. or better provide new app like groww",
-      "stars": 1,
-      "day": "2026-11-27"
-     }
-    ]
+    "switching": 1,
+    "quotes": []
    },
    {
     "rival": "zerodha",
@@ -327,47 +295,48 @@
  "ai": {
   "status": "ok",
   "models": [
-   "gemini/gemini-2.5-flash"
+   "gemini/gemini-2.5-flash",
+   "groq/openai/gpt-oss-120b"
   ],
   "coverage": {
-   "labelled": 549,
-   "eligible": 549
+   "labelled": 554,
+   "eligible": 554
   },
   "sample": {
-   "eligible": 549,
-   "picked": 549,
+   "eligible": 554,
+   "picked": 554,
    "sampled": false
   },
-  "other_share": 0.103,
-  "headline": "Users face severe lag, high charges, and missing tablet support, requiring urgent performance and fee fixes.",
+  "other_share": 0.124,
+  "headline": "Users report frustrating app slowness during active trading, missing features, and high brokerage fees affecting profitability.",
   "categories": [
    {
     "key": "kyc",
     "name": "Account opening and KYC",
-    "mentions": 6,
+    "mentions": 7,
     "complaints": 4,
-    "praise": 2,
-    "complaint_share": 0.012,
+    "praise": 3,
+    "complaint_share": 0.013,
     "happy_complaints": 0,
-    "rating_drag": 0.004,
+    "rating_drag": 0.005,
     "topics": []
    },
    {
     "key": "speed",
     "name": "Speed and crashes",
-    "mentions": 99,
+    "mentions": 97,
     "complaints": 91,
-    "praise": 8,
-    "complaint_share": 0.283,
+    "praise": 6,
+    "complaint_share": 0.296,
     "happy_complaints": 6,
-    "rating_drag": 0.271,
+    "rating_drag": 0.286,
     "topics": [
      {
-      "topic": "app crashes on tablet",
-      "count": 2
+      "topic": "app not working",
+      "count": 5
      },
      {
-      "topic": "crashes on startup",
+      "topic": "app not opening",
       "count": 2
      },
      {
@@ -380,37 +349,42 @@
      "stars": 2,
      "day": "2026-12-08"
     },
-    "summary": "App lagging and crashing during high market volatility causes traders severe financial losses.",
-    "idea": "Optimize charting speed and backend processing to prevent order execution delays."
+    "summary": "Traders face severe app freezing, chart lags, and slow loading times during crucial market movements.",
+    "idea": "Optimize chart rendering speed and resolve app hanging issues during market hours."
    },
    {
     "key": "orders",
     "name": "Orders and execution",
-    "mentions": 37,
-    "complaints": 32,
-    "praise": 5,
-    "complaint_share": 0.1,
+    "mentions": 32,
+    "complaints": 28,
+    "praise": 4,
+    "complaint_share": 0.091,
     "happy_complaints": 6,
-    "rating_drag": 0.055,
-    "topics": []
+    "rating_drag": 0.047,
+    "topics": [
+     {
+      "topic": "unable to sell shares",
+      "count": 2
+     }
+    ]
    },
    {
     "key": "charges",
     "name": "Charges and fees",
-    "mentions": 55,
-    "complaints": 53,
-    "praise": 2,
-    "complaint_share": 0.165,
-    "happy_complaints": 6,
-    "rating_drag": 0.149,
+    "mentions": 47,
+    "complaints": 44,
+    "praise": 3,
+    "complaint_share": 0.143,
+    "happy_complaints": 5,
+    "rating_drag": 0.127,
     "topics": [
      {
-      "topic": "high brokerage charges",
-      "count": 8
+      "topic": "high charges",
+      "count": 5
      },
      {
-      "topic": "high charges",
-      "count": 6
+      "topic": "high brokerage charges",
+      "count": 4
      },
      {
       "topic": "hidden charges",
@@ -418,33 +392,33 @@
      }
     ],
     "quote": {
-     "text": "Would recommend Kite for long term investing as Angel has brokerage charges for delivery orders. Also now they are defaulting to Intraday fir new orders. new scam",
+     "text": "very worst app, this app is very slow, and doesn't have the scalper mode as in sahi app, most important heavy charges, I'm going to close my Angel one account.",
      "stars": 1,
-     "day": "2026-12-08"
+     "day": "2026-12-26"
     },
-    "summary": "Traders complain about exorbitant delivery fees, hidden costs, and unexpected brokerage deductions.",
-    "idea": "Display a transparent fee breakdown before order placement."
+    "summary": "Investors feel burdened by high delivery fees, unexpected deductions, and excessive overall brokerage costs.",
+    "idea": "Review and clearly display all fee structures before order placement."
    },
    {
     "key": "payments",
     "name": "Withdrawals and payments",
-    "mentions": 15,
-    "complaints": 10,
-    "praise": 5,
-    "complaint_share": 0.031,
-    "happy_complaints": 1,
-    "rating_drag": 0.014,
+    "mentions": 18,
+    "complaints": 11,
+    "praise": 7,
+    "complaint_share": 0.036,
+    "happy_complaints": 2,
+    "rating_drag": 0.01,
     "topics": []
    },
    {
     "key": "support",
     "name": "Customer support",
-    "mentions": 23,
-    "complaints": 19,
-    "praise": 4,
-    "complaint_share": 0.059,
-    "happy_complaints": 2,
-    "rating_drag": 0.045,
+    "mentions": 27,
+    "complaints": 20,
+    "praise": 7,
+    "complaint_share": 0.065,
+    "happy_complaints": 1,
+    "rating_drag": 0.051,
     "topics": [
      {
       "topic": "poor customer service",
@@ -455,10 +429,10 @@
    {
     "key": "mf",
     "name": "Mutual funds and SIP",
-    "mentions": 6,
-    "complaints": 3,
+    "mentions": 5,
+    "complaints": 2,
     "praise": 3,
-    "complaint_share": 0.009,
+    "complaint_share": 0.007,
     "happy_complaints": 1,
     "rating_drag": -0.011,
     "topics": []
@@ -466,20 +440,20 @@
    {
     "key": "design",
     "name": "Features and design",
-    "mentions": 121,
-    "complaints": 74,
-    "praise": 47,
-    "complaint_share": 0.231,
-    "happy_complaints": 18,
-    "rating_drag": -0.085,
+    "mentions": 117,
+    "complaints": 67,
+    "praise": 50,
+    "complaint_share": 0.218,
+    "happy_complaints": 15,
+    "rating_drag": -0.079,
     "topics": [],
     "quote": {
-     "text": "Please provide basket feature for commodity options trading.",
-     "stars": 4,
-     "day": "2026-12-16"
+     "text": "i have to calculate overall mtf position size manually. that is not good for traders. we have to take decisions in microseconds.",
+     "stars": 1,
+     "day": "2026-12-04"
     },
-    "summary": "Users struggle with tablet compatibility bugs, intrusive notifications, and missing watchlist tools.",
-    "idea": "Adapt layout elements for tablets and remember user sorting choices."
+    "summary": "Users want better tablet support, more indicators, and easier navigation across portfolios and watchlists.",
+    "idea": "Add trading view style scrolling and persistent sorting choices across sessions."
    },
    {
     "key": "launches",
@@ -487,7 +461,7 @@
     "mentions": 3,
     "complaints": 2,
     "praise": 1,
-    "complaint_share": 0.006,
+    "complaint_share": 0.007,
     "happy_complaints": 1,
     "rating_drag": null,
     "topics": [
@@ -500,24 +474,16 @@
    {
     "key": "other",
     "name": "General / other",
-    "mentions": 184,
-    "complaints": 33,
-    "praise": 151,
-    "complaint_share": 0.103,
-    "happy_complaints": 4,
-    "rating_drag": -0.585,
+    "mentions": 201,
+    "complaints": 38,
+    "praise": 163,
+    "complaint_share": 0.124,
+    "happy_complaints": 5,
+    "rating_drag": -0.604,
     "topics": [
      {
       "topic": "worst app",
-      "count": 3
-     },
-     {
-      "topic": "bad app",
-      "count": 2
-     },
-     {
-      "topic": "very bad app",
-      "count": 2
+      "count": 4
      }
     ]
    }
@@ -526,19 +492,19 @@
    {
     "key": "speed",
     "name": "Speed and crashes",
-    "mentions": 99,
+    "mentions": 97,
     "complaints": 91,
-    "praise": 8,
-    "complaint_share": 0.283,
+    "praise": 6,
+    "complaint_share": 0.296,
     "happy_complaints": 6,
-    "rating_drag": 0.271,
+    "rating_drag": 0.286,
     "topics": [
      {
-      "topic": "app crashes on tablet",
-      "count": 2
+      "topic": "app not working",
+      "count": 5
      },
      {
-      "topic": "crashes on startup",
+      "topic": "app not opening",
       "count": 2
      },
      {
@@ -551,44 +517,44 @@
      "stars": 2,
      "day": "2026-12-08"
     },
-    "summary": "App lagging and crashing during high market volatility causes traders severe financial losses.",
-    "idea": "Optimize charting speed and backend processing to prevent order execution delays."
+    "summary": "Traders face severe app freezing, chart lags, and slow loading times during crucial market movements.",
+    "idea": "Optimize chart rendering speed and resolve app hanging issues during market hours."
    },
    {
     "key": "design",
     "name": "Features and design",
-    "mentions": 121,
-    "complaints": 74,
-    "praise": 47,
-    "complaint_share": 0.231,
-    "happy_complaints": 18,
-    "rating_drag": -0.085,
+    "mentions": 117,
+    "complaints": 67,
+    "praise": 50,
+    "complaint_share": 0.218,
+    "happy_complaints": 15,
+    "rating_drag": -0.079,
     "topics": [],
     "quote": {
-     "text": "Please provide basket feature for commodity options trading.",
-     "stars": 4,
-     "day": "2026-12-16"
+     "text": "i have to calculate overall mtf position size manually. that is not good for traders. we have to take decisions in microseconds.",
+     "stars": 1,
+     "day": "2026-12-04"
     },
-    "summary": "Users struggle with tablet compatibility bugs, intrusive notifications, and missing watchlist tools.",
-    "idea": "Adapt layout elements for tablets and remember user sorting choices."
+    "summary": "Users want better tablet support, more indicators, and easier navigation across portfolios and watchlists.",
+    "idea": "Add trading view style scrolling and persistent sorting choices across sessions."
    },
    {
     "key": "charges",
     "name": "Charges and fees",
-    "mentions": 55,
-    "complaints": 53,
-    "praise": 2,
-    "complaint_share": 0.165,
-    "happy_complaints": 6,
-    "rating_drag": 0.149,
+    "mentions": 47,
+    "complaints": 44,
+    "praise": 3,
+    "complaint_share": 0.143,
+    "happy_complaints": 5,
+    "rating_drag": 0.127,
     "topics": [
      {
-      "topic": "high brokerage charges",
-      "count": 8
+      "topic": "high charges",
+      "count": 5
      },
      {
-      "topic": "high charges",
-      "count": 6
+      "topic": "high brokerage charges",
+      "count": 4
      },
      {
       "topic": "hidden charges",
@@ -596,12 +562,12 @@
      }
     ],
     "quote": {
-     "text": "Would recommend Kite for long term investing as Angel has brokerage charges for delivery orders. Also now they are defaulting to Intraday fir new orders. new scam",
+     "text": "very worst app, this app is very slow, and doesn't have the scalper mode as in sahi app, most important heavy charges, I'm going to close my Angel one account.",
      "stars": 1,
-     "day": "2026-12-08"
+     "day": "2026-12-26"
     },
-    "summary": "Traders complain about exorbitant delivery fees, hidden costs, and unexpected brokerage deductions.",
-    "idea": "Display a transparent fee breakdown before order placement."
+    "summary": "Investors feel burdened by high delivery fees, unexpected deductions, and excessive overall brokerage costs.",
+    "idea": "Review and clearly display all fee structures before order placement."
    }
   ],
   "launches": [
@@ -618,112 +584,106 @@
     "complaints": 2
    }
   ],
-  "spike": {
-   "day": "2026-12-18",
-   "label": "Fri 18 Dec",
-   "reasons": [
-    "84 reviews vs usual 51"
-   ],
-   "top_categories": [
-    {
-     "name": "Features and design",
-     "complaints": 3
-    },
-    {
-     "name": "Speed and crashes",
-     "complaints": 3
-    }
-   ],
-   "summary": "Users on the unusual day reported total app freezes, stuck loan disbursements, and excessive advertisements."
-  },
+  "spike": null,
   "ideas": [
    {
-    "title": "Enhance Real-time Performance",
-    "why": "Fix critical app freezes and slow chart loading to protect traders from losses."
+    "title": "Enhance Chart Performance and Speed",
+    "why": "Fix freezing and lag issues so traders can execute orders without losing money."
    },
    {
-    "title": "Revamp Fee Transparency",
-    "why": "Clearly show all applicable delivery and brokerage charges to rebuild user trust."
+    "title": "Improve UI and Add Features",
+    "why": "Provide better tablet optimization and requested indicators to improve user experience."
    },
    {
-    "title": "Improve Tablet Experience",
-    "why": "Fix tablet crashes and layout bugs to support large screen device users."
+    "title": "Transparent Fee Breakdown",
+    "why": "Show clear charges upfront to build trust regarding delivery and brokerage costs."
    }
   ]
  },
  "category_trend": {
   "weeks": [
-   "2026-12-19"
+   "2026-12-19",
+   "2026-12-26"
   ],
   "rows": [
    {
     "key": "kyc",
     "name": "Account opening and KYC",
     "shares": [
-     0.012
+     0.012,
+     0.013
     ]
    },
    {
     "key": "speed",
     "name": "Speed and crashes",
     "shares": [
-     0.283
+     0.283,
+     0.296
     ]
    },
    {
     "key": "orders",
     "name": "Orders and execution",
     "shares": [
-     0.1
+     0.1,
+     0.091
     ]
    },
    {
     "key": "charges",
     "name": "Charges and fees",
     "shares": [
-     0.165
+     0.165,
+     0.143
     ]
    },
    {
     "key": "payments",
     "name": "Withdrawals and payments",
     "shares": [
-     0.031
+     0.031,
+     0.036
     ]
    },
    {
     "key": "support",
     "name": "Customer support",
     "shares": [
-     0.059
+     0.059,
+     0.065
     ]
    },
    {
     "key": "mf",
     "name": "Mutual funds and SIP",
     "shares": [
-     0.009
+     0.009,
+     0.007
     ]
    },
    {
     "key": "design",
     "name": "Features and design",
     "shares": [
-     0.231
+     0.231,
+     0.218
     ]
    },
    {
     "key": "launches",
     "name": "AI and new launches",
     "shares": [
-     0.006
+     0.006,
+     0.007
     ]
    },
    {
     "key": "other",
     "name": "General / other",
     "shares": [
-     0.103
+     0.103,
+     0.124
     ]
    }
   ]
