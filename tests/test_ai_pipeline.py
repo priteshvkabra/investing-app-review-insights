@@ -46,6 +46,7 @@ def env(tmp_path, monkeypatch):
         monkeypatch.setattr(mod, "watchlist", lambda: WATCHLIST)
     monkeypatch.setattr(llm, "CALLERS", {"groq": fake_call, "gemini": fake_call})
     monkeypatch.setattr(classify, "PAUSE", 0)
+    monkeypatch.setattr(run.problems, "PAUSE", 0)
     monkeypatch.setenv("GROQ_API_KEY", "test")
     for k in ("ALERT_EMAIL", "SMTP_USER", "BREVO_API_KEY"):
         monkeypatch.delenv(k, raising=False)

@@ -20,12 +20,12 @@ def fake_call(model, prompt):
         return json.dumps({"labels": out})
     if '"wrong"' in prompt:            # the second pass: every match is right
         return json.dumps({"wrong": {k: [] for k in re.findall(r'^Problem "(p\d+)"', prompt, flags=re.M)}})
+    if '"sorted"' in prompt:
+        menu = dict(re.findall(r"^(p\d+): Trouble with (\w+)\.", prompt, flags=re.M))
+        reviews = re.findall(r"^(r\d+) \(\d stars\): (.*)$", prompt, flags=re.M)
+        return json.dumps({"sorted": {rid: [p for p, k in menu.items() if re.search(dict(KEYWORDS)[k], text, re.I)][:1]
+                                      for rid, text in reviews}})
     if '"problems"' in prompt:
-        found = {}
-        for rid, text in re.findall(r"^(r\d+) \(\d stars\): (.*)$", prompt, flags=re.M):
-            cat = next((k for k, pat in KEYWORDS if re.search(pat, text, re.I)), None)
-            if cat:
-                found.setdefault(cat, []).append(rid)
-        return json.dumps({"problems": [{"name": f"Trouble with {k}", "idea": "Show a clear status for every request.",
-                                         "reviews": v} for k, v in found.items()]})
+        return json.dumps({"problems": [{"name": f"Trouble with {k}", "covers": "Anything about it.",
+                                         "idea": "Show a clear status for every request."} for k, _ in KEYWORDS]})
     raise AssertionError("unexpected prompt")

@@ -40,22 +40,29 @@ def ask(monkeypatch, *answers):
     monkeypatch.setattr(llm.time, "sleep", lambda s: None)
 
 
-def test_the_second_pass_removes_wrong_matches(monkeypatch):
+NAMED = {"problems": [{"name": "Exit button fails", "covers": "Cannot leave a trade.", "idea": "Keep it working."}]}
+
+
+def test_reviews_are_sorted_in_batches_then_checked(monkeypatch):
     rows = [rev(i, "2026-12-22") for i in range(5)]
-    ask(monkeypatch,
-        {"problems": [{"name": "Exit button fails", "idea": "Keep it working.", "reviews": ["r1", "r2", "r3", "r4", "r5"]}]},
+    monkeypatch.setattr(problems, "BATCH", 3)
+    ask(monkeypatch, NAMED, {"sorted": {"r1": ["p1"], "r2": ["p1", "p1"], "r3": []}}, {"sorted": {"r4": ["p1"], "r5": ["p1"]}},
         {"wrong": {"p1": ["r5"]}})
     found, _ = problems.group(APP, rows)
-    assert [r["id"] for r in found[0]["reviews"]] == ["0", "1", "2", "3"]
+    assert [r["id"] for r in found[0]["reviews"]] == ["0", "1", "3"]
 
 
-def test_made_up_review_ids_are_refused():
-    check = problems._validate_groups(["r1", "r2", "r3"], ["Groww"])
-    good = {"name": "Exit button fails", "idea": "Keep it working.", "reviews": ["r1", "r2", "r3"]}
-    check({"problems": [good]})
-    for bad in ({"reviews": ["r9"]}, {"name": "Failed 20 times"}, {"name": ""}):
+def test_bad_ai_answers_are_refused():
+    check = problems._validate_names(5, ["Groww"])
+    check(NAMED)
+    for bad in ({"name": "Failed 20 times"}, {"name": ""}, {"idea": "one " * 17}, {"covers": None}):
         with pytest.raises(ValueError):
-            check({"problems": [{**good, **bad}]})
+            check({"problems": [{**NAMED["problems"][0], **bad}]})
+    check = problems._validate_sorted(["r1", "r2"], 1)
+    check({"sorted": {"r1": ["p1"], "r2": []}})
+    for bad in ({"r1": ["p1"]}, {"r1": ["p2"], "r2": []}, {"r1": [], "r2": [], "r3": []}):
+        with pytest.raises(ValueError):
+            check({"sorted": bad})
 
 
 def test_verdict_claims_only_what_the_numbers_show():
