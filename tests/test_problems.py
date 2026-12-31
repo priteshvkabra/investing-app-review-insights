@@ -2,7 +2,7 @@ import json
 
 import pytest
 
-from pipeline import grade, llm, present, problems
+from pipeline import grade, llm, present, problems, textrules
 
 APP = {"name": "Groww", "launches": []}
 
@@ -186,8 +186,31 @@ def test_a_failed_second_look_does_not_stop_the_report(monkeypatch):
 def test_plain_wording_changes_words_but_never_counts(monkeypatch):
     p = {"name": "Users experience extremely long waiting times.", "idea": "Add a queue indicator.", "weeks": [0, 1, 1, 5], "choices": []}
     good = {"name": "Users wait too long for support chat", "idea": "Show the waiting time", "quote": 1}
-    ask(monkeypatch, {"plain": {"p1": {**good, "name": "Customers wait too long"}}}, {"plain": {"p1": good}})   # "customers" is refused
+    ask(monkeypatch, {"plain": {"p1": {**good, "name": "Customers wait too long"}}}, {"plain": {"p1": good}},   # "customers" is refused
+        {"same": {"p1 name": True, "p1 idea": True}})
     picked, _ = problems.reword(APP, [p])
     assert p["name"] == "Users wait too long for support chat." and p["weeks"] == [0, 1, 1, 5] and picked == {"p1": 1}
     monkeypatch.setattr(llm, "CALLERS", {"gemini": lambda m, q: "busy", "groq": lambda m, q: "busy"})
     assert problems.reword(APP, [p]) == ({}, set()) and p["name"].startswith("Users wait")
+
+
+def test_simpler_words_never_change_the_meaning(monkeypatch):
+    first = "Users cannot select sibling relationships when adding family members."
+    p = {"name": first, "idea": "Restore sibling options.", "weeks": [5, 3, 2, 1], "choices": []}
+    vague = {"plain": {"p1": {"name": "Users cannot switch between accounts", "idea": "Let users add a brother or sister", "quote": -1}}}
+    ask(monkeypatch, vague, {"same": {"p1 name": False, "p1 idea": True}})
+    problems.reword(APP, [p])
+    assert p["name"] == first and p["idea"] == "Let users add a brother or sister."
+    p["idea"], answers = "Restore sibling options.", [vague]                      # and when the check itself cannot run
+
+    def reply(model, prompt):
+        if answers:
+            return json.dumps(answers.pop(0))
+        raise RuntimeError("busy")
+    monkeypatch.setattr(llm, "CALLERS", {"gemini": reply, "groq": reply})
+    problems.reword(APP, [p])
+    assert p["name"] == first and p["idea"] == "Restore sibling options."
+    assert textrules.uniform("The application fails.") == "The app fails."
+    assert textrules.uniform("IPO application payments fail.") == "IPO application payments fail."        # not a synonym here
+    assert textrules.uniform("The mobile application is slow.") == "The app is slow."
+    assert textrules.uniform("Customer support is slow.") == "Customer support is slow."

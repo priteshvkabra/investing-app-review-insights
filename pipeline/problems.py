@@ -16,7 +16,7 @@ from datetime import date, timedelta
 
 from pipeline import llm, signals
 from pipeline.metrics import ist_day
-from pipeline.textrules import DATED, no_numbers, plain_sentence, sentence, short
+from pipeline.textrules import DATED, no_numbers, plain_sentence, sentence, short, uniform
 
 COMPLAINT = {"complaint", "mixed"}
 MIN_REVIEWS = 3       # fewer than this in 4 weeks is one person's bad day, not a problem to report
@@ -149,7 +149,7 @@ def _name(app: dict, rows: list[dict], labels: dict, known: list[dict]) -> tuple
     must = [] if known else [t for t, x in topics.items() if t != "other" and len(x) >= MUST_NAME]
     obj, model = llm.ask_json("problems", name_prompt(app, topics, must, known),
                               _validate_names(app.get("launches", []) + [app["name"]], must, known), pause=PAUSE)
-    return [{"name": sentence(p["name"]), "covers": (p.get("covers") or p["name"]).strip(), "idea": sentence(p["idea"]), "reviews": []}
+    return [{"name": uniform(sentence(p["name"])), "covers": (p.get("covers") or p["name"]).strip(), "idea": uniform(sentence(p["idea"])), "reviews": []}
             for p in obj["problems"]], model
 
 
@@ -300,6 +300,35 @@ Return only JSON with one entry for every problem:
 """
 
 
+def meaning_prompt(pairs: dict) -> str:
+    lines = "\n".join(f"{key}\n  First: {a}\n  Second: {b}" for key, (a, b) in pairs.items())
+    return f"""Compare each pair of sentences about a problem in an investing app, or about how to fix it.
+Answer true when the second sentence means the same as the first, only in simpler words.
+Answer false when the second one loses a detail that matters, adds something new, is vaguer, or is about something else.
+"Users cannot add siblings to the family account." and "Users cannot add a brother or sister to the family account." is true.
+"Users cannot add siblings to the family account." and "Users cannot switch accounts." is false.
+
+Return only JSON with one entry for every pair:
+{{"same": {{"p1": true, "p2": false}}}}
+
+{lines}
+"""
+
+
+def same_meaning(pairs: dict) -> tuple[dict, set]:
+    """{key: True or False}. When the AI cannot answer, nothing counts as the same, so the first wording stays."""
+    def validate(obj):
+        got = obj.get("same")
+        if not isinstance(got, dict) or set(got) != set(pairs) or not all(isinstance(v, bool) for v in got.values()):
+            raise ValueError("need true or false for every pair")
+    try:
+        obj, model = llm.ask_json("meaning", meaning_prompt(pairs), validate, pause=PAUSE)
+        return obj["same"], {model}
+    except llm.LLMError as e:
+        print(f"NOTE the meaning check was skipped, so the first wording stays: {str(e)[:200]}", file=sys.stderr)
+        return {key: False for key in pairs}, set()
+
+
 OTHER_WORDS = re.compile(r"\b(people|customers?|applications?|fees?|agents?|helpers?|latency|functionality)\b", re.I)
 
 
@@ -329,9 +358,16 @@ def reword(app: dict, problems: list[dict]) -> tuple[dict, set]:
     except llm.LLMError as e:
         print(f"NOTE the plain wording was skipped: {str(e)[:200]}", file=sys.stderr)
         return {}, set()
+    # Simpler words must never change the meaning. Where they do, the first wording stays.
+    pairs = {f"{key} {part}": (p[part], sentence(obj["plain"][key][part])) for key, p in zip(keys, problems) for part in ("name", "idea")}
+    same, more = same_meaning(pairs)
     for key, p in zip(keys, problems):
-        p["name"], p["idea"] = sentence(obj["plain"][key]["name"]), sentence(obj["plain"][key]["idea"])
-    return {key: obj["plain"][key]["quote"] for key in keys}, {model}
+        for part in ("name", "idea"):
+            if same[f"{key} {part}"]:
+                p[part] = pairs[f"{key} {part}"][1]
+            else:
+                print(f"NOTE kept the first wording: {p[part]!r}, not {pairs[f'{key} {part}'][1]!r}", file=sys.stderr)
+    return {key: obj["plain"][key]["quote"] for key in keys}, {model} | more
 
 
 def find(app: dict, rows: list[dict], labels: dict, report: dict) -> tuple[list[dict], dict | None, set]:
