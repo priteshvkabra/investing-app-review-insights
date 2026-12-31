@@ -2,9 +2,9 @@
  "app": "zerodha",
  "app_name": "Zerodha Kite",
  "trigger": "manual",
- "generated_at": "2026-12-31T08:29:01Z",
- "fetched": 89,
- "new_or_edited": 86,
+ "generated_at": "2026-12-31T09:18:27Z",
+ "fetched": 58,
+ "new_or_edited": 1,
  "window": {
   "start": "2026-12-20",
   "end": "2026-12-26"
@@ -295,8 +295,7 @@
  "ai": {
   "status": "ok",
   "models": [
-   "gemini/gemini-2.5-flash",
-   "gemini/gemini-2.5-flash-lite"
+   "gemini/gemini-2.5-flash"
   ],
   "coverage": {
    "labelled": 328,
@@ -309,13 +308,13 @@
   },
   "problems": [
    {
-    "name": "New bottom navigation and UI layout confusing",
-    "idea": "Provide settings to customize bottom navigation and layout preferences",
+    "name": "The new layout makes moving around confusing.",
+    "idea": "Bring back the old layout style.",
     "weeks": [
      0,
      5,
-     16,
-     30
+     18,
+     28
     ],
     "reviews": 51,
     "signal": "strong",
@@ -327,8 +326,8 @@
     }
    },
    {
-    "name": "Portfolio overview exposed on home screen",
-    "idea": "Add a privacy toggle to hide portfolio and fund values on the home screen",
+    "name": "People cannot hide their money amounts.",
+    "idea": "Add a button to hide your total money.",
     "weeks": [
      0,
      0,
@@ -345,16 +344,34 @@
     }
    },
    {
-    "name": "Stock prices and candles update slowly",
-    "idea": "Upgrade WebSocket streaming to ensure real-time price updates without manual refreshes",
+    "name": "The home screen shows too few stocks.",
+    "idea": "Add a button to see more moving stocks.",
+    "weeks": [
+     0,
+     0,
+     0,
+     3
+    ],
+    "reviews": 3,
+    "signal": "early",
+    "rising": true,
+    "quote": {
+     "text": "why only 5 shares in each category??😭",
+     "stars": 3,
+     "day": "2026-12-24"
+    }
+   },
+   {
+    "name": "Live prices update way too slow.",
+    "idea": "Speed up price updates so they match real time.",
     "weeks": [
      2,
-     2,
      1,
-     6
+     1,
+     5
     ],
-    "reviews": 11,
-    "signal": "medium",
+    "reviews": 9,
+    "signal": "early",
     "rising": true,
     "quote": {
      "text": "a bug is seen from last 10 days, the new update makes app slugish to update figures. resolve it asap.",
@@ -363,15 +380,15 @@
     }
    },
    {
-    "name": "Cannot place target and stop loss on charts",
-    "idea": "Enable direct drag-and-drop bracket orders and SL/TP editing on active charts",
+    "name": "Users cannot trade straight from the charts.",
+    "idea": "Allow people to trade right on the chart screen.",
     "weeks": [
      0,
-     2,
+     3,
      2,
      4
     ],
-    "reviews": 8,
+    "reviews": 9,
     "signal": "early",
     "rising": true,
     "quote": {
@@ -381,15 +398,15 @@
     }
    },
    {
-    "name": "Charts do not load or stay blank",
-    "idea": "Optimize chart data loading and fix rendering errors during market hours",
+    "name": "Charts refuse to load when markets open.",
+    "idea": "Fix the servers so charts never stop loading.",
     "weeks": [
      9,
-     8,
+     7,
      3,
-     4
+     3
     ],
-    "reviews": 24,
+    "reviews": 22,
     "signal": "strong",
     "rising": false,
     "quote": {
@@ -399,16 +416,16 @@
     }
    },
    {
-    "name": "App hangs and freezes during trading",
-    "idea": "Profile memory leaks and resolve UI thread blocking issues during high volatility",
+    "name": "The app keeps freezing while trading stocks.",
+    "idea": "Fix the app code to stop sudden freezing.",
     "weeks": [
-     2,
      3,
-     1,
-     3
+     5,
+     3,
+     2
     ],
-    "reviews": 9,
-    "signal": "early",
+    "reviews": 13,
+    "signal": "medium",
     "rising": false,
     "quote": {
      "text": "The app used to be simple, functional & beautiful when it all started. Now it's over engineered, complex and bug ridden. I miss the old app.",
@@ -417,8 +434,8 @@
     }
    },
    {
-    "name": "Chart drawings and preferences disappear",
-    "idea": "Implement robust local and cloud auto-saving for all chart annotations and drawings",
+    "name": "Drawing lines on charts does not save.",
+    "idea": "Make your chart drawings save automatically.",
     "weeks": [
      1,
      2,
@@ -435,33 +452,15 @@
     }
    },
    {
-    "name": "Separate apps required for different services",
-    "idea": "Integrate mutual funds and console features directly into the main app experience",
-    "weeks": [
-     1,
-     1,
-     3,
-     3
-    ],
-    "reviews": 8,
-    "signal": "early",
-    "rising": false,
-    "quote": {
-     "text": "zerodha app ko jaldi groww app jesa update kare ..bahut si jankari jese sabhi mutual fund or us stocs ..etc",
-     "stars": 3,
-     "day": "2026-12-21"
-    }
-   },
-   {
-    "name": "Brokerage and transaction charges are too high",
-    "idea": "Introduce transparent fee breakdown calculators and competitive slab rates",
+    "name": "Trading fees cost way too much money.",
+    "idea": "Lower the trading fees to help customers save.",
     "weeks": [
      0,
-     4,
+     5,
      2,
      0
     ],
-    "reviews": 6,
+    "reviews": 7,
     "signal": "early",
     "rising": false,
     "quote": {
@@ -471,26 +470,44 @@
     }
    },
    {
-    "name": "Connect with TradingView platform",
-    "idea": "Integrate Zerodha Kite with TradingView platform.",
+    "name": "Buying mutual funds needs a different app.",
+    "idea": "Put mutual fund buying inside the main app.",
     "weeks": [
      1,
-     2,
-     0,
+     1,
+     1,
      1
     ],
     "reviews": 4,
     "signal": "early",
     "rising": false,
     "quote": {
-     "text": "good platform easy to use and generally maximum features added but not connected with tradingview platform pls connect with tradingview in next update.",
-     "stars": 5,
-     "day": "2026-11-29"
+     "text": "zerodha app ko jaldi groww app jesa update kare ..bahut si jankari jese sabhi mutual fund or us stocs ..etc",
+     "stars": 3,
+     "day": "2026-12-21"
     }
    },
    {
-    "name": "Spam calls received after creating account",
-    "idea": "Conduct an internal security audit on data privacy and third-party data sharing",
+    "name": "People cannot update the app version.",
+    "idea": "Fix the app update process for all phones.",
+    "weeks": [
+     0,
+     1,
+     2,
+     1
+    ],
+    "reviews": 4,
+    "signal": "early",
+    "rising": false,
+    "quote": {
+     "text": "Update kyu nahi ho raha hai, last 11Dec ka 3.12 update nahi ho raha hai",
+     "stars": 1,
+     "day": "2026-12-18"
+    }
+   },
+   {
+    "name": "Users get unwanted sales calls after logging in.",
+    "idea": "Protect phone numbers so callers cannot get them.",
     "weeks": [
      0,
      3,
@@ -507,8 +524,26 @@
     }
    },
    {
-    "name": "Mutual fund SIP features lack simplicity",
-    "idea": "Redesign the mutual fund SIP setup flow to match one-click investment standards",
+    "name": "Account maintenance costs are too high.",
+    "idea": "Remove the maintenance fee for small accounts.",
+    "weeks": [
+     0,
+     0,
+     2,
+     1
+    ],
+    "reviews": 3,
+    "signal": "early",
+    "rising": false,
+    "quote": {
+     "text": "charging yearly of 300+ and it is not good for small investers, because it's changeing as compound interest rate",
+     "stars": 1,
+     "day": "2026-12-17"
+    }
+   },
+   {
+    "name": "Setting up a stock investment plan is hard.",
+    "idea": "Make the investment plan setup much simpler.",
     "weeks": [
      0,
      0,
@@ -525,21 +560,35 @@
     }
    },
    {
-    "name": "Stop loss orders fail to trigger",
-    "idea": "Audit GTT and stop-loss execution engines to guarantee trigger reliability",
+    "name": "Sorting portfolio holdings by asset type is hard.",
+    "idea": "Add buttons to sort different asset types easily.",
     "weeks": [
      0,
-     2,
      1,
+     1,
+     1
+    ],
+    "reviews": 3,
+    "signal": "early",
+    "rising": false,
+    "quote": null
+   },
+   {
+    "name": "Stop loss orders fail to trigger.",
+    "idea": "Fix the system that triggers stop loss orders.",
+    "weeks": [
+     0,
+     3,
+     0,
      0
     ],
     "reviews": 3,
     "signal": "early",
     "rising": false,
     "quote": {
-     "text": "there are lot of leg in there exit is not allow",
+     "text": "useless app. many a time my stop loss did not worked and i have to compromise with taking lower profit.",
      "stars": 1,
-     "day": "2026-12-17"
+     "day": "2026-12-10"
     }
    }
   ],
@@ -740,5 +789,5 @@
    }
   ]
  },
- "verdict": "Zerodha Kite held steady at 3.31 average stars this week. What rose most: new bottom navigation and UI layout confusing (30 reviews)."
+ "verdict": "Zerodha Kite's average stayed about the same this week, at 3.31 stars. The complaint growing fastest is “The new layout makes moving around confusing.” 28 reviews mention it this week."
 }

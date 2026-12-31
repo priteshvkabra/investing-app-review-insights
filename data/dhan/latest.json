@@ -2,9 +2,9 @@
  "app": "dhan",
  "app_name": "Dhan",
  "trigger": "manual",
- "generated_at": "2026-12-31T08:34:29Z",
- "fetched": 4500,
- "new_or_edited": 1156,
+ "generated_at": "2026-12-31T09:24:08Z",
+ "fetched": 4506,
+ "new_or_edited": 21,
  "window": {
   "start": "2026-12-20",
   "end": "2026-12-26"
@@ -346,8 +346,7 @@
  "ai": {
   "status": "ok",
   "models": [
-   "gemini/gemini-2.5-flash",
-   "groq/openai/gpt-oss-120b"
+   "gemini/gemini-2.5-flash"
   ],
   "coverage": {
    "labelled": 539,
@@ -360,51 +359,51 @@
   },
   "problems": [
    {
-    "name": "Order price and P&L calculation errors",
-    "idea": "Audit and correct pricing logic and P&L formulas for all order types",
+    "name": "Important account management tools are missing.",
+    "idea": "Add the missing account tools.",
+    "weeks": [
+     0,
+     1,
+     0,
+     5
+    ],
+    "reviews": 6,
+    "signal": "early",
+    "rising": true,
+    "quote": {
+     "text": "It's great app. Please listen to what your customers say. You should add on screen profit and loss statement of sold shares also like Angel One",
+     "stars": 5,
+     "day": "2026-12-21"
+    }
+   },
+   {
+    "name": "People have trouble logging into the app.",
+    "idea": "Fix login problems to speed up orders.",
     "weeks": [
      2,
-     2,
-     0,
+     1,
+     1,
      3
     ],
     "reviews": 7,
     "signal": "early",
     "rising": true,
     "quote": {
-     "text": "ye sbse ghatiya app hai point badhte h tab bhi minus hi batata hai chahe put kharido ya call apka nuksan hi dikhayega",
-     "stars": 1,
-     "day": "2026-12-24"
+     "text": "it's a nice app I had agood experience but it take little time to process",
+     "stars": 2,
+     "day": "2026-12-20"
     }
    },
    {
-    "name": "Fund withdrawals take too many days",
-    "idea": "Automate payout processing to enable same-day or instant bank withdrawals.",
+    "name": "People find the app layout very messy.",
+    "idea": "Redesign the app screen to make it simpler.",
     "weeks": [
      4,
      3,
-     4,
-     0
-    ],
-    "reviews": 11,
-    "signal": "medium",
-    "rising": false,
-    "quote": {
-     "text": "More than 24hr me bhi mera payout process nahi hua",
-     "stars": 1,
-     "day": "2026-12-04"
-    }
-   },
-   {
-    "name": "Interface is confusing and navigation hard",
-    "idea": "Redesign UI for cleaner layout and simplify navigation to key functions",
-    "weeks": [
-     3,
-     3,
-     1,
+     2,
      3
     ],
-    "reviews": 10,
+    "reviews": 12,
     "signal": "medium",
     "rising": false,
     "quote": {
@@ -414,69 +413,33 @@
     }
    },
    {
-    "name": "Trading charts lag and show delayed prices",
-    "idea": "Upgrade websocket data processing pipeline to reduce chart rendering latency.",
+    "name": "Getting your money out takes too long.",
+    "idea": "Speed up withdrawals to pay users faster.",
     "weeks": [
-     2,
-     2,
-     1,
-     3
+     4,
+     3,
+     3,
+     0
     ],
-    "reviews": 8,
-    "signal": "early",
+    "reviews": 10,
+    "signal": "medium",
     "rising": false,
     "quote": {
-     "text": "worst aap ever used its lacking alot .sahi is more than this",
+     "text": "More than 24hr me bhi mera payout process nahi hua",
      "stars": 1,
-     "day": "2026-12-21"
+     "day": "2026-12-04"
     }
    },
    {
-    "name": "Customer support chat is unresponsive and slow",
-    "idea": "Route unresolved chat queries to human agents and reduce response time.",
+    "name": "Price charts move too slow during trading hours.",
+    "idea": "Fix the charts to run smoothly.",
     "weeks": [
-     5,
-     0,
-     0,
+     2,
+     3,
+     3,
      1
     ],
-    "reviews": 6,
-    "signal": "early",
-    "rising": false,
-    "quote": {
-     "text": "very slow chat and some time not working properly",
-     "stars": 2,
-     "day": "2026-12-23"
-    }
-   },
-   {
-    "name": "App experiences slow performance and delays",
-    "idea": "Optimize backend calls and UI rendering to reduce latency across the app",
-    "weeks": [
-     1,
-     0,
-     1,
-     2
-    ],
-    "reviews": 4,
-    "signal": "early",
-    "rising": false,
-    "quote": {
-     "text": "it's a nice app I had agood experience but it take little time to process",
-     "stars": 2,
-     "day": "2026-12-20"
-    }
-   },
-   {
-    "name": "Exit orders fail to close open positions",
-    "idea": "Allow direct position square-off without requiring manual cancellation of pending legs.",
-    "weeks": [
-     1,
-     1,
-     0,
-     1
-    ],
-    "reviews": 3,
+    "reviews": 9,
     "signal": "early",
     "rising": false,
     "quote": {
@@ -486,8 +449,170 @@
     }
    },
    {
-    "name": "Sold shares amount not added to trading balance immediately",
-    "idea": "Update available trading limits instantly upon execution of stock sell orders.",
+    "name": "People miss having helpful trading tools.",
+    "idea": "Add more useful tools to the charts.",
+    "weeks": [
+     3,
+     4,
+     1,
+     0
+    ],
+    "reviews": 8,
+    "signal": "early",
+    "rising": false,
+    "quote": {
+     "text": "Kindly include little more details on fundamentals to make better decisions",
+     "stars": 3,
+     "day": "2026-12-10"
+    }
+   },
+   {
+    "name": "Support helpers give slow and bad answers.",
+    "idea": "Train helpers to answer questions faster.",
+    "weeks": [
+     5,
+     1,
+     1,
+     1
+    ],
+    "reviews": 8,
+    "signal": "early",
+    "rising": false,
+    "quote": {
+     "text": "very slow chat and some time not working properly",
+     "stars": 2,
+     "day": "2026-12-23"
+    }
+   },
+   {
+    "name": "Watchlist limits and views are hard to change.",
+    "idea": "Allow people to change their watchlists easily.",
+    "weeks": [
+     0,
+     1,
+     6,
+     0
+    ],
+    "reviews": 7,
+    "signal": "early",
+    "rising": false,
+    "quote": {
+     "text": "Can not use Trading View all indicators.",
+     "stars": 3,
+     "day": "2026-12-15"
+    }
+   },
+   {
+    "name": "Profit and loss amounts are wrong.",
+    "idea": "Fix the math for profit and loss.",
+    "weeks": [
+     2,
+     1,
+     0,
+     2
+    ],
+    "reviews": 5,
+    "signal": "early",
+    "rising": false,
+    "quote": {
+     "text": "ye sbse ghatiya app hai point badhte h tab bhi minus hi batata hai chahe put kharido ya call apka nuksan hi dikhayega",
+     "stars": 1,
+     "day": "2026-12-24"
+    }
+   },
+   {
+    "name": "The app freezes when the market gets busy.",
+    "idea": "Stop the app from freezing.",
+    "weeks": [
+     1,
+     2,
+     0,
+     1
+    ],
+    "reviews": 4,
+    "signal": "early",
+    "rising": false,
+    "quote": {
+     "text": "worst aap ever used its lacking alot .sahi is more than this",
+     "stars": 1,
+     "day": "2026-12-21"
+    }
+   },
+   {
+    "name": "Trades fail to exit or run properly.",
+    "idea": "Fix orders so they work correctly.",
+    "weeks": [
+     1,
+     1,
+     0,
+     2
+    ],
+    "reviews": 4,
+    "signal": "early",
+    "rising": false,
+    "quote": {
+     "text": "I cancelled my order at night but they execute it in morning without any update. Totally fraud company. Not giving my payment as also I request sebi to fine them.",
+     "stars": 1,
+     "day": "2026-12-07"
+    }
+   },
+   {
+    "name": "Bonus rewards and alerts cause annoying problems.",
+    "idea": "Fix bonus rewards and send fewer alerts.",
+    "weeks": [
+     1,
+     0,
+     2,
+     0
+    ],
+    "reviews": 3,
+    "signal": "early",
+    "rising": false,
+    "quote": {
+     "text": "This is regarding referral as shown in app. If someone installed with my referral code, It does not show him in my referral list and no benefit is pass on.",
+     "stars": 1,
+     "day": "2026-12-05"
+    }
+   },
+   {
+    "name": "Borrowing money features turn on by themselves.",
+    "idea": "Ask users before turning on extra features.",
+    "weeks": [
+     1,
+     0,
+     1,
+     1
+    ],
+    "reviews": 3,
+    "signal": "early",
+    "rising": false,
+    "quote": {
+     "text": "MTF Policy is very bad, only few hour to give, if MTF is shortfall. not user friendly....go with AngleOne app",
+     "stars": 1,
+     "day": "2026-12-04"
+    }
+   },
+   {
+    "name": "Face scan checks fail for many people.",
+    "idea": "Make face checks easier to pass.",
+    "weeks": [
+     2,
+     0,
+     0,
+     1
+    ],
+    "reviews": 3,
+    "signal": "early",
+    "rising": false,
+    "quote": {
+     "text": "it just totally sucks I'm trying to do face scan for opening account and it just doesn't work",
+     "stars": 1,
+     "day": "2026-11-29"
+    }
+   },
+   {
+    "name": "Money from sold stocks takes too long to appear.",
+    "idea": "Show sold stock money instantly.",
     "weeks": [
      2,
      0,
@@ -501,6 +626,24 @@
      "text": "Please don't use this app puri tarah faltu app hai stock sell karne ke baad bhi paisa fund me add nahi hota 1 din baad hota hai",
      "stars": 1,
      "day": "2026-12-22"
+    }
+   },
+   {
+    "name": "People want new trading options added.",
+    "idea": "Add more trading items and live data.",
+    "weeks": [
+     2,
+     0,
+     0,
+     1
+    ],
+    "reviews": 3,
+    "signal": "early",
+    "rising": false,
+    "quote": {
+     "text": "it sucks, the data is 15mins late and it's ai slop.",
+     "stars": 1,
+     "day": "2026-12-23"
     }
    }
   ],
@@ -701,5 +844,5 @@
    }
   ]
  },
- "verdict": "Dhan held steady at 4.93 average stars this week."
+ "verdict": "Dhan's average stayed about the same this week, at 4.93 stars. The complaint growing fastest is “Important account management tools are missing.” 5 reviews mention it this week."
 }

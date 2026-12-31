@@ -8,7 +8,7 @@
    "accent": "#00D09C",
    "ok": true,
    "data_through": "2026-12-26",
-   "generated_at": "2026-12-31T08:20:38Z",
+   "generated_at": "2026-12-31T09:08:03Z",
    "summary": {
     "reviews": 742,
     "avg_rating": 4.29,
@@ -121,12 +121,12 @@
     "speed"
    ],
    "top_problem": {
-    "name": "App hangs and lags during trading",
-    "idea": "Optimize app rendering and reduce UI thread blocking to ensure smooth performance during peak market hours.",
+    "name": "The app freezes during busy trading hours.",
+    "idea": "Fix app speed issues during peak hours.",
     "weeks": [
-     3,
-     10,
-     3,
+     5,
+     9,
+     2,
      20
     ],
     "reviews": 36,
@@ -232,7 +232,7 @@
    "accent": "#3D5AFE",
    "ok": true,
    "data_through": "2026-12-26",
-   "generated_at": "2026-12-31T08:25:18Z",
+   "generated_at": "2026-12-31T09:13:03Z",
    "summary": {
     "reviews": 441,
     "avg_rating": 4.1,
@@ -317,15 +317,15 @@
     "charges"
    ],
    "top_problem": {
-    "name": "App fails to open or keeps loading",
-    "idea": "Diagnose startup bottlenecks and fix infinite loading spinners on launch.",
+    "name": "The app stays on loading screens.",
+    "idea": "Fix login loops for fast app launching.",
     "weeks": [
      2,
-     3,
-     3,
-     7
+     2,
+     4,
+     8
     ],
-    "reviews": 15,
+    "reviews": 16,
     "signal": "medium",
     "rising": true,
     "quote": {
@@ -424,7 +424,7 @@
    "accent": "#387ED1",
    "ok": true,
    "data_through": "2026-12-26",
-   "generated_at": "2026-12-31T08:29:01Z",
+   "generated_at": "2026-12-31T09:18:27Z",
    "summary": {
     "reviews": 124,
     "avg_rating": 3.31,
@@ -509,13 +509,13 @@
     "orders"
    ],
    "top_problem": {
-    "name": "New bottom navigation and UI layout confusing",
-    "idea": "Provide settings to customize bottom navigation and layout preferences",
+    "name": "The new layout makes moving around confusing.",
+    "idea": "Bring back the old layout style.",
     "weeks": [
      0,
      5,
-     16,
-     30
+     18,
+     28
     ],
     "reviews": 51,
     "signal": "strong",
@@ -604,7 +604,7 @@
    "accent": "#5A298B",
    "ok": true,
    "data_through": "2026-12-26",
-   "generated_at": "2026-12-31T08:32:18Z",
+   "generated_at": "2026-12-31T09:21:05Z",
    "summary": {
     "reviews": 66,
     "avg_rating": 3.88,
@@ -689,21 +689,21 @@
     "speed"
    ],
    "top_problem": {
-    "name": "Unexpected AMC and hidden fees charged",
-    "idea": "Clearly display fee terms and stop unexpected annual maintenance charges.",
+    "name": "The app shows errors and will not open.",
+    "idea": "Fix the app so it opens correctly.",
     "weeks": [
-     3,
      2,
-     3,
-     5
+     0,
+     0,
+     4
     ],
-    "reviews": 13,
-    "signal": "medium",
+    "reviews": 6,
+    "signal": "early",
     "rising": true,
     "quote": {
-     "text": "Dacoit application deducts undeclared money and then spld my number to agencies and I am getting spam investment calls everyday. Don't trust them at all",
+     "text": "I can't login to my account and it is asking for a new account verification. Worst experience I'm going through",
      "stars": 1,
-     "day": "2026-12-25"
+     "day": "2026-12-22"
     }
    },
    "topic_window": {
@@ -791,7 +791,7 @@
    "accent": "#5B4CF0",
    "ok": true,
    "data_through": "2026-12-26",
-   "generated_at": "2026-12-31T08:34:29Z",
+   "generated_at": "2026-12-31T09:24:08Z",
    "summary": {
     "reviews": 2832,
     "avg_rating": 4.93,
@@ -889,21 +889,21 @@
     "payments"
    ],
    "top_problem": {
-    "name": "Order price and P&L calculation errors",
-    "idea": "Audit and correct pricing logic and P&L formulas for all order types",
+    "name": "Important account management tools are missing.",
+    "idea": "Add the missing account tools.",
     "weeks": [
-     2,
-     2,
      0,
-     3
+     1,
+     0,
+     5
     ],
-    "reviews": 7,
+    "reviews": 6,
     "signal": "early",
     "rising": true,
     "quote": {
-     "text": "ye sbse ghatiya app hai point badhte h tab bhi minus hi batata hai chahe put kharido ya call apka nuksan hi dikhayega",
-     "stars": 1,
-     "day": "2026-12-24"
+     "text": "It's great app. Please listen to what your customers say. You should add on screen profit and loss statement of sold shares also like Angel One",
+     "stars": 5,
+     "day": "2026-12-21"
     }
    },
    "topic_window": {

@@ -2,9 +2,9 @@
  "app": "angelone",
  "app_name": "Angel One",
  "trigger": "manual",
- "generated_at": "2026-12-31T08:25:18Z",
- "fetched": 252,
- "new_or_edited": 165,
+ "generated_at": "2026-12-31T09:13:03Z",
+ "fetched": 108,
+ "new_or_edited": 8,
  "window": {
   "start": "2026-12-20",
   "end": "2026-12-26"
@@ -313,15 +313,15 @@
   },
   "problems": [
    {
-    "name": "App fails to open or keeps loading",
-    "idea": "Diagnose startup bottlenecks and fix infinite loading spinners on launch.",
+    "name": "The app stays on loading screens.",
+    "idea": "Fix login loops for fast app launching.",
     "weeks": [
      2,
-     3,
-     3,
-     7
+     2,
+     4,
+     8
     ],
-    "reviews": 15,
+    "reviews": 16,
     "signal": "medium",
     "rising": true,
     "quote": {
@@ -331,15 +331,33 @@
     }
    },
    {
-    "name": "Slow loading and lagging interface",
-    "idea": "Refactor UI rendering code to reduce memory leaks and lag.",
+    "name": "The app does not fit tablets.",
+    "idea": "Redesign tablet screens for better use.",
     "weeks": [
-     13,
-     10,
-     9,
-     6
+     2,
+     1,
+     3,
+     5
     ],
-    "reviews": 38,
+    "reviews": 11,
+    "signal": "medium",
+    "rising": true,
+    "quote": {
+     "text": "error for top performance tab in large cap, mid cap and small cap not shown in tab",
+     "stars": 1,
+     "day": "2026-12-24"
+    }
+   },
+   {
+    "name": "The app freezes while trading.",
+    "idea": "Speed up charts to stop freezing.",
+    "weeks": [
+     15,
+     9,
+     5,
+     3
+    ],
+    "reviews": 32,
     "signal": "strong",
     "rising": false,
     "quote": {
@@ -349,33 +367,33 @@
     }
    },
    {
-    "name": "High brokerage and hidden charges",
-    "idea": "Introduce transparent billing summaries and lower competitive brokerage slabs.",
+    "name": "Trading fees are too high.",
+    "idea": "Lower trading fees to match other brokers.",
     "weeks": [
-     15,
-     5,
      13,
-     1
+     9,
+     8,
+     2
     ],
-    "reviews": 34,
+    "reviews": 32,
     "signal": "strong",
     "rising": false,
     "quote": {
-     "text": "please don't install not user friendly ui and very high charges per order 30rs and all recommendations flop",
+     "text": "Would recommend Kite for long term investing as Angel has brokerage charges for delivery orders. Also now they are defaulting to Intraday fir new orders. new scam",
      "stars": 1,
-     "day": "2026-11-30"
+     "day": "2026-12-08"
     }
    },
    {
-    "name": "App crashes or hangs on tablets",
-    "idea": "Optimize app layout and stability for Android and iPad tablets.",
+    "name": "The app closes on tablets.",
+    "idea": "Fix tablet errors to stop crashes.",
     "weeks": [
      6,
      8,
-     7,
-     6
+     6,
+     5
     ],
-    "reviews": 27,
+    "reviews": 25,
     "signal": "strong",
     "rising": false,
     "quote": {
@@ -385,11 +403,11 @@
     }
    },
    {
-    "name": "Charts freeze during market hours",
-    "idea": "Upgrade WebSocket streaming to prevent chart freezing during high volatility.",
+    "name": "Charts load too slow now.",
+    "idea": "Upgrade data speed for fast chart updates.",
     "weeks": [
-     5,
-     7,
+     6,
+     6,
      5,
      4
     ],
@@ -403,15 +421,15 @@
     }
    },
    {
-    "name": "Customer service is unresponsive",
-    "idea": "Establish an SLA for support tickets and retrain customer service agents.",
+    "name": "Support agents ignore open tickets.",
+    "idea": "Build a better support ticket tracking system.",
     "weeks": [
      7,
-     2,
      3,
-     2
+     4,
+     1
     ],
-    "reviews": 14,
+    "reviews": 15,
     "signal": "medium",
     "rising": false,
     "quote": {
@@ -421,52 +439,70 @@
     }
    },
    {
-    "name": "Exorbitant delivery and AMC charges",
-    "idea": "Revise delivery fee structures for small retail investors.",
+    "name": "Orders take too long to finish.",
+    "idea": "Speed up order processing to stop delays.",
+    "weeks": [
+     6,
+     4,
+     3,
+     1
+    ],
+    "reviews": 14,
+    "signal": "medium",
+    "rising": false,
+    "quote": {
+     "text": "shame on this app trying to sell my share from past two days unable sell.. for our shares we should struggle so much",
+     "stars": 1,
+     "day": "2026-12-22"
+    }
+   },
+   {
+    "name": "Hidden fees get taken out.",
+    "idea": "Show all fees clearly before placing orders.",
+    "weeks": [
+     7,
+     2,
+     4,
+     0
+    ],
+    "reviews": 13,
+    "signal": "medium",
+    "rising": false,
+    "quote": {
+     "text": "bad app and don't install it because it show regular growth plan and recover hidden charges",
+     "stars": 1,
+     "day": "2026-12-14"
+    }
+   },
+   {
+    "name": "Users cannot view portfolio details.",
+    "idea": "Redesign portfolio screens to show all holdings clearly.",
     "weeks": [
      3,
-     6,
-     2,
+     4,
+     4,
      1
     ],
     "reviews": 12,
     "signal": "medium",
     "rising": false,
     "quote": {
-     "text": "Would recommend Kite for long term investing as Angel has brokerage charges for delivery orders. Also now they are defaulting to Intraday fir new orders. new scam",
+     "text": "app is not working portfolio equity loss or profit not shown in live market ..",
      "stars": 1,
-     "day": "2026-12-08"
+     "day": "2026-12-22"
     }
    },
    {
-    "name": "Orders get delayed or automatically exited",
-    "idea": "Investigate server-side auto-square-off triggers and execution latency.",
+    "name": "Important chart tools are missing.",
+    "idea": "Add stop loss lines and indicators to charts.",
     "weeks": [
      2,
      3,
-     2,
-     0
-    ],
-    "reviews": 7,
-    "signal": "early",
-    "rising": false,
-    "quote": {
-     "text": "16-11-2026 system is very slow down. Automatic exit position after 80% loss. Error in order history I order two lot, but it's showing four lot in order.",
-     "stars": 1,
-     "day": "2026-12-03"
-    }
-   },
-   {
-    "name": "Missing stop loss and target on charts",
-    "idea": "Add direct drag-and-drop Stop Loss and Target lines on charts.",
-    "weeks": [
-     0,
-     2,
-     3,
+     4,
      1
     ],
-    "reviews": 6,
-    "signal": "early",
+    "reviews": 10,
+    "signal": "medium",
     "rising": false,
     "quote": {
      "text": "there is no any tp and sl option on chart",
@@ -475,26 +511,94 @@
     }
    },
    {
-    "name": "Portfolio layout shows incorrect information",
-    "idea": "Fix portfolio data synchronization bugs for mutual funds and demat holdings.",
+    "name": "Good features left the menu.",
+    "idea": "Bring back top gainers and wealth tracking.",
     "weeks": [
      1,
-     4,
-     1,
+     5,
+     3,
      0
     ],
-    "reviews": 6,
+    "reviews": 9,
     "signal": "early",
     "rising": false,
     "quote": {
-     "text": "invested mutual fund section goes blank upon reaching there. this bug is there for long not sure why this is not fixed yet.",
-     "stars": 2,
-     "day": "2026-12-08"
+     "text": "removed most traded and high volume option",
+     "stars": 3,
+     "day": "2026-12-17"
     }
    },
    {
-    "name": "Fund withdrawal requests are delayed",
-    "idea": "Streamline payout gateways to enable same-day fund withdrawals.",
+    "name": "Charts lack advanced trading tools.",
+    "idea": "Add more custom tools to charts.",
+    "weeks": [
+     0,
+     2,
+     6,
+     0
+    ],
+    "reviews": 8,
+    "signal": "early",
+    "rising": false,
+    "quote": {
+     "text": "big time frame not available 3M 6m 12months",
+     "stars": 3,
+     "day": "2026-12-19"
+    }
+   },
+   {
+    "name": "Sections of the app fail.",
+    "idea": "Fix network errors that cause blank screens.",
+    "weeks": [
+     0,
+     2,
+     3,
+     2
+    ],
+    "reviews": 7,
+    "signal": "early",
+    "rising": false,
+    "quote": {
+     "text": "NEW UPDATE IN ANGLE ONE ANY BUG OR GLITCHES ARE VERY BAD ANY TIME APP IS OPEN AUTOMATICALLY BACK TO HOME SCREEN 🤯 PLEASE FIND OUT AND SOLVED IT",
+     "stars": 1,
+     "day": "2026-12-24"
+    }
+   },
+   {
+    "name": "Added funds do not show.",
+    "idea": "Fix account balances to show new funds instantly.",
+    "weeks": [
+     0,
+     2,
+     2,
+     1
+    ],
+    "reviews": 5,
+    "signal": "early",
+    "rising": false,
+    "quote": {
+     "text": "money deducted every month from my account but details not showing on angle one app",
+     "stars": 1,
+     "day": "2026-12-11"
+    }
+   },
+   {
+    "name": "Stop loss orders miss targets.",
+    "idea": "Make stop loss orders trigger correctly every time.",
+    "weeks": [
+     1,
+     1,
+     2,
+     1
+    ],
+    "reviews": 5,
+    "signal": "early",
+    "rising": false,
+    "quote": null
+   },
+   {
+    "name": "Withdrawals take too long.",
+    "idea": "Send withdrawn money on the same day.",
     "weeks": [
      0,
      3,
@@ -511,58 +615,22 @@
     }
    },
    {
-    "name": "Stop loss orders fail to execute",
-    "idea": "Audit order routing engine to ensure stop loss triggers execute reliably.",
+    "name": "Account maintenance charges are high.",
+    "idea": "Lower annual maintenance and trading fees.",
     "weeks": [
-     1,
-     2,
-     1,
+     0,
+     3,
+     0,
      1
     ],
-    "reviews": 5,
+    "reviews": 4,
     "signal": "early",
     "rising": false,
     "quote": null
    },
    {
-    "name": "Missing important market indices and lists",
-    "idea": "Restore top gainers list and add missing indices to watchlist.",
-    "weeks": [
-     1,
-     2,
-     1,
-     0
-    ],
-    "reviews": 4,
-    "signal": "early",
-    "rising": false,
-    "quote": {
-     "text": "gets hang multiple times, no search no any indices seen . app gets hang many times a day",
-     "stars": 1,
-     "day": "2026-12-02"
-    }
-   },
-   {
-    "name": "Referral rewards are not credited",
-    "idea": "Audit the referral tracking attribution link to ensure rewards are credited successfully.",
-    "weeks": [
-     1,
-     0,
-     1,
-     2
-    ],
-    "reviews": 4,
-    "signal": "early",
-    "rising": false,
-    "quote": {
-     "text": "it doesn't give referal reward try to overcome it any way",
-     "stars": 1,
-     "day": "2026-12-17"
-    }
-   },
-   {
-    "name": "Spam calls and loan harassment",
-    "idea": "Provide an in-app Do Not Disturb toggle to stop marketing calls.",
+    "name": "Users get unwanted marketing calls.",
+    "idea": "Stop calling users who ask for privacy.",
     "weeks": [
      0,
      1,
@@ -579,36 +647,40 @@
     }
    },
    {
-    "name": "Bonds and US stocks investment unavailable",
-    "idea": "Restore US stocks and introduce bond investment options in the product menu.",
+    "name": "Users miss their referral rewards.",
+    "idea": "Fix the reward system to pay bonuses automatically.",
     "weeks": [
-     0,
-     2,
      1,
-     0
+     0,
+     1,
+     2
     ],
-    "reviews": 3,
+    "reviews": 4,
     "signal": "early",
     "rising": false,
     "quote": {
-     "text": "US stock options disappeared all of a sudden from the product menu.",
+     "text": "it doesn't give referal reward try to overcome it any way",
      "stars": 1,
-     "day": "2026-12-10"
+     "day": "2026-12-17"
     }
    },
    {
-    "name": "Issues adding money to wallet",
-    "idea": "Fix payment gateway integration errors for instant fund additions.",
+    "name": "Fingerprint login fails constantly.",
+    "idea": "Fix fingerprint login to stop manual PIN entries.",
     "weeks": [
-     0,
-     0,
      1,
+     0,
+     0,
      2
     ],
     "reviews": 3,
     "signal": "early",
     "rising": false,
-    "quote": null
+    "quote": {
+     "text": "I have activated fingerprint now again it's asking me to enter pin again to log in inconvenience",
+     "stars": 1,
+     "day": "2026-12-22"
+    }
    }
   ],
   "categories": [
@@ -802,5 +874,5 @@
    }
   ]
  },
- "verdict": "Angel One held steady at 4.10 average stars this week. What rose most: app fails to open or keeps loading (7 reviews)."
+ "verdict": "Angel One's average stayed about the same this week, at 4.10 stars. The complaint growing fastest is “The app stays on loading screens.” 8 reviews mention it this week."
 }

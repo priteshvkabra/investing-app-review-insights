@@ -2,9 +2,9 @@
  "app": "upstox",
  "app_name": "Upstox",
  "trigger": "manual",
- "generated_at": "2026-12-31T08:32:18Z",
- "fetched": 59,
- "new_or_edited": 53,
+ "generated_at": "2026-12-31T09:21:05Z",
+ "fetched": 32,
+ "new_or_edited": 2,
  "window": {
   "start": "2026-12-20",
   "end": "2026-12-26"
@@ -308,51 +308,33 @@
   },
   "problems": [
    {
-    "name": "Unexpected AMC and hidden fees charged",
-    "idea": "Clearly display fee terms and stop unexpected annual maintenance charges.",
+    "name": "The app shows errors and will not open.",
+    "idea": "Fix the app so it opens correctly.",
     "weeks": [
-     3,
      2,
-     3,
-     5
+     0,
+     0,
+     4
     ],
-    "reviews": 13,
-    "signal": "medium",
+    "reviews": 6,
+    "signal": "early",
     "rising": true,
     "quote": {
-     "text": "Dacoit application deducts undeclared money and then spld my number to agencies and I am getting spam investment calls everyday. Don't trust them at all",
+     "text": "I can't login to my account and it is asking for a new account verification. Worst experience I'm going through",
      "stars": 1,
-     "day": "2026-12-25"
+     "day": "2026-12-22"
     }
    },
    {
-    "name": "Cannot connect to customer support",
-    "idea": "Integrate a direct call or live chat option within the app.",
-    "weeks": [
-     2,
-     3,
-     4,
-     1
-    ],
-    "reviews": 10,
-    "signal": "medium",
-    "rising": false,
-    "quote": {
-     "text": "prefer grow over it less customer support",
-     "stars": 1,
-     "day": "2026-12-07"
-    }
-   },
-   {
-    "name": "High brokerage fees",
-    "idea": "Review and reduce equity delivery brokerage to stay competitive.",
+    "name": "The app charges too much for trades.",
+    "idea": "Lower trading fees to help users.",
     "weeks": [
      3,
-     5,
+     7,
      1,
      1
     ],
-    "reviews": 10,
+    "reviews": 12,
     "signal": "medium",
     "rising": false,
     "quote": {
@@ -362,15 +344,69 @@
     }
    },
    {
-    "name": "Order placement screen is complicated",
-    "idea": "Simplify the order placement flow and bring back percentage based targets.",
+    "name": "The new app update is too confusing.",
+    "idea": "Bring back the old simple layout.",
+    "weeks": [
+     2,
+     3,
+     5,
+     1
+    ],
+    "reviews": 11,
+    "signal": "medium",
+    "rising": false,
+    "quote": {
+     "text": "Why does this app keep evolving backwards, with every update you downgrade what was good. First UI, now changed the GTT orders to pathetic process.",
+     "stars": 1,
+     "day": "2026-12-18"
+    }
+   },
+   {
+    "name": "Users cannot reach real customer support easily.",
+    "idea": "Add a button to request a phone call.",
+    "weeks": [
+     3,
+     3,
+     4,
+     1
+    ],
+    "reviews": 11,
+    "signal": "medium",
+    "rising": false,
+    "quote": {
+     "text": "prefer grow over it less customer support",
+     "stars": 1,
+     "day": "2026-12-07"
+    }
+   },
+   {
+    "name": "Hidden charges make account balances negative.",
+    "idea": "Warn users before taking any fees.",
     "weeks": [
      1,
-     0,
-     6,
+     2,
+     3,
      2
     ],
-    "reviews": 9,
+    "reviews": 8,
+    "signal": "early",
+    "rising": false,
+    "quote": {
+     "text": "Dacoit application deducts undeclared money and then spld my number to agencies and I am getting spam investment calls everyday. Don't trust them at all",
+     "stars": 1,
+     "day": "2026-12-25"
+    }
+   },
+   {
+    "name": "The app keeps changing how orders work.",
+    "idea": "Keep the order screen the same.",
+    "weeks": [
+     0,
+     0,
+     6,
+     1
+    ],
+    "reviews": 7,
     "signal": "early",
     "rising": false,
     "quote": {
@@ -380,15 +416,87 @@
     }
    },
    {
-    "name": "Charts and option prices freeze",
-    "idea": "Optimize real-time data streaming to prevent chart freezing and lagging.",
+    "name": "Taking money out takes too long.",
+    "idea": "Send withdrawn money to banks much faster.",
     "weeks": [
-     3,
-     1,
+     0,
+     4,
      2,
      0
     ],
     "reviews": 6,
+    "signal": "early",
+    "rising": false,
+    "quote": {
+     "text": "don't download this application my money is hold",
+     "stars": 1,
+     "day": "2026-12-08"
+    }
+   },
+   {
+    "name": "Constant app updates disrupt daily trading.",
+    "idea": "Stop forcing users to update the app.",
+    "weeks": [
+     1,
+     2,
+     2,
+     0
+    ],
+    "reviews": 5,
+    "signal": "early",
+    "rising": false,
+    "quote": {
+     "text": "why don't you update every minute, why are you updating every second day, it looks like you'll don't have any other work just keep on updating the app.",
+     "stars": 1,
+     "day": "2026-12-08"
+    }
+   },
+   {
+    "name": "Open trades fail to close during market hours.",
+    "idea": "Make sure exit orders close properly.",
+    "weeks": [
+     0,
+     3,
+     1,
+     1
+    ],
+    "reviews": 5,
+    "signal": "early",
+    "rising": false,
+    "quote": {
+     "text": "MY ORDER NOT LISTED FOR CARLSBERG DUE TO GLITCH FROM UPSTOX. VERY BAD EXPERIENCE. DURING SALE THEY SAY TRY AGAIN.",
+     "stars": 1,
+     "day": "2026-12-24"
+    }
+   },
+   {
+    "name": "Users get unexpected yearly account fees.",
+    "idea": "Keep account fees free as promised.",
+    "weeks": [
+     3,
+     0,
+     1,
+     1
+    ],
+    "reviews": 5,
+    "signal": "early",
+    "rising": false,
+    "quote": {
+     "text": "there was a scam when u open demate account they say lifetime free no amc after one year amc will be charged",
+     "stars": 2,
+     "day": "2026-12-23"
+    }
+   },
+   {
+    "name": "Live market charts freeze during trading hours.",
+    "idea": "Fix the charts so they do not freeze.",
+    "weeks": [
+     1,
+     1,
+     2,
+     0
+    ],
+    "reviews": 4,
     "signal": "early",
     "rising": false,
     "quote": {
@@ -398,26 +506,8 @@
     }
    },
    {
-    "name": "Bank account linking and withdrawal fees",
-    "idea": "Waive fees associated with adding bank accounts and instant withdrawals.",
-    "weeks": [
-     1,
-     3,
-     0,
-     0
-    ],
-    "reviews": 4,
-    "signal": "early",
-    "rising": false,
-    "quote": {
-     "text": "worst demat account review should be in - 5 Star ratings not allowing to do immediate withdrawal Pp hanging lot of other issues.",
-     "stars": 1,
-     "day": "2026-12-10"
-    }
-   },
-   {
-    "name": "App hangs and lags during use",
-    "idea": "Optimize app performance to eliminate freezing and lag.",
+    "name": "Added money takes too long to appear.",
+    "idea": "Update deposited money in the app instantly.",
     "weeks": [
      1,
      0,
@@ -428,96 +518,28 @@
     "signal": "early",
     "rising": false,
     "quote": {
-     "text": "sometimes it's hang , please correct it, otherwise overall good....",
-     "stars": 3,
-     "day": "2026-12-22"
+     "text": "my money get deducted without any reason.",
+     "stars": 1,
+     "day": "2026-12-21"
     }
    },
    {
-    "name": "App shows something went wrong error",
-    "idea": "Fix core initialization errors causing unexpected app crashes on startup.",
+    "name": "Users cannot view their portfolio breakdown.",
+    "idea": "Show portfolio details inside the holding section.",
     "weeks": [
      2,
-     1,
      0,
+     1,
      0
     ],
     "reviews": 3,
     "signal": "early",
     "rising": false,
     "quote": {
-     "text": "Very Bad app .It always shows Something went wrong while using the app .The app is unable to use.Fix this issue please.",
-     "stars": 1,
+     "text": "need more features on holding section like portfolio analytics, sector breakup,detailed capital allocation breakup.",
+     "stars": 3,
      "day": "2026-12-01"
     }
-   },
-   {
-    "name": "Delayed fund additions and withdrawals",
-    "idea": "Upgrade payment gateway integration for instant deposits and payouts.",
-    "weeks": [
-     1,
-     0,
-     2,
-     0
-    ],
-    "reviews": 3,
-    "signal": "early",
-    "rising": false,
-    "quote": {
-     "text": "I wanted to add 5000 rupees to the app. Initiated the payment request. The Payment request came after 20 minutes. I dont know what Payment gateway you are using.",
-     "stars": 1,
-     "day": "2026-12-03"
-    }
-   },
-   {
-    "name": "Live photo verification fails repeatedly",
-    "idea": "Improve liveness detection algorithm to accept valid user photos smoothly.",
-    "weeks": [
-     1,
-     1,
-     0,
-     1
-    ],
-    "reviews": 3,
-    "signal": "early",
-    "rising": false,
-    "quote": {
-     "text": "I can't login to my account and it is asking for a new account verification. Worst experience I'm going through",
-     "stars": 1,
-     "day": "2026-12-22"
-    }
-   },
-   {
-    "name": "Option chain interface is confusing",
-    "idea": "Roll back the option chain layout to the previous simpler version.",
-    "weeks": [
-     2,
-     1,
-     0,
-     0
-    ],
-    "reviews": 3,
-    "signal": "early",
-    "rising": false,
-    "quote": {
-     "text": "very complicated ui after recent updates. very hard to find stock option chain. make app simple and user friendly.",
-     "stars": 1,
-     "day": "2026-12-02"
-    }
-   },
-   {
-    "name": "Square off fails and places extra orders",
-    "idea": "Fix exit order routing to ensure positions square off reliably.",
-    "weeks": [
-     0,
-     2,
-     1,
-     0
-    ],
-    "reviews": 3,
-    "signal": "early",
-    "rising": false,
-    "quote": null
    }
   ],
   "categories": [
@@ -716,5 +738,5 @@
    }
   ]
  },
- "verdict": "Upstox held steady at 3.88 average stars this week. What rose most: unexpected AMC and hidden fees charged (5 reviews)."
+ "verdict": "Upstox's average stayed about the same this week, at 3.88 stars."
 }
