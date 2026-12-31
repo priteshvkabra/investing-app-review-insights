@@ -138,6 +138,25 @@ def test_the_monday_backup_runs_only_what_the_first_run_could_not(env, monkeypat
     assert run.main() == 0 and ran == ["kite"]                  # both apps are done, so a third run does nothing
 
 
+def test_the_first_week_works_next_to_reports_in_the_old_format(env, monkeypatch):
+    """31 Dec 2026: one app was run alone, and the PDFs of the other four, still in last week's format, failed the run."""
+    from pipeline import emailer
+    run.main()
+    old = json.loads((env / "groww" / "latest.json").read_text())
+    ai = old["ai"]
+    ai["headline"] = old.pop("headline")
+    ai.pop("problem_shares"), ai.pop("unlisted")
+    ai["top_pains"] = [{k: v for k, v in p.items() if k not in ("signal", "trend", "weeks", "version")} for p in ai["top_pains"]]
+    (env / "groww" / "latest.json").write_text(json.dumps(old))
+    (env / "groww" / "brief.pdf").write_bytes(b"last week")
+    monkeypatch.setattr("sys.argv", ["run", "--app", "kite"])
+    assert run.main() == 0
+    assert (env / "groww" / "brief.pdf").read_bytes() == b"last week"
+    monkeypatch.setattr(paths, "app_dir", lambda key: env / key)
+    subject, html, _ = emailer.weekly(json.loads((env / "compare.json").read_text()), "")
+    assert ai["headline"] in html.replace("&#x27;", "'").replace("&quot;", '"')
+
+
 def test_only_reviews_marked_new_are_read_again_when_the_list_grows(env, monkeypatch):
     rows = [{"id": str(i), "stars": 1, "text": f"complaint number {i} here"} for i in range(4)]
     lab = lambda i, **x: {"id": str(i), "h": classify.text_hash(rows[i]["text"]), "category": "speed", "feeling": "complaint", "topic": "t", "list": 1, **x}

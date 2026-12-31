@@ -192,7 +192,8 @@ def main():
     save_json(DATA / "compare.json", comp)
     for a in comp["apps"]:
         rep = load_json(app_dir(a["key"]) / "latest.json")
-        if rep and rep.get("ai", {}).get("status") == "ok":      # all five, because each names its rivals
+        # All five, because each names its rivals. A report from before the shared problem list keeps the PDF it has.
+        if rep and "problem_shares" in (rep.get("ai") or {}):
             try:
                 brief.make_pdf(rep, app_dir(a["key"]) / "brief.pdf", a["better"])
             except Exception as e:

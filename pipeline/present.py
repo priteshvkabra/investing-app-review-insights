@@ -76,7 +76,9 @@ def version_line(p) -> str:
 
 
 def pain_numbers(p, better: list | None = None) -> str:
-    out = f"{p['complaints']} complaints · {pct(p['complaint_share'])} of all · {p['signal']} signal{'' if p['trend'] == 'steady' else ' · ' + p['trend']}"
+    out = f"{p['complaints']} complaints · {pct(p['complaint_share'])} of all"
+    if p.get("signal"):                 # a report from before the shared problem list has no signal
+        out += f" · {p['signal']} signal{'' if p['trend'] == 'steady' else ' · ' + p['trend']}"
     if (p.get("rating_drag") or 0) >= 0.01:
         out += f" · costs {p['rating_drag']:.2f} stars"
     rival = next((b for b in better or [] if b["key"] == p["key"]), None)

@@ -71,8 +71,13 @@ Below are the problems users report in Play Store reviews, each with some of its
 {chr(10).join(blocks)}
 
 For every problem write, in simple plain English and complete sentences:
-- "summary": one sentence, at most 22 words, with the exact things users run into. Add detail to the problem's name, do not repeat it.
-- "idea": one sentence, at most 16 words, starting with a verb: one exact fix the team could ship.
+- "summary": one sentence, at most 22 words, with the exact things users run into: which screen, step, product or time.
+  The reader already knows the problem's name, so do not repeat it, and do not add what it leads to, such as "causing frustration".
+  Good: "Users say the limit price box takes only one price, and the sell button moved to another tab."
+- "idea": one sentence, at most 16 words, starting with a verb: one exact change to one screen or step that the team could build.
+  Good: "Show every fee in rupees on the order screen before the user confirms."
+  Bad, because they fit any app: "Optimize app performance." "Improve customer support." "Ensure timely execution."
+- Use everyday words: "show" and not "display", "faster" and not "expedite", "make sure" and not "ensure".
 Rules: no digits and no numbers. No quotes and no names of people. Say only what the reviews say.
 
 Return only JSON with every problem key, in the same order:

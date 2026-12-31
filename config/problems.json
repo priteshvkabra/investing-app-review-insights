@@ -5,22 +5,22 @@
   {
    "key": "charges",
    "name": "Charges are too high",
-   "about": "Brokerage, DP, AMC, delivery or platform charges are high, hidden, unexpected or taken twice."
+   "about": "Brokerage, DP, AMC, delivery or platform charges are high, hidden, unexpected or taken twice, or fees made the balance negative."
   },
   {
    "key": "support",
    "name": "Customer support is hard to reach or does not help",
-   "about": "No reply, long waits, only bots or standard replies, tickets closed or not solved, rude staff."
+   "about": "The review says it tried support, or names customer care, chat, calls or tickets: no reply, long waits, only bots or standard replies, or not solved."
   },
   {
    "key": "slow",
    "name": "App hangs or runs slowly",
-   "about": "The app freezes, lags, crashes or closes, or takes long to load, also during market hours."
+   "about": "The whole app freezes, lags, hangs, crashes or closes, or takes long to load. When only the charts do this, use charts."
   },
   {
    "key": "login",
    "name": "App does not open or log in",
-   "about": "Cannot open the app or log in, login code (OTP) does not arrive, PIN or fingerprint fails, logged out again and again."
+   "about": "Cannot open the app or log in, the login code (OTP) does not arrive, PIN or fingerprint fails, or it logs out again and again. For a stuck new account, use kyc."
   },
   {
    "key": "tablet",
@@ -30,7 +30,7 @@
   {
    "key": "charts",
    "name": "Charts do not load or freeze",
-   "about": "Charts stay blank, freeze, do not refresh or need a restart."
+   "about": "Charts stay blank, freeze, glitch, do not refresh or need a restart."
   },
   {
    "key": "prices",
@@ -45,12 +45,12 @@
   {
    "key": "orders",
    "name": "Orders execute late or wrongly",
-   "about": "Late or wrong execution, slippage, rejected orders, stop loss or target does not work, cannot sell or exit in time."
+   "about": "An order was executed late or at a wrong price, was rejected, or did not go through. Stop loss or target did not work. Not for an IPO that was not allotted."
   },
   {
    "key": "missing",
    "name": "Trades or the exit button are missing on the screen",
-   "about": "A trade that was placed does not show, or the exit or sell button is missing or does nothing."
+   "about": "A trade that was placed does not show, or the buy, sell or exit button is missing or does nothing."
   },
   {
    "key": "withdrawal",
@@ -65,7 +65,7 @@
   {
    "key": "balance",
    "name": "Money is deducted or the balance is wrong without a clear reason",
-   "about": "Balance goes negative, money or profit is missing, or a deduction is not explained."
+   "about": "Money or profit is missing, or the balance went down or negative, and the review names no fee or charge."
   },
   {
    "key": "portfolio",
@@ -85,12 +85,12 @@
   {
    "key": "layout",
    "name": "Layout is cluttered or confusing to use",
-   "about": "New look, Home tab, menu or screens are confusing, crowded, ugly or harder to use than before."
+   "about": "The new look, Home tab, menu, option chain or screens are confusing, crowded, ugly or harder to use than before. For the order screen, use order_steps."
   },
   {
    "key": "order_steps",
    "name": "Placing an order has become harder",
-   "about": "The new order screen or order steps are slower, longer or more confusing than before."
+   "about": "The screen for placing, changing or closing an order, GTT, limit price or stop loss was changed and is now slower, longer or more confusing. Use this and not layout when the review names orders or selling."
   },
   {
    "key": "privacy",
@@ -110,7 +110,7 @@
   {
    "key": "removed",
    "name": "Useful features were removed",
-   "about": "A named feature, tab, list or option that worked before is gone after an update. Not brother and sister accounts."
+   "about": "A named feature, tab, list or option that worked before is gone after an update. Not brother and sister accounts, and not a changed look."
   },
   {
    "key": "tools",

@@ -78,8 +78,9 @@ def weekly(comp: dict, site_url: str) -> tuple[str, str, str]:
             f'<tr><td style="padding-bottom:24px;font-size:14px;color:{MUTED};">{h(stats_line(report))}</td></tr>']
     text = [subject, stats_line(report), ""]
     if ai.get("status") == "ok":
-        rows.append(f'<tr><td style="padding-bottom:24px;">{h(report["headline"])}</td></tr>')
-        text += [report["headline"], ""]
+        lead = report.get("headline") or ai["headline"]
+        rows.append(f'<tr><td style="padding-bottom:24px;">{h(lead)}</td></tr>')
+        text += [lead, ""]
         for i, p in enumerate(ai["top_pains"][:3], 1):
             nums = pain_numbers(p, focus.get("better"))
             rows.append(f'<tr><td style="padding-bottom:16px;"><div style="font-weight:600;color:{INK_STRONG};">{i}. {h(p["name"])}</div>'
