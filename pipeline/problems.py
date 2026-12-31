@@ -10,11 +10,12 @@ There is no "find the mistakes" pass: tested on hand-sorted reviews, it removed 
 Code does: every count, the order, the signal strength, and picking the quote.
 """
 import re
+import sys
 from datetime import date, timedelta
 
 from pipeline import llm, signals
 from pipeline.metrics import ist_day
-from pipeline.textrules import DATED, no_numbers, short
+from pipeline.textrules import DATED, no_numbers, plain_sentence, sentence, short
 
 COMPLAINT = {"complaint", "mixed"}
 MIN_REVIEWS = 3       # fewer than this in 4 weeks is one person's bad day, not a problem to report
@@ -54,21 +55,24 @@ Name only further problems. Do not repeat or reword a listed one. If there are n
 Below are its unhappy Play Store reviews from the last 4 weeks, grouped by topic. Some are in Hinglish or Hindi.
 
 {second}Go through every topic and list the exact problems users describe, so an engineer would know where to look.
-- A good name says what goes wrong and where, such as "Nominee cannot be changed" or "Dark mode resets after every update".
-- A bad name is a broad topic or a feeling, such as "Features and design", "Bad experience" or "App issues".
+- Write each name as one short, complete sentence in plain English that anyone would understand, such as "Users cannot change
+  their nominee." or "Dark mode switches off after every update."
+- A bad name is a broad topic or a feeling, such as "Features and design" or "App issues", or clipped
+  phrases, such as "Nominee change failure, no confirmation".
 - Different fix means different problem. If two complaints would need different fixes or go to different teams, list them
   separately. Never join two problems with "and" to save space.
-- One fix means one problem. Do not split a fault by how strongly, where or how often it is felt: "High brokerage" and "High
-  delivery charges" are one problem.
+- One fix means one problem. Do not split a fault by how strongly, where or how often it is felt: "Brokerage is too high." and
+  "Delivery charges are too high." are one problem.
 - Make the name fit every review with that fault. Leave out a detail only some of them mention, such as the time of day,
-  the kind of trade or one screen: "Nominee cannot be changed", not "Nominee cannot be changed for joint accounts on weekends".
+  the kind of trade or one screen: "Users cannot change their nominee.", not
+  "Users cannot change their nominee for joint accounts on weekends."
 - If something was removed, broke suddenly or changed in an update, give it its own problem.
 {needed}- Include small problems too: anything at least {MIN_REVIEWS} different reviews describe. List at most {MAX_PROBLEMS}.
 - "topic": the topic it belongs to, copied from the headings.
-- "name": at most 8 words, simple English, no digits, no names of people. It must say what goes wrong: "New menu hides the
-  order button", never just the area, such as "New menu and layout".
+- "name": 4 to 10 words, one sentence with a verb, no commas, no digits, no short forms such as SL or KYC failure, no names
+  of people. It must say what goes wrong: "The new menu hides the order button.", never just the area.
 - "covers": at most 25 words listing the different ways users describe this fault, short ones included.
-- "idea": one concrete fix the team could ship, at most 14 words, starting with a verb, no digits.
+- "idea": one concrete fix the team could ship, as one plain sentence of at most 14 words that starts with a verb. No digits.
 
 Return only JSON:
 {{"problems": [{{"topic": "...", "name": "...", "covers": "...", "idea": "..."}}]}}
@@ -79,7 +83,7 @@ Reviews:
 
 
 def sort_prompt(app: dict, found: list[dict], rows: list[dict], ids: list[str]) -> str:
-    menu = "\n".join(f"p{n}: {p['name']}. {p['covers']}" for n, p in enumerate(found, 1))
+    menu = "\n".join(f"p{n}: {p['name']} {p['covers']}" for n, p in enumerate(found, 1))
     return f"""Sort these Play Store reviews of {app['name']}, an Indian investing app, by the problems they describe.
 
 Problems:
@@ -103,12 +107,13 @@ def _validate_names(allowed: list[str], must: list[str] = (), known: list[dict] 
         if not isinstance(got, list) or len(got) > MAX_PROBLEMS:
             raise ValueError(f"problems must be a list of at most {MAX_PROBLEMS}")
         for p in got:
-            short(p.get("name"), 12)           # a little more than asked for: one extra word is not a failure
+            short(p.get("name"), 13)           # a little more than asked for: one extra word is not a failure
             no_numbers(p["name"], allowed)
+            plain_sentence(p["name"])
             short(p.get("idea"), 22)
             no_numbers(p["idea"], allowed)
             short(p.get("covers") or p["name"], 60)          # only a hint for the sorting step, so it may be missing
-        names = [p["name"].strip().lower() for p in list(got) + list(known)]
+        names = [p["name"].strip(" .").lower() for p in list(got) + list(known)]
         if len(set(names)) != len(names):
             raise ValueError("two problems share a name")
         missing = [t for t in must if t not in {p.get("topic") for p in got}]
@@ -135,7 +140,7 @@ def _name(app: dict, rows: list[dict], labels: dict, known: list[dict]) -> tuple
     must = [] if known else [t for t, x in topics.items() if t != "other" and len(x) >= MUST_NAME]
     obj, model = llm.ask_json("problems", name_prompt(app, topics, must, known),
                               _validate_names(app.get("launches", []) + [app["name"]], must, known), pause=PAUSE)
-    return [{"name": p["name"].strip(), "covers": (p.get("covers") or p["name"]).strip(), "idea": p["idea"].strip(), "reviews": []}
+    return [{"name": sentence(p["name"]), "covers": (p.get("covers") or p["name"]).strip(), "idea": sentence(p["idea"]), "reviews": []}
             for p in obj["problems"]], model
 
 
@@ -163,10 +168,16 @@ def group(app: dict, rows: list[dict], labels: dict) -> tuple[list[dict], set]:
     for _ in range(2):
         if len(left) < MIN_REVIEWS:
             break
-        new, model = _name(app, [by_id[x] for x in left], labels, found)
-        models.add(model)
-        if new:
-            models |= _sort(app, new, by_id, left)
+        try:
+            new, model = _name(app, [by_id[x] for x in left], labels, found)
+            models.add(model)
+            if new:
+                models |= _sort(app, new, by_id, left)
+        except llm.LLMError as e:
+            if not found:
+                raise
+            print(f"NOTE the second look was skipped: {str(e)[:200]}", file=sys.stderr)      # a bonus, never a reason to fail
+            break
         found += new
         placed = {x for p in found for x in p["reviews"]}
         left = [x for x in ids if x not in placed]
@@ -243,7 +254,7 @@ def bad_days(report: dict, found: list[dict]) -> dict | None:
     return {"days": sorted(dates),
             "one_star_share": round(sum(u["stars"]["1"] for u in days) / sum(u["reviews"] for u in days), 3),
             "usual_share": report["baseline"]["one_star_share"],
-            "problems": sorted((p for p in seen if p["reviews"] >= MIN_REVIEWS), key=lambda p: (-p["reviews"], p["name"]))[:3]}
+            "problems": sorted((p for p in seen if p["reviews"] >= MIN_REVIEWS), key=lambda p: (-p["reviews"], p["name"]))[:2]}
 
 
 def unhappy(rows: list[dict], labels: dict) -> list[dict]:

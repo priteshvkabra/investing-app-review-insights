@@ -13,7 +13,7 @@
     ['orders', 'Orders and execution', 'Orders'], ['charges', 'Charges and fees', 'Charges'],
     ['payments', 'Withdrawals and payments', 'Payments'], ['support', 'Customer support', 'Support'],
     ['mf', 'Mutual funds and SIP', 'Funds'], ['design', 'Features and design', 'Design'],
-    ['launches', 'AI and new launches', 'Launches'], ['other', 'General / other', 'Other']];
+    ['launches', 'AI and new launches', 'Launches'], ['other', 'Everything else', 'Other']];
   const label2 = (long, short) => `<span class="long">${long}</span><span class="short">${short}</span>`;
 
   let comp = null, focus = null, report = null;
@@ -59,14 +59,14 @@
     report = rep;
     const ai = rep.ai || {}, aiOk = ai.status === 'ok';
     $('title').textContent = `What ${rep.app_name} users said this week`;
-    $('meta').textContent = `Written Play Store reviews, ${day(rep.window.start)} to ${day(rep.window.end, true)} · updated ${when(rep.generated_at)}`;
+    $('meta').textContent = `This page covers written Play Store reviews from ${day(rep.window.start)} to ${day(rep.window.end, true)}. It was updated on ${when(rep.generated_at).replace(', ', ' at ')}.`;
     for (const id of ['trend-block', 'compare-block', 'rivals-block', 'btn-share']) show(id, true);
 
     const notes = [];
-    if (status && status.ok === false) notes.push(`The last update, on ${when(status.last_attempt)}, failed. This is the last good report.`);
-    if (!aiOk) notes.push('AI summaries are not switched on yet, so this page shows the numbers only.');
+    if (status && status.ok === false) notes.push(`The last update, on ${when(status.last_attempt)}, did not work. You are seeing the last good report.`);
+    if (!aiOk) notes.push('The AI part is not switched on yet, so this page shows only the numbers.');
     const camp = rep.signals && rep.signals.campaign;
-    if (camp && camp.flag) notes.push(`Possible review campaign: ${pct(camp.duplicate_share)} of this week's longer reviews are word-for-word copies, so read the average with care. Each copied text counts once in the problems.`);
+    if (camp && camp.flag) notes.push(`Some of these reviews may not be genuine. ${pct(camp.duplicate_share)} of this week's longer reviews are exact copies of each other, so please read the average with care.`);
     $('notice').hidden = !notes.length;
     $('notice').textContent = notes.join(' ');
 
@@ -82,7 +82,7 @@
     }
     const bad = ai.bad_days;
     show('bad-days', !!bad);
-    if (bad) $('bad-days').innerHTML = `<b>Days worse than usual</b> ${esc(bad.text)}`;
+    if (bad) $('bad-days').innerHTML = esc(bad.text);
     renderRivalProblems();
     renderCompare();
     renderRivals();
@@ -94,19 +94,19 @@
 
   function renderProblems(ai) {
     const list = ai.problems || [], smp = ai.sample || {}, top = Math.max(8, ...list.flatMap((p) => p.weeks));
-    $('problems-note').textContent = list.length ? 'Rising problems first, then the biggest. Each bar is one week, and the coloured bar is this week.' : '';
+    $('problems-note').textContent = list.length ? 'The problems that are growing fastest come first. Each bar shows how many reviews mentioned the problem in one week, and the coloured bar is this week.' : '';
     if (!list.length) {
-      $('problems').innerHTML = `<p class="empty">${ai.problems ? 'No problem was described by enough reviews to report.' : 'The exact problems appear after the next weekly run.'}</p>`;
+      $('problems').innerHTML = `<p class="empty">${ai.problems ? 'Too few reviews describe the same problem to report one this week.' : 'The problems will appear here after the next weekly update.'}</p>`;
       return;
     }
     const card = (p) => `<article class="card">
-      <div class="problem-head"><div><h3 class="card-title">${esc(p.name)}</h3><p class="signal">${plural(p.reviews)} · ${SIGNAL[p.signal]}</p></div>${bars(p.weeks, top)}</div>
+      <div class="problem-head"><div><h3 class="card-title">${esc(p.name)}</h3><p class="signal">${mentions(p)}</p></div>${bars(p.weeks, top)}</div>
       ${p.quote ? `<blockquote class="quote">“${esc(p.quote.text)}”<small>${p.quote.stars}-star review, ${day(p.quote.day)}</small></blockquote>` : ''}
-      <p class="idea">${esc(p.idea)}</p></article>`;
+      <p class="idea"><span><b>Possible fix:</b> ${esc(p.idea)}</span></p></article>`;
     const draw = (all) => {
       $('problems').innerHTML = (all ? list : list.slice(0, 3)).map(card).join('')
         + (list.length > 3 ? `<button type="button" class="btn more" id="more" aria-expanded="${all}">${all ? 'Show fewer' : `Show ${list.length - 3} more`}</button>` : '')
-        + `<p class="fine">From ${num(smp.unhappy + smp.happy_read)} reviews over 4 weeks: every 1 to 3 star review, and ${smp.happy_read === smp.happy ? `all ${num(smp.happy)}` : `${num(smp.happy_read)} of the ${num(smp.happy)}`} with 4 or 5 stars. Strong signal is 20 or more reviews, medium is 10 to 19, early is under 10. The ideas are written by AI.</p>`;
+        + `<p class="fine">These problems come from ${num(smp.unhappy + smp.happy_read)} reviews written in the last 4 weeks. They include every review with 1 to 3 stars, and ${smp.happy_read === smp.happy ? `all ${num(smp.happy)}` : `${num(smp.happy_read)} of the ${num(smp.happy)}`} reviews with 4 or 5 stars. A signal is strong when 20 or more reviews mention the problem. It is fair for 10 to 19 reviews, and early for fewer than 10. AI writes the problem names and the fixes, and code does all the counting.</p>`;
       if ($('more')) $('more').onclick = () => { draw(!all); if (all) $('problems-block').scrollIntoView({ block: 'start' }); };
     };
     draw(false);
@@ -117,7 +117,7 @@
     show('rival-problems-block', list.length > 0);
     const top = Math.max(8, ...list.flatMap((a) => a.top_problem.weeks));
     $('rival-problems').innerHTML = `<div class="card rows">${list.map((a) => `<div class="row"><div class="who"><small>${esc(a.name)}</small><b>${esc(a.top_problem.name)}</b>
-      <small>${plural(a.top_problem.reviews)} · ${SIGNAL[a.top_problem.signal]}</small></div>${bars(a.top_problem.weeks, top)}</div>`).join('')}</div>`;
+      <small>${mentions(a.top_problem)}</small></div>${bars(a.top_problem.weeks, top)}</div>`).join('')}</div>`;
   }
 
   function renderLaunches(ai) {
@@ -127,7 +127,7 @@
         <thead><tr><th>Launch</th><th class="num">Mentions</th><th class="num">Praise</th><th class="num">Complaints</th></tr></thead>
         <tbody>${live.map((l) => `<tr><td>${l.name === 'other ai tool' ? 'Other AI tools' : esc(l.name)}</td><td class="num">${l.mentions}</td><td class="num">${l.praise}</td><td class="num">${l.complaints}</td></tr>`).join('')}</tbody>
       </table></div>`
-      : `<p class="empty">${names.length ? `No reviews mentioned ${esc(names.join(', '))} in the last 4 weeks.` : 'No AI tools were mentioned in the last 4 weeks.'}</p>`;
+      : `<p class="empty">${names.length ? `No review mentioned ${esc(join(names))} in the last 4 weeks.` : 'No review mentioned an AI tool in the last 4 weeks.'}</p>`;
   }
 
   function ordered() {
@@ -145,34 +145,32 @@
     const flagged = apps.filter((a) => a.campaign && a.campaign.flag).map((a) => a.name);
     const rows = !topicRows ? '' : CATEGORIES.map(([key, name, short]) => `<tr><td>${label2(name, short)}</td>${apps.map((a, i) =>
       a.ai_ok ? `<td class="num${i === 0 ? ' focus' : ''}"><span class="heat h${Math.min(4, Math.floor((a.shares[key] || 0) * 100 / 8))}">${pct(a.shares[key])}</span></td>` : '<td class="num na">–</td>').join('')}</tr>`).join('');
-    const better = (focus.better || []).map((x) => {
-      const topic = CATEGORIES.find((c) => c[0] === x.category)[1].toLowerCase().replace('kyc', 'KYC').replace('sip', 'SIP').replace('ai and', 'AI and');
-      return `${topic} (${x.rival} ${pct(x.rival_share)}, ${focus.name} ${pct(x.share)})`;
-    });
+    const topic = (key) => CATEGORIES.find((c) => c[0] === key)[1].toLowerCase().replace('kyc', 'KYC').replace('sip', 'SIP').replace('ai and', 'AI and');
+    const better = (focus.better || []).map((x) => `<p class="better">${esc(x.rival)} gets a smaller share of complaints about ${topic(x.category)}. It is ${pct(x.rival_share)} for ${esc(x.rival)} and ${pct(x.share)} for ${esc(focus.name)}.</p>`);
     $('compare').innerHTML = `<div class="card table-card"><table class="matrix">
       <thead><tr><th></th>${head}</tr></thead>
       <tbody>${rows}
-        <tr><td>${label2('1 and 2 star reviews replied to', 'Replied')}</td>${replyRate}</tr>
+        <tr><td>${label2('Low-star reviews that got a reply', 'Replied')}</td>${replyRate}</tr>
         <tr><td>${label2('Usual time to reply', 'Reply time')}</td>${replyTime}</tr></tbody></table></div>
-      ${better.length ? `<p class="better"><b>A rival gets a smaller share of complaints on:</b> ${esc(better.join('; '))}.</p>` : ''}
-      <p class="fine">A dash means too few reviews to measure. Replies within minutes are usually automatic, so speed is not the same as help.${flagged.length ? ` * Possible review campaign this week: ${esc(flagged.join(', '))}.` : ''}</p>`;
+      ${better.join('')}
+      <p class="fine">Each number is a share of that app's own complaints. A dash means there are too few reviews to measure. Replies that arrive within minutes are usually automatic, so a fast reply is not always real help.${flagged.length ? ` * Some reviews of ${esc(join(flagged))} may not be genuine this week.` : ''}</p>`;
   }
 
   function renderRivals() {
-    // Few reviews name a rival, so these are voices to read, not a trend: counts in one line, then real quotes.
-    const card = (title, list) => {
+    // Few reviews name a rival, so these are voices to read, not a trend: one sentence of counts, then real quotes.
+    const card = (title, list, aboutUs) => {
       if (!list.length) return '';
       const quotes = list.slice().sort((a, b) => b.x.switching - a.x.switching)
         .flatMap((o) => o.x.quotes.map((q) => ({ ...q, from: o.from }))).slice(0, 2);
-      return `<div class="card"><h3 class="card-title">${esc(title)}</h3><p class="signal">${list.map((o) => `${esc(o.name)} ${o.x.reviews}`).join(' · ')}</p>
+      return `<div class="card"><h3 class="card-title">${esc(title)}</h3><p class="signal">${aboutUs ? `It is mentioned in ${join(list.map((o) => `${plural(o.x.reviews)} of ${esc(o.name)}`))}.` : `${join(list.map((o, i) => `${esc(o.name)} is mentioned in ${i ? num(o.x.reviews) : plural(o.x.reviews)}`))}.`}</p>
         ${quotes.map((q) => `<blockquote class="quote">“${esc(q.text)}”<small>${q.stars}-star review of ${esc(q.from)}, ${day(q.day)}</small></blockquote>`).join('')}</div>`;
     };
     const mine = (focus.rivals || []).filter((x) => x.reviews > 0).map((x) => ({ name: x.name, x, from: focus.name }));
     const aboutUs = comp.apps.filter((a) => a.key !== focus.key)
       .map((a) => ({ name: a.name, x: (a.rivals || []).find((x) => x.rival === focus.key), from: a.name }))
       .filter((o) => o.x && o.x.reviews > 0).sort((a, b) => b.x.reviews - a.x.reviews);
-    const html = card(`Apps named in ${focus.name} reviews`, mine) + card(`${focus.name} named in rivals' reviews`, aboutUs);
-    $('rivals').innerHTML = html || '<p class="empty">No reviews named a rival in the last 4 weeks.</p>';
+    const html = card(`${focus.name} users also mention these apps`, mine) + card(`Users of other apps also mention ${focus.name}`, aboutUs, true);
+    $('rivals').innerHTML = html || '<p class="empty">No review mentioned another app in the last 4 weeks.</p>';
   }
 
   // ---------- Small charts: every one names itself, so nothing needs a legend ----------
@@ -185,7 +183,9 @@
     }).join('')}</svg>`;
   }
 
-  const SIGNAL = { strong: 'Strong signal', medium: 'Medium signal', early: 'Early signal' };
+  const SIGNAL = { strong: 'This is a strong signal.', medium: 'This is a fair signal.', early: 'This is an early signal.' };
+  const mentions = (p) => `${plural(p.reviews)} ${p.reviews === 1 ? 'mentions' : 'mention'} this. ${SIGNAL[p.signal]}`;
+  const join = (list) => (list.length < 2 ? list.join('') : `${list.slice(0, -1).join(', ')} and ${list.at(-1)}`);
   const plural = (n) => `${num(n)} ${n === 1 ? 'review' : 'reviews'}`;
 
   function points(values, w, h, pad, span) {
@@ -205,7 +205,7 @@
   function drawTrend() {
     const mine = focus, trend = (mine.weekly_trend || []).slice(-6);
     if (!mine.summary || trend.length < 2) {
-      $('trend').innerHTML = '<p class="empty">The weekly view appears after two full weeks of reviews.</p>';
+      $('trend').innerHTML = '<p class="empty">This chart will appear once there are two full weeks of reviews.</p>';
       return;
     }
     const W = Math.max(Math.min($('trend').clientWidth, 760) - 34, 240), H = 124;
@@ -214,7 +214,7 @@
     const rivals = comp.apps.filter((a) => a.key !== mine.key && a.summary).sort((x, y) => y.summary.avg_rating - x.summary.avg_rating);
     $('trend').innerHTML = `<div class="card mine">
         <div class="row"><div class="who"><b>${esc(mine.name)}</b><small>${plural(s.reviews)} this week</small>
-          <small>${pct(s.one_star_share)} gave 1 star${b.one_star_share == null ? '' : `, usually ${pct(b.one_star_share)}`}</small></div>
+          <small>${pct(s.one_star_share)} of them gave 1 star.${b.one_star_share == null ? '' : ` The usual share is ${pct(b.one_star_share)}.`}</small></div>
           <div class="score big"><b>${s.avg_rating.toFixed(2)}</b>${move(mine)}</div></div>
         <svg class="line-chart" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="Average stars by week: ${trend.map((w) => `${day(w.week_ending)} ${w.avg_rating.toFixed(2)}`).join(', ')}">
           <polyline points="${p.map((q) => q.join()).join(' ')}"/>
@@ -223,8 +223,8 @@
         </svg></div>
       <div class="card rows">${rivals.map((a) => {
         const v = (a.weekly_trend || []).slice(-6).map((w) => w.avg_rating), q = v.length > 1 ? points(v, 84, 36, { x: 5, top: 5, bottom: 5 }, 1) : [];
-        const old = a.data_through !== mine.data_through ? `<small>Last updated to ${day(a.data_through)}</small>` : '';
-        return `<div class="row"><div class="who"><b>${esc(a.name)}</b><small>${plural(a.summary.reviews)}</small>${old}${a.campaign && a.campaign.flag ? '<small>Possible review campaign</small>' : ''}</div>
+        const old = a.data_through !== mine.data_through ? `<small>Last updated on ${day(a.data_through)}</small>` : '';
+        return `<div class="row"><div class="who"><b>${esc(a.name)}</b><small>${plural(a.summary.reviews)}</small>${old}${a.campaign && a.campaign.flag ? '<small>Some reviews may not be genuine.</small>' : ''}</div>
           ${q.length ? `<svg class="spark" data-colour="${esc(a.accent)}" viewBox="0 0 84 36" width="84" height="36" aria-hidden="true"><polyline points="${q.map((z) => z.join()).join(' ')}"/><circle cx="${q.at(-1)[0]}" cy="${q.at(-1)[1]}" r="3"/></svg>` : ''}
           <div class="score"><b>${a.summary.avg_rating.toFixed(2)}</b>${move(a)}</div></div>`;
       }).join('')}</div>`;

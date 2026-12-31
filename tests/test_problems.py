@@ -44,7 +44,7 @@ def labelled(rows, category="orders"):
     return {r["id"]: {"category": category} for r in rows}
 
 
-NAMED = {"problems": [{"topic": "orders", "name": "Exit button fails", "covers": "Cannot leave a trade.", "idea": "Keep it working."}]}
+NAMED = {"problems": [{"topic": "orders", "name": "The exit button fails.", "covers": "Cannot leave a trade.", "idea": "Keep it working."}]}
 
 
 def test_reviews_are_sorted_in_batches(monkeypatch):
@@ -57,12 +57,12 @@ def test_reviews_are_sorted_in_batches(monkeypatch):
 
 def test_leftover_reviews_get_a_second_look(monkeypatch):
     rows = [rev(i, "2026-12-22") for i in range(6)]
-    more = {"problems": [{"topic": "orders", "name": "Support never replies", "covers": "No answer.", "idea": "Show a waiting time."}]}
+    more = {"problems": [{"topic": "orders", "name": "Support never replies.", "covers": "No answer.", "idea": "Show a waiting time."}]}
     ask(monkeypatch, NAMED, {"sorted": {f"r{i}": ["p1"] if i < 4 else [] for i in range(1, 7)}},
         more, {"sorted": {"r4": ["p1"], "r5": ["p1"], "r6": ["p1"]}})
     found, _ = problems.group(APP, rows, labelled(rows))
     assert [(p["name"], [r["id"] for r in p["reviews"]]) for p in found] == [
-        ("Exit button fails", ["0", "1", "2"]), ("Support never replies", ["3", "4", "5"])]
+        ("The exit button fails.", ["0", "1", "2"]), ("Support never replies.", ["3", "4", "5"])]
     with pytest.raises(ValueError):
         problems._validate_names([], known=NAMED["problems"])(NAMED)          # a listed problem may not come back
 
@@ -70,7 +70,7 @@ def test_leftover_reviews_get_a_second_look(monkeypatch):
 def test_bad_ai_answers_are_refused():
     check = problems._validate_names(["Groww"])
     check(NAMED)
-    for bad in ({"name": "Failed 20 times"}, {"name": ""}, {"idea": "one " * 23}):
+    for bad in ({"name": "It failed 20 times."}, {"name": ""}, {"name": "Trades missing, exit button failing"}, {"name": "App issues"}, {"idea": "one " * 23}):
         with pytest.raises(ValueError):
             check({"problems": [{**NAMED["problems"][0], **bad}]})
     check = problems._validate_sorted(["r1", "r2"], 1)
@@ -83,13 +83,19 @@ def test_bad_ai_answers_are_refused():
 def test_verdict_claims_only_what_the_numbers_show():
     base = {"app_name": "Groww", "summary": {"avg_rating": 4.28},
             "change": {"before": 4.46, "now": 4.28, "delta": -0.18, "real": True}}
-    top = {"name": "Trades missing on screen", "weeks": [0, 0, 1, 6], "rising": True}
+    top = {"name": "Trades do not appear on the screen.", "weeks": [0, 0, 1, 6], "rising": True}
     assert present.verdict({**base, "ai": {"problems": [top]}}) == (
-        "Groww fell from 4.46 to 4.28 average stars this week. "
-        "What rose most: trades missing on screen (6 reviews).")
+        "Groww's average fell from 4.46 to 4.28 stars this week. "
+        "The complaint growing fastest is “Trades do not appear on the screen.” 6 reviews mention it this week.")
     calm = {**base, "change": {**base["change"], "real": False}, "ai": {"problems": [{**top, "rising": False}]}}
-    assert present.verdict(calm) == "Groww held steady at 4.28 average stars this week."
-    assert present.lower_first("US stocks disappeared") == "US stocks disappeared"
+    assert present.verdict(calm) == "Groww's average stayed about the same this week, at 4.28 stars."
+
+
+def test_problem_numbers_read_as_sentences():
+    p = {"weeks": [2, 1, 3, 5], "signal": "medium"}
+    assert present.problem_numbers(p) == "5 reviews mention it this week, compared with 6 in the 3 weeks before. This is a fair signal."
+    assert present.problem_numbers({"weeks": [0, 0, 3, 1], "signal": "early"}).startswith("1 review mentions it this week")
+    assert present.problem_numbers({"weeks": [0, 0, 3, 0], "signal": "early"}).startswith("No review mentions it this week")
 
 
 def test_grade_counts_shared_reviews():
@@ -107,10 +113,12 @@ def test_bad_days_count_problems_on_those_days_only():
     report = {"baseline": {"one_star_share": 0.09}, "unusual_days": [
         {**day, "day": "2026-12-22"}, {**day, "day": "2026-12-23"}, {**day, "day": "2026-12-24"},
         {**day, "day": "2026-12-26", "reasons": ["586 reviews vs usual 123"]}]}
-    found = [{"name": "Exit button fails", "reviews": [rev(i, "2026-12-22") for i in range(4)] + [rev(9, "2026-12-26")]},
+    found = [{"name": "The exit button fails.", "reviews": [rev(i, "2026-12-22") for i in range(4)] + [rev(9, "2026-12-26")]},
              {"name": "Rare", "reviews": [rev(20, "2026-12-23")]}]
     b = problems.bad_days(report, found)
-    assert present.bad_days(b) == "22 to 24 Dec: 17% gave 1 star, usually 9%. Reported most: exit button fails (4)."
+    assert present.bad_days(b) == (
+        "Reviews were worse than usual on 22 to 24 Dec. On those days, 17% of reviews gave 1 star, and the usual share is 9%. "
+        "The most common complaint was “The exit button fails” (4 reviews).")
     assert problems.bad_days({**report, "unusual_days": report["unusual_days"][3:]}, found) is None
     assert present.day_list(["2026-12-03", "2026-12-09"]) == "3 Dec and 9 Dec"
 
@@ -124,7 +132,7 @@ def test_a_quote_is_never_shown_twice():
 
 
 def test_a_refused_answer_is_explained_on_the_next_try(monkeypatch):
-    asked, bad = [], {"problems": [{**NAMED["problems"][0], "name": "Failed 20 times"}]}
+    asked, bad = [], {"problems": [{**NAMED["problems"][0], "name": "It failed 20 times."}]}
     answers = [bad, NAMED]
     monkeypatch.setattr(llm, "CALLERS", {"gemini": lambda m, p: asked.append(p) or json.dumps(answers.pop(0))})
     monkeypatch.setattr(llm.time, "sleep", lambda s: None)
@@ -139,7 +147,7 @@ def test_a_topic_with_many_complaints_cannot_be_skipped(monkeypatch):
     ask(monkeypatch, NAMED, with_charges)
     monkeypatch.setattr(problems, "MUST_NAME", 5)
     found, _ = problems._name(APP, rows, labels, [])                   # the first answer has no "charges" problem
-    assert [p["name"] for p in found] == ["Exit button fails", "Charges are too high"]
+    assert [p["name"] for p in found] == ["The exit button fails.", "Charges are too high."]
 
 
 def test_an_answer_that_places_almost_nothing_is_a_failure(monkeypatch):
@@ -148,3 +156,17 @@ def test_an_answer_that_places_almost_nothing_is_a_failure(monkeypatch):
     ask(monkeypatch, NAMED, empty(1, 31), empty(31, 41), {"problems": []})
     with pytest.raises(llm.LLMError):
         problems.group(APP, rows, labelled(rows))
+
+
+def test_a_failed_second_look_does_not_stop_the_report(monkeypatch):
+    rows = [rev(i, "2026-12-22") for i in range(6)]
+    answers = [NAMED, {"sorted": {f"r{i}": ["p1"] if i < 4 else [] for i in range(1, 7)}}]
+
+    def reply(model, prompt):
+        if answers:
+            return json.dumps(answers.pop(0))
+        raise RuntimeError("busy")
+    monkeypatch.setattr(llm, "CALLERS", {"gemini": reply, "groq": reply})
+    monkeypatch.setattr(llm.time, "sleep", lambda s: None)
+    found, _ = problems.group(APP, rows, labelled(rows))
+    assert [len(p["reviews"]) for p in found] == [3]

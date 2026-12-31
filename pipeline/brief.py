@@ -11,7 +11,7 @@ import tempfile
 from pathlib import Path
 
 from pipeline.paths import ROOT, watchlist
-from pipeline.present import bad_days, h, pct, period, problem_numbers, topic_period
+from pipeline.present import bad_days, h, plural, pct, period, problem_numbers, topic_period
 
 FONT = (ROOT / "site" / "fonts" / "inter.woff2").as_uri()
 
@@ -37,7 +37,9 @@ h2 {{ font-size: 16px; font-weight: 600; color: #262A3F; padding-bottom: 8px; bo
 .row {{ display: flex; justify-content: space-between; align-items: baseline; gap: 16px; }}
 .name {{ font-weight: 600; color: #262A3F; }}
 .nums {{ font-size: 12px; color: #7C7E8C; text-align: right; }}
-body.compact {{ font-size: 12px; }}
+.nums.left {{ text-align: left; }}
+body.compact {{ font-size: 12px; line-height: 1.4; }}
+body.compact .nums, body.compact .sub {{ font-size: 11px; }}
 body.compact .lead {{ font-size: 14px; }}
 body.compact .page {{ gap: 8px; }}
 body.compact .item + .item {{ margin-top: 4px; }}
@@ -59,34 +61,35 @@ def accent_for(report: dict) -> str:
 def rivals_block(report: dict, comp: dict | None) -> str:
     rows = [a for a in (comp or {}).get("apps", []) if a["key"] != report.get("app") and a.get("top_problem")]
     return "".join(f'<div class="item"><div class="row"><div><span class="name">{h(a["name"])}.</span> {h(a["top_problem"]["name"])}</div>'
-                   f'<div class="nums">{a["top_problem"]["weeks"][3]} this week</div></div></div>' for a in rows)
+                   f'<div class="nums">{h(plural(a["top_problem"]["weeks"][3]))} this week</div></div></div>' for a in rows)
 
 
 def html(report: dict, compact: bool = False, comp: dict | None = None) -> str:
     s, ai = report["summary"], report["ai"]
     found = "".join(
-        f'<div class="item"><div class="row"><div class="name">{i}. {h(p["name"])}</div><div class="nums">{h(problem_numbers(p))}</div></div>'
+        f'<div class="item"><div class="name">{i}. {h(p["name"])}</div><div class="nums left">{h(problem_numbers(p))}</div>'
         + (f'<div class="quote">“{h(p["quote"]["text"])}”</div>' if p.get("quote") else "")
-        + f'<div class="idea">{h(p["idea"])}</div></div>'
-        for i, p in enumerate(ai.get("problems", [])[:3], 1)) or "<div>Too few complaints to name a clear problem.</div>"
+        + f'<div class="idea">Possible fix: {h(p["idea"])}</div></div>'
+        for i, p in enumerate(ai.get("problems", [])[:3], 1)) or "<div>There were too few complaints this week to name a clear problem.</div>"
     bad = ai.get("bad_days")
     spike = f'<div><h2>Days worse than usual</h2><div>{h(bad_days(bad))}</div></div>' if bad else ""
     rivals = rivals_block(report, comp)
     smp = ai.get("sample") or {}
-    sample_note = f"every 1 to 3 star review ({smp['unhappy']:,}) and {smp['happy_read']:,} of the {smp['happy']:,} with 4 or 5 stars" if smp else "written reviews"
+    sample_note = (f"The problems come from reviews written from {topic_period(report)}. They include all {smp['unhappy']:,} reviews with 1 to 3 stars, "
+                   f"and {smp['happy_read']:,} of the {smp['happy']:,} reviews with 4 or 5 stars. ") if smp else ""
     return f"""<!DOCTYPE html><html><head><meta charset="utf-8"><style>{css(accent_for(report))}</style></head><body class="{'compact' if compact else ''}"><div class="page">
 <div class="top"><div class="brand"><div class="mark"></div>Investing App Review Insights</div><div>{h(period(report))} {report['window']['end'][:4]}</div></div>
 <div><h1>{h(report['app_name'])}: what users told us this week</h1>
-<div class="sub">From written Play Store reviews, {h(period(report))}</div>
+<div class="sub">This page covers written Play Store reviews from {h(period(report))}.</div>
 <div class="stats"><div class="stat"><b>{s['avg_rating']:.2f}</b><span>Average stars</span></div>
 <div class="stat"><b>{s['reviews']:,}</b><span>Written reviews</span></div>
 <div class="stat"><b>{pct(s['one_star_share'])}</b><span>Gave 1 star</span></div></div></div>
 <div class="lead">{h(report.get('verdict', ''))}</div>
 <div><h2>Problems to look at first</h2>{found}</div>
 {spike}
-{f'<div><h2>Top problem at each rival</h2>{rivals}</div>' if rivals else ''}
-<div class="foot">Problems come from {h(sample_note)}, {h(topic_period(report))}. Rising ones are first, then the biggest. Strong signal is 20 or more reviews, medium 10 to 19, early under 10. Average stars covers written reviews only, so it differs from the Play Store rating. Numbers are computed in code; quotes are word for word.
-Unofficial, built on public Play Store reviews. Investing App Review Insights by Pritesh Vijay Kabra.</div>
+{f'<div><h2>The main problem at each rival</h2>{rivals}</div>' if rivals else ''}
+<div class="foot">{h(sample_note)}A signal is strong when 20 or more reviews mention the problem, fair for 10 to 19, and early for fewer than 10. The average counts written reviews only, so it differs from the Play Store rating. AI writes the problem names and fixes. Code does all the counting.
+This is an unofficial report built on public Play Store reviews. Investing App Review Insights by Pritesh Vijay Kabra.</div>
 </div></body></html>"""
 
 

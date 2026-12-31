@@ -19,3 +19,17 @@ def short(text, words: int) -> None:
         raise ValueError("empty text")
     if len(text.split()) > words:
         raise ValueError(f"text longer than {words} words")
+
+
+def plain_sentence(text: str) -> None:
+    """A problem name is one plain sentence. Clipped phrases joined by commas or slashes are refused."""
+    if re.search(r"[,;:/|()&]", text.replace("F&O", "")):
+        raise ValueError(f"write this as one plain sentence without commas, slashes or brackets: {text[:80]!r}")
+    if len(text.split()) < 3:
+        raise ValueError(f"this is a label, not a sentence: {text[:80]!r}")
+
+
+def sentence(text: str) -> str:
+    """Capital letter first, full stop last."""
+    t = " ".join(text.split()).rstrip(" .")
+    return t[:1].upper() + t[1:] + "."

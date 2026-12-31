@@ -19,13 +19,13 @@ def fake_call(model, prompt):
             out.append({"id": rid, "category": cat, "feeling": feel, "topic": topic})
         return json.dumps({"labels": out})
     if '"sorted"' in prompt:
-        menu = dict(re.findall(r"^(p\d+): Trouble with (\w+)\.", prompt, flags=re.M))
+        menu = dict(re.findall(r"^(p\d+): There is trouble with (\w+)\.", prompt, flags=re.M))
         reviews = re.findall(r"^(r\d+) \(\d stars\): (.*)$", prompt, flags=re.M)
         return json.dumps({"sorted": {rid: [p for p, k in menu.items() if re.search(dict(KEYWORDS)[k], text, re.I)][:1]
                                       for rid, text in reviews}})
     if '"problems"' in prompt:
         if 'already listed' in prompt:
             return json.dumps({"problems": []})
-        return json.dumps({"problems": [{"topic": k, "name": f"Trouble with {k}", "covers": "Anything about it.",
+        return json.dumps({"problems": [{"topic": k, "name": f"There is trouble with {k}.", "covers": "Anything about it.",
                                          "idea": "Show a clear status for every request."} for k, _ in KEYWORDS]})
     raise AssertionError("unexpected prompt")

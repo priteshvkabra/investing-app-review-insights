@@ -12,7 +12,7 @@ REPORT = {
     "verdict": "Groww fell from 4.46 to 4.28 average stars this week. What rose most: " + PROBLEM["name"] + ", in 18 reviews.",
     "ai": {"sample": {"unhappy": 350, "happy": 720, "happy_read": 300}, "problems": [PROBLEM] * 7,
            "bad_days": {"days": ["2026-12-14", "2026-12-16"], "one_star_share": 0.17, "usual_share": 0.09,
-                        "problems": [{"name": PROBLEM["name"], "reviews": 12}] * 3}},
+                        "problems": [{"name": PROBLEM["name"], "reviews": 12}] * 2}},
 }
 COMP = {"apps": [{"key": k, "name": "Zerodha Kite", "top_problem": PROBLEM} for k in ("groww", "a", "b", "c", "d")]}
 
