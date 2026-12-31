@@ -2,9 +2,9 @@
  "app": "groww",
  "app_name": "Groww",
  "trigger": "manual",
- "generated_at": "2026-12-31T09:08:03Z",
- "fetched": 3891,
- "new_or_edited": 8,
+ "generated_at": "2026-12-31T09:31:03Z",
+ "fetched": 3893,
+ "new_or_edited": 6,
  "window": {
   "start": "2026-12-20",
   "end": "2026-12-26"
@@ -28,13 +28,13 @@
   "happy_share": 0.825
  },
  "baseline": {
-  "reviews": 3179,
+  "reviews": 3178,
   "avg_rating": 4.47,
   "stars": {
    "1": 282,
    "2": 40,
    "3": 77,
-   "4": 277,
+   "4": 276,
    "5": 2503
   },
   "one_star_share": 0.089,
@@ -244,17 +244,17 @@
   },
   {
    "week_ending": "2026-12-05",
-   "reviews": 800,
+   "reviews": 799,
    "avg_rating": 4.45,
    "stars": {
     "1": 75,
     "2": 15,
     "3": 16,
-    "4": 67,
+    "4": 66,
     "5": 627
    },
    "one_star_share": 0.094,
-   "happy_share": 0.868
+   "happy_share": 0.867
   },
   {
    "week_ending": "2026-12-12",
@@ -383,136 +383,173 @@
  "ai": {
   "status": "ok",
   "models": [
-   "gemini/gemini-2.5-flash"
+   "gemini/gemini-2.5-flash",
+   "gemini/gemini-2.5-flash-lite"
   ],
   "coverage": {
-   "labelled": 648,
-   "eligible": 648
+   "labelled": 647,
+   "eligible": 647
   },
   "sample": {
    "unhappy": 344,
-   "happy": 721,
-   "happy_read": 304
+   "happy": 720,
+   "happy_read": 303
   },
   "problems": [
    {
-    "name": "The app freezes during busy trading hours.",
-    "idea": "Fix app speed issues during peak hours.",
+    "name": "The app freezes and hangs during trading hours.",
+    "idea": "Optimize app performance to prevent freezing during market hours.",
     "weeks": [
-     5,
+     4,
      9,
-     2,
-     20
+     4,
+     21
     ],
-    "reviews": 36,
+    "reviews": 38,
     "signal": "strong",
     "rising": true,
     "quote": {
-     "text": "Compare with other apps .Price difference...and Hanging issue too",
-     "stars": 2,
-     "day": "2026-12-22"
-    }
-   },
-   {
-    "name": "Fast trading mode causes accidental orders.",
-    "idea": "Ask for confirmation before placing fast trades.",
-    "weeks": [
-     0,
-     0,
-     1,
-     3
-    ],
-    "reviews": 4,
-    "signal": "early",
-    "rising": true,
-    "quote": {
-     "text": "I have been using three years this groww...for using its smoot bt data and candle charts are not good,many times I triggered my order on wrong number by default automatically",
+     "text": "not working properly always hand when do trading. 😡 use other app if you want smooth experience.... otherwise as you wish 👍",
      "stars": 1,
-     "day": "2026-12-14"
+     "day": "2026-12-24"
     }
    },
    {
-    "name": "Users cannot withdraw money to bank accounts.",
-    "idea": "Make bank withdrawals work on the same day.",
+    "name": "The app lacks support for tablet landscape mode.",
+    "idea": "Add landscape mode support for tablets.",
     "weeks": [
+     4,
+     5,
      8,
-     3,
-     2,
-     7
+     18
     ],
-    "reviews": 20,
+    "reviews": 35,
     "signal": "strong",
     "rising": true,
     "quote": {
-     "text": "Pathetic experience, they didn't settle the amount with bank on time that's why I'm unable to apply for another ipo.",
-     "stars": 1,
-     "day": "2026-12-24"
-    }
-   },
-   {
-    "name": "Trading fees are too high for users.",
-    "idea": "Lower trading fees to match other companies.",
-    "weeks": [
-     17,
-     13,
-     14,
-     16
-    ],
-    "reviews": 60,
-    "signal": "strong",
-    "rising": false,
-    "quote": {
-     "text": "this app operating easily but charges very high rs 100 profit 120 on the charges heavy loss in app using",
-     "stars": 1,
-     "day": "2026-12-24"
-    }
-   },
-   {
-    "name": "Support replies are unhelpful and automated.",
-    "idea": "Train support staff to give real answers.",
-    "weeks": [
-     9,
-     15,
-     5,
-     11
-    ],
-    "reviews": 40,
-    "signal": "strong",
-    "rising": false,
-    "quote": {
-     "text": "Redeemed portfolio still showing after 1 month. Worst response from Groww support team. Not fixing it.",
+     "text": "add landscape mode for tablets, it's only portrait even in 2026!",
      "stars": 3,
      "day": "2026-12-26"
     }
    },
    {
-    "name": "Users notice hidden charges and negative balances.",
-    "idea": "Show all fees clearly before trades.",
+    "name": "Users experience very late response when selling stocks.",
+    "idea": "Ensure exit buttons respond instantly during high volatility.",
+    "weeks": [
+     3,
+     0,
+     3,
+     9
+    ],
+    "reviews": 15,
+    "signal": "medium",
+    "rising": true,
+    "quote": {
+     "text": "very late response in trading,, i sell my stock at 90 and it response was 82 ...I lost 8rs ..",
+     "stars": 2,
+     "day": "2026-12-01"
+    }
+   },
+   {
+    "name": "The app deducts unexpected money without user permission.",
+    "idea": "Display a transparent itemized charge breakdown before order execution.",
     "weeks": [
      8,
      6,
-     2,
-     5
+     6,
+     10
     ],
-    "reviews": 21,
+    "reviews": 30,
+    "signal": "strong",
+    "rising": true,
+    "quote": {
+     "text": "this is very disporting grow app without my permission money debited 200 rs self transfer settlement very bad 😔😔😔😔😔😔😔😔😔😔😔😔😔😔😔😔😔😔😔😔😔😔😔😔😔😔😔😔😔😔😔😡😡😡😡😡😡😡😡😡😡😡😡😡😡😡😡😡",
+     "stars": 1,
+     "day": "2026-12-21"
+    }
+   },
+   {
+    "name": "Brokerage charges for option trading are too high.",
+    "idea": "Reduce intraday and options brokerage charges for active traders.",
+    "weeks": [
+     16,
+     13,
+     14,
+     16
+    ],
+    "reviews": 59,
     "signal": "strong",
     "rising": false,
     "quote": {
-     "text": "Deducts money for no reason. I think this app steals money from small poor people's accounts.",
-     "stars": 1,
+     "text": "Groww Is number 1 platform. Smooth experience, easy access,nice performance... but one things charges of option trading too high.....",
+     "stars": 5,
      "day": "2026-12-23"
     }
    },
    {
-    "name": "Users cannot switch between family accounts.",
-    "idea": "Restore account linking options in family settings.",
+    "name": "Users cannot connect with the support team.",
+    "idea": "Reduce chat support wait times and train support team members to give direct answers.",
+    "weeks": [
+     11,
+     19,
+     8,
+     14
+    ],
+    "reviews": 52,
+    "signal": "strong",
+    "rising": false,
+    "quote": {
+     "text": "it's vary poor customer support service I have 3-5 time try to connect the cc agent but no one connect i worth service quality",
+     "stars": 1,
+     "day": "2026-12-25"
+    }
+   },
+   {
+    "name": "Users cannot redeem their money from the app.",
+    "idea": "Streamline the withdrawal pipeline to process payouts within one day.",
+    "weeks": [
+     7,
+     4,
+     5,
+     7
+    ],
+    "reviews": 23,
+    "signal": "strong",
+    "rising": false,
+    "quote": {
+     "text": "don't trust this app , I can't redeem my money last 3 month every time I show a new date for transfer money to my bank but nothing happened",
+     "stars": 1,
+     "day": "2026-12-20"
+    }
+   },
+   {
+    "name": "The charts are horrible and miss previous day high indicators.",
+    "idea": "Add volume indicators and technical tools to stock charts.",
+    "weeks": [
+     5,
+     3,
+     4,
+     5
+    ],
+    "reviews": 17,
+    "signal": "medium",
+    "rising": false,
+    "quote": {
+     "text": "sab sahi hai lekin isme previous day High/ low ka indicator rehta to maja aata",
+     "stars": 4,
+     "day": "2026-12-20"
+    }
+   },
+   {
+    "name": "Users cannot add a brother or sister to the family account.",
+    "idea": "Restore brother and sister relationship options in family account settings.",
     "weeks": [
      8,
      3,
-     4,
+     5,
      1
     ],
-    "reviews": 16,
+    "reviews": 17,
     "signal": "medium",
     "rising": false,
     "quote": {
@@ -522,431 +559,21 @@
     }
    },
    {
-    "name": "Users dislike the new screen layout.",
-    "idea": "Bring back the old screen design options.",
+    "name": "Users face huge price differences on stop loss orders.",
+    "idea": "Improve stop loss execution logic to prevent price slippage.",
     "weeks": [
      3,
-     4,
-     5,
-     4
-    ],
-    "reviews": 16,
-    "signal": "medium",
-    "rising": false,
-    "quote": {
-     "text": "The new default charts looks horrible and misses details unlike older charts",
-     "stars": 1,
-     "day": "2026-12-24"
-    }
-   },
-   {
-    "name": "Users wait too long for support chat.",
-    "idea": "Hire more support staff to answer chats faster.",
-    "weeks": [
      6,
-     4,
-     1,
+     2,
      5
     ],
     "reviews": 16,
     "signal": "medium",
     "rising": false,
     "quote": {
-     "text": "it's vary poor customer support service I have 3-5 time try to connect the cc agent but no one connect i worth service quality",
-     "stars": 1,
-     "day": "2026-12-25"
-    }
-   },
-   {
-    "name": "Charts lack good tools and settings.",
-    "idea": "Improve chart tools and save user settings.",
-    "weeks": [
-     0,
-     5,
-     6,
-     2
-    ],
-    "reviews": 13,
-    "signal": "medium",
-    "rising": false,
-    "quote": {
-     "text": "one star because it doesn't rotate application on my oneplus pad 2 what is the point to watch in straight view I can't see all chart at same time",
-     "stars": 1,
-     "day": "2026-12-08"
-    }
-   },
-   {
-    "name": "Orders execute at the wrong prices.",
-    "idea": "Fix order execution to prevent price changes.",
-    "weeks": [
-     3,
-     4,
-     1,
-     4
-    ],
-    "reviews": 12,
-    "signal": "medium",
-    "rising": false,
-    "quote": {
      "text": "experiencing very frequent slippage sometimes there is huge difference between SL and triggred price",
      "stars": 3,
      "day": "2026-12-14"
-    }
-   },
-   {
-    "name": "Option trading orders take too long to exit.",
-    "idea": "Speed up order exits for option trades.",
-    "weeks": [
-     4,
-     0,
-     4,
-     3
-    ],
-    "reviews": 11,
-    "signal": "medium",
-    "rising": false,
-    "quote": {
-     "text": "App is having some glitch. I bought 1 share and the transaction was successful, but when I sold it; the app shows the bought transaction was unsuccessful. Quite weird",
-     "stars": 1,
-     "day": "2026-12-22"
-    }
-   },
-   {
-    "name": "Profile verification fails during sign up.",
-    "idea": "Fix bugs in the account verification process.",
-    "weeks": [
-     2,
-     5,
-     2,
-     2
-    ],
-    "reviews": 11,
-    "signal": "medium",
-    "rising": false,
-    "quote": {
-     "text": "I am not happy with customer support they says my account is activate in 24 hours but after 15 days of re kyc my account is show blocked",
-     "stars": 1,
-     "day": "2026-12-03"
-    }
-   },
-   {
-    "name": "Users want price controls directly on charts.",
-    "idea": "Allow dragging stop loss lines on charts.",
-    "weeks": [
-     2,
-     0,
-     6,
-     2
-    ],
-    "reviews": 10,
-    "signal": "medium",
-    "rising": false,
-    "quote": {
-     "text": "please add trailing and sl and target on proctet profit",
-     "stars": 5,
-     "day": "2026-12-21"
-    }
-   },
-   {
-    "name": "Mutual fund values show incorrect amounts.",
-    "idea": "Fix dashboard errors to show correct fund values.",
-    "weeks": [
-     2,
-     3,
-     2,
-     2
-    ],
-    "reviews": 9,
-    "signal": "early",
-    "rising": false,
-    "quote": {
-     "text": "it shows wrong dates of amount deducted. sip and first installment ui is confusing.",
-     "stars": 2,
-     "day": "2026-12-26"
-    }
-   },
-   {
-    "name": "Stop loss orders trigger at wrong times.",
-    "idea": "Fix stop loss triggers during market swings.",
-    "weeks": [
-     2,
-     3,
-     1,
-     3
-    ],
-    "reviews": 9,
-    "signal": "early",
-    "rising": false,
-    "quote": {
-     "text": "SL TRIGGER altert IS NOT WORKING properly...",
-     "stars": 3,
-     "day": "2026-12-24"
-    }
-   },
-   {
-    "name": "Users cannot change profile details easily.",
-    "idea": "Add settings to update profiles and close accounts.",
-    "weeks": [
-     3,
-     2,
-     1,
-     2
-    ],
-    "reviews": 8,
-    "signal": "early",
-    "rising": false,
-    "quote": {
-     "text": "changing my withdraw account and still pending over 2 months. No service at all.",
-     "stars": 1,
-     "day": "2026-12-02"
-    }
-   },
-   {
-    "name": "Users receive spam calls after joining.",
-    "idea": "Stop sharing user contact details with others.",
-    "weeks": [
-     1,
-     1,
-     4,
-     2
-    ],
-    "reviews": 8,
-    "signal": "early",
-    "rising": false,
-    "quote": {
-     "text": "Great app for stock exchange but at times too many back to back calls to get the feedback for the app causes inconvenience",
-     "stars": 4,
-     "day": "2026-12-16"
-    }
-   },
-   {
-    "name": "Users want better ways to sort watchlists.",
-    "idea": "Add sorting options for stock watchlists.",
-    "weeks": [
-     4,
-     1,
-     3,
-     0
-    ],
-    "reviews": 8,
-    "signal": "early",
-    "rising": false,
-    "quote": {
-     "text": "please add categories holding in mutual fund portfolio like stocks holding portfolio please then I'll give 5 star",
-     "stars": 1,
-     "day": "2026-12-02"
-    }
-   },
-   {
-    "name": "Bank linking and payment methods fail often.",
-    "idea": "Use better payment gateways for deposits.",
-    "weeks": [
-     3,
-     1,
-     1,
-     2
-    ],
-    "reviews": 7,
-    "signal": "early",
-    "rising": false,
-    "quote": {
-     "text": "not working properly... unable to add or withdraw money...",
-     "stars": 1,
-     "day": "2026-12-02"
-    }
-   },
-   {
-    "name": "Charts take many tries to load properly.",
-    "idea": "Make charts load faster on the first try.",
-    "weeks": [
-     1,
-     3,
-     2,
-     1
-    ],
-    "reviews": 7,
-    "signal": "early",
-    "rising": false,
-    "quote": {
-     "text": "after app update data is not refreshing in fno option chain is not open after clicked 5-6 times",
-     "stars": 1,
-     "day": "2026-12-10"
-    }
-   },
-   {
-    "name": "The app crashes when opening up.",
-    "idea": "Fix startup crashes and test updates better.",
-    "weeks": [
-     3,
-     2,
-     2,
-     0
-    ],
-    "reviews": 7,
-    "signal": "early",
-    "rising": false,
-    "quote": {
-     "text": "i am not able to login my groww account please help me",
-     "stars": 1,
-     "day": "2026-12-08"
-    }
-   },
-   {
-    "name": "The app does not work well on tablets.",
-    "idea": "Make the app fit tablet screens properly.",
-    "weeks": [
-     0,
-     2,
-     2,
-     2
-    ],
-    "reviews": 6,
-    "signal": "early",
-    "rising": false,
-    "quote": {
-     "text": "add landscape mode for tablets, it's only portrait even in 2026!",
-     "stars": 3,
-     "day": "2026-12-26"
-    }
-   },
-   {
-    "name": "The app has trouble installing and connecting.",
-    "idea": "Fix bugs that block app installation.",
-    "weeks": [
-     1,
-     2,
-     1,
-     2
-    ],
-    "reviews": 6,
-    "signal": "early",
-    "rising": false,
-    "quote": {
-     "text": "App updation failed in my android 16 version",
-     "stars": 1,
-     "day": "2026-12-03"
-    }
-   },
-   {
-    "name": "Foreign stock trading lacks helpful features.",
-    "idea": "Add more banks and sorting for foreign stocks.",
-    "weeks": [
-     1,
-     1,
-     1,
-     0
-    ],
-    "reviews": 3,
-    "signal": "early",
-    "rising": false,
-    "quote": {
-     "text": "to buy the US stocks, forex conversion is only permitted to some banks I have Union Bank SBI none of them are not allowed yet",
-     "stars": 3,
-     "day": "2026-12-18"
-    }
-   },
-   {
-    "name": "Mutual fund switching options are limited.",
-    "idea": "Add easy ways to switch mutual funds.",
-    "weeks": [
-     1,
-     0,
-     0,
-     2
-    ],
-    "reviews": 3,
-    "signal": "early",
-    "rising": false,
-    "quote": {
-     "text": "provide the option of In and out between the funds instead of complete withdrawal from one fund then invest into another",
-     "stars": 4,
-     "day": "2026-11-29"
-    }
-   },
-   {
-    "name": "Mutual funds change format without permission.",
-    "idea": "Let users keep funds in their chosen format.",
-    "weeks": [
-     1,
-     2,
-     0,
-     0
-    ],
-    "reviews": 3,
-    "signal": "early",
-    "rising": false,
-    "quote": {
-     "text": "worst broker, automatically convert mutual fund from soa to demat",
-     "stars": 1,
-     "day": "2026-12-09"
-    }
-   },
-   {
-    "name": "Support agents give false promises.",
-    "idea": "Speed up how support handles complaints.",
-    "weeks": [
-     1,
-     1,
-     1,
-     0
-    ],
-    "reviews": 3,
-    "signal": "early",
-    "rising": false,
-    "quote": null
-   },
-   {
-    "name": "Updating account documents is very hard.",
-    "idea": "Simplify document uploads and bank updates.",
-    "weeks": [
-     0,
-     1,
-     2,
-     0
-    ],
-    "reviews": 3,
-    "signal": "early",
-    "rising": false,
-    "quote": {
-     "text": "No more options for change bank account",
-     "stars": 2,
-     "day": "2026-12-14"
-    }
-   },
-   {
-    "name": "User funds are put on hold unexpectedly.",
-    "idea": "Explain fund holds and release money faster.",
-    "weeks": [
-     1,
-     0,
-     2,
-     0
-    ],
-    "reviews": 3,
-    "signal": "early",
-    "rising": false,
-    "quote": {
-     "text": "It takes too long for the money to be transferred.",
-     "stars": 2,
-     "day": "2026-12-18"
-    }
-   },
-   {
-    "name": "Users want new indicators on stock charts.",
-    "idea": "Add volume indicators to stock charts.",
-    "weeks": [
-     3,
-     0,
-     0,
-     0
-    ],
-    "reviews": 3,
-    "signal": "early",
-    "rising": false,
-    "quote": {
-     "text": "groww app is awasome. I have a small request to add vwap in overview page of stock.",
-     "stars": 4,
-     "day": "2026-12-02"
     }
    }
   ],
@@ -997,7 +624,7 @@
     "mentions": 51,
     "complaints": 45,
     "praise": 6,
-    "complaint_share": 0.092
+    "complaint_share": 0.093
    },
    {
     "key": "mf",
@@ -1010,10 +637,10 @@
    {
     "key": "design",
     "name": "Features and design",
-    "mentions": 171,
-    "complaints": 87,
+    "mentions": 170,
+    "complaints": 86,
     "praise": 84,
-    "complaint_share": 0.198
+    "complaint_share": 0.197
    },
    {
     "key": "launches",
@@ -1086,15 +713,15 @@
    "usual_share": 0.089,
    "problems": [
     {
-     "name": "The app freezes during busy trading hours.",
+     "name": "The app freezes and hangs during trading hours.",
      "reviews": 13
     },
     {
-     "name": "Trading fees are too high for users.",
-     "reviews": 11
+     "name": "The app lacks support for tablet landscape mode.",
+     "reviews": 13
     }
    ],
-   "text": "Reviews were worse than usual on 22 to 25 Dec. On those days, 17% of reviews gave 1 star, and the usual share is 9%. The most common complaints were “The app freezes during busy trading hours” (13 reviews) and “Trading fees are too high for users” (11 reviews)."
+   "text": "Reviews were worse than usual on 22 to 25 Dec. On those days, 17% of reviews gave 1 star, and the usual share is 9%. The most common complaints were “The app freezes and hangs during trading hours” (13 reviews) and “The app lacks support for tablet landscape mode” (13 reviews)."
   }
  },
  "category_trend": {
@@ -1148,7 +775,7 @@
     "name": "Customer support",
     "shares": [
      0.082,
-     0.092
+     0.093
     ]
    },
    {
@@ -1164,7 +791,7 @@
     "name": "Features and design",
     "shares": [
      0.239,
-     0.198
+     0.197
     ]
    },
    {
@@ -1185,5 +812,5 @@
    }
   ]
  },
- "verdict": "Groww's average fell from 4.47 to 4.29 stars this week. The complaint growing fastest is “The app freezes during busy trading hours.” 20 reviews mention it this week."
+ "verdict": "Groww's average fell from 4.47 to 4.29 stars this week. The complaint growing fastest is “The app freezes and hangs during trading hours.” 21 reviews mention it this week."
 }

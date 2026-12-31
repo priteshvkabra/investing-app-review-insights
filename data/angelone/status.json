@@ -1,7 +1,7 @@
 {
- "last_attempt": "2026-12-31T09:13:02Z",
- "ok": true,
+ "last_attempt": "2026-12-31T09:50:46Z",
+ "ok": false,
  "last_success": "2026-12-31T09:13:03Z",
- "last_error": null,
+ "last_error": "LLMError: Every model failed. gemini/gemini-2.5-flash-lite: Unterminated string starting at: line 7272 column 17 (char 238872) | gemini/gemini-2.5-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to | gemini/gemini-2.5-flash-lite: Unterminated string starting at: line 6 column 17 (char 127) | groq/openai/gpt-oss-120b: HTTP 413 Request too large for model `openai/gpt-oss-120b` in organization `org_01m57v84e5",
  "ai": "ok"
 }

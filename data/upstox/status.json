@@ -1,7 +1,7 @@
 {
- "last_attempt": "2026-12-31T09:21:05Z",
- "ok": true,
+ "last_attempt": "2026-12-31T09:58:32Z",
+ "ok": false,
  "last_success": "2026-12-31T09:21:05Z",
- "last_error": null,
+ "last_error": "LLMError: Every model failed. gemini/gemini-2.5-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to | gemini/gemini-2.5-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to | gemini/gemini-2.5-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head",
  "ai": "ok"
 }
