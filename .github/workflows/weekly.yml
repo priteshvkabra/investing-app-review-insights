@@ -2,12 +2,16 @@ name: Weekly review report
 
 on:
   schedule:
-    - cron: "37 2 * * 1"        # Monday 08:07 IST
+    - cron: "7 22 * * 0"        # Monday 03:37 IST. GitHub often starts free runs hours late, so this leaves room.
   workflow_dispatch:            # the Run workflow button in the Actions tab
     inputs:
       app:
         description: "all, or one app key from config/watchlist.json"
         default: "all"
+      grade:
+        description: "Only grade the AI against the hand-sorted answer key"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -23,6 +27,7 @@ jobs:
     env:
       TZ: UTC
       APP: ${{ inputs.app || 'all' }}
+      GRADE: ${{ inputs.grade || false }}
       TRIGGER: ${{ github.event_name == 'schedule' && 'schedule' || 'manual' }}
       GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -42,7 +47,8 @@ jobs:
       - name: Run report
         id: run
         continue-on-error: true
-        run: python -m pipeline.run --app "$APP" --trigger "$TRIGGER"
+        run: |
+          if [ "$GRADE" = "true" ]; then python -m pipeline.grade; else python -m pipeline.run --app "$APP" --trigger "$TRIGGER"; fi
       - name: Save results to the repo
         if: always()
         run: |

@@ -2,7 +2,7 @@
 
 Every week, the Play Store reviews of India's five biggest investing apps become a one-page answer to three questions: what is hurting users most, where does a rival do better, and what should the product team build next.
 
-**Live:** link coming after the first deploy · Unofficial, built on public Play Store reviews.
+**Live:** [investing-app-review-insights.vercel.app](https://investing-app-review-insights.vercel.app) · Unofficial, built on public Play Store reviews.
 
 Apps: Groww (default), Angel One, Zerodha Kite, Upstox and Dhan. Pick any of them and it becomes "you"; the other four become the rivals.
 
@@ -12,29 +12,36 @@ Play Console already summarises an app's own English reviews over nine generic t
 
 ## What you get
 
-- **What hurts most** (last 4 weeks): the top 3 pain points, each with a complaint count, how many stars it costs the average rating, a word-for-word quote, the rival that does better there, and a product idea.
-- **Unusual days**: a day far from normal (weekdays against weekdays, weekends against weekends), at your app or a rival's.
-- **How the five apps compare**: reviews, rating, replies to 1 and 2 star reviews, median reply time, and each topic's share of complaints.
-- **What users say about rivals**: reviews that name another app, with switching talk and real quotes.
-- **Rating by week**, **AI and new launches** (GR-1, Ask Angel, Fuzz and others) and **product ideas**.
-- **A one-page PDF brief** for any app, and a **Share** button that only opens the visitor's own apps.
+Each part of the page answers one question a product manager asks.
+
+- **Did we move?** Average stars by week for your app, with every rival on its own row. An arrow appears only when the change is bigger than chance.
+- **What is wrong?** The exact problems, such as "Brother and sister option removed", not a broad topic. The top 3 show first and the rest open on tap. Each has its reviews per week for 4 weeks, a signal strength, a word-for-word quote and an idea.
+- **What is happening at rivals?** The top problem at each rival, and what users say when they name another app.
+- **How do we compare?** Each topic's share of complaints, reply rate and reply time, side by side.
+- **AI and new launches** (GR-1, Ask Angel, Fuzz and others), **a one-page PDF brief** for any app, and a **Share** button that only opens the visitor's own apps.
 
 ## How it works
 
 ```
-Every Monday 08:07 IST, or Run workflow in GitHub Actions, for each app:
+Every Monday morning IST, or Run workflow in GitHub Actions, for each app:
   1. Fetch new Play Store reviews          google-play-scraper
   2. Remove personal details               emails, phones, UPI, PAN, IDs; review IDs hashed
-  3. Compute every number in code          ratings, shares, unusual days, replies, rival mentions, campaigns
-  4. Label each review once                10 fixed topics + praise / complaint / mixed, last 4 weeks (Groq, Gemini backup)
-  5. Pick quotes in code                   checked word for word against the reviews
-  6. Write summaries and ideas             Gemini, Groq backup; any digit is rejected
+  3. Compute every number in code          average stars, real changes, bad days, replies, campaigns
+  4. Label each review once                10 fixed topics + praise / complaint / mixed (AI)
+  5. Name the exact problems               AI groups the complaints, then re-reads every match and drops wrong ones
+  6. Count, sort and quote in code         reviews per week, signal strength, quotes checked word for word
 Then once: compare the apps, make the PDFs, email the weekly summary, publish to the site.
 ```
 
-**Fairness rules.** Copied reviews count once in topics, and an app with word-for-word copies in 3% or more of its longer reviews is flagged as a possible campaign. Apps with many reviews use a stable random sample of 600 per 4 weeks. Public quotes skip abuse and anything that looks like a name.
+**One week for everyone.** Every report covers the last full Sunday to Saturday week in India. It comes from the calendar, so late runs, manual runs and quiet apps all describe the same seven days.
 
-**Trust rules.** Numbers come only from code. A quote that is not word for word in the reviews fails the run. Personal details are removed before any AI call. Complaints count whatever the stars, so "5 stars, but withdrawals are slow" is a withdrawals complaint.
+**What the AI reads.** Every 1 to 3 star review, every longer 4 and 5 star review (those often hide a complaint), and a small random sample of short happy ones. Topic shares are weighted, so the sample does not tilt them. Copied reviews count once, and an app with word-for-word copies in 3% or more of its longer reviews is flagged as a possible campaign.
+
+**What counts as real.** A change in average stars gets an arrow only at 95% confidence. A problem is rising when this week is clearly above its usual week. Strong signal is 20 or more reviews in 4 weeks, medium is 10 to 19, early is under 10.
+
+**Trust rules.** Numbers come only from code, and AI text with a digit in it is rejected. The summary sentence is written by code, so it cannot claim more than the numbers show. A quote that is not word for word in the reviews fails the run. Public quotes skip abuse and anything that looks like a name. Personal details are removed before any AI call.
+
+**Checking the AI.** `tests/gold/problems.json` holds reviews sorted by hand for all five apps. Run the workflow with **grade** ticked to have the AI sort them again; the result goes to `data/grade.md`. The target is 80% or better.
 
 **Failure rules.** Each AI model is retried, then the next one takes over. If an app still fails, its last good report stays up, the site says so, the other apps still update, and you get an email.
 
@@ -44,7 +51,9 @@ Then once: compare the apps, make the PDFs, email the weekly summary, publish to
 
 - Reviews are fetched in English, which includes Hinglish typed in English letters. Reviews in Hindi script are missed.
 - The Play Store shows reviews about a day late, so each report ends at the last complete day.
-- Only reviews with three or more words are put into topics; every review counts in the ratings.
+- Average stars covers written reviews only. The Play Store rating also counts people who tap stars without writing, so the two differ.
+- Only reviews with three or more words are read for problems; every written review counts in the average.
+- A campaign that never repeats a sentence is not flagged.
 - Rival comparisons use each app's share of its own complaints, so they compare focus, not volume.
 - Reviews that name a rival are few (a handful per rival per month), so treat them as quotes to read, not a trend.
 - Reply rates skip the last 3 days, since a review needs time to get a reply.

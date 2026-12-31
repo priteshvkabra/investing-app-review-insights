@@ -1,0 +1,750 @@
+{
+ "_note": "Sorted by hand from the reviews of 29 Nov to 26 Dec 2026. Used to grade the AI: python -m pipeline.grade",
+ "end": "2026-12-26",
+ "apps": {
+  "groww": [
+   {
+    "name": "Trades missing on screen, exit button failing",
+    "idea": "If an order is delayed, show its status and keep the Exit button working.",
+    "reviews": [
+     "282cc24d942edbe9",
+     "ccdf6e495a2494e9",
+     "936ee3317dfc0ce9",
+     "a5127fd9b86be8af",
+     "fd00ac49dae0fd0e",
+     "f6090b409825510c",
+     "91e4a322a56ebf90"
+    ]
+   },
+   {
+    "name": "App hangs or runs slowly",
+    "idea": "Measure freezes during market hours and fix the slowest screen first.",
+    "reviews": [
+     "f9474003d752633d",
+     "e0b543c00a4a089f",
+     "fa1eaf34017bc159",
+     "710bab25f256a34b",
+     "0ba09dbe80ec55b3",
+     "2156b438ede662ae",
+     "26cca19860ff158d",
+     "897a10c62d31e71c",
+     "140fbd0730e0ba04",
+     "cd6e4e17796a5163",
+     "534f6a85ee86ae38",
+     "601126fcde4992f6",
+     "08919a3f9b2c0502",
+     "8ae15b27c86d7f8c",
+     "41d441de3b914ba0",
+     "7dacdf93ef50065f",
+     "39646bdf10e491e2",
+     "fdc12e48faaa25da",
+     "8e762fe52d7e503c",
+     "fe230396540babbe"
+    ]
+   },
+   {
+    "name": "Withdrawals and refunds take too long",
+    "idea": "Show the exact date the money will arrive, and warn the user if it slips.",
+    "reviews": [
+     "7d2756d1b213ea25",
+     "35fba1ff478f6587",
+     "a7f84a185c927051",
+     "e331b7e7128104af",
+     "30ccd44140bd359b",
+     "e53a8a61f9d655af",
+     "4c7978e7911253ab",
+     "a55aeac986c5984b",
+     "520b77563b445609",
+     "edec5f24b4f5436e",
+     "c975b848d3819756"
+    ]
+   },
+   {
+    "name": "Customer support is hard to reach",
+    "idea": "Show the waiting time and offer a call back.",
+    "reviews": [
+     "bc06504e13a63ad7",
+     "36a1a329320ea023",
+     "59a6c8b8fe0e02f9",
+     "b4f9596f626cdadd",
+     "8638f78765d04005",
+     "d4be1c4b03621dd8",
+     "cda24c7b8484a80c",
+     "455296de88e2762d",
+     "82dee6583058c70d",
+     "642bad88329994c3",
+     "0d654174d17192b9",
+     "f17b17b50e482ea3",
+     "36fad8dd07a76f6d",
+     "584b8d8b84511a1c",
+     "0a11c38367ded8dc",
+     "deb1b209c12adf3c",
+     "23b431f4e004a331",
+     "440f9b984c429372",
+     "5ab8bd49c86748b8",
+     "4227e9548261ba85",
+     "3f43bd2cb18e754b",
+     "5ba324bfbaa41212",
+     "d0cea301f4556708",
+     "56e86a6f10b3cc35",
+     "e262ed54cc0ae625",
+     "a8502fe4b1d3f655",
+     "19160d2095dc9990",
+     "c975b848d3819756",
+     "c154a33fb9d10de8",
+     "cdab731f978a9cf1",
+     "3a9e9c07b749ec3f",
+     "6e4dbc5366ca5c44",
+     "e26441bd3da7a4e9",
+     "25add3a0ec72767f"
+    ]
+   },
+   {
+    "name": "Charges are too high",
+    "idea": "Show the full cost in rupees before every order.",
+    "reviews": [
+     "bc06504e13a63ad7",
+     "36a1a329320ea023",
+     "d90bc638139e610a",
+     "1873385e119af4a3",
+     "5bf512ca0ac1f460",
+     "ddcd7b95439c5a66",
+     "b5a730e482824b3d",
+     "6cb94b969fc1b1d7",
+     "c4c8de75f165b08d",
+     "b8acfcfe89c2c239",
+     "9fc434c0055108c8",
+     "ad6cfadfcdce2b98",
+     "5b9e7cd18da3a95e",
+     "03965ffb56314bff",
+     "7a3e7dd5046ed5b8",
+     "2ba0a221952cf47b",
+     "1a303a22eb8d5cc1",
+     "42db816d58820fca",
+     "856eaa31caa8c1ca",
+     "b300c66375b3fb3e",
+     "48bd69c738e4ab8a",
+     "56733289e8cea4f2",
+     "17531a27b0a165a2",
+     "ed29501a51474885",
+     "516d92eb68e2b1f9",
+     "4926638072427455",
+     "a74a3a9543e93ef5",
+     "75c1d0e6514b65bd",
+     "a297601349065c83",
+     "b4c165a691030bc7",
+     "6d033a648ca96372",
+     "8ee0f608a1b49f41",
+     "d0c0c5671c218a4e",
+     "3a9e9c07b749ec3f",
+     "3d87eaa971294975",
+     "ad869d5ceee3acc9",
+     "42a97f8ed7a6a837"
+    ]
+   },
+   {
+    "name": "Stop loss triggers at the wrong price",
+    "idea": "Show the market price at the moment the stop loss was triggered.",
+    "reviews": [
+     "79d9ce6f9160c3c4",
+     "69c9107aca9a4b7b",
+     "7b11ea46628b060e",
+     "130453f2e9fc294a",
+     "475c6febfad4f4dc",
+     "19ace4b412722c63",
+     "ed744c724cb0e8c3",
+     "62b45c1576c984fa",
+     "d681e2f41eecac5b",
+     "f117d83f79d84233",
+     "95084c44291be5d6"
+    ]
+   },
+   {
+    "name": "Brother and sister option removed",
+    "idea": "Bring the option back, or explain in the app why it was removed.",
+    "reviews": [
+     "32c53c4ecb158b66",
+     "a2f517197739e16e",
+     "9ab51803199520a8",
+     "18d78d99d7458b21",
+     "84b859444474a060",
+     "80f3ed32b4d4dd4f",
+     "04a3a323d7995786",
+     "459cb2db71aa4ae7",
+     "fa4041b488047f83",
+     "3826b98b4bdfe1ee",
+     "7d33a2c8907d8a39"
+    ]
+   }
+  ],
+  "angelone": [
+   {
+    "name": "App does not open on tablets",
+    "idea": "Fix the crash on opening on Samsung, Lenovo, Redmi and Motorola tablets.",
+    "reviews": [
+     "38396cb7b913f277",
+     "c9ee4bdf0bc75a93",
+     "62a6a847925fd311",
+     "d1463acf9251be05",
+     "039c9a386abe580a",
+     "a092541d9d84da4d",
+     "b421d1e503b0418c",
+     "9e05c048e4260ad3",
+     "2bb7d22d99cb1380",
+     "08c640b4a2736cd2",
+     "24a16eb4ced78786",
+     "2f792e45fe7a7409",
+     "56b2b2d6ded53493",
+     "853bb5d2cae192d7",
+     "47932f4980dc4495",
+     "e96ffd13e1f22715",
+     "9ad47827ea70429d",
+     "b416d39526f2b744",
+     "200fb164ac2d03e8",
+     "d108c5f3d35ac3ee",
+     "48981ddb1530025c",
+     "f68011e328e3eb2f",
+     "f4ec97702e46329c",
+     "c141c0dcc64b43c1"
+    ]
+   },
+   {
+    "name": "App does not open or log in",
+    "idea": "Check the login service first, and show a clear message when it is down.",
+    "reviews": [
+     "be9543cc13dab858",
+     "168c7752e60d1cf3",
+     "7e78e73d1a7337c5",
+     "fa348611047c7212",
+     "6fa515561ebca220",
+     "4c3e18b473eb7fd2",
+     "19ad10ebdea00b89",
+     "041ee59c8d74214d",
+     "2e6ddb533220232f",
+     "08ee8dd2b4ba8ba3"
+    ]
+   },
+   {
+    "name": "App hangs or runs slowly",
+    "idea": "Measure freezes during market hours and fix the slowest screen first.",
+    "reviews": [
+     "87b26a8eeac62164",
+     "f2e81c0a0781ce33",
+     "479f17687f6baad3",
+     "185d0a578bb01408",
+     "5732a1017433f768",
+     "e6de06b161450819",
+     "72ad5ae254457b82",
+     "296eb584ae41d398",
+     "0c62c804a5d6a125",
+     "4d94f6bd00ecd6d1",
+     "20e84ccb18167ee0",
+     "79343dfd1a80f3cd",
+     "45f1bd82a756b7cf",
+     "95624d8d9022fad1",
+     "820d48b45711b009",
+     "9967e1bd7af79eb6",
+     "2043bbf26909b238",
+     "4674da89b8815427",
+     "e6b9f00be83cd6ba",
+     "e9997426f6b17956",
+     "be5375bdc1a31460",
+     "ac1b0c446f2fe5eb",
+     "4f4d1b8f31ccafe9",
+     "6ec531a1686e62f0",
+     "0ac811dfe23b521f",
+     "ee008a8c96dbac9f"
+    ]
+   },
+   {
+    "name": "Charts freeze or do not load",
+    "idea": "Refresh the chart by itself when prices stop moving.",
+    "reviews": [
+     "dd90f5de0c039a95",
+     "67d7eb12d7eebd33",
+     "8bee31d911365a8e",
+     "f6482b50f6501a60",
+     "11e14253109536d1",
+     "dca8f23737c6d310",
+     "1365d0d50c458c6b",
+     "0c7a66fe3fb63009",
+     "07429c8b2d0fc4ae",
+     "c373153ffc614058",
+     "69f7a108c5cd7a48"
+    ]
+   },
+   {
+    "name": "Charges are too high or unclear",
+    "idea": "Show the full charge in rupees before every order.",
+    "reviews": [
+     "dd2604441814b227",
+     "2170673d4f48b67e",
+     "3317e52108ad5294",
+     "604b109d230b4380",
+     "9914904985ff1d26",
+     "bf2855a33aacc3f1",
+     "c513d2a2bb21d802",
+     "446d992ef6664244",
+     "5a3102490d1ae7ce",
+     "61d6d520b819768c",
+     "205223a5ec461d43",
+     "a3cac5ad7a4a53af",
+     "de06ac5b45e29d4d",
+     "5373474510216a36",
+     "e8def2f414ab61ca",
+     "420922ace4d3f997",
+     "507d9258a63ee047",
+     "ca54537aab64e94e",
+     "04f5eb2137aa1a59",
+     "0db829bc68720766",
+     "cb52fa97366919ed",
+     "719654e15912e3db",
+     "77fa41a501937c6d",
+     "706b9eb65ee49702",
+     "f1c16fefb7f53515",
+     "5bcdbb9176e409e6",
+     "9e1bfc3d55b61a9b",
+     "d8a0789ecf57988e",
+     "8b7d2a475f743019",
+     "26ad1abb5e82d2b7",
+     "fba9c214e5d359ef",
+     "cda32267a3ee5543",
+     "74836fa8f0c0c712",
+     "9062ea0919abf938",
+     "e9ad35beb399c4c7",
+     "f0f5f513705de5ab",
+     "ec151d9d8602fc2b",
+     "33c8477d3a8445cd",
+     "47ff54398104cea9",
+     "ee008a8c96dbac9f"
+    ]
+   },
+   {
+    "name": "Customer support does not respond",
+    "idea": "Show the ticket status in the app, with a promised reply time.",
+    "reviews": [
+     "0828b261514bb1c3",
+     "8789abb2cc21c083",
+     "b356134bad8939af",
+     "45d800c2c726c08f",
+     "c8f28a22305fbef1",
+     "d1278045fdb87d66",
+     "db1968f41250cfc5",
+     "9cc7f201ae55b59a",
+     "f1c16fefb7f53515",
+     "3b3a39d26c978237",
+     "616b69688268a6ad",
+     "0ac811dfe23b521f"
+    ]
+   },
+   {
+    "name": "Withdrawals are slow",
+    "idea": "Show the exact date the money will arrive.",
+    "reviews": [
+     "ab58b134de2fca1b",
+     "2da0dbdf6044ca35",
+     "f79fd11b427c3a0b",
+     "6eaa7cf7f60f9876",
+     "a37b27ea763f72d6"
+    ]
+   },
+   {
+    "name": "Too many loan and trading calls",
+    "idea": "Add one switch that stops all sales calls.",
+    "reviews": [
+     "d8e3418daa410b53",
+     "0db8e6171d1a5809",
+     "a8f23e59b2cb2f8f",
+     "091fca276820d194",
+     "c69cd64bcfc5891f"
+    ]
+   },
+   {
+    "name": "Referral reward not paid",
+    "idea": "Show the status of each referral and when the reward will arrive.",
+    "reviews": [
+     "8203df356a002d1d",
+     "cd796ee6d085644d",
+     "35354b4082f7ea95",
+     "04671b36fb823b00"
+    ]
+   },
+   {
+    "name": "US stocks disappeared from the app",
+    "idea": "Bring US holdings back, or tell users where they moved.",
+    "reviews": [
+     "ba91ec79191fe797",
+     "9f664d351fe7cfea",
+     "912a27a0b2ffc0a2"
+    ]
+   }
+  ],
+  "zerodha": [
+   {
+    "name": "New layout is cluttered and harder to use",
+    "idea": "Let users choose their first tab and hide sections they do not need.",
+    "reviews": [
+     "1e0671d6f12b9b56",
+     "4982993015a675e3",
+     "c2442e2087b79c74",
+     "64ea6427876a2c7b",
+     "04da7490aab3850d",
+     "0f9a83e06e6a00f4",
+     "920b1d225bb750ac",
+     "6be9ce21c60392de",
+     "fda77ae9793fdd15",
+     "a1bdd2f30c54796d",
+     "4b2f0fbbd79f6343",
+     "657fef96bb6e75ef",
+     "aa9c39332e06bfe3",
+     "ee1dc11075482c81",
+     "fb537bf6b18dc006",
+     "d2f2c79e14fc0e8d",
+     "e7c2b13a54fa1ad5",
+     "82c12722b69b3c64",
+     "8b8ae7ba09941fbf",
+     "8374b274da334819",
+     "86559625a34a3d30",
+     "4cef5d0daaa85c14",
+     "9a32b5da483b8ecf",
+     "24ec287aac76f706",
+     "8311d988f62320ed",
+     "32dddcd1db79ecdc",
+     "c23ba9132c6221ce",
+     "b61e60b011b47da1",
+     "b0999849d5d2ea83",
+     "aa36cf502fda460a",
+     "f39a8715c1821d4f",
+     "bd58c84c5e1d051d",
+     "7694389777749ce8",
+     "345c6879a7945a39",
+     "bdd817fbb6ebb76a",
+     "3b9f0a47c999f985",
+     "a2e2629fce560705",
+     "30afd1bb4effdc60",
+     "e93ac37f7aac4f7e",
+     "353ebc4f3cfce6f4",
+     "912535186dff5257",
+     "a3cd5a75e42c7067",
+     "c41412a2ad5a6385",
+     "e21496256fb5c39e",
+     "89e3621f374c7b50",
+     "2b96877177b3754a"
+    ]
+   },
+   {
+    "name": "Portfolio value shows on the Home tab",
+    "idea": "Hide the portfolio value by default, with a tap to reveal it.",
+    "reviews": [
+     "a06eb63bfed6f3aa",
+     "508f73998da80632",
+     "5ebd53739532556d",
+     "84173c3e39a380c1",
+     "863421032475795a",
+     "161b1a8c6cce5673",
+     "68326177ead2dc44",
+     "dec9d45ce5561088"
+    ]
+   },
+   {
+    "name": "Prices update late",
+    "idea": "Show a small warning when live prices are delayed.",
+    "reviews": [
+     "6233f6fedbd9c069",
+     "0bceb99284091814",
+     "126bde78ba7f1836",
+     "aa914546d83926da",
+     "45c8407e9ad58cfd",
+     "4d3cd10ae66a2009",
+     "3a66ca45e45bb76b",
+     "25ef57b95f939da3",
+     "8f3969b0c390566f"
+    ]
+   },
+   {
+    "name": "Charts do not load",
+    "idea": "Retry the chart by itself and show the last saved view meanwhile.",
+    "reviews": [
+     "f97bb3dbe838fc1e",
+     "e3b8f6b05566be47",
+     "5a64a33164a458d8",
+     "f01616527342886f",
+     "9eaad820059cf4e5",
+     "2b346bf0a7a66155",
+     "148d321bd2911ef6",
+     "f380cddb57589cae",
+     "f53a415ae9c22893",
+     "c4763629d9bc4ebf",
+     "fac7e281cfd444e8",
+     "36b82ddaf3aa92bb",
+     "b0a8a586fa94a44e",
+     "5be0ae1da9c15828",
+     "8a8af5816590ca03",
+     "63d46bd1c5f1cd08",
+     "61caf746f7f2e784",
+     "c7dfbf2450532928",
+     "3d88d64a14ab08dd"
+    ]
+   },
+   {
+    "name": "Chart drawings are not saved",
+    "idea": "Save drawings after every change and sync them across devices.",
+    "reviews": [
+     "8fbce2aa76433beb",
+     "476bf9e9bd80d6eb",
+     "e74b768358b257c7",
+     "360cde77ebe46de4",
+     "0caf4aeac3ab5584",
+     "08837565e9946b09",
+     "661b9e70cedc1c4d",
+     "35f627cee50d1801"
+    ]
+   },
+   {
+    "name": "No stop loss and target on the chart",
+    "idea": "Let users set stop loss and target together on the chart.",
+    "reviews": [
+     "b4962acf238bdc63",
+     "4f420fe6424e2a02",
+     "27811ea761de1550",
+     "a4fe0510aec3dad6",
+     "7e814dbe1c296741",
+     "33f7948ef2594b3b",
+     "b567b9ef8c5bfbeb",
+     "96b038b47b4a10dd"
+    ]
+   },
+   {
+    "name": "Charges are too high",
+    "idea": "Show all yearly and per order charges on one screen.",
+    "reviews": [
+     "fce851311e3da181",
+     "ed62843fd6df9e39",
+     "2198e6a03fac272c",
+     "93768c1f78a37acf",
+     "3141badb6f778de9",
+     "67ae35e981564a3a",
+     "8b2667fa799766f5",
+     "fd05b1a3012d27f4",
+     "b0220bdfa4e02d47"
+    ]
+   },
+   {
+    "name": "Unwanted calls after signing up",
+    "idea": "Tell new users how to report callers who claim to be from Zerodha.",
+    "reviews": [
+     "da33b37c91e38798",
+     "229a8287d1d701f8",
+     "59c5f637b06164e4",
+     "9e530ceec92b99bc"
+    ]
+   },
+   {
+    "name": "Withdrawals fail or take long",
+    "idea": "Explain in the app why a withdrawal is blocked and when it will clear.",
+    "reviews": [
+     "6e7d4ab8d33c63cc",
+     "249999c8f6e3582a",
+     "7a24e9aaf24577ee"
+    ]
+   }
+  ],
+  "upstox": [
+   {
+    "name": "Updates made placing orders harder",
+    "idea": "Offer the earlier order screen as a setting.",
+    "reviews": [
+     "8b9783cac6258795",
+     "606fa2442dd99571",
+     "c9718af128eea366",
+     "f56f068ef996e927",
+     "7d3f82b385c07ecf",
+     "721200deb91a7ad1",
+     "1b0410933ffa6498",
+     "985c3bb4d7eb6fb9",
+     "bd43f65a81c518e5"
+    ]
+   },
+   {
+    "name": "New look is confusing",
+    "idea": "Test the new look with regular traders before a full launch.",
+    "reviews": [
+     "a4ad469eb84a4a2a",
+     "366e25b63375c2f8",
+     "e9751c03cb931692",
+     "886a331ef8f97609",
+     "5deff752ae1610c6",
+     "50f703dc4f3d1ba8"
+    ]
+   },
+   {
+    "name": "Charges are too high or unexpected",
+    "idea": "Show yearly and per order charges before account opening.",
+    "reviews": [
+     "43ab39096daaf81c",
+     "c59d0fe05ee54b6b",
+     "484e7d82b68455dd",
+     "52e18b3f0e749232",
+     "d0bc6d8a6c8295c2",
+     "50663608884e0822",
+     "4149081c191eade6",
+     "59048e6beef26c78",
+     "d8bf4ad0e049aafa",
+     "32caad3e5af3db3a",
+     "539736b58f16692f",
+     "28aa173dc5e8dd10",
+     "0c13e645ebf8fb03",
+     "47b66cfb546fae61",
+     "51e6fb3eb6a88a17",
+     "e3beb04a004b7363",
+     "bc239d34d12cb66f",
+     "a9e5c9e622ee48b4",
+     "2ec6f67b4b46f6d6",
+     "1bf0b8818bbb8e40"
+    ]
+   },
+   {
+    "name": "Customer support is hard to reach",
+    "idea": "Offer a call back with a clear waiting time.",
+    "reviews": [
+     "3c8d37cf15a8ed9b",
+     "a645cf7067d7a51a",
+     "59048e6beef26c78",
+     "639d6671ac8e5a1a",
+     "0e1752e83f57b8ea",
+     "a305ce824e8cbb13",
+     "9949e87a4f0dbb28"
+    ]
+   },
+   {
+    "name": "App hangs or does not open",
+    "idea": "Find which phones fail to open the app and fix those first.",
+    "reviews": [
+     "fff1d4d786bfb433",
+     "787a4af843a52de2",
+     "95d39b87d054fc7c",
+     "9bab5abe3bcf8943",
+     "885541af3d4d4f39",
+     "8c4d373d62c0895b",
+     "38f808d055759e25"
+    ]
+   },
+   {
+    "name": "Referral reward not paid",
+    "idea": "Show the status of each referral and when the reward will arrive.",
+    "reviews": [
+     "d8bf4ad0e049aafa",
+     "d3f44109362e20a6",
+     "e2f2ea85af83f6a7",
+     "191ff9bd3bf23e01",
+     "30d450faa654482b"
+    ]
+   },
+   {
+    "name": "Withdrawals are slow or cost extra",
+    "idea": "Show the free withdrawal date next to the paid instant option.",
+    "reviews": [
+     "8cc504370c71cca0",
+     "b6a019a7dadb41a0",
+     "800e324022ff9848",
+     "dccd8393c3a2590d"
+    ]
+   },
+   {
+    "name": "App asks for updates too often",
+    "idea": "Bundle small updates into one planned release.",
+    "reviews": [
+     "0e561f1a315c64af",
+     "57abb9405e3fd362",
+     "fb6c0fdb086c79f5"
+    ]
+   }
+  ],
+  "dhan": [
+   {
+    "name": "Orders rejected or executed wrongly",
+    "idea": "Show the exact reason for a rejection and how to fix it.",
+    "reviews": [
+     "19876d88f733b6e0",
+     "fefbb6e7adf07b11",
+     "a9e12b2c6cd649f4",
+     "4e409cfcc98f886e",
+     "d59ae3c708e4c0c2",
+     "ee3f8490e4e32bfe"
+    ]
+   },
+   {
+    "name": "App is confusing to use",
+    "idea": "Offer a simple view for people who only invest.",
+    "reviews": [
+     "abe352c9dff7be72",
+     "5a32802063cdc455",
+     "d3417d54ba6e66d6",
+     "0236bf16e3b179a2",
+     "0a7785f2f694a726",
+     "8e9fbd002c18daf5",
+     "6d1206d1951ef722",
+     "4e409cfcc98f886e",
+     "eebb808772dcb57d",
+     "2d7f4ecec4129a6c"
+    ]
+   },
+   {
+    "name": "Withdrawals are slow",
+    "idea": "Show the exact date the money will arrive.",
+    "reviews": [
+     "86bbbf53c8043d0a",
+     "d019bb7bf308362f",
+     "03eac782d565c703",
+     "9e9a75c78872667f",
+     "e64cb64263a7a1d9",
+     "eaeb659088a82074",
+     "79008cfc8e6121b5",
+     "bfa449df93fd9164",
+     "2e55f163974fdd17",
+     "adad60ba0eb9e49a",
+     "f6ba90dbde4ea4cc",
+     "6725a354ffb204c3",
+     "87a13a95b74a4063"
+    ]
+   },
+   {
+    "name": "Customer support does not help",
+    "idea": "Let users reach a person after one failed chat reply.",
+    "reviews": [
+     "a2db77bd1de43645",
+     "41e0054a96370a78",
+     "b53a1896e79f2179",
+     "a150d1d363f30aad",
+     "0565b90ab017f722",
+     "1ba7dc414d49fb07",
+     "0fdee054347f3e6f",
+     "02b07d9d8f734a78"
+    ]
+   },
+   {
+    "name": "App and charts lag",
+    "idea": "Measure chart delay on common phones and fix the worst first.",
+    "reviews": [
+     "41b69fcc165214dd",
+     "865fe6efe9b5cd79",
+     "98d1cbee7f065e69",
+     "8cfcdd077ab8681d",
+     "dfd83dabfaf9e557",
+     "b640abdb4e822bf5",
+     "3031fd22938b28ea",
+     "9b58a1535ba1554d"
+    ]
+   },
+   {
+    "name": "Login code does not arrive",
+    "idea": "Keep the login screen as it was when users switch to messages.",
+    "reviews": [
+     "d603267c36d50918",
+     "4af6fad6656f960f",
+     "d7f2063c68ccd55b"
+    ]
+   }
+  ]
+ }
+}

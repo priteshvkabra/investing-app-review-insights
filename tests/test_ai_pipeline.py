@@ -3,7 +3,7 @@ from datetime import datetime, timedelta, timezone
 
 import pytest
 
-from pipeline import classify, compare, fetch, insights, llm, paths, run, store
+from pipeline import classify, compare, fetch, insights, llm, paths, run, store, textrules
 from tests.fake_llm import fake_call
 
 NOW = datetime(2026, 12, 21, 3, 0, tzinfo=timezone.utc)
@@ -49,12 +49,18 @@ def env(tmp_path, monkeypatch):
     monkeypatch.setenv("GROQ_API_KEY", "test")
     for k in ("ALERT_EMAIL", "SMTP_USER", "BREVO_API_KEY"):
         monkeypatch.delenv(k, raising=False)
-    monkeypatch.setattr(run.brief, "make_pdf", lambda report, out, better=None: out.write_bytes(b"%PDF-fake"))
+    monkeypatch.setattr(run.brief, "make_pdf", lambda report, out, comp=None: out.write_bytes(b"%PDF-fake"))
     stores = {"groww": fake_store(), "kite": fake_store(skip_support=True)}
     monkeypatch.setattr(store, "load_all", lambda key: dict(stores[key]))
     monkeypatch.setattr(fetch, "fetch_since", lambda pid, since: [{"id": "x"}])
     monkeypatch.setattr(store, "upsert", lambda *a, **k: 0)
     monkeypatch.setattr("sys.argv", ["run", "--trigger", "schedule"])
+
+    class Clock(datetime):
+        @classmethod
+        def now(cls, tz=None):
+            return NOW
+    monkeypatch.setattr(run, "datetime", Clock)
     return tmp_path
 
 
@@ -64,7 +70,8 @@ def test_full_run_for_all_apps(env):
         rep = json.loads((env / key / "latest.json").read_text())
         ai = rep["ai"]
         assert ai["status"] == "ok" and ai["coverage"]["labelled"] == ai["coverage"]["eligible"] > 0
-        assert len(ai["top_pains"]) == 3 and all(p["quote"] for p in ai["top_pains"])
+        assert len(ai["problems"]) >= 3 and all(p["quote"] and p["reviews"] == sum(p["weeks"]) for p in ai["problems"])
+        assert rep["window"] == {"start": "2026-12-13", "end": "2026-12-19"} and rep["verdict"].startswith(rep["app_name"])
         assert sum(c["complaint_share"] for c in ai["categories"]) == pytest.approx(1, abs=0.02)
         assert (env / key / "brief.pdf").exists()
     assert "Stability" in (env / "groww" / "spotcheck.md").read_text()
@@ -73,6 +80,7 @@ def test_full_run_for_all_apps(env):
     groww = next(a for a in comp["apps"] if a["key"] == "groww")
     # Kite has no reviews about the refund ticket, so it clearly does better on payments.
     assert any(b["category"] == "payments" and b["rival"] == "Zerodha Kite" for b in groww["better"])
+    assert groww["top_problem"]["name"] and len({a["data_through"] for a in comp["apps"]}) == 1
 
 
 def test_one_app_failing_keeps_its_last_report_and_runs_the_rest(env, monkeypatch):
@@ -115,10 +123,32 @@ def test_labels_are_cached(env, monkeypatch):
 
 def test_ai_numbers_are_rejected():
     with pytest.raises(ValueError):
-        insights._no_numbers("Complaints rose 40% this week", ["GR-1"])
-    insights._no_numbers("GR-1 got mixed reactions", ["GR-1"])
+        textrules.no_numbers("Complaints rose 40% this week", ["GR-1"])
+    textrules.no_numbers("GR-1 got mixed reactions", ["GR-1"])
 
 
 def test_invented_quote_fails():
     with pytest.raises(ValueError):
         insights.verify_quotes(["a quote nobody wrote"], {"a": {"text": "real text"}})
+
+
+def test_unhappy_and_long_happy_reviews_are_read_and_short_happy_ones_sampled():
+    report = {"topic_window": {"start": "2026-11-22", "end": "2026-12-19"}}
+    revs = {f"{s}-{i}": {"id": f"{s}-{i}", "at": "2026-12-10T10:00:00Z", "stars": s, "text": f"review number {i} with {s} stars"}
+            for s in (1, 3, 5) for i in range(900)}
+    revs |= {f"long-{i}": {"id": f"long-{i}", "at": "2026-12-10T10:00:00Z", "stars": 5,
+                           "text": f"great app but why did you remove the brother option {i}"} for i in range(80)}
+    rows, weights, sample = run.topic_rows(report, revs)
+    assert sum(r["stars"] <= 3 for r in rows) == 1800 == sample["unhappy"]
+    assert sum(r["id"].startswith("long") for r in rows) == 80
+    assert 60 < sample["happy_read"] - 80 < 150
+    assert sum(weights.values()) == pytest.approx(1800 + 900 + 80)          # nothing is over or under counted
+
+
+def test_shares_undo_the_sampling():
+    rows = [{"id": f"u{i}", "stars": 1, "text": "bad charges here"} for i in range(10)]
+    rows += [{"id": f"h{i}", "stars": 5, "text": "good but slow app"} for i in range(5)]
+    labels = {r["id"]: {"category": "charges" if r["stars"] == 1 else "speed",
+                        "feeling": "complaint" if r["stars"] == 1 else "mixed"} for r in rows}
+    t = {c["key"]: c for c in insights.category_table(rows, labels, {r["id"]: 1 if r["stars"] == 1 else 2 for r in rows})}
+    assert t["charges"]["complaint_share"] == t["speed"]["complaint_share"] == 0.5 and t["speed"]["complaints"] == 5

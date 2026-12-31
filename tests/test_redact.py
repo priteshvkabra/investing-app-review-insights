@@ -47,14 +47,14 @@ def test_failed_call_error_has_no_key(monkeypatch):
 
 
 def test_dated_quotes_are_skipped():
-    from pipeline.insights import _DATED
-    assert _DATED.search("Today 13th january all time hang") and _DATED.search("Dec 5 withdrawal stuck")
-    assert not _DATED.search("I may switch soon, charges are high on 2 orders")
+    from pipeline.textrules import DATED
+    assert DATED.search("Today 13th january all time hang system") and DATED.search("order placed on 10 Dec was rejected")
+    assert not DATED.search("the march of new features never ends for this app")
 
 
-def test_quote_prefers_pure_complaint():
-    from pipeline.insights import pick_quote
-    rows = [{"id": "a", "text": "I love new updates but please add a small note to each watchlist item", "thumbs": 9, "stars": 4, "at": "2026-12-10T00:00:00Z"},
-            {"id": "b", "text": "the new update broke charts and order placement is now slow and confusing", "thumbs": 1, "stars": 1, "at": "2026-12-11T00:00:00Z"}]
-    labels = {"a": {"category": "design", "feeling": "mixed"}, "b": {"category": "design", "feeling": "complaint"}}
-    assert pick_quote(rows, labels, "design")["text"].startswith("the new update")
+def test_quote_prefers_an_unhappy_review():
+    from pipeline.problems import pick_quote
+    base = {"at": "2026-12-22T06:00:00Z", "thumbs": 0}
+    rows = [{**base, "id": "a", "stars": 5, "thumbs": 9, "text": "great app but the charts take very long to load"},
+            {**base, "id": "b", "stars": 1, "text": "charts never load when the market is open"}]
+    assert pick_quote(rows, "2026-12-26")["text"] == rows[1]["text"]

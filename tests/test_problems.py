@@ -1,0 +1,97 @@
+import json
+
+import pytest
+
+from pipeline import grade, llm, present, problems
+
+APP = {"name": "Groww", "launches": []}
+
+
+def rev(i, day, text="the exit button vanished after my order", stars=1, thumbs=0):
+    return {"id": str(i), "at": f"{day}T06:00:00Z", "stars": stars, "text": text, "thumbs": thumbs}
+
+
+def test_weeks_are_counted_from_the_last_day():
+    rows = [rev(1, "2026-12-26"), rev(2, "2026-12-20"), rev(3, "2026-12-19"), rev(4, "2026-11-29"), rev(5, "2026-11-28")]
+    assert problems.weekly_counts(rows, "2026-12-26") == [1, 0, 1, 2]
+
+
+def test_rising_problems_come_first_then_the_biggest():
+    def p(name, weeks):
+        days = ["2026-12-02", "2026-12-09", "2026-12-16", "2026-12-23"]
+        return {"name": name, "idea": "Fix it.",
+                "reviews": [rev(f"{name}{d}{i}", d) for d, n in zip(days, weeks) for i in range(n)]}
+    out = problems.tally([p("Charges", [9, 11, 6, 11]), p("Small", [1, 0, 1, 2]), p("Exit button", [0, 0, 1, 6]),
+                          p("Tablets", [5, 7, 7, 5]), p("Rare", [0, 0, 0, 2])], "2026-12-26")
+    assert [x["name"] for x in out] == ["Exit button", "Charges", "Tablets", "Small"]      # "Rare" is under 3 reviews
+    assert [x["signal"] for x in out] == ["early", "strong", "strong", "early"] and out[0]["rising"]
+
+
+def test_quote_prefers_this_week_and_skips_names():
+    rows = [rev(1, "2026-12-02", "old complaint about the exit button", thumbs=50), rev(2, "2026-12-22"),
+            rev(3, "2026-12-23", "Ravi Kumar from support never called me back")]
+    assert problems.pick_quote(rows, "2026-12-26")["text"] == rows[1]["text"]
+
+
+def ask(monkeypatch, *answers):
+    queue = list(answers)
+    reply = lambda model, prompt: json.dumps(queue.pop(0))
+    monkeypatch.setattr(llm, "CALLERS", {"gemini": reply, "groq": reply})
+    monkeypatch.setattr(llm.time, "sleep", lambda s: None)
+
+
+def test_the_second_pass_removes_wrong_matches(monkeypatch):
+    rows = [rev(i, "2026-12-22") for i in range(5)]
+    ask(monkeypatch,
+        {"problems": [{"name": "Exit button fails", "idea": "Keep it working.", "reviews": ["r1", "r2", "r3", "r4", "r5"]}]},
+        {"wrong": {"p1": ["r5"]}})
+    found, _ = problems.group(APP, rows)
+    assert [r["id"] for r in found[0]["reviews"]] == ["0", "1", "2", "3"]
+
+
+def test_made_up_review_ids_are_refused():
+    check = problems._validate_groups(["r1", "r2", "r3"], ["Groww"])
+    good = {"name": "Exit button fails", "idea": "Keep it working.", "reviews": ["r1", "r2", "r3"]}
+    check({"problems": [good]})
+    for bad in ({"reviews": ["r9"]}, {"name": "Failed 20 times"}, {"name": ""}):
+        with pytest.raises(ValueError):
+            check({"problems": [{**good, **bad}]})
+
+
+def test_verdict_claims_only_what_the_numbers_show():
+    base = {"app_name": "Groww", "summary": {"avg_rating": 4.28},
+            "change": {"before": 4.46, "now": 4.28, "delta": -0.18, "real": True}}
+    top = {"name": "Trades missing on screen", "weeks": [0, 0, 1, 6], "rising": True}
+    assert present.verdict({**base, "ai": {"problems": [top]}}) == (
+        "Groww fell from 4.46 to 4.28 average stars this week. "
+        "What rose most: trades missing on screen (6 reviews).")
+    calm = {**base, "change": {**base["change"], "real": False}, "ai": {"problems": [{**top, "rising": False}]}}
+    assert present.verdict(calm) == "Groww held steady at 4.28 average stars this week."
+    assert present.lower_first("US stocks disappeared") == "US stocks disappeared"
+
+
+def test_grade_counts_shared_reviews():
+    out = grade.score([{"name": "A", "reviews": ["1", "2", "3"]}, {"name": "B", "reviews": ["9"]}],
+                      [{"name": "x", "reviews": ["1", "2", "7"]}])
+    assert out[0]["both"] == 2 and out[0]["ai"] == 3 and out[1]["ai_name"] == "not found"
+
+
+def test_bad_days_count_problems_on_those_days_only():
+    day = {"reviews": 100, "stars": {"1": 17}, "reasons": ["1-star share 17% vs usual 9%"]}
+    report = {"baseline": {"one_star_share": 0.09}, "unusual_days": [
+        {**day, "day": "2026-12-22"}, {**day, "day": "2026-12-23"}, {**day, "day": "2026-12-24"},
+        {**day, "day": "2026-12-26", "reasons": ["586 reviews vs usual 123"]}]}
+    found = [{"name": "Exit button fails", "reviews": [rev(i, "2026-12-22") for i in range(4)] + [rev(9, "2026-12-26")]},
+             {"name": "Rare", "reviews": [rev(20, "2026-12-23")]}]
+    b = problems.bad_days(report, found)
+    assert present.bad_days(b) == "22 to 24 Dec: 17% gave 1 star, usually 9%. Reported most: exit button fails (4)."
+    assert problems.bad_days({**report, "unusual_days": report["unusual_days"][3:]}, found) is None
+    assert present.day_list(["2026-12-03", "2026-12-09"]) == "3 Dec and 9 Dec"
+
+
+def test_a_quote_is_never_shown_twice():
+    shared = rev(1, "2026-12-22", "the app hangs and the charges are far too high", thumbs=9)
+    others = [rev(i, "2026-12-22", f"number {i} of many different complaints about this app") for i in range(2, 8)]
+    out = problems.tally([{"name": "Hangs", "idea": "x", "reviews": [shared] + others[:3]},
+                          {"name": "Charges", "idea": "x", "reviews": [shared] + others[3:]}], "2026-12-26")
+    assert out[0]["quote"]["text"] == shared["text"] != out[1]["quote"]["text"]

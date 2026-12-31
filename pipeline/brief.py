@@ -11,7 +11,7 @@ import tempfile
 from pathlib import Path
 
 from pipeline.paths import ROOT, watchlist
-from pipeline.present import h, pain_numbers, pct, period, topic_period
+from pipeline.present import bad_days, h, pct, period, problem_numbers, topic_period
 
 FONT = (ROOT / "site" / "fonts" / "inter.woff2").as_uri()
 
@@ -40,7 +40,9 @@ h2 {{ font-size: 16px; font-weight: 600; color: #262A3F; padding-bottom: 8px; bo
 body.compact {{ font-size: 12px; }}
 body.compact .lead {{ font-size: 14px; }}
 body.compact .page {{ gap: 8px; }}
-body.compact .item + .item {{ margin-top: 8px; }}
+body.compact .item + .item {{ margin-top: 4px; }}
+body.compact h2 {{ font-size: 14px; padding-bottom: 4px; margin-bottom: 4px; }}
+body.compact .foot {{ font-size: 10px; }}
 body.compact h1 {{ font-size: 20px; }}
 body.compact .stats {{ margin-top: 8px; }}
 .quote {{ border-left: 2px solid #E9E9EB; padding-left: 12px; margin-top: 4px; color: #7C7E8C; }}
@@ -54,35 +56,36 @@ def accent_for(report: dict) -> str:
     return next((a["accent"] for a in watchlist()["apps"] if a["key"] == report.get("app")), "#00D09C")
 
 
-def html(report: dict, compact: bool = False, better: list | None = None) -> str:
+def rivals_block(report: dict, comp: dict | None) -> str:
+    rows = [a for a in (comp or {}).get("apps", []) if a["key"] != report.get("app") and a.get("top_problem")]
+    return "".join(f'<div class="item"><div class="row"><div><span class="name">{h(a["name"])}.</span> {h(a["top_problem"]["name"])}</div>'
+                   f'<div class="nums">{a["top_problem"]["weeks"][3]} this week</div></div></div>' for a in rows)
+
+
+def html(report: dict, compact: bool = False, comp: dict | None = None) -> str:
     s, ai = report["summary"], report["ai"]
-    pains = "".join(
-        f'<div class="item"><div class="row"><div class="name">{i}. {h(p["name"])}</div><div class="nums">{h(pain_numbers(p, better))}</div></div>'
-        f'<div>{h(p["summary"])}</div>'
+    found = "".join(
+        f'<div class="item"><div class="row"><div class="name">{i}. {h(p["name"])}</div><div class="nums">{h(problem_numbers(p))}</div></div>'
         + (f'<div class="quote">“{h(p["quote"]["text"])}”</div>' if p.get("quote") else "")
         + f'<div class="idea">{h(p["idea"])}</div></div>'
-        for i, p in enumerate(ai["top_pains"], 1))
-    sp = ai.get("spike")
-    spike = (f'<div class="item"><div class="row"><div class="name">{h(sp["label"])}</div><div class="nums">{h("; ".join(sp["reasons"]))}</div></div>'
-             f'<div>{h(sp["summary"])}</div></div>') if sp else \
-        '<div>No unusual days. Daily ratings stayed close to the four weeks before.</div>'
-    rival_note = " Rival figures are that app's share of its own complaints in the same category." if better else ""
+        for i, p in enumerate(ai.get("problems", [])[:3], 1)) or "<div>Too few complaints to name a clear problem.</div>"
+    bad = ai.get("bad_days")
+    spike = f'<div><h2>Days worse than usual</h2><div>{h(bad_days(bad))}</div></div>' if bad else ""
+    rivals = rivals_block(report, comp)
     smp = ai.get("sample") or {}
-    sample_note = f", a random sample of {smp['eligible']:,}" if smp.get("sampled") else ""
-    ideas = "".join(f'<div class="item"><span class="name">{h(x["title"])}.</span> {h(x["why"])}</div>' for x in ai["ideas"])
+    sample_note = f"every 1 to 3 star review ({smp['unhappy']:,}) and {smp['happy_read']:,} of the {smp['happy']:,} with 4 or 5 stars" if smp else "written reviews"
     return f"""<!DOCTYPE html><html><head><meta charset="utf-8"><style>{css(accent_for(report))}</style></head><body class="{'compact' if compact else ''}"><div class="page">
 <div class="top"><div class="brand"><div class="mark"></div>Investing App Review Insights</div><div>{h(period(report))} {report['window']['end'][:4]}</div></div>
 <div><h1>{h(report['app_name'])}: what users told us this week</h1>
-<div class="sub">From public Play Store reviews, {h(period(report))}</div>
-<div class="stats"><div class="stat"><b>{s['reviews']:,}</b><span>Reviews</span></div>
-<div class="stat"><b>{s['avg_rating']:.2f}</b><span>Average rating</span></div>
-<div class="stat"><b>{pct(s['one_star_share'])}</b><span>1-star reviews</span></div>
-<div class="stat"><b>{pct(s['happy_share'])}</b><span>4 or 5 stars</span></div></div></div>
-<div class="lead">{h(ai['headline'])}</div>
-<div><h2>Top 3 pain points, {h(topic_period(report))}</h2>{pains}</div>
-<div><h2>Unusual day</h2>{spike}</div>
-<div><h2>Product ideas</h2>{ideas}</div>
-<div class="foot">This week: {s['reviews']:,} reviews. Pain points: {ai['coverage']['labelled']:,} reviews with text from the last 4 weeks{sample_note}, each copied text counted once.{rival_note} Every number is computed in code; every quote is word for word.
+<div class="sub">From written Play Store reviews, {h(period(report))}</div>
+<div class="stats"><div class="stat"><b>{s['avg_rating']:.2f}</b><span>Average stars</span></div>
+<div class="stat"><b>{s['reviews']:,}</b><span>Written reviews</span></div>
+<div class="stat"><b>{pct(s['one_star_share'])}</b><span>Gave 1 star</span></div></div></div>
+<div class="lead">{h(report.get('verdict', ''))}</div>
+<div><h2>Problems to look at first</h2>{found}</div>
+{spike}
+{f'<div><h2>Top problem at each rival</h2>{rivals}</div>' if rivals else ''}
+<div class="foot">Problems come from {h(sample_note)}, {h(topic_period(report))}. Rising ones are first, then the biggest. Strong signal is 20 or more reviews, medium 10 to 19, early under 10. Average stars covers written reviews only, so it differs from the Play Store rating. Numbers are computed in code; quotes are word for word.
 Unofficial, built on public Play Store reviews. Investing App Review Insights by Pritesh Vijay Kabra.</div>
 </div></body></html>"""
 
@@ -108,13 +111,13 @@ def _print(exe: str, page_html: str) -> bytes:
         return pdf.read_bytes()
 
 
-def make_pdf(report: dict, out: Path, better: list | None = None) -> None:
+def make_pdf(report: dict, out: Path, comp: dict | None = None) -> None:
     """Print the brief. If a long week does not fit, use the compact type size; never two pages."""
     exe = chrome()
     if not exe:
         raise RuntimeError("Chrome not found, so the PDF was not made")
     for compact in (False, True):
-        data = _print(exe, html(report, compact, better))
+        data = _print(exe, html(report, compact, comp))
         if page_count(data) == 1:
             out.parent.mkdir(parents=True, exist_ok=True)
             out.write_bytes(data)

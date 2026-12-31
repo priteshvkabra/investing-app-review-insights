@@ -2,16 +2,15 @@ import json
 
 from pipeline import emailer, paths
 
-REPORT = {"app_name": "Groww", "window": {"start": "2026-12-12", "end": "2026-12-18"},
+PROBLEM = {"name": "Withdrawals take <days>", "idea": "Show the arrival date.", "weeks": [2, 1, 3, 5], "reviews": 11,
+           "signal": "medium", "rising": True}
+REPORT = {"app_name": "Groww", "window": {"start": "2026-12-13", "end": "2026-12-19"}, "verdict": "Groww held steady.",
           "summary": {"reviews": 810, "avg_rating": 4.46, "one_star_share": 0.088},
-          "ai": {"status": "ok", "headline": "Withdrawals <worry> users most.", "spike": None,
-                 "top_pains": [{"key": "payments", "name": "Withdrawals and payments", "complaints": 20,
-                                "complaint_share": 0.2, "happy_complaints": 3, "summary": "Money takes days to arrive."}]}}
+          "ai": {"status": "ok", "bad_days": None, "problems": [PROBLEM]}}
 COMP = {"focus": "groww", "apps": [
-    {"key": "groww", "name": "Groww", "accent": "#00D09C", "summary": REPORT["summary"], "unusual_days": [],
-     "better": [{"category": "payments", "rival_short": "Kite", "rival_share": 0.08}]},
+    {"key": "groww", "name": "Groww", "accent": "#00D09C", "summary": REPORT["summary"], "unusual_days": [], "top_problem": PROBLEM},
     {"key": "kite", "name": "Zerodha Kite", "summary": {"avg_rating": 4.1, "one_star_share": 0.12},
-     "unusual_days": [{"day": "2026-12-14", "reasons": []}]}]}
+     "top_problem": {**PROBLEM, "name": "Charts do not load"}, "unusual_days": [{"day": "2026-12-14", "reasons": []}]}]}
 
 
 def test_weekly_email_covers_focus_and_rivals(tmp_path, monkeypatch):
@@ -19,8 +18,8 @@ def test_weekly_email_covers_focus_and_rivals(tmp_path, monkeypatch):
     (tmp_path / "groww" / "latest.json").write_text(json.dumps(REPORT))
     monkeypatch.setattr(paths, "app_dir", lambda key: tmp_path / key)
     subject, html, text = emailer.weekly(COMP, "https://investing-app-review-insights.vercel.app")
-    assert "average 4.46" in subject and "&lt;worry&gt;" in html and "<worry>" not in html
-    assert "Kite 8%" in text and "Zerodha Kite on 14 Dec" in text and "https://investing-app-review-insights.vercel.app" in html
+    assert "4.46 average stars" in subject and "&lt;days&gt;" in html and "<days>" not in html
+    assert "5 this week, 6 in the 3 weeks before" in text and "Zerodha Kite: Charts do not load" in text and "Zerodha Kite on 14 Dec" in text and "https://investing-app-review-insights.vercel.app" in html
 
 
 def test_failure_email_lists_apps_and_says_nothing_was_overwritten():

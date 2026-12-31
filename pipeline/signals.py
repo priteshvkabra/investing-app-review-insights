@@ -1,4 +1,4 @@
-"""Signals computed in code only, no AI: campaigns, duplicates, rating drag,
+"""Signals computed in code only, no AI: campaigns, duplicates,
 rival mentions and how fast each company replies to bad reviews."""
 import hashlib
 import re
@@ -66,22 +66,6 @@ def safe_quote(text: str) -> bool:
         return False
     # Two capitalised words in a row, neither of them a common word, looks like a name ("Ravi Kumar").
     return not any(a.lower() not in _COMMON and b.lower() not in _COMMON for a, b in _PAIR.findall(text))
-
-
-def rating_drag(rows: list[dict], labels: dict, keys: list[str]) -> dict:
-    """How many stars each topic costs: (its share of reviews) x (other reviews' average - its average).
-    0.10 means the app's average would be about 0.10 higher if that topic's reviews scored like the rest."""
-    lab = [(r, labels[r["id"]]) for r in rows if r["id"] in labels]
-    n = len(lab)
-    out = {}
-    for key in keys:
-        mine = [r["stars"] for r, l in lab if l["category"] == key]
-        rest = [r["stars"] for r, l in lab if l["category"] != key]
-        if len(mine) < 5 or not rest:
-            out[key] = None
-            continue
-        out[key] = round(len(mine) / n * (sum(rest) / len(rest) - sum(mine) / len(mine)), 3)
-    return out
 
 
 def _alias_pattern(aliases: list[str]) -> re.Pattern:

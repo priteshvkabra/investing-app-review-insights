@@ -31,15 +31,15 @@ def summarise(rows: list[dict]) -> dict:
     }
 
 
-def window_bounds(newest_at: str) -> tuple[datetime, datetime]:
-    """The 7 most recent complete days (IST).
+def last_full_week(now: datetime) -> tuple[datetime, datetime]:
+    """The last full Sunday to Saturday week (IST), as (start, end), where end is the Sunday after it.
 
-    The Play Store shows reviews about a day late, so the day of the newest review
-    is always incomplete. The window ends at the start of that day, for scheduled
-    and manual runs alike.
+    The week comes from the calendar, never from an app's own newest review. So all five apps,
+    late runs and manual runs always describe the same seven days. The Play Store shows reviews
+    about a day late, so a week counts as full only one day after it ends.
     """
-    newest = parse(newest_at).astimezone(IST)
-    end = newest.replace(hour=0, minute=0, second=0, microsecond=0)
+    day = (now.astimezone(IST) - timedelta(days=1)).replace(hour=0, minute=0, second=0, microsecond=0)
+    end = day - timedelta(days=(day.weekday() + 1) % 7)
     return end - timedelta(days=7), end
 
 
@@ -79,7 +79,7 @@ def unusual_days(window_rows, baseline_rows) -> list[dict]:
         if s["one_star_share"] >= s_mean + max(2 * s_sd, 0.05):
             reasons.append(f"1-star share {s['one_star_share']:.0%} vs usual {s_mean:.0%}")
         if s["avg_rating"] <= r_mean - max(2 * r_sd, 0.15):
-            reasons.append(f"average rating {s['avg_rating']:.2f} vs usual {r_mean:.2f}")
+            reasons.append(f"average stars {s['avg_rating']:.2f} vs usual {r_mean:.2f}")
         if s["reviews"] >= n_mean + max(3 * n_sd, 30):
             reasons.append(f"{s['reviews']} reviews vs usual {n_mean:.0f}")
         if reasons:
@@ -88,7 +88,7 @@ def unusual_days(window_rows, baseline_rows) -> list[dict]:
 
 
 def weekly_trend(all_rows, end: datetime, weeks: int = 12) -> list[dict]:
-    """Seven-day blocks ending on the report's last complete day, oldest first.
+    """Sunday to Saturday weeks up to the report's last day, oldest first.
     Only whole weeks are shown, so a half-fetched first week never skews the chart."""
     if not all_rows:
         return []
@@ -100,26 +100,46 @@ def weekly_trend(all_rows, end: datetime, weeks: int = 12) -> list[dict]:
         if b_start < first:
             break
         rows = [r for r in all_rows if b_start <= parse(r["at"]) < b_end]
+        if not rows:
+            break
         out.append({"week_ending": (b_end - timedelta(days=1)).date().isoformat(), **summarise(rows)})
     return out[::-1]
 
 
-def build(store: dict) -> dict:
+def change(trend: list[dict]) -> dict | None:
+    """This week against last week, and whether the change is bigger than chance (95% confidence).
+    With 70 reviews, an average can jump by half a star for no reason at all."""
+    if len(trend) < 2:
+        return None
+
+    def spread(w):
+        n, m = w["reviews"], sum(int(s) * c for s, c in w["stars"].items()) / w["reviews"]
+        return m, sum(c * (int(s) - m) ** 2 for s, c in w["stars"].items()) / n / n
+    (m1, v1), (m2, v2) = spread(trend[-2]), spread(trend[-1])
+    return {"before": trend[-2]["avg_rating"], "now": trend[-1]["avg_rating"],
+            "delta": round(trend[-1]["avg_rating"] - trend[-2]["avg_rating"], 2),
+            "real": abs(m2 - m1) > 1.96 * (v1 + v2) ** 0.5 and round(abs(m2 - m1), 2) >= 0.05}
+
+
+def build(store: dict, now: datetime) -> dict:
     rows = sorted(store.values(), key=lambda r: r["at"])
-    start, end = window_bounds(rows[-1]["at"])
+    start, end = last_full_week(now)
     b_start = start - timedelta(days=BASELINE_DAYS)
     win = [r for r in rows if start <= parse(r["at"]) < end]
+    if not win:
+        raise ValueError(f"No reviews found for the week from {start.date()}")
     base = [r for r in rows if b_start <= parse(r["at"]) < start]
     days = [{"day": d, **summarise(v)} for d, v in sorted(by_day(win).items())]
+    last_day = (end - timedelta(days=1)).date().isoformat()
+    trend = weekly_trend(rows, end)
     return {
-        "window": {"start": start.date().isoformat(), "end": (end - timedelta(days=1)).date().isoformat()},
-        "data_through": (end - timedelta(days=1)).date().isoformat(),
-        "topic_window": {"start": (end - timedelta(days=TOPIC_DAYS)).date().isoformat(),
-                         "end": (end - timedelta(days=1)).date().isoformat()},
+        "window": {"start": start.date().isoformat(), "end": last_day},
+        "data_through": last_day,
+        "topic_window": {"start": (end - timedelta(days=TOPIC_DAYS)).date().isoformat(), "end": last_day},
         "summary": summarise(win),
         "baseline": summarise(base),
         "days": days,
         "unusual_days": unusual_days(win, base),
-        "weekly_trend": weekly_trend(rows, end),
-        "with_text": sum(1 for r in win if len(r["text"].split()) >= 3),
+        "weekly_trend": trend,
+        "change": change(trend),
     }

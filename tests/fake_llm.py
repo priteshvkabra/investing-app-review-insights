@@ -18,12 +18,14 @@ def fake_call(model, prompt):
             topic = "gr-1" if cat == "launches" else f"{cat} issue"
             out.append({"id": rid, "category": cat, "feeling": feel, "topic": topic})
         return json.dumps({"labels": out})
-    keys = re.findall(r'Pain point key "(\w+)"', prompt)
-    spike = "Unusual day" in prompt
-    return json.dumps({
-        "headline": "Money moving in and out of the app is the main frustration, ahead of charges and support.",
-        "pains": [{"key": k, "summary": "Users say this part of the app lets them down when it matters most.",
-                   "idea": "Show a clear status and expected time for every request in the app."} for k in keys],
-        "ideas": [{"title": "Live status for withdrawals", "why": "Most anger comes from not knowing where money is."},
-                  {"title": "Charges shown before every order", "why": "Surprise charges break trust more than the amount."}],
-        "spike_summary": "Many users could not log in during market hours." if spike else ""})
+    if '"wrong"' in prompt:            # the second pass: every match is right
+        return json.dumps({"wrong": {k: [] for k in re.findall(r'^Problem "(p\d+)"', prompt, flags=re.M)}})
+    if '"problems"' in prompt:
+        found = {}
+        for rid, text in re.findall(r"^(r\d+) \(\d stars\): (.*)$", prompt, flags=re.M):
+            cat = next((k for k, pat in KEYWORDS if re.search(pat, text, re.I)), None)
+            if cat:
+                found.setdefault(cat, []).append(rid)
+        return json.dumps({"problems": [{"name": f"Trouble with {k}", "idea": "Show a clear status for every request.",
+                                         "reviews": v} for k, v in found.items()]})
+    raise AssertionError("unexpected prompt")

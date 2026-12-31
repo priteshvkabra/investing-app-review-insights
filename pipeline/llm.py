@@ -5,7 +5,6 @@ HTTP so there are no SDKs to break. Every answer is checked by `validate`;
 an answer that fails the check counts as a failure and the next try runs.
 """
 import json
-import os
 import re
 import sys
 import time
@@ -28,7 +27,7 @@ def _post(url, headers, body):
     req = urllib.request.Request(url, data=json.dumps(body).encode(), method="POST",
                                  headers={"Content-Type": "application/json",
                                           "User-Agent": "investing-app-review-insights/1.0", **headers})
-    with urllib.request.urlopen(req, timeout=120) as r:
+    with urllib.request.urlopen(req, timeout=240) as r:
         return json.loads(r.read())
 
 

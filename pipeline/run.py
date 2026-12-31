@@ -16,13 +16,13 @@ import os
 import sys
 import time
 import traceback
-from datetime import date, datetime, timezone
+from datetime import datetime, timezone
 
 # The scraper turns review times into this machine's local time, so pin it to UTC.
 os.environ["TZ"] = "UTC"
 time.tzset()
 
-from pipeline import brief, classify, compare, emailer, fetch, insights, llm, metrics, signals, store  # noqa: E402
+from pipeline import brief, classify, compare, emailer, fetch, insights, llm, metrics, present, problems, signals, store  # noqa: E402
 from pipeline.metrics import ist_day  # noqa: E402
 from pipeline.paths import DATA, app_config, app_dir, load_json, save_json, watchlist  # noqa: E402
 from pipeline.redact import redact  # noqa: E402
@@ -30,11 +30,6 @@ from pipeline.redact import redact  # noqa: E402
 
 def now_iso():
     return datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-
-
-def day_label(iso: str) -> str:
-    x = date.fromisoformat(iso)
-    return f"{x.strftime('%a')} {x.day} {x.strftime('%b')}"
 
 
 def category_trend(app_key: str, current: dict) -> dict:
@@ -52,17 +47,29 @@ def category_trend(app_key: str, current: dict) -> dict:
     return {"weeks": [w["data_through"] for w in weeks], "rows": rows}
 
 
-LABEL_CAP = 600   # most reviews labelled per app per 4 weeks; larger apps use a stable random sample
+LONG = 9          # happy reviews this long often hide a complaint ("great app, but why did you remove...")
+LONG_CAP = 300    # most long happy reviews read per app per 4 weeks; only an app with a review campaign reaches it
+SHORT_CAP = 100   # "good app" and "nice" say little, so a small sample is enough
 
 
-def topic_rows(report: dict, reviews: dict) -> tuple[list[dict], dict]:
-    """The reviews used for topics: last 4 weeks, each repeated text once, at most LABEL_CAP with text."""
+def topic_rows(report: dict, reviews: dict) -> tuple[list[dict], dict, dict]:
+    """The reviews the AI reads: last 4 weeks, each repeated text once. Returns (rows, weights, counts).
+
+    Every 1 to 3 star review is read, so no real problem is lost to sampling. A sampled happy
+    review gets a weight, so each app's topic shares stay fair."""
     tw = report["topic_window"]
     rows = signals.dedupe([r for r in reviews.values() if tw["start"] <= ist_day(r["at"]) <= tw["end"]])
     eligible = [r for r in rows if classify.eligible(r)]
-    rate = min(1.0, LABEL_CAP / len(eligible)) if eligible else 1.0
-    picked = [r for r in eligible if signals.in_sample(r["id"], rate)]
-    return picked, {"eligible": len(eligible), "picked": len(picked), "sampled": rate < 1}
+    picked = [r for r in eligible if r["stars"] <= 3]
+    weights, counts = {r["id"]: 1.0 for r in picked}, {"unhappy": len(picked), "happy": len(eligible) - len(picked)}
+    happy = [r for r in eligible if r["stars"] >= 4]
+    for part, cap in (([r for r in happy if signals.words(r["text"]) >= LONG], LONG_CAP),
+                      ([r for r in happy if signals.words(r["text"]) < LONG], SHORT_CAP)):
+        rate = min(1.0, cap / len(part)) if part else 1.0
+        chosen = [r for r in part if signals.in_sample(r["id"], rate)]
+        weights.update({r["id"]: len(part) / len(chosen) for r in chosen})
+        picked += chosen
+    return picked, weights, {**counts, "happy_read": len(picked) - counts["unhappy"]}
 
 
 def code_signals(app: dict, report: dict, reviews: dict) -> dict:
@@ -78,52 +85,29 @@ def code_signals(app: dict, report: dict, reviews: dict) -> dict:
 
 
 def add_ai(app: dict, report: dict, reviews: dict, stability: bool):
-    rows, sample = topic_rows(report, reviews)
+    rows, weights, sample = topic_rows(report, reviews)
     labels, models = classify.label(app, rows)
-    eligible = rows
-    table = insights.category_table(rows, labels)
-    pains = insights.top_pains(table)
-    for p in pains:
-        p["quote"] = insights.pick_quote(rows, labels, p["key"])
+    table = insights.category_table(rows, labels, weights)
 
-    spike, spike_rows = None, []
-    if report["unusual_days"]:
-        u = report["unusual_days"][-1]
-        # The unusual day is labelled in full (up to 200), not sampled, so its story is complete.
-        spike_rows = [r for r in signals.dedupe(r for r in reviews.values() if ist_day(r["at"]) == u["day"])
-                      if classify.eligible(r)][:200]
-        labels, more = classify.label(app, spike_rows)
-        models |= more
-        counts = {}
-        for r in spike_rows:
-            lab = labels.get(r["id"])
-            if ist_day(r["at"]) == u["day"] and lab and lab["feeling"] in insights.COMPLAINT and lab["category"] != "other":
-                counts[lab["category"]] = counts.get(lab["category"], 0) + 1
-        names = {c["key"]: c["name"] for c in table}
-        spike = {"day": u["day"], "label": day_label(u["day"]), "reasons": u["reasons"],
-                 "top_categories": [{"name": names[k], "complaints": n}
-                                    for k, n in sorted(counts.items(), key=lambda x: -x[1])[:2]]}
+    found, more = problems.find(app, rows, labels)
+    models |= more
+    counted = problems.tally(found, report["data_through"])
+    insights.verify_quotes([p["quote"]["text"] for p in counted if p["quote"]], reviews)
 
-    text, write_model = insights.write(app, rows, labels, pains, spike, spike_rows)
-    by_key = {p["key"]: p for p in text["pains"]}
-    for p in pains:
-        p["summary"], p["idea"] = by_key[p["key"]]["summary"], by_key[p["key"]]["idea"]
-    if spike:
-        spike["summary"] = text["spike_summary"]
-    insights.verify_quotes([p["quote"]["text"] for p in pains if p.get("quote")], reviews)
+    bad = problems.bad_days(report, found)
+    if bad:
+        bad["text"] = present.bad_days(bad)
 
     ai = {
         "status": "ok",
-        "models": sorted(models | {write_model}),
-        "coverage": {"labelled": sum(1 for r in eligible if r["id"] in labels), "eligible": len(eligible)},
+        "models": sorted(models),
+        "coverage": {"labelled": sum(1 for r in rows if r["id"] in labels), "eligible": len(rows)},
         "sample": sample,
-        "other_share": next((c["complaint_share"] for c in table if c["key"] == "other"), None),
-        "headline": text["headline"],
+        "problems": counted,
         "categories": table,
-        "top_pains": pains,
+        "top_topics": insights.top_topics(table),
         "launches": insights.launch_table(rows, labels, app.get("launches", [])),
-        "spike": spike,
-        "ideas": text["ideas"],
+        "bad_days": bad,
     }
     spot = insights.spot_check(app, rows, labels, report["data_through"], stability=stability)
     return ai, spot
@@ -141,7 +125,7 @@ def run_app(app_key: str, trigger: str, focus: str) -> dict:
     report = {
         "app": app["key"], "app_name": app["name"], "trigger": trigger,
         "generated_at": now_iso(), "fetched": len(fresh), "new_or_edited": changed,
-        **metrics.build(reviews),
+        **metrics.build(reviews, datetime.now(timezone.utc)),
     }
     report["signals"] = code_signals(app, report, reviews)
     spot = None
@@ -150,6 +134,7 @@ def run_app(app_key: str, trigger: str, focus: str) -> dict:
         report["category_trend"] = category_trend(app_key, report)
     else:
         report["ai"] = {"status": "not_configured"}
+    report["verdict"] = present.verdict(report)
 
     # Every check has passed, so the new report may replace the old one.
     save_json(folder / "latest.json", report)
@@ -194,7 +179,7 @@ def main():
         rep = load_json(app_dir(a["key"]) / "latest.json")
         if rep and rep.get("ai", {}).get("status") == "ok" and a["key"] in keys:
             try:
-                brief.make_pdf(rep, app_dir(a["key"]) / "brief.pdf", a["better"])
+                brief.make_pdf(rep, app_dir(a["key"]) / "brief.pdf", comp)
             except Exception as e:
                 problems.append(f"{a['name']} PDF: {redact(e)}")
 
