@@ -107,7 +107,7 @@ def _validate_names(allowed: list[str], must: list[str] = (), known: list[dict] 
             no_numbers(p["name"], allowed)
             short(p.get("idea"), 22)
             no_numbers(p["idea"], allowed)
-            short(p.get("covers"), 60)
+            short(p.get("covers") or p["name"], 60)          # only a hint for the sorting step, so it may be missing
         names = [p["name"].strip().lower() for p in list(got) + list(known)]
         if len(set(names)) != len(names):
             raise ValueError("two problems share a name")
@@ -135,7 +135,7 @@ def _name(app: dict, rows: list[dict], labels: dict, known: list[dict]) -> tuple
     must = [] if known else [t for t, x in topics.items() if t != "other" and len(x) >= MUST_NAME]
     obj, model = llm.ask_json("problems", name_prompt(app, topics, must, known),
                               _validate_names(app.get("launches", []) + [app["name"]], must, known), pause=PAUSE)
-    return [{"name": p["name"].strip(), "covers": p["covers"].strip(), "idea": p["idea"].strip(), "reviews": []}
+    return [{"name": p["name"].strip(), "covers": (p.get("covers") or p["name"]).strip(), "idea": p["idea"].strip(), "reviews": []}
             for p in obj["problems"]], model
 
 

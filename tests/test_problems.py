@@ -70,7 +70,7 @@ def test_leftover_reviews_get_a_second_look(monkeypatch):
 def test_bad_ai_answers_are_refused():
     check = problems._validate_names(["Groww"])
     check(NAMED)
-    for bad in ({"name": "Failed 20 times"}, {"name": ""}, {"idea": "one " * 23}, {"covers": None}):
+    for bad in ({"name": "Failed 20 times"}, {"name": ""}, {"idea": "one " * 23}):
         with pytest.raises(ValueError):
             check({"problems": [{**NAMED["problems"][0], **bad}]})
     check = problems._validate_sorted(["r1", "r2"], 1)
