@@ -21,6 +21,7 @@ COMPLAINT = {"complaint", "mixed"}
 MIN_REVIEWS = 3       # fewer than this in 4 weeks is one person's bad day, not a problem to report
 MAX_PROBLEMS = 16
 MUST_NAME = 5        # a topic with this many complaints must get at least one problem
+MUST_LOOK = 12       # and if this many still fit nowhere, the second look must name another one
 BATCH = 30           # reviews sorted per call
 LEAST_PLACED = 0.2   # if fewer unhappy reviews than this fit any problem, the AI misread the task
 PAUSE = 7            # seconds between calls, to stay under the free requests-per-minute limits
@@ -43,7 +44,8 @@ def _by_topic(rows: list[dict], labels: dict) -> dict:
 def name_prompt(app: dict, topics: dict, must: list[str], known: list[dict]) -> str:
     listed = "; ".join(p["name"] for p in known)
     second = f"""These problems are already listed, and none of the reviews below fit them: {listed}.
-Name only further problems. Do not repeat or reword a listed one. If there are none, return an empty list.
+A listed name may have been too narrow, so look for the wider fault these reviews share. Do not repeat a listed name.
+If the reviews share no fault, return an empty list.
 """ if known else ""
     needed = f"""- These topics have many complaints, so each needs at least one problem: {", ".join(must)}.
 """ if must else ""
@@ -55,10 +57,14 @@ Name only further problems. Do not repeat or reword a listed one. If there are n
 Below are its unhappy Play Store reviews from the last 4 weeks, grouped by topic. Some are in Hinglish or Hindi.
 
 {second}Go through every topic and list the exact problems users describe, so an engineer would know where to look.
+- In each topic, start with the fault that most of its reviews share, and name it widely enough to cover all of them: when
+  many reviews dislike a new version, that dislike is the first problem, and one moved button is not. Then list smaller ones.
 - Write each name as one short, complete sentence in plain English that anyone would understand, such as "Users cannot change
   their nominee." or "Dark mode switches off after every update."
 - A bad name is a broad topic or a feeling, such as "Features and design" or "App issues", or clipped
   phrases, such as "Nominee change failure, no confirmation".
+- Use everyday words: "The app is slow." and not "Users experience significant latency." Leave out words that add nothing,
+  such as "severely", "frequently" or "application".
 - Different fix means different problem. If two complaints would need different fixes or go to different teams, list them
   separately. Never join two problems with "and" to save space.
 - One fix means one problem. Do not split a fault by how strongly, where or how often it is felt: "Brokerage is too high." and
@@ -137,7 +143,7 @@ def _validate_sorted(ids: list[str], count: int):
 
 def _name(app: dict, rows: list[dict], labels: dict, known: list[dict]) -> tuple[list[dict], str]:
     topics = _by_topic(rows, labels)
-    must = [] if known else [t for t, x in topics.items() if t != "other" and len(x) >= MUST_NAME]
+    must = [t for t, x in topics.items() if t != "other" and len(x) >= (MUST_LOOK if known else MUST_NAME)]
     obj, model = llm.ask_json("problems", name_prompt(app, topics, must, known),
                               _validate_names(app.get("launches", []) + [app["name"]], must, known), pause=PAUSE)
     return [{"name": sentence(p["name"]), "covers": (p.get("covers") or p["name"]).strip(), "idea": sentence(p["idea"]), "reviews": []}
