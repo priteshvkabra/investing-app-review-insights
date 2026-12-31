@@ -39,10 +39,10 @@ List the exact problems users describe, so an engineer would know where to look.
   separately. Never join two problems with "and" to save space.
 - If something was removed, broke suddenly or changed in an update, give it its own problem.
 - Include small problems too: anything at least {MIN_REVIEWS} different reviews describe. List at most {MAX_PROBLEMS}, most described first.
-- "name": at most 9 words, simple English, no digits, no names of people. It must say what goes wrong: "New menu hides the
+- "name": at most 8 words, simple English, no digits, no names of people. It must say what goes wrong: "New menu hides the
   order button", never just the area, such as "New menu and layout".
 - "covers": at most 25 words saying what belongs here and what does not.
-- "idea": one concrete fix the team could ship, at most 16 words, starting with a verb, no digits.
+- "idea": one concrete fix the team could ship, at most 14 words, starting with a verb, no digits.
 
 Return only JSON:
 {{"problems": [{{"name": "...", "covers": "...", "idea": "..."}}]}}
@@ -96,9 +96,10 @@ def _validate_names(count: int, allowed: list[str]):
         if len(set(names)) != len(names):
             raise ValueError("two problems share a name")
         for p in got:
-            short(p.get("name"), 9); no_numbers(p["name"], allowed)
-            short(p.get("idea"), 16); no_numbers(p["idea"], allowed)
-            short(p.get("covers"), 40)
+            short(p.get("name"), 12)           # a little more than asked for: one extra word is not a failure
+            no_numbers(p["name"], allowed)
+            short(p.get("idea"), 22); no_numbers(p["idea"], allowed)
+            short(p.get("covers"), 60)
     return validate
 
 

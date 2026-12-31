@@ -15,6 +15,9 @@ from pipeline.paths import CONFIG, load_json
 from pipeline.redact import env, redact
 
 
+TRIES = 3           # per model, before the next one takes over
+
+
 class LLMError(RuntimeError):
     pass
 
@@ -82,9 +85,10 @@ def ask_json(task: str, prompt: str, validate, pause: float = 0) -> tuple[dict, 
     errors = []
     for step in load_json(CONFIG / "models.json")[task]:
         name = f"{step['provider']}/{step['model']}"
-        for attempt in range(2):
+        ask = prompt
+        for attempt in range(TRIES):
             try:
-                obj = _parse(CALLERS[step["provider"]](step["model"], prompt))
+                obj = _parse(CALLERS[step["provider"]](step["model"], ask))
                 validate(obj)
                 if errors:                      # a backup answered: say why the first choice did not
                     print(redact(f"NOTE {task} used {name} after: " + " | ".join(errors[-4:])), file=sys.stderr)
@@ -99,8 +103,11 @@ def ask_json(task: str, prompt: str, validate, pause: float = 0) -> tuple[dict, 
                 if e.code in (400, 401, 403, 404):
                     break                       # bad key or retired model: try the next one
                 retry_after = e.headers.get("retry-after") if e.headers else None
-                time.sleep(min(float(retry_after or 0) or 15 * (attempt + 1), 60))
+                if attempt < TRIES - 1:
+                    time.sleep(min(float(retry_after or 0) or 20 * (attempt + 1), 60))
             except Exception as e:              # bad JSON, failed check, network
                 errors.append(f"{name}: {redact(e)[:160]}")
+                # The same question gets the same answer, so say what was wrong with the last one.
+                ask = f"{prompt}\nYour last answer was refused: {redact(e)[:160]}. Fix that and answer again."
                 time.sleep(2)
     raise LLMError(redact("Every model failed. " + " | ".join(errors[-6:])))

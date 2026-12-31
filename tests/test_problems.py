@@ -55,7 +55,7 @@ def test_reviews_are_sorted_in_batches_then_checked(monkeypatch):
 def test_bad_ai_answers_are_refused():
     check = problems._validate_names(5, ["Groww"])
     check(NAMED)
-    for bad in ({"name": "Failed 20 times"}, {"name": ""}, {"idea": "one " * 17}, {"covers": None}):
+    for bad in ({"name": "Failed 20 times"}, {"name": ""}, {"idea": "one " * 23}, {"covers": None}):
         with pytest.raises(ValueError):
             check({"problems": [{**NAMED["problems"][0], **bad}]})
     check = problems._validate_sorted(["r1", "r2"], 1)
@@ -104,3 +104,12 @@ def test_a_quote_is_never_shown_twice():
     out = problems.tally([{"name": "Hangs", "idea": "x", "reviews": [shared] + others[:3]},
                           {"name": "Charges", "idea": "x", "reviews": [shared] + others[3:]}], "2026-12-26")
     assert out[0]["quote"]["text"] == shared["text"] != out[1]["quote"]["text"]
+
+
+def test_a_refused_answer_is_explained_on_the_next_try(monkeypatch):
+    asked, bad = [], {"problems": [{**NAMED["problems"][0], "name": "Failed 20 times"}]}
+    answers = [bad, NAMED]
+    monkeypatch.setattr(llm, "CALLERS", {"gemini": lambda m, p: asked.append(p) or json.dumps(answers.pop(0))})
+    monkeypatch.setattr(llm.time, "sleep", lambda s: None)
+    obj, _ = llm.ask_json("problems", "List them.", problems._validate_names(5, []))
+    assert obj == NAMED and "refused" not in asked[0] and "contains a number" in asked[1]

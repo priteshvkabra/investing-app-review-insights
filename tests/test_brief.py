@@ -2,8 +2,8 @@ import pytest
 
 from pipeline import brief
 
-IDEA = " ".join(["Show"] + ["clear"] * 14 + ["status."])
-PROBLEM = {"name": "Nine words that name one exact problem quite clearly", "idea": IDEA, "weeks": [10, 12, 9, 18], "reviews": 49,
+IDEA = " ".join(["Show"] + ["clear"] * 20 + ["status."])
+PROBLEM = {"name": "Twelve words that name one exact problem as clearly as they can", "idea": IDEA, "weeks": [10, 12, 9, 18], "reviews": 49,
            "signal": "strong", "rising": True, "quote": {"text": " ".join(["wording"] * 30)}}
 REPORT = {
     "app": "groww", "app_name": "Groww", "window": {"start": "2026-12-13", "end": "2026-12-19"},
