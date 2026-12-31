@@ -75,7 +75,7 @@ def test_ideas_carry_the_number_behind_them():
 
 def ask(monkeypatch, *answers):
     queue = list(answers)
-    reply = lambda model, prompt: json.dumps(queue.pop(0))
+    reply = lambda model, prompt, **how: json.dumps(queue.pop(0))
     monkeypatch.setattr(llm, "CALLERS", {"gemini": reply, "groq": reply})
     monkeypatch.setattr(llm.time, "sleep", lambda s: None)
 
@@ -177,7 +177,7 @@ def test_a_failed_second_look_does_not_stop_the_report(monkeypatch):
     rows = [rev(i, "2026-12-22") for i in range(6)]
     answers = [NAMED, {"sorted": {f"r{i}": ["p1"] if i < 4 else [] for i in range(1, 7)}}]
 
-    def reply(model, prompt):
+    def reply(model, prompt, **how):
         if answers:
             return json.dumps(answers.pop(0))
         raise RuntimeError("busy")
@@ -194,3 +194,37 @@ def test_wording_is_refused_twice_but_a_right_answer_is_never_thrown_away():
         with pytest.raises(ValueError, match="plainer"):
             check(clumsy)
     check(clumsy)
+
+
+def test_when_the_whole_list_fails_the_backup_names_one_topic_at_a_time(monkeypatch):
+    asked = []
+
+    def gemini(model, prompt, **how):
+        asked.append(how["heat"])
+        raise ValueError("the answer was far too long and repeated itself")
+
+    def groq(model, prompt, **how):
+        topics = [line[7:] for line in prompt.splitlines() if line.startswith("Topic: ")]
+        if len(topics) > 1:
+            raise ValueError("too much text")
+        return json.dumps({"problems": [{**NAMED["problems"][0], "topic": topics[0], "name": f"The {topics[0]} page does not open."}]})
+    monkeypatch.setattr(llm, "CALLERS", {"gemini": gemini, "groq": groq})
+    monkeypatch.setattr(llm.time, "sleep", lambda s: None)
+    rows = [rev(i, "2026-12-22") for i in range(12)]
+    labels = {r["id"]: {"category": "orders" if i < 6 else "charges", "feeling": "complaint"} for i, r in enumerate(rows)}
+    got, model = problems._name({"name": "Groww", "launches": []}, rows, labels, [])
+    assert {p["name"] for p in got} == {"The orders page does not open.", "The charges page does not open."}
+    assert "groq" in model and asked[:3] == [0, 0.3, 0.6]      # each retry varies, so a stuck model can get unstuck
+
+
+def test_an_endless_answer_is_stopped(monkeypatch):
+    sent = {}
+
+    def post(url, headers, body):
+        sent.update(body["generationConfig"])
+        return {"candidates": [{"finishReason": "MAX_TOKENS", "content": {"parts": [{"text": "{"}]}}]}
+    monkeypatch.setattr(llm, "_post", post)
+    monkeypatch.setenv("GEMINI_API_KEY", "x" * 12)
+    with pytest.raises(ValueError, match="too long"):
+        llm._gemini("m", "p", schema=problems.SHAPE)
+    assert sent["maxOutputTokens"] == llm.LONGEST and sent["responseSchema"]["properties"]["problems"]["maxItems"] == 16

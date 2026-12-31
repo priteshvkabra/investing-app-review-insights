@@ -160,13 +160,37 @@ def _validate_sorted(ids: list[str], count: int):
     return validate
 
 
-def _name(app: dict, rows: list[dict], labels: dict, known: list[dict]) -> tuple[list[dict], str]:
-    topics = _by_topic(rows, labels)
+SHAPE = {"type": "OBJECT", "required": ["problems"], "properties": {"problems": {
+    "type": "ARRAY", "maxItems": MAX_PROBLEMS, "items": {
+        "type": "OBJECT", "required": ["topic", "name", "covers", "idea"], "propertyOrdering": ["topic", "name", "covers", "idea"],
+        "properties": {k: {"type": "STRING"} for k in ("topic", "name", "covers", "idea")}}}}}
+
+
+def _ask_names(app: dict, topics: dict, known: list[dict]) -> tuple[list[dict], str]:
     must = [] if known else [t for t, x in topics.items() if t != "other" and len(x) >= MUST_NAME]
     obj, model = llm.ask_json("problems", name_prompt(app, topics, must, known),
-                              _validate_names(app.get("launches", []) + [app["name"]], must, known), pause=PAUSE)
+                              _validate_names(app.get("launches", []) + [app["name"]], must, known), pause=PAUSE, schema=SHAPE)
+    return obj["problems"], model
+
+
+def _name(app: dict, rows: list[dict], labels: dict, known: list[dict]) -> tuple[list[dict], str]:
+    topics = _by_topic(rows, labels)
+    try:
+        got, model = _ask_names(app, topics, known)
+    except llm.LLMError as e:
+        if known or len(topics) < 2:
+            raise
+        # All the reviews at once are too much for the backup model, so ask it one topic at a time.
+        print(f"NOTE naming one topic at a time: {str(e)[:200]}", file=sys.stderr)
+        got = []
+        for topic, part in topics.items():
+            if len(part) >= MIN_REVIEWS:
+                new, model = _ask_names(app, {topic: part}, [])
+                got += [p for p in new[:4] if p["name"].strip(" .").lower() not in {q["name"].strip(" .").lower() for q in got}]
+        if not got:
+            raise
     return [{"name": uniform(sentence(p["name"])), "covers": (p.get("covers") or p["name"]).strip(), "idea": uniform(sentence(p["idea"])), "reviews": []}
-            for p in obj["problems"]], model
+            for p in got], model
 
 
 def _sort(app: dict, found: list[dict], by_id: dict, ids: list[str]) -> set:

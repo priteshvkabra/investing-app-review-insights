@@ -8,7 +8,7 @@ KEYWORDS = [("payments", "withdraw|refund|upi|bank|money stuck"), ("support", "s
             ("launches", "gr-1|ai "), ("design", "ui|interface|chart|feature|font")]
 
 
-def fake_call(model, prompt):
+def fake_call(model, prompt, **how):
     if '"labels"' in prompt:
         out = []
         for rid, stars, text in re.findall(r"^(r\d+) \((\d) stars\): (.*)$", prompt, flags=re.M):

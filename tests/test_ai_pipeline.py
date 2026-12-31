@@ -105,7 +105,7 @@ def test_one_app_failing_keeps_its_last_report_and_runs_the_rest(env, monkeypatc
 def test_model_failure_keeps_last_report(env, monkeypatch):
     run.main()
     before = (env / "groww" / "latest.json").read_text()
-    monkeypatch.setattr(llm, "CALLERS", {"groq": lambda m, p: "not json", "gemini": lambda m, p: "{}"})
+    monkeypatch.setattr(llm, "CALLERS", {"groq": lambda m, p, **how: "not json", "gemini": lambda m, p, **how: "{}"})
     monkeypatch.setattr(llm.time, "sleep", lambda s: None)
     monkeypatch.setattr(classify, "load_labels", lambda key: {})     # force fresh labelling
     assert run.main() == 1
@@ -115,7 +115,7 @@ def test_model_failure_keeps_last_report(env, monkeypatch):
 def test_labels_are_cached(env, monkeypatch):
     run.main()
     calls = []
-    counting = lambda m, p: calls.append("labels" if '"labels"' in p else "write") or fake_call(m, p)
+    counting = lambda m, p, **how: calls.append("labels" if '"labels"' in p else "write") or fake_call(m, p)
     monkeypatch.setattr(llm, "CALLERS", {"groq": counting, "gemini": counting})
     run.main()
     # Only the focus app's stability check re-labels its 50 reviews; nothing else is labelled again.

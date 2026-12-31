@@ -28,10 +28,10 @@ def test_failed_call_error_has_no_key(monkeypatch):
     monkeypatch.setenv("GEMINI_API_KEY", FAKE)
     monkeypatch.delenv("GROQ_API_KEY", raising=False)
 
-    def leaky(model, prompt):
+    def leaky(model, prompt, **how):
         raise ValueError(f"Invalid header value b'{FAKE}\\n'")
 
-    def forbidden(model, prompt):
+    def forbidden(model, prompt, **how):
         body = io.BytesIO(json.dumps({"error": {"message": f"bad key {FAKE}"}}).encode())
         raise urllib.error.HTTPError("u", 403, "Forbidden", {}, body)
 
