@@ -81,6 +81,8 @@ def test_grade_counts_shared_reviews():
     out = grade.score([{"name": "A", "reviews": ["1", "2", "3"]}, {"name": "B", "reviews": ["9"]}],
                       [{"name": "x", "reviews": ["1", "2", "7"]}])
     assert out[0]["both"] == 2 and out[0]["ai"] == 3 and out[1]["ai_name"] == "not found"
+    merged = grade.score([{"name": "A", "reviews": ["1", "2"]}, {"name": "B", "reviews": ["3"]}], [{"name": "x", "reviews": ["1", "2", "3"]}])
+    assert [r["both"] for r in merged] == [2, 0]                    # joining two problems is not rewarded
 
 
 def test_bad_days_count_problems_on_those_days_only():

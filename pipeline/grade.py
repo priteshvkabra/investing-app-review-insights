@@ -3,8 +3,8 @@
 python -m pipeline.grade      writes data/grade.md, and every pick to data/grade.json so it can be read and checked
 
 The AI gets exactly what it gets in a real run: every unhappy review of those 4 weeks, vague ones
-included, and no hint of the answers. For each hand-sorted problem this finds the AI problem that
-shares the most reviews, then reports:
+included, and no hint of the answers. Each hand-sorted problem is paired with one AI problem, then this
+reports:
 - found: how many of the hand-picked reviews the AI also put there
 - right: how many of the AI's reviews were hand-picked too
 """
@@ -17,14 +17,20 @@ from pipeline.paths import DATA, ROOT, app_config, load_json, save_json
 
 
 def score(gold: list[dict], found: list[dict]) -> list[dict]:
-    """Both lists look like [{name, reviews: [id, ...]}]."""
+    """Both lists look like [{name, reviews: [id, ...]}]. Pairs them one to one, biggest overlap first,
+    so an AI problem that swallows two real ones only gets credit for one of them."""
+    pairs = sorted(((len(set(g["reviews"]) & set(f["reviews"])), i, j) for i, g in enumerate(gold)
+                    for j, f in enumerate(found)), key=lambda x: (-x[0], x[1], x[2]))
+    match, taken = {}, set()
+    for both, i, j in pairs:
+        if both and i not in match and j not in taken:
+            match[i] = (both, j)
+            taken.add(j)
     out = []
-    for g in gold:
-        want = set(g["reviews"])
-        best = max(found, key=lambda p: len(want & set(p["reviews"])), default=None)
-        both = len(want & set(best["reviews"])) if best else 0
-        out.append({"name": g["name"], "ai_name": best["name"] if both else "not found", "hand": len(want),
-                    "ai": len(best["reviews"]) if both else 0, "both": both})
+    for i, g in enumerate(gold):
+        both, j = match.get(i, (0, None))
+        out.append({"name": g["name"], "ai_name": found[j]["name"] if both else "not found",
+                    "hand": len(set(g["reviews"])), "ai": len(set(found[j]["reviews"])) if both else 0, "both": both})
     return out
 
 

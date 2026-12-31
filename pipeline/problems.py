@@ -39,7 +39,8 @@ List the exact problems users describe, so an engineer would know where to look.
   separately. Never join two problems with "and" to save space.
 - If something was removed, broke suddenly or changed in an update, give it its own problem.
 - Include small problems too: anything at least {MIN_REVIEWS} different reviews describe. List at most {MAX_PROBLEMS}, most described first.
-- "name": at most 9 words, simple English, no digits, no names of people.
+- "name": at most 9 words, simple English, no digits, no names of people. It must say what goes wrong: "New menu hides the
+  order button", never just the area, such as "New menu and layout".
 - "covers": at most 25 words saying what belongs here and what does not.
 - "idea": one concrete fix the team could ship, at most 16 words, starting with a verb, no digits.
 
@@ -59,7 +60,8 @@ Problems:
 {menu}
 
 For every review, list each problem it clearly describes. Most reviews have one, some have two or three.
-Use an empty list when a review is vague or describes something else. Judge by the words, in any language.
+Judge by what the review says goes wrong, in any language. Naming the same area is not enough: "worst charts" does not say
+that charts fail to load. Use an empty list when a review is vague, only angry, or describes something else.
 
 Return only JSON with one entry for every review id:
 {{"sorted": {{"r1": ["p2"], "r2": [], "r3": ["p1", "p4"]}}}}
@@ -73,7 +75,8 @@ def check_prompt(app: dict, found: list[dict], by_id: dict) -> str:
     blocks = "\n\n".join(f'Problem "p{n}": {p["name"]}\n{_listing([by_id[i] for i in p["reviews"]], p["reviews"])}'
                          for n, p in enumerate(found, 1))
     return f"""Check this sorting of {app['name']} Play Store reviews. Each problem is followed by the reviews placed under it.
-For each problem, list the ids of reviews that do NOT describe that problem. Use an empty list if all are right.
+For each problem, list the ids of reviews that do NOT say this goes wrong. A review that only names the same area, is only
+angry, or describes a different fault is wrong. Short but clear reviews are right. Use an empty list if all are right.
 
 {blocks}
 
