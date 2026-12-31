@@ -44,7 +44,8 @@ def main() -> int:
         rows, _, _ = run.topic_rows({"topic_window": window}, reviews)
         labels, _ = classify.label(app, rows)
         found, _ = problems.find(app, rows, labels)
-        picks[key] = [{"name": p["name"], "covers": p["covers"], "reviews": [r["id"] for r in p["reviews"]]} for p in found]
+        picks[key] = [{"name": p["name"], "covers": p["covers"], "reviews": [r["id"] for r in p["reviews"]],
+                       "dropped": [r["id"] for r in p["dropped"]]} for p in found]
         rows = score(answer, [{"name": p["name"], "reviews": [r["id"] for r in p["reviews"]]} for p in found])
         tables += [f"## {app['name']}", "", "| By hand | By AI | Hand | AI | Both |", "|---|---|---|---|---|"]
         matched = {r["ai_name"] for r in rows}

@@ -2,7 +2,8 @@
 
 Broad topics ("Features and design: 53 complaints") do not tell a product team what to fix.
 AI does three small jobs, because one big job made it merge different problems and skip small ones:
-  1. read all unhappy reviews and name the problems, with one suggested fix each
+  1. read all unhappy reviews, topic by topic, and name the problems, with one suggested fix each;
+     code refuses an answer that leaves out a topic with several complaints
   2. go through the reviews in small batches and say which problems each one describes;
      reviews that fit nowhere go through 1 and 2 once more, so a missed problem still gets a name
   3. re-read every match and drop the wrong ones
@@ -17,7 +18,8 @@ from pipeline.textrules import DATED, no_numbers, short
 
 COMPLAINT = {"complaint", "mixed"}
 MIN_REVIEWS = 3       # fewer than this in 4 weeks is one person's bad day, not a problem to report
-MAX_PROBLEMS = 14
+MAX_PROBLEMS = 16
+MUST_NAME = 5        # a topic with this many complaints must get at least one problem
 BATCH = 50           # reviews sorted per call
 PAUSE = 7            # seconds between calls, to stay under the free requests-per-minute limits
 STRONG, MEDIUM = 20, 10
@@ -29,31 +31,45 @@ def _listing(rows, ids) -> str:
     return "\n".join(f"{i} ({r['stars']} stars): {' '.join(r['text'].split())[:240]}" for i, r in zip(ids, rows))
 
 
-def name_prompt(app: dict, rows: list[dict], known: list[dict]) -> str:
+def _by_topic(rows: list[dict], labels: dict) -> dict:
+    topics = {}
+    for r in rows:
+        topics.setdefault(labels[r["id"]]["category"], []).append(r)
+    return dict(sorted(topics.items(), key=lambda x: (x[0] == "other", -len(x[1]), x[0])))
+
+
+def name_prompt(app: dict, topics: dict, must: list[str], known: list[dict]) -> str:
     listed = "; ".join(p["name"] for p in known)
     second = f"""These problems are already listed, and none of the reviews below fit them: {listed}.
 Name only further problems. Do not repeat or reword a listed one. If there are none, return an empty list.
 """ if known else ""
+    needed = f"""- These topics have many complaints, so each needs at least one problem: {", ".join(must)}.
+""" if must else ""
+    n, blocks = 0, []
+    for topic, rows in topics.items():
+        blocks.append(f"Topic: {topic}\n" + _listing(rows, [f"r{n + k}" for k in range(1, len(rows) + 1)]))
+        n += len(rows)
     return f"""You are a senior product manager at {app['name']}, an Indian investing app.
-Below are its unhappy Play Store reviews from the last 4 weeks. Some are in Hinglish or Hindi.
+Below are its unhappy Play Store reviews from the last 4 weeks, grouped by topic. Some are in Hinglish or Hindi.
 
-{second}List the exact problems users describe, so an engineer would know where to look.
+{second}Go through every topic and list the exact problems users describe, so an engineer would know where to look.
 - A good name says what goes wrong and where, such as "Nominee cannot be changed" or "Dark mode resets after every update".
 - A bad name is a broad topic or a feeling, such as "Features and design", "Bad experience" or "App issues".
 - Different fix means different problem. If two complaints would need different fixes or go to different teams, list them
   separately. Never join two problems with "and" to save space.
 - If something was removed, broke suddenly or changed in an update, give it its own problem.
-- Include small problems too: anything at least {MIN_REVIEWS} different reviews describe. List at most {MAX_PROBLEMS}, most described first.
+{needed}- Include small problems too: anything at least {MIN_REVIEWS} different reviews describe. List at most {MAX_PROBLEMS}.
+- "topic": the topic it belongs to, copied from the headings.
 - "name": at most 8 words, simple English, no digits, no names of people. It must say what goes wrong: "New menu hides the
   order button", never just the area, such as "New menu and layout".
 - "covers": at most 25 words saying what belongs here and what does not.
 - "idea": one concrete fix the team could ship, at most 14 words, starting with a verb, no digits.
 
 Return only JSON:
-{{"problems": [{{"name": "...", "covers": "...", "idea": "..."}}]}}
+{{"problems": [{{"topic": "...", "name": "...", "covers": "...", "idea": "..."}}]}}
 
 Reviews:
-{_listing(rows, [f"r{i}" for i in range(1, len(rows) + 1)])}
+{chr(10).join(blocks)}
 """
 
 
@@ -64,9 +80,9 @@ def sort_prompt(app: dict, found: list[dict], rows: list[dict], ids: list[str]) 
 Problems:
 {menu}
 
-For every review, list each problem it clearly describes. Most reviews have one, some have two or three.
-Judge by what the review says goes wrong, in any language. Naming the same area is not enough: "worst charts" does not say
-that charts fail to load. Use an empty list when a review is vague, only angry, or describes something else.
+For every review, list every problem it describes, in any language and however short or badly spelled. Most reviews have one,
+some have two or three. Read to the end: a second complaint often comes last. Naming the same area is not enough: "worst
+charts" does not say that charts fail to load. Use an empty list only when no problem fits.
 
 Return only JSON with one entry for every review id:
 {{"sorted": {{"r1": ["p2"], "r2": [], "r3": ["p1", "p4"]}}}}
@@ -90,21 +106,23 @@ Return only JSON with one entry for every problem:
 """
 
 
-def _validate_names(count: int, allowed: list[str], known: list[dict] = ()):
+def _validate_names(allowed: list[str], must: list[str] = (), known: list[dict] = ()):
     def validate(obj):
         got = obj.get("problems")
         if not isinstance(got, list) or len(got) > MAX_PROBLEMS:
             raise ValueError(f"problems must be a list of at most {MAX_PROBLEMS}")
-        if not got and count >= 30:
-            raise ValueError("no problems found in many unhappy reviews")
-        names = [str(p.get("name", "")).strip().lower() for p in list(got) + list(known)]
-        if len(set(names)) != len(names):
-            raise ValueError("two problems share a name")
         for p in got:
             short(p.get("name"), 12)           # a little more than asked for: one extra word is not a failure
             no_numbers(p["name"], allowed)
-            short(p.get("idea"), 22); no_numbers(p["idea"], allowed)
+            short(p.get("idea"), 22)
+            no_numbers(p["idea"], allowed)
             short(p.get("covers"), 60)
+        names = [p["name"].strip().lower() for p in list(got) + list(known)]
+        if len(set(names)) != len(names):
+            raise ValueError("two problems share a name")
+        missing = [t for t in must if t not in {p.get("topic") for p in got}]
+        if missing:
+            raise ValueError(f"no problem was named for these topics: {', '.join(missing)}")
     return validate
 
 
@@ -132,10 +150,11 @@ def _validate_check(found: list[dict]):
     return validate
 
 
-def _name(app: dict, rows: list[dict], known: list[dict]) -> tuple[list[dict], str]:
-    allowed = app.get("launches", []) + [app["name"]]
-    obj, model = llm.ask_json("problems", name_prompt(app, rows, known),
-                              _validate_names(0 if known else len(rows), allowed, known), pause=PAUSE)
+def _name(app: dict, rows: list[dict], labels: dict, known: list[dict]) -> tuple[list[dict], str]:
+    topics = _by_topic(rows, labels)
+    must = [] if known else [t for t, x in topics.items() if t != "other" and len(x) >= MUST_NAME]
+    obj, model = llm.ask_json("problems", name_prompt(app, topics, must, known),
+                              _validate_names(app.get("launches", []) + [app["name"]], must, known), pause=PAUSE)
     return [{"name": p["name"].strip(), "covers": p["covers"].strip(), "idea": p["idea"].strip(), "reviews": []}
             for p in obj["problems"]], model
 
@@ -153,7 +172,7 @@ def _sort(app: dict, found: list[dict], by_id: dict, ids: list[str]) -> set:
     return models
 
 
-def group(app: dict, rows: list[dict]) -> tuple[list[dict], set]:
+def group(app: dict, rows: list[dict], labels: dict) -> tuple[list[dict], set]:
     """[{name, idea, reviews: [review, ...]}], plus the models used."""
     if len(rows) < MIN_REVIEWS:
         return [], set()
@@ -164,7 +183,7 @@ def group(app: dict, rows: list[dict]) -> tuple[list[dict], set]:
     for _ in range(2):
         if len(left) < MIN_REVIEWS:
             break
-        new, model = _name(app, [by_id[x] for x in left], found)
+        new, model = _name(app, [by_id[x] for x in left], labels, found)
         models.add(model)
         if new:
             models |= _sort(app, new, by_id, left)
@@ -177,6 +196,7 @@ def group(app: dict, rows: list[dict]) -> tuple[list[dict], set]:
     obj, model = llm.ask_json("check", check_prompt(app, found, by_id), _validate_check(found), pause=PAUSE)
     for n, p in enumerate(found, 1):
         wrong = set(obj["wrong"][f"p{n}"])
+        p["dropped"] = [by_id[x] for x in p["reviews"] if x in wrong]
         p["reviews"] = [by_id[x] for x in p["reviews"] if x not in wrong]
     return found, models | {model}
 
@@ -255,4 +275,4 @@ def unhappy(rows: list[dict], labels: dict) -> list[dict]:
 
 
 def find(app: dict, rows: list[dict], labels: dict) -> tuple[list[dict], set]:
-    return group(app, unhappy(rows, labels))
+    return group(app, unhappy(rows, labels), labels)

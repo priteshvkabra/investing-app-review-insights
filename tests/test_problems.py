@@ -40,7 +40,11 @@ def ask(monkeypatch, *answers):
     monkeypatch.setattr(llm.time, "sleep", lambda s: None)
 
 
-NAMED = {"problems": [{"name": "Exit button fails", "covers": "Cannot leave a trade.", "idea": "Keep it working."}]}
+def labelled(rows, category="orders"):
+    return {r["id"]: {"category": category} for r in rows}
+
+
+NAMED = {"problems": [{"topic": "orders", "name": "Exit button fails", "covers": "Cannot leave a trade.", "idea": "Keep it working."}]}
 
 
 def test_reviews_are_sorted_in_batches_then_checked(monkeypatch):
@@ -48,24 +52,24 @@ def test_reviews_are_sorted_in_batches_then_checked(monkeypatch):
     monkeypatch.setattr(problems, "BATCH", 3)
     ask(monkeypatch, NAMED, {"sorted": {"r1": ["p1"], "r2": ["p1", "p1"], "r3": []}}, {"sorted": {"r4": ["p1"], "r5": ["p1"]}},
         {"wrong": {"p1": ["r5"]}})
-    found, _ = problems.group(APP, rows)
+    found, _ = problems.group(APP, rows, labelled(rows))
     assert [r["id"] for r in found[0]["reviews"]] == ["0", "1", "3"]
 
 
 def test_leftover_reviews_get_a_second_look(monkeypatch):
     rows = [rev(i, "2026-12-22") for i in range(6)]
-    more = {"problems": [{"name": "Support never replies", "covers": "No answer.", "idea": "Show a waiting time."}]}
+    more = {"problems": [{"topic": "orders", "name": "Support never replies", "covers": "No answer.", "idea": "Show a waiting time."}]}
     ask(monkeypatch, NAMED, {"sorted": {f"r{i}": ["p1"] if i < 4 else [] for i in range(1, 7)}},
         more, {"sorted": {"r4": ["p1"], "r5": ["p1"], "r6": ["p1"]}}, {"wrong": {"p1": [], "p2": []}})
-    found, _ = problems.group(APP, rows)
+    found, _ = problems.group(APP, rows, labelled(rows))
     assert [(p["name"], [r["id"] for r in p["reviews"]]) for p in found] == [
         ("Exit button fails", ["0", "1", "2"]), ("Support never replies", ["3", "4", "5"])]
     with pytest.raises(ValueError):
-        problems._validate_names(0, [], NAMED["problems"])(NAMED)          # a listed problem may not come back
+        problems._validate_names([], known=NAMED["problems"])(NAMED)          # a listed problem may not come back
 
 
 def test_bad_ai_answers_are_refused():
-    check = problems._validate_names(5, ["Groww"])
+    check = problems._validate_names(["Groww"])
     check(NAMED)
     for bad in ({"name": "Failed 20 times"}, {"name": ""}, {"idea": "one " * 23}, {"covers": None}):
         with pytest.raises(ValueError):
@@ -123,5 +127,15 @@ def test_a_refused_answer_is_explained_on_the_next_try(monkeypatch):
     answers = [bad, NAMED]
     monkeypatch.setattr(llm, "CALLERS", {"gemini": lambda m, p: asked.append(p) or json.dumps(answers.pop(0))})
     monkeypatch.setattr(llm.time, "sleep", lambda s: None)
-    obj, _ = llm.ask_json("problems", "List them.", problems._validate_names(5, []))
+    obj, _ = llm.ask_json("problems", "List them.", problems._validate_names([]))
     assert obj == NAMED and "refused" not in asked[0] and "contains a number" in asked[1]
+
+
+def test_a_topic_with_many_complaints_cannot_be_skipped(monkeypatch):
+    rows = [rev(i, "2026-12-22") for i in range(12)]
+    labels = {r["id"]: {"category": "charges" if int(r["id"]) < 6 else "orders" if int(r["id"]) < 10 else "mf"} for r in rows}
+    with_charges = {"problems": NAMED["problems"] + [{**NAMED["problems"][0], "topic": "charges", "name": "Charges are too high"}]}
+    ask(monkeypatch, NAMED, with_charges)
+    monkeypatch.setattr(problems, "MUST_NAME", 5)
+    found, _ = problems._name(APP, rows, labels, [])                   # the first answer has no "charges" problem
+    assert [p["name"] for p in found] == ["Exit button fails", "Charges are too high"]

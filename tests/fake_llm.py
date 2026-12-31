@@ -28,6 +28,6 @@ def fake_call(model, prompt):
     if '"problems"' in prompt:
         if 'already listed' in prompt:
             return json.dumps({"problems": []})
-        return json.dumps({"problems": [{"name": f"Trouble with {k}", "covers": "Anything about it.",
+        return json.dumps({"problems": [{"topic": k, "name": f"Trouble with {k}", "covers": "Anything about it.",
                                          "idea": "Show a clear status for every request."} for k, _ in KEYWORDS]})
     raise AssertionError("unexpected prompt")
