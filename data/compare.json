@@ -8,25 +8,25 @@
    "accent": "#00D09C",
    "ok": true,
    "data_through": "2026-12-26",
-   "generated_at": "2026-12-28T10:17:33Z",
+   "generated_at": "2026-12-31T08:20:38Z",
    "summary": {
-    "reviews": 743,
-    "avg_rating": 4.28,
+    "reviews": 742,
+    "avg_rating": 4.29,
     "stars": {
-     "1": 99,
+     "1": 98,
      "2": 11,
      "3": 21,
      "4": 61,
      "5": 551
     },
-    "one_star_share": 0.133,
-    "happy_share": 0.824
+    "one_star_share": 0.132,
+    "happy_share": 0.825
    },
    "baseline": {
-    "reviews": 3180,
+    "reviews": 3179,
     "avg_rating": 4.47,
     "stars": {
-     "1": 283,
+     "1": 282,
      "2": 40,
      "3": 77,
      "4": 277,
@@ -38,42 +38,54 @@
    "weekly_trend": [
     {
      "week_ending": "2026-11-21",
-     "avg_rating": 4.47
+     "avg_rating": 4.47,
+     "reviews": 838
     },
     {
      "week_ending": "2026-11-28",
-     "avg_rating": 4.5
+     "avg_rating": 4.5,
+     "reviews": 753
     },
     {
      "week_ending": "2026-12-05",
-     "avg_rating": 4.45
+     "avg_rating": 4.45,
+     "reviews": 800
     },
     {
      "week_ending": "2026-12-12",
-     "avg_rating": 4.48
+     "avg_rating": 4.48,
+     "reviews": 814
     },
     {
      "week_ending": "2026-12-19",
-     "avg_rating": 4.46
+     "avg_rating": 4.47,
+     "reviews": 812
     },
     {
      "week_ending": "2026-12-26",
-     "avg_rating": 4.28
+     "avg_rating": 4.29,
+     "reviews": 742
     }
    ],
+   "change": {
+    "before": 4.47,
+    "now": 4.29,
+    "delta": -0.18,
+    "real": true
+   },
    "unusual_days": [
     {
      "day": "2026-12-22",
      "reasons": [
       "1-star share 16% vs usual 9%",
-      "average rating 4.15 vs usual 4.46"
+      "average stars 4.15 vs usual 4.46"
      ]
     },
     {
      "day": "2026-12-23",
      "reasons": [
       "1-star share 17% vs usual 9%",
-      "average rating 4.20 vs usual 4.46"
+      "average stars 4.20 vs usual 4.46"
      ]
     },
     {
@@ -86,41 +98,46 @@
      "day": "2026-12-25",
      "reasons": [
       "1-star share 20% vs usual 9%",
-      "average rating 4.05 vs usual 4.46"
+      "average stars 4.05 vs usual 4.46"
      ]
     }
    ],
    "ai_ok": true,
    "shares": {
-    "kyc": 0.056,
-    "speed": 0.147,
-    "orders": 0.139,
-    "charges": 0.131,
-    "payments": 0.079,
-    "support": 0.083,
-    "mf": 0.028,
-    "design": 0.21,
+    "kyc": 0.041,
+    "speed": 0.155,
+    "orders": 0.115,
+    "charges": 0.179,
+    "payments": 0.064,
+    "support": 0.092,
+    "mf": 0.033,
+    "design": 0.198,
     "launches": 0.008,
-    "other": 0.119
+    "other": 0.115
    },
-   "drag": {
-    "kyc": 0.047,
-    "speed": 0.128,
-    "orders": 0.094,
-    "charges": 0.079,
-    "payments": 0.074,
-    "support": 0.074,
-    "mf": 0.008,
-    "design": -0.234,
-    "launches": null,
-    "other": -0.479
-   },
-   "pains": [
+   "topics": [
     "design",
-    "speed",
-    "orders"
+    "charges",
+    "speed"
    ],
-   "other_share": 0.119,
+   "top_problem": {
+    "name": "App hangs and lags during trading",
+    "idea": "Optimize app rendering and reduce UI thread blocking to ensure smooth performance during peak market hours.",
+    "weeks": [
+     3,
+     10,
+     3,
+     20
+    ],
+    "reviews": 36,
+    "signal": "strong",
+    "rising": true,
+    "quote": {
+     "text": "Compare with other apps .Price difference...and Hanging issue too",
+     "stars": 2,
+     "day": "2026-12-22"
+    }
+   },
    "topic_window": {
     "start": "2026-11-29",
     "end": "2026-12-26"
@@ -130,7 +147,7 @@
     "duplicate_share": 0.0
    },
    "replies": {
-    "reviews": 321,
+    "reviews": 319,
     "rate": 1.0,
     "median_hours": 0.1
    },
@@ -200,18 +217,11 @@
    ],
    "better": [
     {
-     "category": "speed",
-     "share": 0.147,
+     "category": "charges",
+     "share": 0.179,
      "rival": "Dhan",
      "rival_short": "Dhan",
      "rival_share": 0.036
-    },
-    {
-     "category": "orders",
-     "share": 0.139,
-     "rival": "Zerodha Kite",
-     "rival_short": "Kite",
-     "rival_share": 0.054
     }
    ]
   },
@@ -222,7 +232,7 @@
    "accent": "#3D5AFE",
    "ok": true,
    "data_through": "2026-12-26",
-   "generated_at": "2026-12-28T10:20:24Z",
+   "generated_at": "2026-12-31T08:25:18Z",
    "summary": {
     "reviews": 441,
     "avg_rating": 4.1,
@@ -252,61 +262,78 @@
    "weekly_trend": [
     {
      "week_ending": "2026-11-21",
-     "avg_rating": 3.76
+     "avg_rating": 3.77,
+     "reviews": 295
     },
     {
      "week_ending": "2026-11-28",
-     "avg_rating": 3.95
+     "avg_rating": 3.95,
+     "reviews": 355
     },
     {
      "week_ending": "2026-12-05",
-     "avg_rating": 3.89
+     "avg_rating": 3.89,
+     "reviews": 347
     },
     {
      "week_ending": "2026-12-12",
-     "avg_rating": 3.79
+     "avg_rating": 3.79,
+     "reviews": 332
     },
     {
      "week_ending": "2026-12-19",
-     "avg_rating": 4.12
+     "avg_rating": 4.12,
+     "reviews": 449
     },
     {
      "week_ending": "2026-12-26",
-     "avg_rating": 4.1
+     "avg_rating": 4.1,
+     "reviews": 441
     }
    ],
+   "change": {
+    "before": 4.12,
+    "now": 4.1,
+    "delta": -0.02,
+    "real": false
+   },
    "unusual_days": [],
    "ai_ok": true,
    "shares": {
     "kyc": 0.013,
-    "speed": 0.296,
-    "orders": 0.091,
-    "charges": 0.143,
+    "speed": 0.299,
+    "orders": 0.085,
+    "charges": 0.141,
     "payments": 0.036,
-    "support": 0.065,
+    "support": 0.066,
     "mf": 0.007,
-    "design": 0.218,
+    "design": 0.217,
     "launches": 0.007,
-    "other": 0.124
+    "other": 0.129
    },
-   "drag": {
-    "kyc": 0.005,
-    "speed": 0.286,
-    "orders": 0.047,
-    "charges": 0.127,
-    "payments": 0.01,
-    "support": 0.051,
-    "mf": -0.011,
-    "design": -0.079,
-    "launches": null,
-    "other": -0.604
-   },
-   "pains": [
+   "topics": [
     "speed",
     "design",
     "charges"
    ],
-   "other_share": 0.124,
+   "top_problem": {
+    "name": "App fails to open or keeps loading",
+    "idea": "Diagnose startup bottlenecks and fix infinite loading spinners on launch.",
+    "weeks": [
+     2,
+     3,
+     3,
+     7
+    ],
+    "reviews": 15,
+    "signal": "medium",
+    "rising": true,
+    "quote": {
+     "text": "I can't access Angel One from outside India right now. it's showing \"please wait..... please fix it",
+     "stars": 1,
+     "day": "2026-12-26"
+    }
+   },
    "topic_window": {
     "start": "2026-11-29",
     "end": "2026-12-26"
@@ -376,14 +403,14 @@
    "better": [
     {
      "category": "speed",
-     "share": 0.296,
+     "share": 0.299,
      "rival": "Dhan",
      "rival_short": "Dhan",
-     "rival_share": 0.036
+     "rival_share": 0.122
     },
     {
      "category": "charges",
-     "share": 0.143,
+     "share": 0.141,
      "rival": "Dhan",
      "rival_short": "Dhan",
      "rival_share": 0.036
@@ -397,103 +424,120 @@
    "accent": "#387ED1",
    "ok": true,
    "data_through": "2026-12-26",
-   "generated_at": "2026-12-28T10:23:03Z",
+   "generated_at": "2026-12-31T08:29:01Z",
    "summary": {
-    "reviews": 125,
-    "avg_rating": 3.3,
+    "reviews": 124,
+    "avg_rating": 3.31,
     "stars": {
-     "1": 34,
+     "1": 33,
      "2": 11,
      "3": 18,
      "4": 8,
      "5": 54
     },
-    "one_star_share": 0.272,
-    "happy_share": 0.496
+    "one_star_share": 0.266,
+    "happy_share": 0.5
    },
    "baseline": {
-    "reviews": 353,
+    "reviews": 351,
     "avg_rating": 3.61,
     "stars": {
      "1": 82,
      "2": 18,
-     "3": 33,
+     "3": 32,
      "4": 42,
-     "5": 178
+     "5": 177
     },
-    "one_star_share": 0.232,
-    "happy_share": 0.623
+    "one_star_share": 0.234,
+    "happy_share": 0.624
    },
    "weekly_trend": [
     {
      "week_ending": "2026-11-21",
-     "avg_rating": 3.61
+     "avg_rating": 3.61,
+     "reviews": 93
     },
     {
      "week_ending": "2026-11-28",
-     "avg_rating": 4.11
+     "avg_rating": 4.11,
+     "reviews": 81
     },
     {
      "week_ending": "2026-12-05",
-     "avg_rating": 3.97
+     "avg_rating": 3.95,
+     "reviews": 61
     },
     {
      "week_ending": "2026-12-12",
-     "avg_rating": 3.39
+     "avg_rating": 3.4,
+     "reviews": 111
     },
     {
      "week_ending": "2026-12-19",
-     "avg_rating": 3.22
+     "avg_rating": 3.22,
+     "reviews": 98
     },
     {
      "week_ending": "2026-12-26",
-     "avg_rating": 3.3
+     "avg_rating": 3.31,
+     "reviews": 124
     }
    ],
+   "change": {
+    "before": 3.22,
+    "now": 3.31,
+    "delta": 0.09,
+    "real": false
+   },
    "unusual_days": [],
    "ai_ok": true,
    "shares": {
-    "kyc": 0.004,
-    "speed": 0.156,
+    "kyc": 0.005,
+    "speed": 0.149,
     "orders": 0.054,
     "charges": 0.036,
-    "payments": 0.013,
+    "payments": 0.014,
     "support": 0.009,
-    "mf": 0.022,
-    "design": 0.661,
-    "launches": 0.004,
-    "other": 0.04
+    "mf": 0.023,
+    "design": 0.665,
+    "launches": 0.005,
+    "other": 0.041
    },
-   "drag": {
-    "kyc": null,
-    "speed": 0.155,
-    "orders": 0.048,
-    "charges": 0.001,
-    "payments": null,
-    "support": -0.136,
-    "mf": 0.006,
-    "design": 0.145,
-    "launches": null,
-    "other": -0.144
-   },
-   "pains": [
+   "topics": [
     "design",
     "speed",
     "orders"
    ],
-   "other_share": 0.04,
+   "top_problem": {
+    "name": "New bottom navigation and UI layout confusing",
+    "idea": "Provide settings to customize bottom navigation and layout preferences",
+    "weeks": [
+     0,
+     5,
+     16,
+     30
+    ],
+    "reviews": 51,
+    "signal": "strong",
+    "rising": true,
+    "quote": {
+     "text": "New interface extremely difficult. Was familiar with previous one. Market watch(home) good idea. Add it as first page of market watch (exclude position, fund, present value).",
+     "stars": 2,
+     "day": "2026-12-24"
+    }
+   },
    "topic_window": {
     "start": "2026-11-29",
     "end": "2026-12-26"
    },
    "campaign": {
     "flag": false,
-    "duplicate_share": 0.022
+    "duplicate_share": 0.023
    },
    "replies": {
-    "reviews": 116,
-    "rate": 0.793,
-    "median_hours": 21.9
+    "reviews": 115,
+    "rate": 0.791,
+    "median_hours": 22.6
    },
    "rivals": [
     {
@@ -546,17 +590,10 @@
    "better": [
     {
      "category": "design",
-     "share": 0.661,
+     "share": 0.665,
      "rival": "Groww",
      "rival_short": "Groww",
-     "rival_share": 0.21
-    },
-    {
-     "category": "speed",
-     "share": 0.156,
-     "rival": "Dhan",
-     "rival_short": "Dhan",
-     "rival_share": 0.036
+     "rival_share": 0.198
     }
    ]
   },
@@ -566,91 +603,112 @@
    "short": "Upstox",
    "accent": "#5A298B",
    "ok": true,
-   "data_through": "2026-12-25",
-   "generated_at": "2026-12-28T10:24:13Z",
+   "data_through": "2026-12-26",
+   "generated_at": "2026-12-31T08:32:18Z",
    "summary": {
-    "reviews": 72,
-    "avg_rating": 4.03,
+    "reviews": 66,
+    "avg_rating": 3.88,
     "stars": {
-     "1": 13,
-     "2": 3,
+     "1": 15,
+     "2": 2,
      "3": 2,
-     "4": 5,
-     "5": 49
+     "4": 4,
+     "5": 43
     },
-    "one_star_share": 0.181,
-    "happy_share": 0.75
+    "one_star_share": 0.227,
+    "happy_share": 0.712
    },
    "baseline": {
-    "reviews": 313,
-    "avg_rating": 3.36,
+    "reviews": 314,
+    "avg_rating": 3.39,
     "stars": {
-     "1": 107,
-     "2": 11,
-     "3": 10,
-     "4": 33,
-     "5": 152
+     "1": 105,
+     "2": 12,
+     "3": 9,
+     "4": 32,
+     "5": 156
     },
-    "one_star_share": 0.342,
-    "happy_share": 0.591
+    "one_star_share": 0.334,
+    "happy_share": 0.599
    },
    "weekly_trend": [
     {
-     "week_ending": "2026-11-27",
-     "avg_rating": 3.14
+     "week_ending": "2026-11-21",
+     "avg_rating": 3.3,
+     "reviews": 80
     },
     {
-     "week_ending": "2026-12-04",
-     "avg_rating": 3.43
+     "week_ending": "2026-11-28",
+     "avg_rating": 3.1,
+     "reviews": 72
     },
     {
-     "week_ending": "2026-12-11",
-     "avg_rating": 3.16
+     "week_ending": "2026-12-05",
+     "avg_rating": 3.57,
+     "reviews": 72
     },
     {
-     "week_ending": "2026-12-18",
-     "avg_rating": 3.6
+     "week_ending": "2026-12-12",
+     "avg_rating": 2.97,
+     "reviews": 67
     },
     {
-     "week_ending": "2026-12-25",
-     "avg_rating": 4.03
+     "week_ending": "2026-12-19",
+     "avg_rating": 3.74,
+     "reviews": 103
+    },
+    {
+     "week_ending": "2026-12-26",
+     "avg_rating": 3.88,
+     "reviews": 66
     }
    ],
+   "change": {
+    "before": 3.74,
+    "now": 3.88,
+    "delta": 0.14,
+    "real": false
+   },
    "unusual_days": [],
    "ai_ok": true,
    "shares": {
     "kyc": 0.025,
-    "speed": 0.174,
-    "orders": 0.091,
-    "charges": 0.207,
+    "speed": 0.168,
+    "orders": 0.092,
+    "charges": 0.21,
     "payments": 0.05,
-    "support": 0.058,
+    "support": 0.059,
     "mf": 0.017,
-    "design": 0.264,
+    "design": 0.252,
     "launches": 0.0,
-    "other": 0.116
+    "other": 0.126
    },
-   "drag": {
-    "kyc": null,
-    "speed": 0.11,
-    "orders": 0.072,
-    "charges": 0.262,
-    "payments": 0.038,
-    "support": 0.048,
-    "mf": null,
-    "design": -0.249,
-    "launches": null,
-    "other": -0.449
-   },
-   "pains": [
+   "topics": [
     "design",
     "charges",
     "speed"
    ],
-   "other_share": 0.116,
+   "top_problem": {
+    "name": "Unexpected AMC and hidden fees charged",
+    "idea": "Clearly display fee terms and stop unexpected annual maintenance charges.",
+    "weeks": [
+     3,
+     2,
+     3,
+     5
+    ],
+    "reviews": 13,
+    "signal": "medium",
+    "rising": true,
+    "quote": {
+     "text": "Dacoit application deducts undeclared money and then spld my number to agencies and I am getting spam investment calls everyday. Don't trust them at all",
+     "stars": 1,
+     "day": "2026-12-25"
+    }
+   },
    "topic_window": {
-    "start": "2026-11-28",
-    "end": "2026-12-25"
+    "start": "2026-11-29",
+    "end": "2026-12-26"
    },
    "campaign": {
     "flag": false,
@@ -712,21 +770,14 @@
    "better": [
     {
      "category": "design",
-     "share": 0.264,
+     "share": 0.252,
      "rival": "Groww",
      "rival_short": "Groww",
-     "rival_share": 0.21
+     "rival_share": 0.198
     },
     {
      "category": "charges",
-     "share": 0.207,
-     "rival": "Dhan",
-     "rival_short": "Dhan",
-     "rival_share": 0.036
-    },
-    {
-     "category": "speed",
-     "share": 0.174,
+     "share": 0.21,
      "rival": "Dhan",
      "rival_short": "Dhan",
      "rival_share": 0.036
@@ -740,29 +791,29 @@
    "accent": "#5B4CF0",
    "ok": true,
    "data_through": "2026-12-26",
-   "generated_at": "2026-12-28T10:25:06Z",
+   "generated_at": "2026-12-31T08:34:29Z",
    "summary": {
-    "reviews": 2842,
+    "reviews": 2832,
     "avg_rating": 4.93,
     "stars": {
-     "1": 31,
+     "1": 30,
      "2": 7,
      "3": 14,
      "4": 24,
-     "5": 2766
+     "5": 2757
     },
     "one_star_share": 0.011,
     "happy_share": 0.982
    },
    "baseline": {
-    "reviews": 3293,
+    "reviews": 3290,
     "avg_rating": 4.82,
     "stars": {
      "1": 102,
      "2": 27,
      "3": 27,
      "4": 62,
-     "5": 3075
+     "5": 3072
     },
     "one_star_share": 0.031,
     "happy_share": 0.953
@@ -770,74 +821,91 @@
    "weekly_trend": [
     {
      "week_ending": "2026-11-21",
-     "avg_rating": 4.65
+     "avg_rating": 4.65,
+     "reviews": 615
     },
     {
      "week_ending": "2026-11-28",
-     "avg_rating": 4.46
+     "avg_rating": 4.46,
+     "reviews": 235
     },
     {
      "week_ending": "2026-12-05",
-     "avg_rating": 4.38
+     "avg_rating": 4.38,
+     "reviews": 300
     },
     {
      "week_ending": "2026-12-12",
-     "avg_rating": 4.81
+     "avg_rating": 4.81,
+     "reviews": 715
     },
     {
      "week_ending": "2026-12-19",
-     "avg_rating": 4.93
+     "avg_rating": 4.93,
+     "reviews": 2040
     },
     {
      "week_ending": "2026-12-26",
-     "avg_rating": 4.93
+     "avg_rating": 4.93,
+     "reviews": 2832
     }
    ],
+   "change": {
+    "before": 4.93,
+    "now": 4.93,
+    "delta": 0.0,
+    "real": false
+   },
    "unusual_days": [
     {
      "day": "2026-12-25",
      "reasons": [
-      "586 reviews vs usual 123"
+      "583 reviews vs usual 123"
      ]
     },
     {
      "day": "2026-12-26",
      "reasons": [
-      "481 reviews vs usual 104"
+      "478 reviews vs usual 104"
      ]
     }
    ],
    "ai_ok": true,
    "shares": {
     "kyc": 0.036,
-    "speed": 0.036,
-    "orders": 0.143,
+    "speed": 0.122,
+    "orders": 0.115,
     "charges": 0.036,
-    "payments": 0.036,
-    "support": 0.107,
-    "mf": 0.0,
-    "design": 0.429,
-    "launches": 0.0,
-    "other": 0.179
+    "payments": 0.116,
+    "support": 0.036,
+    "mf": 0.007,
+    "design": 0.393,
+    "launches": 0.022,
+    "other": 0.117
    },
-   "drag": {
-    "kyc": null,
-    "speed": null,
-    "orders": 0.018,
-    "charges": 0.008,
-    "payments": null,
-    "support": null,
-    "mf": -0.0,
-    "design": -0.308,
-    "launches": -0.002,
-    "other": 0.009
-   },
-   "pains": [
+   "topics": [
     "design",
-    "orders",
-    "support"
+    "speed",
+    "payments"
    ],
-   "other_share": 0.179,
+   "top_problem": {
+    "name": "Order price and P&L calculation errors",
+    "idea": "Audit and correct pricing logic and P&L formulas for all order types",
+    "weeks": [
+     2,
+     2,
+     0,
+     3
+    ],
+    "reviews": 7,
+    "signal": "early",
+    "rising": true,
+    "quote": {
+     "text": "ye sbse ghatiya app hai point badhte h tab bhi minus hi batata hai chahe put kharido ya call apka nuksan hi dikhayega",
+     "stars": 1,
+     "day": "2026-12-24"
+    }
+   },
    "topic_window": {
     "start": "2026-11-29",
     "end": "2026-12-26"
@@ -848,8 +916,8 @@
    },
    "replies": {
     "reviews": 124,
-    "rate": 0.839,
-    "median_hours": 42.3
+    "rate": 0.871,
+    "median_hours": 49.1
    },
    "rivals": [
     {
@@ -918,24 +986,17 @@
    "better": [
     {
      "category": "design",
-     "share": 0.429,
+     "share": 0.393,
      "rival": "Groww",
      "rival_short": "Groww",
-     "rival_share": 0.21
+     "rival_share": 0.198
     },
     {
-     "category": "orders",
-     "share": 0.143,
+     "category": "payments",
+     "share": 0.116,
      "rival": "Zerodha Kite",
      "rival_short": "Kite",
-     "rival_share": 0.054
-    },
-    {
-     "category": "support",
-     "share": 0.107,
-     "rival": "Zerodha Kite",
-     "rival_short": "Kite",
-     "rival_share": 0.009
+     "rival_share": 0.014
     }
    ]
   }
