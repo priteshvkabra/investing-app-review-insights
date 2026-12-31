@@ -184,7 +184,7 @@
   }
 
   const SIGNAL = { strong: 'This is a strong signal.', medium: 'This is a fair signal.', early: 'This is an early signal.' };
-  const mentions = (p) => `${plural(p.reviews)} ${p.reviews === 1 ? 'mentions' : 'mention'} this. ${SIGNAL[p.signal]}`;
+  const mentions = (p) => `${plural(p.reviews)} ${p.reviews === 1 ? 'mentions' : 'mention'} this in 4 weeks. ${SIGNAL[p.signal]}`;
   const join = (list) => (list.length < 2 ? list.join('') : `${list.slice(0, -1).join(', ')} and ${list.at(-1)}`);
   const plural = (n) => `${num(n)} ${n === 1 ? 'review' : 'reviews'}`;
 

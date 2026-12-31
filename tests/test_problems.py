@@ -27,10 +27,20 @@ def test_rising_problems_come_first_then_the_biggest():
     assert [x["signal"] for x in out] == ["early", "strong", "strong", "early"] and out[0]["rising"]
 
 
-def test_quote_prefers_this_week_and_skips_names():
-    rows = [rev(1, "2026-12-02", "old complaint about the exit button", thumbs=50), rev(2, "2026-12-22"),
+def test_growing_means_above_every_week_before():
+    assert problems.rising([0, 0, 1, 6]) and not problems.rising([0, 0, 0, 4])       # four reviews are too few
+    assert not problems.rising([8, 3, 2, 7])                                          # it was higher three weeks ago
+
+
+def test_the_page_never_shows_more_than_ten():
+    many = [{"name": f"Problem {i}", "idea": "x", "reviews": [rev(f"{i}-{k}", "2026-12-22") for k in range(3)]} for i in range(25)]
+    assert len(problems.tally(many, "2026-12-26")) == problems.SHOWN == 10
+
+
+def test_quotes_prefer_this_week_and_skip_names():
+    rows = [rev(1, "2026-12-02", "old complaint about the exit button here", thumbs=50), rev(2, "2026-12-22"),
             rev(3, "2026-12-23", "Ravi Kumar from support never called me back")]
-    assert problems.pick_quote(rows, "2026-12-26")["text"] == rows[1]["text"]
+    assert [r["id"] for r in problems.quotes(rows, "2026-12-26")] == ["2", "1"]
 
 
 def ask(monkeypatch, *answers):
@@ -113,8 +123,8 @@ def test_bad_days_count_problems_on_those_days_only():
     report = {"baseline": {"one_star_share": 0.09}, "unusual_days": [
         {**day, "day": "2026-12-22"}, {**day, "day": "2026-12-23"}, {**day, "day": "2026-12-24"},
         {**day, "day": "2026-12-26", "reasons": ["586 reviews vs usual 123"]}]}
-    found = [{"name": "The exit button fails.", "reviews": [rev(i, "2026-12-22") for i in range(4)] + [rev(9, "2026-12-26")]},
-             {"name": "Rare", "reviews": [rev(20, "2026-12-23")]}]
+    found = [{"name": "The exit button fails.", "rows": [rev(i, "2026-12-22") for i in range(4)] + [rev(9, "2026-12-26")]},
+             {"name": "Rare", "rows": [rev(20, "2026-12-23")]}]
     b = problems.bad_days(report, found)
     assert present.bad_days(b) == (
         "Reviews were worse than usual on 22 to 24 Dec. On those days, 17% of reviews gave 1 star, and the usual share is 9%. "
@@ -126,10 +136,11 @@ def test_bad_days_count_problems_on_those_days_only():
 def test_a_quote_is_never_shown_twice():
     shared = rev(1, "2026-12-22", "the app hangs and the charges are far too high", thumbs=9)
     others = [rev(i, "2026-12-22", f"number {i} of many different complaints about this app") for i in range(2, 8)]
-    out = problems.tally([{"name": "Hangs", "idea": "x", "reviews": [shared] + others[:3]},
-                          {"name": "Charges", "idea": "x", "reviews": [shared] + others[3:]}], "2026-12-26")
-    assert out[0]["quote"]["text"] == shared["text"] != out[1]["quote"]["text"]
-
+    t = problems.tally([{"name": "Hangs", "idea": "x", "reviews": [shared] + others[:3]},
+                        {"name": "Charges", "idea": "x", "reviews": [shared] + others[3:]}], "2026-12-26")
+    out = problems.public(t, {"p1": 0, "p2": 0})
+    assert out[0]["quote"]["text"] == shared["text"] != out[1]["quote"]["text"] and "rows" not in out[0]
+    assert problems.public(t, {"p1": 2})[0]["quote"]["text"] == t[0]["choices"][2]["text"]      # the AI's choice, word for word
 
 def test_a_refused_answer_is_explained_on_the_next_try(monkeypatch):
     asked, bad = [], {"problems": [{**NAMED["problems"][0], "name": "It failed 20 times."}]}
@@ -173,9 +184,10 @@ def test_a_failed_second_look_does_not_stop_the_report(monkeypatch):
 
 
 def test_plain_wording_changes_words_but_never_counts(monkeypatch):
-    found = [{"name": "Users experience extremely long waiting times.", "idea": "Add a queue indicator.", "reviews": [1, 2, 3]}]
-    ask(monkeypatch, {"plain": {"p1": {"name": "Users wait too long for support chat", "idea": "Show the waiting time"}}})
-    problems.reword(APP, found)
-    assert found == [{"name": "Users wait too long for support chat.", "idea": "Show the waiting time.", "reviews": [1, 2, 3]}]
-    monkeypatch.setattr(llm, "CALLERS", {"gemini": lambda m, p: "busy", "groq": lambda m, p: "busy"})
-    assert problems.reword(APP, found) == set() and found[0]["name"].startswith("Users wait")
+    p = {"name": "Users experience extremely long waiting times.", "idea": "Add a queue indicator.", "weeks": [0, 1, 1, 5], "choices": []}
+    good = {"name": "Users wait too long for support chat", "idea": "Show the waiting time", "quote": 1}
+    ask(monkeypatch, {"plain": {"p1": {**good, "name": "Customers wait too long"}}}, {"plain": {"p1": good}})   # "customers" is refused
+    picked, _ = problems.reword(APP, [p])
+    assert p["name"] == "Users wait too long for support chat." and p["weeks"] == [0, 1, 1, 5] and picked == {"p1": 1}
+    monkeypatch.setattr(llm, "CALLERS", {"gemini": lambda m, q: "busy", "groq": lambda m, q: "busy"})
+    assert problems.reword(APP, [p]) == ({}, set()) and p["name"].startswith("Users wait")

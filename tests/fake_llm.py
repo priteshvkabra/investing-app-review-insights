@@ -19,7 +19,7 @@ def fake_call(model, prompt):
             out.append({"id": rid, "category": cat, "feeling": feel, "topic": topic})
         return json.dumps({"labels": out})
     if '"plain"' in prompt:
-        return json.dumps({"plain": {k: {"name": f"Plain words about {n}.", "idea": "Show a clear status."}
+        return json.dumps({"plain": {k: {"name": f"Plain words about {n}.", "idea": "Show a clear status.", "quote": 0}
                                      for k, n in re.findall(r"^(p\d+): There is trouble with (\w+)\.", prompt, flags=re.M)}})
     if '"sorted"' in prompt:
         menu = dict(re.findall(r"^(p\d+): There is trouble with (\w+)\.", prompt, flags=re.M))

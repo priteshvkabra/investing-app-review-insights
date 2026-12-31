@@ -37,7 +37,7 @@ Then once: compare the apps, make the PDFs, email the weekly summary, publish to
 
 **What the AI reads.** Every 1 to 3 star review, every longer 4 and 5 star review (those often hide a complaint), and a small random sample of short happy ones. Topic shares are weighted, so the sample does not tilt them. Copied reviews count once, and an app with word-for-word copies in 3% or more of its longer reviews is flagged as a possible campaign.
 
-**What counts as real.** A change in average stars gets an arrow only at 95% confidence. A problem is rising when this week is clearly above its usual week. A signal is strong when 20 or more reviews mention the problem in 4 weeks. It is fair for 10 to 19 reviews, and early for fewer than 10.
+**What counts as real.** A change in average stars gets an arrow only at 95% confidence. A problem is growing when at least 5 reviews mention it this week, and that is clearly more than in each of the 3 weeks before. The page shows at most 10 problems for each app. A signal is strong when 20 or more reviews mention the problem in 4 weeks. It is fair for 10 to 19 reviews, and early for fewer than 10.
 
 **Trust rules.** Numbers come only from code, and AI text with a digit in it is rejected. The summary sentence is written by code, so it cannot claim more than the numbers show. A quote that is not word for word in the reviews fails the run. Public quotes skip abuse and anything that looks like a name. Personal details are removed before any AI call.
 

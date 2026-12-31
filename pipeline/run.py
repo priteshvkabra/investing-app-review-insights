@@ -89,12 +89,10 @@ def add_ai(app: dict, report: dict, reviews: dict, stability: bool):
     labels, models = classify.label(app, rows)
     table = insights.category_table(rows, labels, weights)
 
-    found, more = problems.find(app, rows, labels)
+    counted, bad, more = problems.find(app, rows, labels, report)
     models |= more
-    counted = problems.tally(found, report["data_through"])
     insights.verify_quotes([p["quote"]["text"] for p in counted if p["quote"]], reviews)
 
-    bad = problems.bad_days(report, found)
     if bad:
         bad["text"] = present.bad_days(bad)
 
