@@ -4,12 +4,12 @@ from pipeline import emailer, paths
 
 REPORT = {"app_name": "Groww", "window": {"start": "2026-12-12", "end": "2026-12-18"},
           "summary": {"reviews": 810, "avg_rating": 4.46, "one_star_share": 0.088},
-          "ai": {"status": "ok", "headline": "Withdrawals <worry> users most.", "spike": None,
-                 "top_pains": [{"key": "payments", "name": "Withdrawals and payments", "complaints": 20,
-                                "complaint_share": 0.2, "happy_complaints": 3, "summary": "Money takes days to arrive."}]}}
+          "headline": "Withdrawals <worry> users most.", "ai": {"status": "ok", "spike": None,
+                 "top_pains": [{"key": "withdrawal", "signal": "strong", "trend": "steady", "summary": "Money takes days to arrive.", "name": "Withdrawals and payments", "complaints": 20,
+                                "complaint_share": 0.2, "happy_complaints": 3, "idea": "Show the arrival date."}]}}
 COMP = {"focus": "groww", "apps": [
     {"key": "groww", "name": "Groww", "accent": "#00D09C", "summary": REPORT["summary"], "unusual_days": [],
-     "better": [{"category": "payments", "rival_short": "Kite", "rival_share": 0.08}]},
+     "better": [{"key": "withdrawal", "rival_short": "Kite", "rival_share": 0.08}]},
     {"key": "kite", "name": "Zerodha Kite", "summary": {"avg_rating": 4.1, "one_star_share": 0.12},
      "unusual_days": [{"day": "2026-12-14", "reasons": []}]}]}
 

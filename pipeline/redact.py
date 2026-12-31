@@ -22,4 +22,4 @@ def redact(text) -> str:
         for value in {raw, raw.strip()}:
             if len(value) >= 8:
                 text = text.replace(value, "[hidden]")
-    return KEY_SHAPES.sub("[hidden]", text)
+    return re.sub(r"\borg_\w+", "[account]", KEY_SHAPES.sub("[hidden]", text))

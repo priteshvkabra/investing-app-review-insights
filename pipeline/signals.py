@@ -40,7 +40,7 @@ def campaign(rows: list[dict]) -> dict:
         return {"flag": False, "duplicate_share": None}
     counts = Counter(texts)
     share = sum(c for c in counts.values() if c > 1) / len(texts)
-    return {"flag": share >= CAMPAIGN_SHARE, "duplicate_share": round(share, 3)}
+    return {"flag": share >= CAMPAIGN_SHARE, "duplicate_share": round(share, 4)}
 
 
 def dedupe(rows) -> list[dict]:
@@ -68,20 +68,24 @@ def safe_quote(text: str) -> bool:
     return not any(a.lower() not in _COMMON and b.lower() not in _COMMON for a, b in _PAIR.findall(text))
 
 
-def rating_drag(rows: list[dict], labels: dict, keys: list[str]) -> dict:
+def _mean(rows: list[dict], weights: dict) -> float:
+    return sum(r["stars"] * weights.get(r["id"], 1) for r in rows) / sum(weights.get(r["id"], 1) for r in rows)
+
+
+def star_cost(mine: list[dict], rest: list[dict], weights: dict) -> float | None:
+    """(Share of reviews in `mine`) x (average of the rest - average of `mine`), with sampled reviews weighted back."""
+    if len(mine) < 5 or not rest:
+        return None
+    a, b = (sum(weights.get(r["id"], 1) for r in part) for part in (mine, rest))
+    return round(a / (a + b) * (_mean(rest, weights) - _mean(mine, weights)), 3)
+
+
+def rating_drag(rows: list[dict], labels: dict, keys: list[str], weights: dict | None = None) -> dict:
     """How many stars each topic costs: (its share of reviews) x (other reviews' average - its average).
     0.10 means the app's average would be about 0.10 higher if that topic's reviews scored like the rest."""
     lab = [(r, labels[r["id"]]) for r in rows if r["id"] in labels]
-    n = len(lab)
-    out = {}
-    for key in keys:
-        mine = [r["stars"] for r, l in lab if l["category"] == key]
-        rest = [r["stars"] for r, l in lab if l["category"] != key]
-        if len(mine) < 5 or not rest:
-            out[key] = None
-            continue
-        out[key] = round(len(mine) / n * (sum(rest) / len(rest) - sum(mine) / len(mine)), 3)
-    return out
+    return {key: star_cost([r for r, l in lab if l["category"] == key], [r for r, l in lab if l["category"] != key], weights or {})
+            for key in keys}
 
 
 def _alias_pattern(aliases: list[str]) -> re.Pattern:
@@ -119,5 +123,5 @@ def replies(rows: list[dict], end_day: str) -> dict:
             t0 = datetime.strptime(r["at"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
             t1 = datetime.strptime(r["replied_at"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
             hours.append(max(0.0, (t1 - t0).total_seconds() / 3600))
-    return {"reviews": len(bad), "rate": round(len(done) / len(bad), 3),
+    return {"reviews": len(bad), "rate": round(len(done) / len(bad), 4),
             "median_hours": round(median(hours), 1) if hours else None}
