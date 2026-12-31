@@ -60,12 +60,14 @@ Below are its unhappy Play Store reviews from the last 4 weeks, grouped by topic
   separately. Never join two problems with "and" to save space.
 - One fix means one problem. Do not split a fault by how strongly, where or how often it is felt: "High brokerage" and "High
   delivery charges" are one problem.
+- Make the name fit every review with that fault. Leave out a detail only some of them mention, such as the time of day,
+  the kind of trade or one screen: "Nominee cannot be changed", not "Nominee cannot be changed for joint accounts on weekends".
 - If something was removed, broke suddenly or changed in an update, give it its own problem.
 {needed}- Include small problems too: anything at least {MIN_REVIEWS} different reviews describe. List at most {MAX_PROBLEMS}.
 - "topic": the topic it belongs to, copied from the headings.
 - "name": at most 8 words, simple English, no digits, no names of people. It must say what goes wrong: "New menu hides the
   order button", never just the area, such as "New menu and layout".
-- "covers": at most 25 words saying what belongs here and what does not.
+- "covers": at most 25 words listing the different ways users describe this fault, short ones included.
 - "idea": one concrete fix the team could ship, at most 14 words, starting with a verb, no digits.
 
 Return only JSON:
