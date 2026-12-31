@@ -1,0 +1,1032 @@
+{
+ "groww": [
+  {
+   "name": "High brokerage and trading charges",
+   "covers": "Users complaining about high brokerage fees, transaction costs, MTF interest rates, and hidden charges across trades and option orders, but excludes customer support and app crashes.",
+   "reviews": [
+    "59c5dab66c945783",
+    "bc06504e13a63ad7",
+    "36a1a329320ea023",
+    "bf9dc620b65bb18e",
+    "2602faca15dda677",
+    "f5311d60db321f31",
+    "a300eedc0c85fbbb",
+    "7481866519f15801",
+    "98822d561bc9d7d2",
+    "d90bc638139e610a",
+    "1873385e119af4a3",
+    "af0395bfca7099f5",
+    "5bf512ca0ac1f460",
+    "ddcd7b95439c5a66",
+    "b5a730e482824b3d",
+    "6cb94b969fc1b1d7",
+    "c4c8de75f165b08d",
+    "fc67c841eaf55342",
+    "b8acfcfe89c2c239",
+    "9f82dad5af51e52c",
+    "b3a95dac8a317c51",
+    "19684e2a15672648",
+    "9fc434c0055108c8",
+    "0cab9186d1b141fd",
+    "ad6cfadfcdce2b98",
+    "5b9e7cd18da3a95e",
+    "03965ffb56314bff",
+    "7a3e7dd5046ed5b8",
+    "2ba0a221952cf47b",
+    "42db816d58820fca",
+    "856eaa31caa8c1ca",
+    "b300c66375b3fb3e",
+    "ff47392143565d50",
+    "48bd69c738e4ab8a",
+    "812d6b2138d67c15",
+    "4227e9548261ba85",
+    "56733289e8cea4f2",
+    "17531a27b0a165a2",
+    "c87fef239eb06ddc",
+    "88b3324a5862f51e",
+    "ed29501a51474885",
+    "516d92eb68e2b1f9",
+    "e10ea8eb3356ef4b",
+    "d757771df8a181e0",
+    "4926638072427455",
+    "bdf8721d7b591a76",
+    "adb98dcd46f0204e",
+    "56e86a6f10b3cc35",
+    "a74a3a9543e93ef5",
+    "469abb74c0d376f1",
+    "75c1d0e6514b65bd",
+    "d681e2f41eecac5b",
+    "a297601349065c83",
+    "b4c165a691030bc7",
+    "61b2bba96e9d34de",
+    "f691de43cc0cbcfc",
+    "6ad9a08332e34a53",
+    "6d033a648ca96372",
+    "8ee0f608a1b49f41",
+    "d0c0c5671c218a4e",
+    "761d66b535a24c36",
+    "3a9e9c07b749ec3f",
+    "3d87eaa971294975",
+    "ad869d5ceee3acc9",
+    "42a97f8ed7a6a837"
+   ]
+  },
+  {
+   "name": "Unresponsive customer support and chat",
+   "covers": "Complaints about long waiting times, unhelpful automated responses, executives disconnecting calls, and lack of resolution from customer support, but excludes app technical glitches.",
+   "reviews": [
+    "c9d0a0c7017663d6",
+    "bc06504e13a63ad7",
+    "36a1a329320ea023",
+    "01a4471ecc0c9a71",
+    "a300eedc0c85fbbb",
+    "eb01ce1b87a14fb3",
+    "59a6c8b8fe0e02f9",
+    "1d29774f68d13082",
+    "b4f9596f626cdadd",
+    "8638f78765d04005",
+    "ddcd7b95439c5a66",
+    "1998862280835df6",
+    "3175aa91ffc7810c",
+    "b597bf0f87dc773b",
+    "d4be1c4b03621dd8",
+    "cda24c7b8484a80c",
+    "455296de88e2762d",
+    "82dee6583058c70d",
+    "e40a0b5a29e140bb",
+    "a5b044eb7191dc97",
+    "c42e686822a3ca56",
+    "642bad88329994c3",
+    "0d654174d17192b9",
+    "f17b17b50e482ea3",
+    "c5b2c0603b5b04c4",
+    "744fdefe5abcd530",
+    "36fad8dd07a76f6d",
+    "584b8d8b84511a1c",
+    "0a11c38367ded8dc",
+    "deb1b209c12adf3c",
+    "23b431f4e004a331",
+    "440f9b984c429372",
+    "5ab8bd49c86748b8",
+    "4227e9548261ba85",
+    "3f43bd2cb18e754b",
+    "5ba324bfbaa41212",
+    "ab9bf54053359644",
+    "1b6e0c5870a413c0",
+    "d0cea301f4556708",
+    "5cd778926de41220",
+    "2bada5f974229448",
+    "56e86a6f10b3cc35",
+    "e262ed54cc0ae625",
+    "2d1aa149cb8a6111",
+    "a8502fe4b1d3f655",
+    "0851807c808953f6",
+    "19160d2095dc9990",
+    "520b77563b445609",
+    "c975b848d3819756",
+    "c154a33fb9d10de8",
+    "cdab731f978a9cf1",
+    "3a9e9c07b749ec3f",
+    "c5fbbba6adbe7838",
+    "6e4dbc5366ca5c44",
+    "e26441bd3da7a4e9",
+    "25add3a0ec72767f"
+   ]
+  },
+  {
+   "name": "App hanging and freezing during trading",
+   "covers": "Users experiencing app lags, freezing screens, slow performance, and system hangs during market hours or high volatility, but excludes chart loading errors.",
+   "reviews": [
+    "f9474003d752633d",
+    "e0b543c00a4a089f",
+    "fa1eaf34017bc159",
+    "710bab25f256a34b",
+    "d83b9192e11c74e0",
+    "0ba09dbe80ec55b3",
+    "d4be1c4b03621dd8",
+    "cda24c7b8484a80c",
+    "2156b438ede662ae",
+    "974a61366e85fd10",
+    "26cca19860ff158d",
+    "897a10c62d31e71c",
+    "140fbd0730e0ba04",
+    "cd6e4e17796a5163",
+    "534f6a85ee86ae38",
+    "1b4fd76186785abe",
+    "601126fcde4992f6",
+    "08919a3f9b2c0502",
+    "8ae15b27c86d7f8c",
+    "e76529c6ec1640bb",
+    "13e7260162bd6f9e",
+    "41d441de3b914ba0",
+    "2d1aa149cb8a6111",
+    "7baa58278c61a80c",
+    "39646bdf10e491e2",
+    "fdc12e48faaa25da",
+    "54c16b0e22900edd",
+    "1cae28ac326a1646",
+    "c189d2ad4da44f74",
+    "8e762fe52d7e503c",
+    "fe230396540babbe",
+    "42a97f8ed7a6a837"
+   ]
+  },
+  {
+   "name": "Brother and sister removed from family accounts",
+   "covers": "Users unable to select brother or sister relationships under the family account switching or linking feature after a recent update, but excludes general login issues.",
+   "reviews": [
+    "32c53c4ecb158b66",
+    "a2f517197739e16e",
+    "9ab51803199520a8",
+    "18d78d99d7458b21",
+    "b8773701f1cfe6a7",
+    "84b859444474a060",
+    "80f3ed32b4d4dd4f",
+    "04a3a323d7995786",
+    "459cb2db71aa4ae7",
+    "9508c7c602fcb9cd",
+    "fa4041b488047f83",
+    "3826b98b4bdfe1ee",
+    "7d33a2c8907d8a39"
+   ]
+  },
+  {
+   "name": "Delayed order execution and slippage",
+   "covers": "Issues where limit orders, stop loss triggers, and buy or sell executions suffer from delays or price slippage resulting in financial losses, but excludes general app hanging.",
+   "reviews": [
+    "6e53ba2bd47abffe",
+    "1e62c748824403fe",
+    "79d9ce6f9160c3c4",
+    "10b55f874e73f9dc",
+    "7b11ea46628b060e",
+    "130453f2e9fc294a",
+    "475c6febfad4f4dc",
+    "a8c305b22adf42ae",
+    "19ace4b412722c63",
+    "ed744c724cb0e8c3",
+    "d09394fe0b568650",
+    "62b45c1576c984fa",
+    "1b6e0c5870a413c0",
+    "233f9e675f9a14f5",
+    "8ca41aeb1a545919",
+    "2d1aa149cb8a6111",
+    "d681e2f41eecac5b",
+    "39646bdf10e491e2",
+    "fd00ac49dae0fd0e",
+    "54c16b0e22900edd",
+    "91e4a322a56ebf90",
+    "f117d83f79d84233",
+    "95084c44291be5d6"
+   ]
+  },
+  {
+   "name": "Charts not loading or refreshing properly",
+   "covers": "Problems where stock and options charts require multiple refreshes, fail to display indicators correctly, or lag behind current market prices, but excludes general app crashes.",
+   "reviews": [
+    "7b844e989bb36d62",
+    "6ad3e0820d91e9bc",
+    "0d654174d17192b9",
+    "897a10c62d31e71c",
+    "dbe5de6f15f2212c",
+    "d4c8ed0f433b8fd8",
+    "726ec2cf8d733108",
+    "56e1f14c5335c1bb",
+    "db6f9c10218c05d7",
+    "db61cfff42dce33a",
+    "56733289e8cea4f2",
+    "66ed339cd35eb739",
+    "23d192d119a86cf2",
+    "7baa58278c61a80c",
+    "125b07ed499551b1",
+    "6d44c703391f26b4"
+   ]
+  },
+  {
+   "name": "Withdrawal delays and stuck funds",
+   "covers": "Users facing prolonged delays, failed transactions, or inability to withdraw money or redeem mutual funds back to their bank accounts, but excludes deposit failures.",
+   "reviews": [
+    "16c6414f61591c75",
+    "7d2756d1b213ea25",
+    "35fba1ff478f6587",
+    "dbbdb67693bd954a",
+    "3dc2ecb9fa396c1c",
+    "766ff81a68f8df29",
+    "67f51710f9209968",
+    "a7f84a185c927051",
+    "03965ffb56314bff",
+    "19015333221ea456",
+    "30ccd44140bd359b",
+    "e53a8a61f9d655af",
+    "4c7978e7911253ab",
+    "a55aeac986c5984b",
+    "520b77563b445609",
+    "edec5f24b4f5436e",
+    "c975b848d3819756"
+   ]
+  },
+  {
+   "name": "Unwanted spam calls after registration",
+   "covers": "Users receiving promotional calls, loan offers, and spam communications from third parties after registering on the platform, but excludes in-app notifications.",
+   "reviews": [
+    "851c842d1e19f53c",
+    "0f2be332ba4a5704",
+    "435f811b102349b1",
+    "2c4844414f1061bf",
+    "c2910200afddef52",
+    "eceaef025ee3290a",
+    "20e6781ea1db7d64",
+    "f94910b0fabb718b"
+   ]
+  },
+  {
+   "name": "Exit button failing during scalping",
+   "covers": "Traders reporting that the exit or sell button fails to respond immediately during fast-paced options or scalping trades, but excludes general order execution delays.",
+   "reviews": [
+    "69c9107aca9a4b7b",
+    "282cc24d942edbe9",
+    "233f9e675f9a14f5",
+    "b66403ecc92caa9f",
+    "a5127fd9b86be8af",
+    "21c6114552a725d6",
+    "fd00ac49dae0fd0e",
+    "91e4a322a56ebf90"
+   ]
+  },
+  {
+   "name": "Portfolio valuation mismatch and missing funds",
+   "covers": "Discrepancies in total portfolio value, missing wallet balances, incorrect profit or loss calculations, and delayed transaction updates, but excludes fund withdrawal delays.",
+   "reviews": [
+    "16c6414f61591c75",
+    "1e62c748824403fe",
+    "f8a365c8c5c67860",
+    "eb01ce1b87a14fb3",
+    "a71d2ac37c78db3b",
+    "34491c8799cf75b2",
+    "2160b7f401a3fbf3",
+    "7921f7379866a878",
+    "6f6f4070c9b3dde4",
+    "b597bf0f87dc773b",
+    "22c28f40368591a7",
+    "498d5c5c345e06e5",
+    "a5b044eb7191dc97",
+    "b93ca2abb5b219b7",
+    "27d144b0bdb2cb87",
+    "0755f6ef18836584",
+    "5ab8bd49c86748b8",
+    "2c4844414f1061bf",
+    "d2443c2d12a72e44",
+    "f9fb30cea0fde9f4",
+    "3babee0d69dacce5",
+    "936ee3317dfc0ce9",
+    "1fa611769f408d92",
+    "6e4dbc5366ca5c44",
+    "e26441bd3da7a4e9"
+   ]
+  },
+  {
+   "name": "Unable to go back during account opening",
+   "covers": "Users stuck in the account opening or KYC flow because the app lacks a back button to correct mistakenly entered details, but excludes login errors.",
+   "reviews": [
+    "0318dbef498078bd",
+    "40cc718fdbbe155a",
+    "26e880d177ec3cc9"
+   ]
+  },
+  {
+   "name": "Negative balance appearing unexpectedly",
+   "covers": "Users finding unexplained negative cash balances or unexpected charges debited from their accounts without clear explanation, but excludes high brokerage complaints.",
+   "reviews": [
+    "e8844197de630f30",
+    "6b34081f85320528",
+    "09acc69c69f0c7c2",
+    "b300c66375b3fb3e",
+    "a09d54b4260a3cf7",
+    "e7b181da2a48d03c",
+    "e502e2fdf2ad59a7",
+    "094bddfb8f91f9ce",
+    "3a9e9c07b749ec3f"
+   ]
+  }
+ ],
+ "angelone": [
+  {
+   "name": "High brokerage and hidden charges",
+   "covers": "Users complaining about high brokerage fees, extra taxes, AMC charges, and unexpected deductions from their trading wallets.",
+   "reviews": [
+    "dd2604441814b227",
+    "2170673d4f48b67e",
+    "3317e52108ad5294",
+    "604b109d230b4380",
+    "9914904985ff1d26",
+    "77dca0f0e60f5d5f",
+    "182e029df2ff9d44",
+    "bf2855a33aacc3f1",
+    "c513d2a2bb21d802",
+    "446d992ef6664244",
+    "5a3102490d1ae7ce",
+    "61d6d520b819768c",
+    "205223a5ec461d43",
+    "a3cac5ad7a4a53af",
+    "de06ac5b45e29d4d",
+    "5373474510216a36",
+    "ab58b134de2fca1b",
+    "275edced582fcd96",
+    "e8def2f414ab61ca",
+    "420922ace4d3f997",
+    "507d9258a63ee047",
+    "ca54537aab64e94e",
+    "04f5eb2137aa1a59",
+    "0db829bc68720766",
+    "cb52fa97366919ed",
+    "bceffbc46dc069e8",
+    "4674da89b8815427",
+    "897164c3c2dd7f88",
+    "719654e15912e3db",
+    "77fa41a501937c6d",
+    "706b9eb65ee49702",
+    "f1c16fefb7f53515",
+    "5bcdbb9176e409e6",
+    "e9ad35beb399c4c7",
+    "9e1bfc3d55b61a9b",
+    "d8a0789ecf57988e",
+    "9f664d351fe7cfea",
+    "8b7d2a475f743019",
+    "26ad1abb5e82d2b7",
+    "fba9c214e5d359ef",
+    "ac1b0c446f2fe5eb",
+    "cda32267a3ee5543",
+    "9062ea0919abf938",
+    "49503d3e31917b75",
+    "f0f5f513705de5ab",
+    "90b3ab5630d62daf",
+    "33c8477d3a8445cd",
+    "47ff54398104cea9",
+    "ee008a8c96dbac9f"
+   ]
+  },
+  {
+   "name": "Charts freezing and lagging during market hours",
+   "covers": "Complaints about price charts freezing, option premium data lagging, or candles stopping movement during volatile sessions.",
+   "reviews": [
+    "87b26a8eeac62164",
+    "f2e81c0a0781ce33",
+    "479f17687f6baad3",
+    "dd90f5de0c039a95",
+    "67d7eb12d7eebd33",
+    "72ad5ae254457b82",
+    "296eb584ae41d398",
+    "4d94f6bd00ecd6d1",
+    "8bee31d911365a8e",
+    "1365d0d50c458c6b",
+    "f6482b50f6501a60",
+    "7f7a3627b1bfbe4d",
+    "95624d8d9022fad1",
+    "cec1632d66237711",
+    "820d48b45711b009",
+    "425cf1ec549b2866",
+    "4674da89b8815427",
+    "11e14253109536d1",
+    "175ae75e139b3588",
+    "dca8f23737c6d310",
+    "e25e0ba38f8809dd",
+    "3eb23d99a086e636",
+    "ce2007bcf70fda65",
+    "6ec531a1686e62f0",
+    "0c7a66fe3fb63009",
+    "07429c8b2d0fc4ae",
+    "c373153ffc614058",
+    "69f7a108c5cd7a48"
+   ]
+  },
+  {
+   "name": "App crashing and not opening on tablets",
+   "covers": "Reports of the app immediately crashing, force closing, or showing bug errors on various Android tablet models.",
+   "reviews": [
+    "38396cb7b913f277",
+    "c9ee4bdf0bc75a93",
+    "716cb6ffb0a51be4",
+    "62a6a847925fd311",
+    "d1463acf9251be05",
+    "039c9a386abe580a",
+    "a092541d9d84da4d",
+    "b421d1e503b0418c",
+    "9e05c048e4260ad3",
+    "2bb7d22d99cb1380",
+    "08c640b4a2736cd2",
+    "24a16eb4ced78786",
+    "2f792e45fe7a7409",
+    "56b2b2d6ded53493",
+    "853bb5d2cae192d7",
+    "47932f4980dc4495",
+    "e96ffd13e1f22715",
+    "9ad47827ea70429d",
+    "b416d39526f2b744",
+    "200fb164ac2d03e8",
+    "d108c5f3d35ac3ee",
+    "48981ddb1530025c",
+    "f68011e328e3eb2f",
+    "f4ec97702e46329c",
+    "55d397187a9dbedd",
+    "c141c0dcc64b43c1"
+   ]
+  },
+  {
+   "name": "App hanging and slow performance",
+   "covers": "General slowness, app hanging, taking too long to load scripts, and sluggish interface navigation during active trading.",
+   "reviews": [
+    "87b26a8eeac62164",
+    "f2e81c0a0781ce33",
+    "479f17687f6baad3",
+    "fd4ff770d465553b",
+    "185d0a578bb01408",
+    "5732a1017433f768",
+    "ba24252364659672",
+    "321d2ef0dfd9e4dc",
+    "e6de06b161450819",
+    "3b3a39d26c978237",
+    "72ad5ae254457b82",
+    "296eb584ae41d398",
+    "0c62c804a5d6a125",
+    "a3cac5ad7a4a53af",
+    "0d70468e7cc03758",
+    "4d94f6bd00ecd6d1",
+    "20e84ccb18167ee0",
+    "2fe2f08949e51884",
+    "79343dfd1a80f3cd",
+    "1365d0d50c458c6b",
+    "f6482b50f6501a60",
+    "7f7a3627b1bfbe4d",
+    "45f1bd82a756b7cf",
+    "95624d8d9022fad1",
+    "cec1632d66237711",
+    "820d48b45711b009",
+    "9967e1bd7af79eb6",
+    "2043bbf26909b238",
+    "4674da89b8815427",
+    "e6b9f00be83cd6ba",
+    "168c7752e60d1cf3",
+    "dc5bbe0a5b596410",
+    "e9997426f6b17956",
+    "f75e959263b78665",
+    "be5375bdc1a31460",
+    "ac1b0c446f2fe5eb",
+    "e25e0ba38f8809dd",
+    "4f4d1b8f31ccafe9",
+    "65a27520863ace9a",
+    "ce2007bcf70fda65",
+    "47580720711ea484",
+    "6ec531a1686e62f0",
+    "0ac811dfe23b521f",
+    "c373153ffc614058",
+    "ee008a8c96dbac9f",
+    "2e6ddb533220232f"
+   ]
+  },
+  {
+   "name": "Stop loss order execution failures",
+   "covers": "Traders stating that set stop loss prices were bypassed or did not execute correctly, leading to unexpected losses.",
+   "reviews": [
+    "4de92843fb53e482",
+    "77dca0f0e60f5d5f",
+    "e6de06b161450819",
+    "787e2e3e3ec878ef",
+    "19eba8698b0caddc",
+    "7b1320b88a37ebcf",
+    "6611307d1d1983bc"
+   ]
+  },
+  {
+   "name": "Withdrawal delays and fund processing issues",
+   "covers": "Users facing delayed payouts, money withdrawals stuck in processing, or inability to withdraw funds on the same day.",
+   "reviews": [
+    "45d800c2c726c08f",
+    "ab58b134de2fca1b",
+    "2da0dbdf6044ca35",
+    "f79fd11b427c3a0b",
+    "49bf5afc702db2ad",
+    "6eaa7cf7f60f9876",
+    "c23353f1ffbb0af4",
+    "a37b27ea763f72d6"
+   ]
+  },
+  {
+   "name": "Missing referral rewards and broken links",
+   "covers": "Complaints that referral rewards, vouchers, or invite bonuses were not credited after successfully inviting friends.",
+   "reviews": [
+    "8203df356a002d1d",
+    "cd796ee6d085644d",
+    "35354b4082f7ea95",
+    "04671b36fb823b00"
+   ]
+  },
+  {
+   "name": "Unresponsive customer support and blocked tickets",
+   "covers": "Users unable to reach customer care, calls getting disconnected, and support tickets being closed without resolution.",
+   "reviews": [
+    "8203df356a002d1d",
+    "0828b261514bb1c3",
+    "fd4ff770d465553b",
+    "45d800c2c726c08f",
+    "3b3a39d26c978237",
+    "b356134bad8939af",
+    "8789abb2cc21c083",
+    "c8f28a22305fbef1",
+    "61d6d520b819768c",
+    "e7e9ec76c5fd7c67",
+    "19eba8698b0caddc",
+    "d1278045fdb87d66",
+    "db1968f41250cfc5",
+    "f1c16fefb7f53515",
+    "9cc7f201ae55b59a",
+    "012e6e6a4588f3c3",
+    "7e78e73d1a7337c5",
+    "616b69688268a6ad"
+   ]
+  },
+  {
+   "name": "Disappeared features in recent updates",
+   "covers": "Complaints about removed features like US stock options, stock discovery sections, or top gainers lists after updates.",
+   "reviews": [
+    "b12b22e5b8846998",
+    "38fdb1a8e81d7716",
+    "06afd8e4514ec7e1",
+    "2559edc3ddc156ad",
+    "ba91ec79191fe797",
+    "c0eb7262cbeb1d56",
+    "9f664d351fe7cfea",
+    "912a27a0b2ffc0a2",
+    "7ca25bc675e6331e",
+    "3def1be92eaaf18a"
+   ]
+  },
+  {
+   "name": "Mutual fund portfolio not displaying correctly",
+   "covers": "Issues where mutual fund holdings, sip sections, or demat account details show blank screens or incorrect values.",
+   "reviews": [
+    "185d0a578bb01408",
+    "dc1ce962f5279a76",
+    "0a2ffd0efed74a17",
+    "8a330d7ebb7c5a6d",
+    "01b7bdd360ba0c79"
+   ]
+  },
+  {
+   "name": "Missing order features like chart stop loss",
+   "covers": "User requests to add direct stop loss and target modification handles right on the active trading chart interface.",
+   "reviews": [
+    "5b2c868584d3895b",
+    "5c37a118968e377e",
+    "4b66169a6ea259d0",
+    "9ac9645a3ae314f0",
+    "dd8a572c7df3653c",
+    "c83c6ce661145686"
+   ]
+  },
+  {
+   "name": "Excessive promotional calls and spam",
+   "covers": "Complaints about continuous unwanted phone calls, loan pitches, and spam messages from sales agents.",
+   "reviews": [
+    "d8e3418daa410b53",
+    "0db8e6171d1a5809",
+    "a8f23e59b2cb2f8f",
+    "c69cd64bcfc5891f"
+   ]
+  }
+ ],
+ "zerodha": [
+  {
+   "name": "Charts not loading or opening",
+   "covers": "Applies to reviews saying charts or graphs fail to open, buffer, take too long, or show errors during market hours. Does not cover drawing saves or indicator requests.",
+   "reviews": [
+    "f97bb3dbe838fc1e",
+    "c038fdb46211e414",
+    "e3b8f6b05566be47",
+    "5a64a33164a458d8",
+    "f01616527342886f",
+    "9eaad820059cf4e5",
+    "2b346bf0a7a66155",
+    "148d321bd2911ef6",
+    "f380cddb57589cae",
+    "f53a415ae9c22893",
+    "c4763629d9bc4ebf",
+    "fac7e281cfd444e8",
+    "36b82ddaf3aa92bb",
+    "b0a8a586fa94a44e",
+    "a139c12bee9543e6",
+    "5be0ae1da9c15828",
+    "63d46bd1c5f1cd08",
+    "61caf746f7f2e784",
+    "c7dfbf2450532928",
+    "3d88d64a14ab08dd",
+    "b9021992f13a7818"
+   ]
+  },
+  {
+   "name": "Portfolio overview exposed on home tab",
+   "covers": "Applies to users complaining that account value, funds, or portfolio details are visible on the home screen posing a privacy risk. Does not cover general UI layout complaints.",
+   "reviews": [
+    "a06eb63bfed6f3aa",
+    "508f73998da80632",
+    "5ebd53739532556d",
+    "84173c3e39a380c1",
+    "cb5193e229f51af2",
+    "b0999849d5d2ea83",
+    "4d3cd10ae66a2009",
+    "863421032475795a",
+    "161b1a8c6cce5673",
+    "a2e2629fce560705",
+    "68326177ead2dc44",
+    "c41412a2ad5a6385",
+    "dec9d45ce5561088"
+   ]
+  },
+  {
+   "name": "Chart drawings and preferences not saving",
+   "covers": "Applies to reviews stating that trend lines, annotations, or custom chart layouts disappear or fail to save after closing the app. Does not cover general chart loading failures.",
+   "reviews": [
+    "8fbce2aa76433beb",
+    "476bf9e9bd80d6eb",
+    "e74b768358b257c7",
+    "360cde77ebe46de4",
+    "63d46bd1c5f1cd08",
+    "661b9e70cedc1c4d",
+    "35f627cee50d1801"
+   ]
+  },
+  {
+   "name": "New home screen and bottom bar UI layout",
+   "covers": "Applies to complaints about the recent interface update changing bottom navigation tabs, adding clutter, or moving orders and fund sections. Does not cover portfolio privacy.",
+   "reviews": [
+    "1e0671d6f12b9b56",
+    "4982993015a675e3",
+    "c2442e2087b79c74",
+    "64ea6427876a2c7b",
+    "04da7490aab3850d",
+    "0f9a83e06e6a00f4",
+    "920b1d225bb750ac",
+    "6be9ce21c60392de",
+    "fda77ae9793fdd15",
+    "a1bdd2f30c54796d",
+    "4b2f0fbbd79f6343",
+    "657fef96bb6e75ef",
+    "aa9c39332e06bfe3",
+    "ee1dc11075482c81",
+    "fb537bf6b18dc006",
+    "f5dfc29b6da0bf05",
+    "d2f2c79e14fc0e8d",
+    "e7c2b13a54fa1ad5",
+    "82c12722b69b3c64",
+    "8b8ae7ba09941fbf",
+    "8374b274da334819",
+    "a13b33bf77c7f239",
+    "86559625a34a3d30",
+    "4cef5d0daaa85c14",
+    "14f88f75216bd2da",
+    "84173c3e39a380c1",
+    "9a32b5da483b8ecf",
+    "24ec287aac76f706",
+    "8311d988f62320ed",
+    "32dddcd1db79ecdc",
+    "c23ba9132c6221ce",
+    "b61e60b011b47da1",
+    "b0999849d5d2ea83",
+    "1e2a05ea38cf9bde",
+    "aa36cf502fda460a",
+    "4d3cd10ae66a2009",
+    "f39a8715c1821d4f",
+    "bd58c84c5e1d051d",
+    "7694389777749ce8",
+    "345c6879a7945a39",
+    "863421032475795a",
+    "bdd817fbb6ebb76a",
+    "2b96877177b3754a",
+    "0319e50b2a12d4b1",
+    "161b1a8c6cce5673",
+    "e93ac37f7aac4f7e",
+    "3b9f0a47c999f985",
+    "a2e2629fce560705",
+    "10b603cb863625fe",
+    "30afd1bb4effdc60",
+    "353ebc4f3cfce6f4",
+    "912535186dff5257",
+    "a3cd5a75e42c7067",
+    "e21496256fb5c39e",
+    "74ff571b450ff34d",
+    "89e3621f374c7b50"
+   ]
+  },
+  {
+   "name": "Delayed live prices and lagging figures",
+   "covers": "Applies to reviews mentioning price ticks, option values, or candles lagging, freezing, or requiring manual refresh. Does not cover chart opening failures.",
+   "reviews": [
+    "5358e341fdd7a6a5",
+    "6233f6fedbd9c069",
+    "0bceb99284091814",
+    "f60aa54649c879e4",
+    "bc8cfd8bc1e8897f",
+    "3328d5ba484b7f8a",
+    "6b085d3ece7a9deb",
+    "2198e6a03fac272c",
+    "126bde78ba7f1836",
+    "aa914546d83926da",
+    "6d81d618a3e01796",
+    "45c8407e9ad58cfd",
+    "3a66ca45e45bb76b",
+    "25ef57b95f939da3",
+    "8f3969b0c390566f",
+    "b9021992f13a7818"
+   ]
+  },
+  {
+   "name": "Stop loss order execution failures",
+   "covers": "Applies to users reporting that stop loss orders did not trigger at the set price point resulting in unexpected losses. Does not cover trailing stop loss configuration features.",
+   "reviews": [
+    "ed2e5caa3f3a6a5f",
+    "795cd196a74877fb",
+    "1445a0f00f83253b"
+   ]
+  },
+  {
+   "name": "Inability to place SL and Target from chart",
+   "covers": "Applies to requests for placing stop-loss and take-profit directly on charts like competing apps. Does not cover general chart loading issues.",
+   "reviews": [
+    "b4962acf238bdc63",
+    "4f420fe6424e2a02",
+    "27811ea761de1550",
+    "7e814dbe1c296741",
+    "33f7948ef2594b3b",
+    "96b038b47b4a10dd",
+    "ce7fd8b414e60747"
+   ]
+  },
+  {
+   "name": "Unsolicited marketing calls after account opening",
+   "covers": "Applies to reviews claiming data leaks leading to spam calls from advisors after creating a Zerodha account. Does not cover customer support complaints.",
+   "reviews": [
+    "da33b37c91e38798",
+    "229a8287d1d701f8",
+    "59c5f637b06164e4",
+    "9e530ceec92b99bc"
+   ]
+  },
+  {
+   "name": "Holdings and funds lack clear segregation",
+   "covers": "Applies to requests for separating equity, debt, ETFs, or mutual funds into distinct tabs or folders within the portfolio. Does not cover home screen overview visibility.",
+   "reviews": [
+    "29b7c1118fe74c49",
+    "188dd88631a34cc1",
+    "d3cfa3c82c3e8bc5"
+   ]
+  }
+ ],
+ "upstox": [
+  {
+   "name": "Unexpected AMC charges and high brokerages",
+   "covers": "Users complain about unexpected AMC fees despite claims of free accounts, high brokerage rates, and sudden hidden charges reducing profits.",
+   "reviews": [
+    "43ab39096daaf81c",
+    "c59d0fe05ee54b6b",
+    "484e7d82b68455dd",
+    "d2f779fe78fac762",
+    "52e18b3f0e749232",
+    "d0bc6d8a6c8295c2",
+    "50663608884e0822",
+    "4149081c191eade6",
+    "59048e6beef26c78",
+    "d8bf4ad0e049aafa",
+    "e28385576296ec61",
+    "32caad3e5af3db3a",
+    "539736b58f16692f",
+    "28aa173dc5e8dd10",
+    "d3f44109362e20a6",
+    "0c13e645ebf8fb03",
+    "e3beb04a004b7363",
+    "bc239d34d12cb66f"
+   ]
+  },
+  {
+   "name": "Complicated UI after recent updates",
+   "covers": "Complaints about confusing layouts, difficult option chain navigation, altered fonts, and harder order placement following recent app updates.",
+   "reviews": [
+    "a4ad469eb84a4a2a",
+    "b312a6e89690fe21",
+    "366e25b63375c2f8",
+    "17aaeeea75942834",
+    "e9751c03cb931692",
+    "a341b8243ddf1bbe",
+    "5deff752ae1610c6",
+    "606fa2442dd99571",
+    "f56f068ef996e927",
+    "886a331ef8f97609",
+    "7d3f82b385c07ecf",
+    "721200deb91a7ad1",
+    "1b0410933ffa6498",
+    "985c3bb4d7eb6fb9",
+    "bd43f65a81c518e5",
+    "a4aaec47368c4339"
+   ]
+  },
+  {
+   "name": "App freezes and technical glitches",
+   "covers": "Reports of charts freezing like still photos, app crashes, unclickable buttons, and failure to load scalper charts properly.",
+   "reviews": [
+    "a305ce824e8cbb13",
+    "fff1d4d786bfb433",
+    "e65be62381b890b8",
+    "787a4af843a52de2",
+    "bbc8e929b37f9931",
+    "8b21c4bcba0e5638",
+    "b6a019a7dadb41a0",
+    "9bab5abe3bcf8943",
+    "885541af3d4d4f39",
+    "8c4d373d62c0895b",
+    "38f808d055759e25",
+    "7d9b8687331b0e1a"
+   ]
+  },
+  {
+   "name": "Unresponsive or unreachable customer support",
+   "covers": "Users stating that customer support agents are unavailable on call, chats only connect to bots, and tickets are ignored.",
+   "reviews": [
+    "ac5546db998f2eb5",
+    "3c8d37cf15a8ed9b",
+    "a645cf7067d7a51a",
+    "639d6671ac8e5a1a",
+    "cb737f8525dd154d",
+    "e2f2ea85af83f6a7",
+    "0e1752e83f57b8ea",
+    "9949e87a4f0dbb28",
+    "b63bfee805ab9498"
+   ]
+  },
+  {
+   "name": "Failed fund withdrawal and deposit delays",
+   "covers": "Issues regarding delayed payouts, funds stuck on withdrawal requests, and slow payment gateway processing times.",
+   "reviews": [
+    "27c7472fac8317da",
+    "8cc504370c71cca0",
+    "800e324022ff9848",
+    "a9b1c8d37efe2b27",
+    "51e6fb3eb6a88a17",
+    "dccd8393c3a2590d"
+   ]
+  },
+  {
+   "name": "Incorrect trade execution and order errors",
+   "covers": "Orders failing to square off, partial exits on market orders, wrong buy prices displayed, and unwanted trades placed.",
+   "reviews": [
+    "0dc9922d314ed879",
+    "e28385576296ec61",
+    "539736b58f16692f",
+    "d3f44109362e20a6",
+    "7d9b8687331b0e1a"
+   ]
+  },
+  {
+   "name": "Unwanted negative balance deductions",
+   "covers": "Accounts unexpectedly showing negative balances or unexplained fee deductions like DP charges, pledge fees, and bank modification fees.",
+   "reviews": [
+    "679940f95a424bd6",
+    "50663608884e0822",
+    "37e6d6a5e3eb4799",
+    "b1df4737f8376bac",
+    "1bf0b8818bbb8e40",
+    "a9e5c9e622ee48b4",
+    "2ec6f67b4b46f6d6"
+   ]
+  },
+  {
+   "name": "Unresponsive referral reward tracking",
+   "covers": "Users reporting that successful friend referrals do not track properly and promised rewards or payouts are never credited.",
+   "reviews": [
+    "d8bf4ad0e049aafa",
+    "e2f2ea85af83f6a7",
+    "191ff9bd3bf23e01",
+    "30d450faa654482b"
+   ]
+  },
+  {
+   "name": "Missing holding portfolio analytics and filters",
+   "covers": "Requests for sector-wise filters, portfolio analytics, detailed capital allocation breakdowns, and goal-based grouping in holdings.",
+   "reviews": [
+    "5fb72d5b6b45ff9e",
+    "326fd234f6959d4e",
+    "82bc44cc8e455ed9"
+   ]
+  }
+ ],
+ "dhan": [
+  {
+   "name": "Withdrawal processing takes too long",
+   "covers": "Users complaining about slow fund withdrawals taking days or hours, not instant like deposits. Does not cover UI button placement.",
+   "reviews": [
+    "86bbbf53c8043d0a",
+    "d019bb7bf308362f",
+    "03eac782d565c703",
+    "9e9a75c78872667f",
+    "eaeb659088a82074",
+    "79008cfc8e6121b5",
+    "bfa449df93fd9164",
+    "2e55f163974fdd17",
+    "adad60ba0eb9e49a",
+    "87a13a95b74a4063",
+    "6725a354ffb204c3"
+   ]
+  },
+  {
+   "name": "Trading charts lag and freeze",
+   "covers": "Charts hanging, loading very slowly, lagging during live trading, or failing to load indicators. Does not cover chart drawing saves.",
+   "reviews": [
+    "41b69fcc165214dd",
+    "865fe6efe9b5cd79",
+    "98d1cbee7f065e69",
+    "8cfcdd077ab8681d",
+    "dfd83dabfaf9e557",
+    "91305017745e2435",
+    "528f21a45f8d3c5b",
+    "b640abdb4e822bf5",
+    "5de4828de94cb83d"
+   ]
+  },
+  {
+   "name": "Orders execute unexpectedly or fail to exit",
+   "covers": "Open positions not closing properly, cancelled orders executing later, or orders behaving incorrectly. Does not cover fund margins.",
+   "reviews": [
+    "19876d88f733b6e0",
+    "fefbb6e7adf07b11",
+    "8cfcdd077ab8681d",
+    "4e409cfcc98f886e",
+    "d59ae3c708e4c0c2"
+   ]
+  },
+  {
+   "name": "App logs out or resets during OTP verification",
+   "covers": "App resetting to scratch or asking for passwords repeatedly when switching to SMS for OTP. Does not cover general login UI.",
+   "reviews": [
+    "d603267c36d50918",
+    "d7f2063c68ccd55b"
+   ]
+  },
+  {
+   "name": "Chart drawings do not save",
+   "covers": "Trendlines, indicators, or drawings disappearing from charts on mobile or index screens. Does not cover chart lagging.",
+   "reviews": [
+    "18daed6782d2c3be",
+    "81ff50efbafdc8ba"
+   ]
+  },
+  {
+   "name": "Customer support is unresponsive",
+   "covers": "Complaints about bad customer service, only getting AI chats, and unresolved issues. Does not cover in-app bugs.",
+   "reviews": [
+    "a2db77bd1de43645",
+    "b53a1896e79f2179",
+    "d019bb7bf308362f",
+    "a150d1d363f30aad",
+    "0565b90ab017f722",
+    "0fdee054347f3e6f",
+    "02b07d9d8f734a78"
+   ]
+  }
+ ]
+}
