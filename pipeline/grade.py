@@ -18,11 +18,13 @@ from pipeline.paths import DATA, ROOT, app_config, load_json, save_json
 
 def score(gold: list[dict], found: list[dict]) -> list[dict]:
     """Both lists look like [{name, reviews: [id, ...]}]. Each AI problem belongs to the one hand-sorted problem
-    it shares most reviews with. So a finer split still counts, but joining two problems only gets credit for one."""
+    it shares most reviews with. So a finer split still counts, but joining two problems only gets credit for one.
+    An AI problem that shares less than a third of its reviews with any of them is a different problem. It is listed
+    under "Also found by the AI" for a person to read, and not scored."""
     mine = {}
     for f in found:
         shared = [len(set(g["reviews"]) & set(f["reviews"])) for g in gold]
-        if shared and max(shared):
+        if shared and max(shared) and max(shared) * 3 >= len(set(f["reviews"])):
             mine.setdefault(shared.index(max(shared)), []).append(f)
     out = []
     for i, g in enumerate(gold):

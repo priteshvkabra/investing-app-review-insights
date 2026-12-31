@@ -6,6 +6,7 @@ AI does two small jobs, because one big job made it merge different problems and
      code refuses an answer that leaves out a topic with several complaints
   2. go through the reviews in small batches and say which problems each one describes
 Reviews that fit nowhere go through both once more, so a missed problem still gets a name.
+A last small step puts the names and fixes into plain English. It cannot change any count.
 There is no "find the mistakes" pass: tested on hand-sorted reviews, it removed twice as many right matches as wrong ones.
 Code does: every count, the order, the signal strength, and picking the quote.
 """
@@ -267,5 +268,53 @@ def unhappy(rows: list[dict], labels: dict) -> list[dict]:
     return sorted((r for r in rows if labels.get(r["id"], {}).get("feeling") in COMPLAINT), key=lambda r: (r["at"], r["id"]))
 
 
+def reword_prompt(found: list[dict]) -> str:
+    lines = "\n".join(f"p{n}: {p['name']} | {p['idea']}" for n, p in enumerate(found, 1))
+    return f"""Rewrite each line in the plainest everyday English, for a reader who knows nothing about apps or trading.
+Each line is a problem in an investing app, then "|", then an idea to fix it. Keep the meaning exactly the same.
+
+- "name": one complete sentence of 4 to 9 words, with no commas. Example: "Users experience extremely long waiting times to
+  connect with chat support." becomes "Users wait too long for support chat."
+- "idea": one complete sentence of at most 12 words that starts with a verb.
+- Say "app", not "application". Say "slow", not "latency". Write "stop loss" in full. Leave out words such as "frequently",
+  "severely", "experience", "face" and "functionality". No digits.
+- No two names may be the same.
+
+Return only JSON with one entry for every line:
+{{"plain": {{"p1": {{"name": "...", "idea": "..."}}}}}}
+
+Lines:
+{lines}
+"""
+
+
+def reword(app: dict, found: list[dict]) -> set:
+    """Plain English for the reader. Runs after the sorting, so it cannot change which reviews are counted.
+    If the AI is busy, the first wording stays."""
+    allowed, keys = app.get("launches", []) + [app["name"]], [f"p{n}" for n in range(1, len(found) + 1)]
+
+    def validate(obj):
+        got = obj.get("plain")
+        if not isinstance(got, dict) or set(got) != set(keys):
+            raise ValueError("need one entry for every line")
+        for x in got.values():
+            short(x.get("name"), 11)
+            no_numbers(x["name"], allowed)
+            plain_sentence(x["name"])
+            short(x.get("idea"), 16)
+            no_numbers(x["idea"], allowed)
+        if len({x["name"].strip(" .").lower() for x in got.values()}) != len(got):
+            raise ValueError("two names are the same")
+    try:
+        obj, model = llm.ask_json("reword", reword_prompt(found), validate, pause=PAUSE)
+    except llm.LLMError as e:
+        print(f"NOTE the plain wording was skipped: {str(e)[:200]}", file=sys.stderr)
+        return set()
+    for key, p in zip(keys, found):
+        p["name"], p["idea"] = sentence(obj["plain"][key]["name"]), sentence(obj["plain"][key]["idea"])
+    return {model}
+
+
 def find(app: dict, rows: list[dict], labels: dict) -> tuple[list[dict], set]:
-    return group(app, unhappy(rows, labels), labels)
+    found, models = group(app, unhappy(rows, labels), labels)
+    return found, models | (reword(app, found) if found else set())

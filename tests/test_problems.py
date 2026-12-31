@@ -170,3 +170,12 @@ def test_a_failed_second_look_does_not_stop_the_report(monkeypatch):
     monkeypatch.setattr(llm.time, "sleep", lambda s: None)
     found, _ = problems.group(APP, rows, labelled(rows))
     assert [len(p["reviews"]) for p in found] == [3]
+
+
+def test_plain_wording_changes_words_but_never_counts(monkeypatch):
+    found = [{"name": "Users experience extremely long waiting times.", "idea": "Add a queue indicator.", "reviews": [1, 2, 3]}]
+    ask(monkeypatch, {"plain": {"p1": {"name": "Users wait too long for support chat", "idea": "Show the waiting time"}}})
+    problems.reword(APP, found)
+    assert found == [{"name": "Users wait too long for support chat.", "idea": "Show the waiting time.", "reviews": [1, 2, 3]}]
+    monkeypatch.setattr(llm, "CALLERS", {"gemini": lambda m, p: "busy", "groq": lambda m, p: "busy"})
+    assert problems.reword(APP, found) == set() and found[0]["name"].startswith("Users wait")
