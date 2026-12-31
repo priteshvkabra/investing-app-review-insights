@@ -26,6 +26,8 @@ def fake_call(model, prompt):
         return json.dumps({"sorted": {rid: [p for p, k in menu.items() if re.search(dict(KEYWORDS)[k], text, re.I)][:1]
                                       for rid, text in reviews}})
     if '"problems"' in prompt:
+        if 'already listed' in prompt:
+            return json.dumps({"problems": []})
         return json.dumps({"problems": [{"name": f"Trouble with {k}", "covers": "Anything about it.",
                                          "idea": "Show a clear status for every request."} for k, _ in KEYWORDS]})
     raise AssertionError("unexpected prompt")

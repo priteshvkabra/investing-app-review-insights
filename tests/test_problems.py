@@ -52,6 +52,18 @@ def test_reviews_are_sorted_in_batches_then_checked(monkeypatch):
     assert [r["id"] for r in found[0]["reviews"]] == ["0", "1", "3"]
 
 
+def test_leftover_reviews_get_a_second_look(monkeypatch):
+    rows = [rev(i, "2026-12-22") for i in range(6)]
+    more = {"problems": [{"name": "Support never replies", "covers": "No answer.", "idea": "Show a waiting time."}]}
+    ask(monkeypatch, NAMED, {"sorted": {f"r{i}": ["p1"] if i < 4 else [] for i in range(1, 7)}},
+        more, {"sorted": {"r4": ["p1"], "r5": ["p1"], "r6": ["p1"]}}, {"wrong": {"p1": [], "p2": []}})
+    found, _ = problems.group(APP, rows)
+    assert [(p["name"], [r["id"] for r in p["reviews"]]) for p in found] == [
+        ("Exit button fails", ["0", "1", "2"]), ("Support never replies", ["3", "4", "5"])]
+    with pytest.raises(ValueError):
+        problems._validate_names(0, [], NAMED["problems"])(NAMED)          # a listed problem may not come back
+
+
 def test_bad_ai_answers_are_refused():
     check = problems._validate_names(5, ["Groww"])
     check(NAMED)
