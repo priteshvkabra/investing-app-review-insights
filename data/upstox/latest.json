@@ -1,60 +1,46 @@
 {
  "app": "upstox",
  "app_name": "Upstox",
- "trigger": "schedule",
- "generated_at": "2026-12-28T10:24:13Z",
- "fetched": 77,
- "new_or_edited": 68,
+ "trigger": "manual",
+ "generated_at": "2026-12-31T11:40:37Z",
+ "fetched": 351,
+ "new_or_edited": 144,
  "window": {
-  "start": "2026-12-19",
-  "end": "2026-12-25"
+  "start": "2026-12-20",
+  "end": "2026-12-26"
  },
- "data_through": "2026-12-25",
+ "data_through": "2026-12-26",
  "topic_window": {
-  "start": "2026-11-28",
-  "end": "2026-12-25"
+  "start": "2026-11-29",
+  "end": "2026-12-26"
  },
  "summary": {
-  "reviews": 72,
-  "avg_rating": 4.03,
+  "reviews": 66,
+  "avg_rating": 3.88,
   "stars": {
-   "1": 13,
-   "2": 3,
+   "1": 15,
+   "2": 2,
    "3": 2,
-   "4": 5,
-   "5": 49
+   "4": 4,
+   "5": 43
   },
-  "one_star_share": 0.181,
-  "happy_share": 0.75
+  "one_star_share": 0.2273,
+  "happy_share": 0.7121
  },
  "baseline": {
-  "reviews": 313,
-  "avg_rating": 3.36,
+  "reviews": 314,
+  "avg_rating": 3.39,
   "stars": {
-   "1": 107,
-   "2": 11,
-   "3": 10,
-   "4": 33,
-   "5": 152
+   "1": 105,
+   "2": 12,
+   "3": 9,
+   "4": 32,
+   "5": 156
   },
-  "one_star_share": 0.342,
-  "happy_share": 0.591
+  "one_star_share": 0.3344,
+  "happy_share": 0.5987
  },
  "days": [
-  {
-   "day": "2026-12-19",
-   "reviews": 11,
-   "avg_rating": 4.27,
-   "stars": {
-    "1": 1,
-    "2": 1,
-    "3": 0,
-    "4": 1,
-    "5": 8
-   },
-   "one_star_share": 0.091,
-   "happy_share": 0.818
-  },
   {
    "day": "2026-12-20",
    "reviews": 9,
@@ -80,8 +66,8 @@
     "4": 2,
     "5": 9
    },
-   "one_star_share": 0.083,
-   "happy_share": 0.917
+   "one_star_share": 0.0833,
+   "happy_share": 0.9167
   },
   {
    "day": "2026-12-22",
@@ -94,8 +80,8 @@
     "4": 0,
     "5": 7
    },
-   "one_star_share": 0.111,
-   "happy_share": 0.778
+   "one_star_share": 0.1111,
+   "happy_share": 0.7778
   },
   {
    "day": "2026-12-23",
@@ -108,8 +94,8 @@
     "4": 2,
     "5": 5
    },
-   "one_star_share": 0.091,
-   "happy_share": 0.636
+   "one_star_share": 0.0909,
+   "happy_share": 0.6364
   },
   {
    "day": "2026-12-24",
@@ -122,8 +108,8 @@
     "4": 0,
     "5": 6
    },
-   "one_star_share": 0.455,
-   "happy_share": 0.545
+   "one_star_share": 0.4545,
+   "happy_share": 0.5455
   },
   {
    "day": "2026-12-25",
@@ -136,84 +122,117 @@
     "4": 0,
     "5": 5
    },
-   "one_star_share": 0.444,
-   "happy_share": 0.556
+   "one_star_share": 0.4444,
+   "happy_share": 0.5556
+  },
+  {
+   "day": "2026-12-26",
+   "reviews": 5,
+   "avg_rating": 2.6,
+   "stars": {
+    "1": 3,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 2
+   },
+   "one_star_share": 0.6,
+   "happy_share": 0.4
   }
  ],
  "unusual_days": [],
  "weekly_trend": [
   {
-   "week_ending": "2026-11-27",
-   "reviews": 74,
-   "avg_rating": 3.14,
+   "week_ending": "2026-11-21",
+   "reviews": 80,
+   "avg_rating": 3.3,
+   "stars": {
+    "1": 27,
+    "2": 4,
+    "3": 4,
+    "4": 8,
+    "5": 37
+   },
+   "one_star_share": 0.3375,
+   "happy_share": 0.5625
+  },
+  {
+   "week_ending": "2026-11-28",
+   "reviews": 72,
+   "avg_rating": 3.1,
    "stars": {
     "1": 29,
     "2": 2,
     "3": 4,
-    "4": 8,
-    "5": 31
+    "4": 7,
+    "5": 30
    },
-   "one_star_share": 0.392,
-   "happy_share": 0.527
+   "one_star_share": 0.4028,
+   "happy_share": 0.5139
   },
   {
-   "week_ending": "2026-12-04",
-   "reviews": 74,
-   "avg_rating": 3.43,
+   "week_ending": "2026-12-05",
+   "reviews": 72,
+   "avg_rating": 3.57,
    "stars": {
-    "1": 24,
+    "1": 21,
     "2": 2,
-    "3": 4,
-    "4": 6,
-    "5": 38
+    "3": 3,
+    "4": 7,
+    "5": 39
    },
-   "one_star_share": 0.324,
-   "happy_share": 0.595
+   "one_star_share": 0.2917,
+   "happy_share": 0.6389
   },
   {
-   "week_ending": "2026-12-11",
+   "week_ending": "2026-12-12",
    "reviews": 67,
-   "avg_rating": 3.16,
+   "avg_rating": 2.97,
+   "stars": {
+    "1": 29,
+    "2": 3,
+    "3": 1,
+    "4": 9,
+    "5": 25
+   },
+   "one_star_share": 0.4328,
+   "happy_share": 0.5075
+  },
+  {
+   "week_ending": "2026-12-19",
+   "reviews": 103,
+   "avg_rating": 3.74,
    "stars": {
     "1": 26,
-    "2": 3,
+    "2": 5,
     "3": 1,
-    "4": 8,
-    "5": 29
+    "4": 9,
+    "5": 62
    },
-   "one_star_share": 0.388,
-   "happy_share": 0.552
+   "one_star_share": 0.2524,
+   "happy_share": 0.6893
   },
   {
-   "week_ending": "2026-12-18",
-   "reviews": 98,
-   "avg_rating": 3.6,
+   "week_ending": "2026-12-26",
+   "reviews": 66,
+   "avg_rating": 3.88,
    "stars": {
-    "1": 28,
-    "2": 4,
-    "3": 1,
-    "4": 11,
-    "5": 54
-   },
-   "one_star_share": 0.286,
-   "happy_share": 0.663
-  },
-  {
-   "week_ending": "2026-12-25",
-   "reviews": 72,
-   "avg_rating": 4.03,
-   "stars": {
-    "1": 13,
-    "2": 3,
+    "1": 15,
+    "2": 2,
     "3": 2,
-    "4": 5,
-    "5": 49
+    "4": 4,
+    "5": 43
    },
-   "one_star_share": 0.181,
-   "happy_share": 0.75
+   "one_star_share": 0.2273,
+   "happy_share": 0.7121
   }
  ],
- "with_text": 43,
+ "change": {
+  "before": 3.74,
+  "now": 3.88,
+  "delta": 0.14,
+  "real": false
+ },
  "signals": {
   "campaign": {
    "flag": false,
@@ -276,138 +295,101 @@
  "ai": {
   "status": "ok",
   "models": [
-   "gemini/gemini-2.5-flash"
+   "gemini/gemini-2.5-flash",
+   "gemini/gemini-2.5-flash-lite",
+   "groq/openai/gpt-oss-120b"
   ],
   "coverage": {
-   "labelled": 192,
-   "eligible": 192
+   "labelled": 189,
+   "eligible": 189
   },
   "sample": {
-   "eligible": 192,
-   "picked": 192,
-   "sampled": false
+   "unhappy": 96,
+   "happy": 93,
+   "too_short": 14,
+   "happy_read": 93
   },
-  "other_share": 0.116,
-  "headline": "Recent app updates caused user frustration across interface navigation, fee transparency, and performance reliability.",
+  "other_share": 0.113,
   "categories": [
    {
     "key": "kyc",
     "name": "Account opening and KYC",
     "mentions": 3,
-    "complaints": 3,
-    "praise": 0,
-    "complaint_share": 0.025,
+    "complaints": 2,
+    "praise": 1,
+    "complaint_share": 0.0174,
     "happy_complaints": 0,
-    "rating_drag": null,
-    "topics": []
+    "rating_drag": null
    },
    {
     "key": "speed",
     "name": "Speed and crashes",
-    "mentions": 21,
-    "complaints": 21,
+    "mentions": 12,
+    "complaints": 12,
     "praise": 0,
-    "complaint_share": 0.174,
-    "happy_complaints": 5,
-    "rating_drag": 0.11,
-    "topics": [],
-    "quote": {
-     "text": "what you have done in your latest update, us stock is not working properly. make it hot fix about your functionality",
-     "stars": 1,
-     "day": "2026-12-08"
-    },
-    "summary": "Traders experience chart loading failures, login errors, and app freezes during critical market hours.",
-    "idea": "Optimize app stability and fix chart loading bugs to ensure smooth trading performance."
+    "complaint_share": 0.1043,
+    "happy_complaints": 3,
+    "rating_drag": 0.067
    },
    {
     "key": "orders",
     "name": "Orders and execution",
-    "mentions": 12,
-    "complaints": 11,
+    "mentions": 16,
+    "complaints": 15,
     "praise": 1,
-    "complaint_share": 0.091,
-    "happy_complaints": 2,
-    "rating_drag": 0.072,
-    "topics": []
+    "complaint_share": 0.1304,
+    "happy_complaints": 4,
+    "rating_drag": 0.08
    },
    {
     "key": "charges",
     "name": "Charges and fees",
-    "mentions": 25,
-    "complaints": 25,
+    "mentions": 20,
+    "complaints": 20,
     "praise": 0,
-    "complaint_share": 0.207,
-    "happy_complaints": 1,
-    "rating_drag": 0.262,
-    "topics": [
-     {
-      "topic": "amc charges",
-      "count": 2
-     }
-    ],
-    "quote": {
-     "text": "worst and worst app brokerage is too high please don't install this app",
-     "stars": 1,
-     "day": "2026-12-01"
-    },
-    "summary": "Customers report unexpected fees, high brokerage costs, and sudden maintenance charges without prior notice.",
-    "idea": "Display transparent fee structures and notify users clearly before any charges apply."
+    "complaint_share": 0.1739,
+    "happy_complaints": 0,
+    "rating_drag": 0.224
    },
    {
     "key": "payments",
     "name": "Withdrawals and payments",
-    "mentions": 8,
-    "complaints": 6,
+    "mentions": 11,
+    "complaints": 9,
     "praise": 2,
-    "complaint_share": 0.05,
+    "complaint_share": 0.0783,
     "happy_complaints": 0,
-    "rating_drag": 0.038,
-    "topics": []
+    "rating_drag": 0.067
    },
    {
     "key": "support",
     "name": "Customer support",
-    "mentions": 7,
-    "complaints": 7,
+    "mentions": 13,
+    "complaints": 13,
     "praise": 0,
-    "complaint_share": 0.058,
-    "happy_complaints": 1,
-    "rating_drag": 0.048,
-    "topics": [
-     {
-      "topic": "poor customer support",
-      "count": 3
-     }
-    ]
+    "complaint_share": 0.113,
+    "happy_complaints": 2,
+    "rating_drag": 0.102
    },
    {
     "key": "mf",
     "name": "Mutual funds and SIP",
     "mentions": 2,
-    "complaints": 2,
-    "praise": 0,
-    "complaint_share": 0.017,
-    "happy_complaints": 1,
-    "rating_drag": null,
-    "topics": []
+    "complaints": 1,
+    "praise": 1,
+    "complaint_share": 0.0087,
+    "happy_complaints": 0,
+    "rating_drag": null
    },
    {
     "key": "design",
     "name": "Features and design",
     "mentions": 57,
-    "complaints": 32,
-    "praise": 25,
-    "complaint_share": 0.264,
-    "happy_complaints": 13,
-    "rating_drag": -0.249,
-    "topics": [],
-    "quote": {
-     "text": "Why does this app keep evolving backwards, with every update you downgrade what was good. First UI, now changed the GTT orders to pathetic process.",
-     "stars": 1,
-     "day": "2026-12-18"
-    },
-    "summary": "Users struggle with recent UI changes affecting order placement screens, option chains, and percentage calculations.",
-    "idea": "Roll back complex UI changes and restore user-friendly order placement features."
+    "complaints": 30,
+    "praise": 27,
+    "complaint_share": 0.2609,
+    "happy_complaints": 10,
+    "rating_drag": -0.245
    },
    {
     "key": "launches",
@@ -417,80 +399,300 @@
     "praise": 0,
     "complaint_share": 0.0,
     "happy_complaints": 0,
-    "rating_drag": null,
-    "topics": []
+    "rating_drag": null
    },
    {
     "key": "other",
     "name": "General / other",
-    "mentions": 57,
-    "complaints": 14,
-    "praise": 43,
-    "complaint_share": 0.116,
+    "mentions": 55,
+    "complaints": 13,
+    "praise": 42,
+    "complaint_share": 0.113,
     "happy_complaints": 1,
-    "rating_drag": -0.449,
-    "topics": []
+    "rating_drag": -0.45
    }
   ],
+  "problem_shares": {
+   "charges": 0.1826,
+   "support": 0.113,
+   "slow": 0.0435,
+   "login": 0.0348,
+   "tablet": 0.0,
+   "charts": 0.0348,
+   "prices": 0.0261,
+   "drawings": 0.0,
+   "orders": 0.0696,
+   "missing": 0.0261,
+   "withdrawal": 0.0522,
+   "add_money": 0.0174,
+   "balance": 0.0435,
+   "portfolio": 0.0,
+   "holdings": 0.0261,
+   "chart_sl": 0.0087,
+   "layout": 0.0957,
+   "order_steps": 0.0261,
+   "privacy": 0.0,
+   "sibling": 0.0,
+   "accounts": 0.0,
+   "removed": 0.0087,
+   "tools": 0.0348,
+   "data": 0.0174,
+   "us_stocks": 0.0174,
+   "funds": 0.0087,
+   "kyc": 0.0174,
+   "calls": 0.0174,
+   "referral": 0.0435,
+   "updates": 0.0348,
+   "install": 0.0
+  },
+  "unlisted": {
+   "complaints": 4,
+   "quote": {
+    "text": "please add ut bot indicator for smooth option trading in ce pe also",
+    "stars": 2,
+    "day": "2026-12-07"
+   }
+  },
   "top_pains": [
    {
-    "key": "design",
-    "name": "Features and design",
-    "mentions": 57,
-    "complaints": 32,
-    "praise": 25,
-    "complaint_share": 0.264,
-    "happy_complaints": 13,
-    "rating_drag": -0.249,
-    "topics": [],
+    "key": "charges",
+    "name": "Charges are too high",
+    "weeks": [
+     6,
+     9,
+     3,
+     3
+    ],
+    "complaints": 21,
+    "signal": "strong",
+    "trend": "steady",
+    "complaint_share": 0.1826,
+    "happy_complaints": 0,
+    "rating_drag": 0.237,
+    "version": null,
     "quote": {
-     "text": "Why does this app keep evolving backwards, with every update you downgrade what was good. First UI, now changed the GTT orders to pathetic process.",
-     "stars": 1,
-     "day": "2026-12-18"
+     "text": "there was a scam when u open demate account they say lifetime free no amc after one year amc will be charged",
+     "stars": 2,
+     "day": "2026-12-23"
     },
-    "summary": "Users struggle with recent UI changes affecting order placement screens, option chains, and percentage calculations.",
-    "idea": "Roll back complex UI changes and restore user-friendly order placement features."
+    "summary": "Users report unexpectedly high and undisclosed charges, including AMC and DP fees, leading to financial loss.",
+    "idea": "Clearly display all applicable charges upfront to avoid user confusion."
    },
    {
-    "key": "charges",
-    "name": "Charges and fees",
-    "mentions": 25,
-    "complaints": 25,
-    "praise": 0,
-    "complaint_share": 0.207,
-    "happy_complaints": 1,
-    "rating_drag": 0.262,
-    "topics": [
-     {
-      "topic": "amc charges",
-      "count": 2
-     }
+    "key": "support",
+    "name": "Customer support is hard to reach or does not help",
+    "weeks": [
+     2,
+     3,
+     4,
+     4
     ],
+    "complaints": 13,
+    "signal": "fair",
+    "trend": "steady",
+    "complaint_share": 0.113,
+    "happy_complaints": 4,
+    "rating_drag": 0.062,
+    "version": null,
     "quote": {
-     "text": "worst and worst app brokerage is too high please don't install this app",
-     "stars": 1,
+     "text": "hard to connect support team and hard to understand about missing stocks",
+     "stars": 2,
      "day": "2026-12-01"
     },
-    "summary": "Customers report unexpected fees, high brokerage costs, and sudden maintenance charges without prior notice.",
-    "idea": "Display transparent fee structures and notify users clearly before any charges apply."
+    "summary": "Users find it difficult to reach support and feel their issues are ignored or unresolved.",
+    "idea": "Improve customer support accessibility and responsiveness to resolve user issues."
    },
    {
-    "key": "speed",
-    "name": "Speed and crashes",
-    "mentions": 21,
-    "complaints": 21,
-    "praise": 0,
-    "complaint_share": 0.174,
-    "happy_complaints": 5,
-    "rating_drag": 0.11,
-    "topics": [],
+    "key": "layout",
+    "name": "Layout is cluttered or confusing to use",
+    "weeks": [
+     2,
+     2,
+     7,
+     0
+    ],
+    "complaints": 11,
+    "signal": "fair",
+    "trend": "falling",
+    "complaint_share": 0.0957,
+    "happy_complaints": 1,
+    "rating_drag": 0.095,
+    "version": null,
     "quote": {
-     "text": "what you have done in your latest update, us stock is not working properly. make it hot fix about your functionality",
+     "text": "very complicated ui after recent updates. very hard to find stock option chain. make app simple and user friendly.",
+     "stars": 1,
+     "day": "2026-12-02"
+    },
+    "summary": "App interface changes make navigation confusing and hinder trading activities.",
+    "idea": "Stabilize the user interface and reduce the frequency of design changes."
+   },
+   {
+    "key": "orders",
+    "name": "Orders execute late or wrongly",
+    "weeks": [
+     0,
+     4,
+     2,
+     2
+    ],
+    "complaints": 8,
+    "signal": "early",
+    "trend": "steady",
+    "complaint_share": 0.0696,
+    "happy_complaints": 1,
+    "rating_drag": 0.066,
+    "version": null,
+    "quote": {
+     "text": "MY ORDER NOT LISTED FOR CARLSBERG DUE TO GLITCH FROM UPSTOX. VERY BAD EXPERIENCE. DURING SALE THEY SAY TRY AGAIN.",
+     "stars": 1,
+     "day": "2026-12-24"
+    },
+    "summary": "Orders execute late or incorrectly, causing financial losses for traders.",
+    "idea": "Ensure reliable and timely order execution to prevent trading losses."
+   },
+   {
+    "key": "withdrawal",
+    "name": "Withdrawals or refunds take too long",
+    "weeks": [
+     0,
+     4,
+     2,
+     0
+    ],
+    "complaints": 6,
+    "signal": "early",
+    "trend": "steady",
+    "complaint_share": 0.0522,
+    "happy_complaints": 0,
+    "rating_drag": 0.06,
+    "version": null,
+    "quote": {
+     "text": "even if you place a withdrawal request on Friday morning, they will delay payout till next week over the weekend.",
+     "stars": 2,
+     "day": "2026-12-19"
+    },
+    "summary": "Withdrawals and refunds are delayed, with additional charges for immediate processing.",
+    "idea": "Expedite withdrawal processing and reduce associated fees."
+   },
+   {
+    "key": "slow",
+    "name": "App hangs or runs slowly",
+    "weeks": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "complaints": 5,
+    "signal": "early",
+    "trend": "steady",
+    "complaint_share": 0.0435,
+    "happy_complaints": 1,
+    "rating_drag": 0.022,
+    "version": null,
+    "quote": {
+     "text": "sometimes it's hang , please correct it, otherwise overall good....",
+     "stars": 3,
+     "day": "2026-12-22"
+    },
+    "summary": "The app hangs, lags, or displays errors, impacting usability.",
+    "idea": "Optimize app performance to ensure smooth and consistent operation."
+   },
+   {
+    "key": "balance",
+    "name": "Money is deducted or the balance is wrong without a clear reason",
+    "weeks": [
+     1,
+     1,
+     1,
+     2
+    ],
+    "complaints": 5,
+    "signal": "early",
+    "trend": "steady",
+    "complaint_share": 0.0435,
+    "happy_complaints": 0,
+    "rating_drag": 0.049,
+    "version": null,
+    "quote": {
+     "text": "Dacoit application deducts undeclared money and then spld my number to agencies and I am getting spam investment calls everyday. Don't trust them at all",
+     "stars": 1,
+     "day": "2026-12-25"
+    },
+    "summary": "Money is deducted without clear explanation, leading to negative account balances.",
+    "idea": "Provide transparent explanations for all balance deductions."
+   },
+   {
+    "key": "referral",
+    "name": "Referral reward is not paid",
+    "weeks": [
+     0,
+     2,
+     2,
+     1
+    ],
+    "complaints": 5,
+    "signal": "early",
+    "trend": "steady",
+    "complaint_share": 0.0435,
+    "happy_complaints": 1,
+    "rating_drag": 0.032,
+    "version": null,
+    "quote": {
+     "text": "very very bad I had a very bad experience with upstox and they charge hidden charges and also do not give the referral amount. 😔😔",
+     "stars": 1,
+     "day": "2026-12-09"
+    },
+    "summary": "Users do not receive promised referral rewards, leading to frustration and distrust.",
+    "idea": "Ensure timely and accurate payment of referral rewards."
+   },
+   {
+    "key": "updates",
+    "name": "App asks for updates too often",
+    "weeks": [
+     1,
+     2,
+     1,
+     0
+    ],
+    "complaints": 4,
+    "signal": "early",
+    "trend": "steady",
+    "complaint_share": 0.0348,
+    "happy_complaints": 1,
+    "rating_drag": null,
+    "version": null,
+    "quote": {
+     "text": "why don't you update every minute, why are you updating every second day, it looks like you'll don't have any other work just keep on updating the app.",
      "stars": 1,
      "day": "2026-12-08"
     },
-    "summary": "Traders experience chart loading failures, login errors, and app freezes during critical market hours.",
-    "idea": "Optimize app stability and fix chart loading bugs to ensure smooth trading performance."
+    "summary": "The app requires updates, disrupting user experience.",
+    "idea": "Reduce the frequency of mandatory app updates."
+   },
+   {
+    "key": "login",
+    "name": "App does not open or log in",
+    "weeks": [
+     1,
+     0,
+     0,
+     3
+    ],
+    "complaints": 4,
+    "signal": "early",
+    "trend": "steady",
+    "complaint_share": 0.0348,
+    "happy_complaints": 1,
+    "rating_drag": null,
+    "version": null,
+    "quote": {
+     "text": "I can't login to my account and it is asking for a new account verification. Worst experience I'm going through",
+     "stars": 1,
+     "day": "2026-12-22"
+    },
+    "summary": "Users are unable to log in to their accounts or face verification issues.",
+    "idea": "Resolve login issues and simplify account verification processes."
    }
   ],
   "launches": [
@@ -504,19 +706,24 @@
   "spike": null,
   "ideas": [
    {
-    "title": "Introduce Classic UI Toggle",
-    "why": "Allow users to switch back to the previous layout if they dislike recent interface changes."
+    "title": "Ensure reliable and timely order execution to prevent trading losses",
+    "why": "8 reviews in the last 4 weeks say: “Orders execute late or wrongly.”"
    },
    {
-    "title": "Enhance Fee Transparency",
-    "why": "Clearly display all applicable charges and maintenance fees directly inside the account dashboard."
+    "title": "Expedite withdrawal processing and reduce associated fees",
+    "why": "6 reviews in the last 4 weeks say: “Withdrawals or refunds take too long.”"
+   },
+   {
+    "title": "Optimize app performance to ensure smooth and consistent operation",
+    "why": "5 reviews in the last 4 weeks say: “App hangs or runs slowly.”"
    }
   ]
  },
  "category_trend": {
   "weeks": [
    "2026-12-19",
-   "2026-12-25"
+   "2026-12-25",
+   "2026-12-26"
   ],
   "rows": [
    {
@@ -524,7 +731,8 @@
     "name": "Account opening and KYC",
     "shares": [
      0.022,
-     0.025
+     0.025,
+     0.0174
     ]
    },
    {
@@ -532,7 +740,8 @@
     "name": "Speed and crashes",
     "shares": [
      0.157,
-     0.174
+     0.174,
+     0.1043
     ]
    },
    {
@@ -540,7 +749,8 @@
     "name": "Orders and execution",
     "shares": [
      0.082,
-     0.091
+     0.091,
+     0.1304
     ]
    },
    {
@@ -548,7 +758,8 @@
     "name": "Charges and fees",
     "shares": [
      0.172,
-     0.207
+     0.207,
+     0.1739
     ]
    },
    {
@@ -556,7 +767,8 @@
     "name": "Withdrawals and payments",
     "shares": [
      0.082,
-     0.05
+     0.05,
+     0.0783
     ]
    },
    {
@@ -564,7 +776,8 @@
     "name": "Customer support",
     "shares": [
      0.075,
-     0.058
+     0.058,
+     0.113
     ]
    },
    {
@@ -572,7 +785,8 @@
     "name": "Mutual funds and SIP",
     "shares": [
      0.022,
-     0.017
+     0.017,
+     0.0087
     ]
    },
    {
@@ -580,7 +794,8 @@
     "name": "Features and design",
     "shares": [
      0.261,
-     0.264
+     0.264,
+     0.2609
     ]
    },
    {
@@ -588,6 +803,7 @@
     "name": "AI and new launches",
     "shares": [
      0.007,
+     0.0,
      0.0
     ]
    },
@@ -596,9 +812,11 @@
     "name": "General / other",
     "shares": [
      0.119,
-     0.116
+     0.116,
+     0.113
     ]
    }
   ]
- }
+ },
+ "headline": "Upstox's average rating stayed about the same this week, at 3.88."
 }
