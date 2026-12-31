@@ -22,9 +22,9 @@ def short(text, words: int) -> None:
 
 
 def plain_sentence(text: str) -> None:
-    """A problem name is one plain sentence. Clipped phrases joined by commas or slashes are refused."""
-    if re.search(r"[,;:/|()&]", text.replace("F&O", "")):
-        raise ValueError(f"write this as one plain sentence without commas, slashes or brackets: {text[:80]!r}")
+    """A problem name is one plain sentence. Clipped phrases joined by commas are refused."""
+    if re.search(r"[,;:|()]", text):
+        raise ValueError(f"write this as one plain sentence without commas or brackets: {text[:80]!r}")
     if len(text.split()) < 3:
         raise ValueError(f"this is a label, not a sentence: {text[:80]!r}")
 
@@ -37,6 +37,7 @@ def sentence(text: str) -> str:
 
 def uniform(text: str) -> str:
     """The same word for the same thing everywhere on the page. Only true synonyms are swapped, so the meaning stays."""
-    for a, b in ((r"\b(the|this) (?:mobile |trading )?application\b", r"\1 app"), (r"\bcustomers(?! (support|service|care))", "users"), (r"\bstoploss\b|\bstop-loss\b", "stop loss")):
+    for a, b in ((r"\b(severe|frequent|significant|extreme|excessive)ly (?=\w)", ""), (r"(?<!\ba )(?<!\ban )\b(severe|frequent|significant|extreme|excessive) (?=\w)", ""),
+                 (r"\busers experience\b", "users face"), (r"(?<=\w)\s*/\s*(?=\w)", " or "), (r" & ", " and "), (r"\b(the|this) (?:mobile |trading )?application\b", r"\1 app"), (r"\bcustomers(?! (support|service|care))", "users"), (r"\bstoploss\b|\bstop-loss\b", "stop loss")):
         text = re.sub(a, b, text, flags=re.I)
     return text[:1].upper() + text[1:]

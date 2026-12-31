@@ -116,34 +116,42 @@ Reviews:
 """
 
 
-CLUMSY = re.compile(r"\b(severe(ly)?|frequent(ly)?|significant(ly)?|extreme(ly)?|excessive(ly)?|experienc(e|es|ing)|latency|"
+CLUMSY = re.compile(r"\b(experienc(e|es|ing)|latency|"
                     r"functionality|websockets?|backend|agents?|customers(?! (support|service|care))|people)\b", re.I)
 
 
 def _validate_names(allowed: list[str], must: list[str] = (), known: list[dict] = ()):
-    strict = [2]                    # wording is refused twice; after that a right answer is not thrown away over style
-
+    """A faulty name costs only itself: its reviews get a second look. Style never costs a right answer."""
     def validate(obj):
         got = obj.get("problems")
         if not isinstance(got, list) or len(got) > MAX_PROBLEMS:
             raise ValueError(f"problems must be a list of at most {MAX_PROBLEMS}")
+        good, wrong, seen = [], [], {p["name"].strip(" .").lower() for p in known}
         for p in got:
-            short(p.get("name"), 13)           # a little more than asked for: one extra word is not a failure
-            no_numbers(p["name"], allowed)
-            plain_sentence(p["name"])
-            short(p.get("idea"), 22)
-            no_numbers(p["idea"], allowed)
-            short(p.get("covers") or p["name"], 60)          # only a hint for the sorting step, so it may be missing
-        names = [p["name"].strip(" .").lower() for p in list(got) + list(known)]
-        if len(set(names)) != len(names):
-            raise ValueError("two problems share a name")
-        clumsy = [p["name"] for p in got if CLUMSY.search(p["name"]) or len(p["name"].split()) > 11]
-        if clumsy and strict[0]:
-            strict[0] -= 1
-            raise ValueError(f"say these in plainer and shorter words, without changing the meaning: {'; '.join(clumsy)[:300]}")
-        missing = [t for t in must if t not in {p.get("topic") for p in got}]
+            try:
+                short(p.get("name"), 14)
+                short(p.get("idea"), 22)
+                p["name"], p["idea"] = uniform(p["name"]), uniform(p["idea"])
+                no_numbers(p["name"], allowed)
+                no_numbers(p["idea"], allowed)
+                plain_sentence(p["name"])
+                same = p["name"].strip(" .").lower()
+                if same in seen:
+                    raise ValueError(f"listed twice: {p['name']!r}")
+                seen.add(same)
+                good.append(p)
+            except ValueError as e:
+                wrong.append(str(e))
+        if got and not good:
+            raise ValueError("; ".join(wrong)[:300])
+        clumsy = [p["name"] for p in good if CLUMSY.search(p["name"]) or len(p["name"].split()) > 11]
+        if clumsy:
+            wrong.append(f"say these in plainer and shorter words, without changing the meaning: {'; '.join(clumsy)[:300]}")
+        missing = [t for t in must if t not in {p.get("topic") for p in good}]
         if missing:
-            raise ValueError(f"no problem was named for these topics: {', '.join(missing)}")
+            wrong.append(f"no problem was named for these topics: {', '.join(missing)}")
+        if wrong:
+            raise llm.Usable("; ".join(wrong)[:400], {"problems": good})
     return validate
 
 

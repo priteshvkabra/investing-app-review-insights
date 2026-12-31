@@ -187,13 +187,35 @@ def test_a_failed_second_look_does_not_stop_the_report(monkeypatch):
     assert [len(p["reviews"]) for p in found] == [3]
 
 
-def test_wording_is_refused_twice_but_a_right_answer_is_never_thrown_away():
-    check = problems._validate_names(["Groww"])
-    clumsy = {"problems": [{**NAMED["problems"][0], "name": "Users experience extremely long waiting times."}]}
-    for _ in range(2):
-        with pytest.raises(ValueError, match="plainer"):
-            check(clumsy)
-    check(clumsy)
+def test_style_never_costs_a_right_answer(monkeypatch):
+    """31 Dec 2026: a run failed because good answers were thrown away over one word."""
+    clumsy = {"problems": [{**NAMED["problems"][0], "name": "Backend latency blocks the exit button."}]}
+    plain = {"problems": [{**NAMED["problems"][0], "name": "Slow servers block the exit button."}]}
+    rules = lambda: problems._validate_names(["Groww"])
+    ask(monkeypatch, clumsy, plain)
+    assert llm.ask_json("problems", "x", rules())[0] == plain                     # one polite request for plainer words
+    ask(monkeypatch, clumsy, clumsy)
+    assert llm.ask_json("problems", "x", rules())[0] == clumsy                    # then the right answer is kept
+    ask(monkeypatch, clumsy, {"nonsense": 1})
+    assert llm.ask_json("problems", "x", rules())[0] == clumsy                    # even when the next try breaks
+
+
+def test_a_faulty_name_costs_only_itself():
+    good = NAMED["problems"][0]
+    with pytest.raises(llm.Usable) as e:
+        problems._validate_names([])({"problems": [dict(good), {**good, "name": "It failed 20 times."}, {**good, "name": "Trades missing, exit failing"}]})
+    assert [p["name"] for p in e.value.answer["problems"]] == [good["name"]]
+
+
+def test_code_fixes_small_wording_itself_without_changing_the_meaning():
+    from pipeline.textrules import uniform
+    for a, b in (("App hangs frequently during trading hours.", "App hangs during trading hours."),
+                 ("Users experience frequent app hangs.", "Users face app hangs."),
+                 ("App does not offer Halal/Shariah filter.", "App does not offer Halal or Shariah filter."),
+                 ("An extreme delay blocks orders.", "An extreme delay blocks orders."),
+                 ("F&O orders fail.", "F&O orders fail."),
+                 ("Users cannot add a brother or sister.", "Users cannot add a brother or sister.")):
+        assert uniform(a) == b
 
 
 def test_when_the_whole_list_fails_the_backup_names_one_topic_at_a_time(monkeypatch):

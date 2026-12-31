@@ -27,6 +27,14 @@ class MissingKey(LLMError):
     pass
 
 
+class Usable(ValueError):
+    """The answer is right but could read better. One more try is allowed; if that fails, `answer` is used."""
+
+    def __init__(self, why, answer):
+        super().__init__(why)
+        self.answer = answer
+
+
 def _post(url, headers, body):
     req = urllib.request.Request(url, data=json.dumps(body).encode(), method="POST",
                                  headers={"Content-Type": "application/json",
@@ -65,9 +73,10 @@ def _reason(e) -> str:
     try:
         body = e.read().decode("utf-8", "replace")
         msg = json.loads(body).get("error", body) if body.strip().startswith("{") else body
+        limit = "".join(f"[{x}] " for x in dict.fromkeys(re.findall(r'"quotaId":\s*"(\w+)"', body)))     # per minute or per day
         if isinstance(msg, dict):
             msg = msg.get("message", "")
-        return redact(" ".join(str(msg).split()))[:120]
+        return limit + redact(" ".join(str(msg).split()))[:120]
     except Exception:
         return ""
 
@@ -87,11 +96,15 @@ def _parse(text: str):
 
 def ask_json(task: str, prompt: str, validate, pause: float = 0, schema: dict | None = None) -> tuple[dict, str]:
     """Return (answer, model used). Raises LLMError when every model in the chain fails."""
-    errors = []
+    errors, spare = [], None
     for step in load_json(CONFIG / "models.json")[task]:
+        if spare:
+            break
         name = f"{step['provider']}/{step['model']}"
         ask = prompt
         for attempt in range(TRIES):
+            if spare and attempt > spare[2]:
+                break
             try:
                 obj = _parse(CALLERS[step["provider"]](step["model"], ask, schema=schema, heat=0.3 * attempt))
                 validate(obj)
@@ -100,6 +113,13 @@ def ask_json(task: str, prompt: str, validate, pause: float = 0, schema: dict | 
                 if pause:
                     time.sleep(pause)
                 return obj, name
+            except Usable as e:
+                if spare:
+                    return e.answer, name       # asked twice, right twice: good enough
+                spare = (e.answer, name, attempt + 1)
+                errors.append(f"{name}: {redact(e)[:160]}")
+                ask = f"{prompt}\nYour last answer was good, with one thing to fix: {redact(e)[:400]}. Answer again in full."
+                time.sleep(pause or 2)
             except MissingKey as e:
                 errors.append(str(e))
                 break
@@ -115,4 +135,6 @@ def ask_json(task: str, prompt: str, validate, pause: float = 0, schema: dict | 
                 # The same question gets the same answer, so say what was wrong, and let the next try vary a little.
                 ask = f"{prompt}\nYour last answer was refused: {redact(e)[:160]}. Fix that and answer again."
                 time.sleep(2)
+    if spare:
+        return spare[:2]
     raise LLMError(redact("Every model failed. " + " | ".join(errors[-6:])))
