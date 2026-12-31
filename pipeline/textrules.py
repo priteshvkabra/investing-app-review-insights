@@ -37,6 +37,6 @@ def sentence(text: str) -> str:
 
 def uniform(text: str) -> str:
     """The same word for the same thing everywhere on the page. Only true synonyms are swapped, so the meaning stays."""
-    for a, b in ((r"\b(the|this) (?:mobile |trading )?application\b", r"\1 app"), (r"customers(?! (support|service|care))", "users"), (r"\bstoploss\b|\bstop-loss\b", "stop loss")):
+    for a, b in ((r"\b(the|this) (?:mobile |trading )?application\b", r"\1 app"), (r"\bcustomers(?! (support|service|care))", "users"), (r"\bstoploss\b|\bstop-loss\b", "stop loss")):
         text = re.sub(a, b, text, flags=re.I)
     return text[:1].upper() + text[1:]

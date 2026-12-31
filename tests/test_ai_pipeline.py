@@ -50,7 +50,7 @@ def env(tmp_path, monkeypatch):
     monkeypatch.setenv("GROQ_API_KEY", "test")
     for k in ("ALERT_EMAIL", "SMTP_USER", "BREVO_API_KEY"):
         monkeypatch.delenv(k, raising=False)
-    monkeypatch.setattr(run.brief, "make_pdf", lambda report, out, comp=None: out.write_bytes(b"%PDF-fake"))
+    monkeypatch.setattr(run.brief, "make_pdf", lambda report, out, better=None: out.write_bytes(b"%PDF-fake"))
     stores = {"groww": fake_store(), "kite": fake_store(skip_support=True)}
     monkeypatch.setattr(store, "load_all", lambda key: dict(stores[key]))
     monkeypatch.setattr(fetch, "fetch_since", lambda pid, since: [{"id": "x"}])
@@ -71,8 +71,8 @@ def test_full_run_for_all_apps(env):
         rep = json.loads((env / key / "latest.json").read_text())
         ai = rep["ai"]
         assert ai["status"] == "ok" and ai["coverage"]["labelled"] == ai["coverage"]["eligible"] > 0
-        assert len(ai["problems"]) >= 3 and all(p["quote"] and p["reviews"] == sum(p["weeks"]) for p in ai["problems"])
-        assert rep["window"] == {"start": "2026-12-13", "end": "2026-12-19"} and rep["verdict"].startswith(rep["app_name"])
+        assert len(ai["top_pains"]) >= 3 and all(p["quote"] and p["complaints"] == sum(p["weeks"]) for p in ai["top_pains"])
+        assert rep["window"] == {"start": "2026-12-13", "end": "2026-12-19"} and rep["headline"].startswith(rep["app_name"])
         assert sum(c["complaint_share"] for c in ai["categories"]) == pytest.approx(1, abs=0.02)
         assert (env / key / "brief.pdf").exists()
     assert "Stability" in (env / "groww" / "spotcheck.md").read_text()
@@ -81,7 +81,7 @@ def test_full_run_for_all_apps(env):
     groww = next(a for a in comp["apps"] if a["key"] == "groww")
     # Kite has no reviews about the refund ticket, so it clearly does better on payments.
     assert any(b["category"] == "payments" and b["rival"] == "Zerodha Kite" for b in groww["better"])
-    assert groww["top_problem"]["name"] and len({a["data_through"] for a in comp["apps"]}) == 1
+    assert len({a["data_through"] for a in comp["apps"]}) == 1
 
 
 def test_one_app_failing_keeps_its_last_report_and_runs_the_rest(env, monkeypatch):

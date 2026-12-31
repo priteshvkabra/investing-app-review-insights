@@ -12,13 +12,13 @@ Play Console already summarises an app's own English reviews over nine generic t
 
 ## What you get
 
-Each part of the page answers one question a product manager asks.
-
-- **Did we move?** Average stars by week for your app, with every rival on its own row. An arrow appears only when the change is bigger than chance.
-- **What is wrong?** The exact problems, such as "Users cannot add a brother or sister to the family account", not a broad topic. The top 3 show first and the rest open on tap. Each one shows how many reviews mentioned it in each of the last 4 weeks, how strong the signal is, a real quote and a possible fix.
-- **What is happening at rivals?** The top problem at each rival, and what users say when they name another app.
-- **How do we compare?** Each topic's share of complaints, reply rate and reply time, side by side.
-- **AI and new launches** (GR-1, Ask Angel, Fuzz and others), **a one-page PDF brief** for any app, and a **Share** button that only opens the visitor's own apps.
+- **What hurts most** (last 4 weeks): the exact problems, such as "Users cannot add a brother or sister to the family account", not a broad topic. The top 3 show first and the rest open on tap. Each one has its complaints in each of the 4 weeks, how strong the signal is, how many stars it costs the average rating, a word-for-word quote, the rival that does better on that topic, and a product idea.
+- **Unusual days**: days far from normal (weekdays against weekdays, weekends against weekends), at your app or a rival's, and what users complained about on them.
+- **How the five apps compare**: reviews, rating, replies to 1 and 2 star reviews, median reply time, and each topic's share of complaints.
+- **What users say about rivals**: reviews that name another app, with switching talk and real quotes.
+- **Rating by week**: your app's line, and every rival on its own row. An arrow appears only when the change is bigger than chance.
+- **AI and new launches** (GR-1, Ask Angel, Fuzz and others) and **product ideas**, each with the number of reviews behind it.
+- **A one-page PDF brief** for any app, and a **Share** button that only opens the visitor's own apps.
 
 ## How it works
 
@@ -26,9 +26,9 @@ Each part of the page answers one question a product manager asks.
 Every Monday morning IST, or Run workflow in GitHub Actions, for each app:
   1. Fetch new Play Store reviews          google-play-scraper
   2. Remove personal details               emails, phones, UPI, PAN, IDs; review IDs hashed
-  3. Compute every number in code          average stars, real changes, bad days, replies, campaigns
+  3. Compute every number in code          ratings, real changes, unusual days, replies, campaigns
   4. Label each review once                10 fixed topics + praise / complaint / mixed (AI)
-  5. Name the exact problems               AI names them topic by topic, sorts every unhappy review, then simplifies the wording
+  5. Name the exact problems               AI names them topic by topic, then sorts every unhappy review
   6. Count, sort and quote in code         reviews per week, signal strength, quotes checked word for word
 Then once: compare the apps, make the PDFs, email the weekly summary, publish to the site.
 ```
@@ -37,7 +37,7 @@ Then once: compare the apps, make the PDFs, email the weekly summary, publish to
 
 **What the AI reads.** Every 1 to 3 star review, every longer 4 and 5 star review (those often hide a complaint), and a small random sample of short happy ones. Topic shares are weighted, so the sample does not tilt them. Copied reviews count once, and an app with word-for-word copies in 3% or more of its longer reviews is flagged as a possible campaign.
 
-**What counts as real.** A change in average stars gets an arrow only at 95% confidence. A problem is growing when at least 5 reviews mention it this week, and that is clearly more than in each of the 3 weeks before. The page shows at most 10 problems for each app. A signal is strong when 20 or more reviews mention the problem in 4 weeks. It is fair for 10 to 19 reviews, and early for fewer than 10.
+**What counts as real.** A change in the rating gets an arrow only at 95% confidence. A problem is growing when at least 5 reviews mention it this week, and that is clearly more than in each of the 3 weeks before. The page shows at most 10 problems for each app. A signal is strong when 20 or more reviews mention the problem in 4 weeks. It is fair for 10 to 19 reviews, and early for fewer than 10.
 
 **Trust rules.** Numbers come only from code, and AI text with a digit in it is rejected. The summary sentence is written by code, so it cannot claim more than the numbers show. A quote that is not word for word in the reviews fails the run. Public quotes skip abuse and anything that looks like a name. Personal details are removed before any AI call.
 
@@ -51,9 +51,9 @@ Then once: compare the apps, make the PDFs, email the weekly summary, publish to
 
 - Reviews are fetched in English, which includes Hinglish typed in English letters. Reviews in Hindi script are missed.
 - The Play Store shows reviews about a day late, so each report ends at the last complete day.
-- Average stars covers written reviews only. The Play Store rating also counts people who tap stars without writing, so the two differ.
+- The rating counts written reviews only. The Play Store rating also counts people who give stars without writing, so the two differ.
 - Only reviews with three or more words are read for problems; every written review counts in the average.
-- A review campaign that never repeats a sentence is not flagged. Some of Dhan's reviews look like this, so read its average with care.
+- A review campaign that never repeats a sentence is not flagged. Some of Dhan's reviews look like this, so read its rating with care.
 - Rival comparisons use each app's share of its own complaints, so they compare focus, not volume.
 - Reviews that name a rival are few (a handful per rival per month), so treat them as quotes to read, not a trend.
 - Reply rates skip the last 3 days, since a review needs time to get a reply.

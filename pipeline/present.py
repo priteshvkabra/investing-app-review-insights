@@ -26,27 +26,13 @@ def topic_period(report) -> str:
     return f"{d(tw['start'])} to {d(tw['end'])}"
 
 
-def plural(n: int, word: str = "review") -> str:
-    return f"{n:,} {word}" if n == 1 else f"{n:,} {word}s"
-
-
-def mention(n: int) -> str:
-    return f"{plural(n)} {'mentions' if n == 1 else 'mention'} it"
-
-
 def stats_line(report) -> str:
     s = report["summary"]
-    return (f"{s['reviews']:,} people wrote a review this week. They gave {s['avg_rating']:.2f} stars on average, "
-            f"and {pct(s['one_star_share'])} of them gave 1 star.")
+    return f"{s['reviews']:,} reviews · average {s['avg_rating']:.2f} · {pct(s['one_star_share'])} 1-star"
 
 
-SIGNAL = {"strong": "This is a strong signal.", "medium": "This is a fair signal.", "early": "This is an early signal."}
-
-
-def problem_numbers(p) -> str:
-    now = "No review mentions it" if p["weeks"][3] == 0 else mention(p["weeks"][3])
-    before = sum(p["weeks"][:3])
-    return f"{now} this week, compared with {before if before else 'none'} in the 3 weeks before. {SIGNAL[p['signal']]}"
+def plural(n: int) -> str:
+    return "1 review" if n == 1 else f"{n:,} reviews"
 
 
 def join(items: list[str]) -> str:
@@ -61,27 +47,31 @@ def day_list(days: list[str]) -> str:
     return join([d(x) for x in days])
 
 
-def bad_days(b) -> str:
-    out = (f"Reviews were worse than usual on {day_list(b['days'])}. On {'that day' if len(b['days']) == 1 else 'those days'}, "
-           f"{pct(b['one_star_share'])} of reviews gave 1 star, and the usual share is {pct(b['usual_share'])}.")
-    if b["problems"]:
-        out += f" The most common {'complaint was' if len(b['problems']) == 1 else 'complaints were'} " + join([f"“{p['name']}” ({plural(p['reviews'])})" for p in b["problems"]]) + "."
-    return out.replace(".” (", "” (")
-
-
-def verdict(report) -> str:
+def headline(report) -> str:
     """The week in plain sentences, written by code, so it can never claim more than the numbers do."""
-    name, c = report["app_name"], report.get("change")
-    avg = report["summary"]["avg_rating"]
+    name, c, avg = report["app_name"], report.get("change"), report["summary"]["avg_rating"]
     if c and c["real"]:
-        out = f"{name}'s average {'rose' if c['delta'] > 0 else 'fell'} from {c['before']:.2f} to {c['now']:.2f} stars this week."
+        out = f"{name}'s average rating {'rose' if c['delta'] > 0 else 'fell'} from {c['before']:.2f} to {c['now']:.2f} this week."
     elif c:
-        out = f"{name}'s average stayed about the same this week, at {avg:.2f} stars."
+        out = f"{name}'s average rating stayed about the same this week, at {avg:.2f}."
     else:
-        out = f"{name}'s average this week was {avg:.2f} stars."
-    top = next(iter((report.get("ai") or {}).get("problems", [])), None)
-    if top and top["rising"] and top["weeks"][3] >= 5:       # three reviews are worth a card, not the headline
-        out += f" The complaint growing fastest is “{top['name']}” {mention(top['weeks'][3])} this week."
+        out = f"{name}'s average rating this week was {avg:.2f}."
+    top = next(iter((report.get("ai") or {}).get("top_pains", [])), None)
+    if top and top["growing"]:
+        now = top["weeks"][3]
+        out += f" The complaint growing fastest is “{top['name']}.” {plural(now)} {'mentions' if now == 1 else 'mention'} it this week."
+    return out
+
+
+def pain_numbers(p, better: list | None = None) -> str:
+    out = f"{p['complaints']} complaints · {pct(p['complaint_share'])} of all · {p['signal']} signal"
+    if (p.get("rating_drag") or 0) >= 0.01:
+        out += f" · costs {p['rating_drag']:.2f} stars"
+    rival = next((b for b in better or [] if b["category"] == p["topic"]), None)
+    if rival:
+        out += f" · {rival['rival_short']} {pct(rival['rival_share'])}"
+    elif p["happy_complaints"]:
+        out += f" · {p['happy_complaints']} from 4–5 star users"
     return out
 
 

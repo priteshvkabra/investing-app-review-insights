@@ -53,8 +53,8 @@ def test_dated_quotes_are_skipped():
 
 
 def test_quote_prefers_an_unhappy_review():
-    from pipeline.problems import quotes
+    from pipeline.problems import pick_quote
     base = {"at": "2026-12-22T06:00:00Z", "thumbs": 0}
     rows = [{**base, "id": "a", "stars": 5, "thumbs": 9, "text": "great app but the charts take very long to load"},
             {**base, "id": "b", "stars": 1, "text": "charts never load when the market is open"}]
-    assert quotes(rows, "2026-12-26")[0]["id"] == "b"
+    assert pick_quote(rows, "2026-12-26", set(), set())["text"] == rows[1]["text"]

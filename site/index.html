@@ -6,11 +6,11 @@
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#121318" media="(prefers-color-scheme: dark)">
   <title>Investing App Review Insights: what investing app users said this week</title>
-  <meta name="description" content="Every week, Play Store reviews of Groww, Angel One, Zerodha Kite, Upstox and Dhan turned into exact problems, real quotes and product ideas. Free and unofficial.">
+  <meta name="description" content="Every week, Play Store reviews of Groww, Angel One, Zerodha Kite, Upstox and Dhan turned into top pain points, real quotes and product ideas. Free and unofficial.">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Investing App Review Insights">
   <meta property="og:title" content="Investing App Review Insights: what investing app users said this week">
-  <meta property="og:description" content="Groww, Angel One, Zerodha Kite, Upstox and Dhan: exact problems, real quotes and product ideas from Play Store reviews. Updated every week.">
+  <meta property="og:description" content="Groww, Angel One, Zerodha Kite, Upstox and Dhan: top pain points, real quotes and product ideas from Play Store reviews. Updated every week.">
   <meta property="og:url" content="__SITE_URL__/">
   <meta property="og:image" content="__SITE_URL__/og.png">
   <meta property="og:image:width" content="1200">
@@ -71,55 +71,67 @@
           <button type="button" class="chip" id="share-copy">Copy link</button>
           <button type="button" class="chip" id="share-pdf" hidden>Share PDF</button>
         </div>
-        <p class="fine">Sharing opens your own apps. This website does not see or store anything you share.</p>
+        <p class="fine">Opens your own apps. This site doesn't see or store anything you share.</p>
       </div>
+    </section>
+
+    <section class="stats-wrap" id="stats-wrap" aria-label="This week in numbers">
+    <div class="stats" id="stats">
+      <div class="stat"><span class="stat-value sk"></span><span class="stat-label">Reviews</span><span class="stat-change">&nbsp;</span></div>
+      <div class="stat"><span class="stat-value sk"></span><span class="stat-label">Average rating</span><span class="stat-change">&nbsp;</span></div>
+      <div class="stat"><span class="stat-value sk"></span><span class="stat-label">1-star reviews</span><span class="stat-change">&nbsp;</span></div>
+      <div class="stat"><span class="stat-value sk"></span><span class="stat-label">4 or 5 stars</span><span class="stat-change">&nbsp;</span></div>
+    </div>
+    <p class="fine">Before means the weekly average of the 4 weeks before. The rating here counts written reviews only. The rating on the Play Store also counts people who give stars without writing, so the two differ.</p>
     </section>
 
     <p class="lead" id="lead"><span class="sk sk-line"></span><span class="sk sk-line short"></span></p>
 
-    <section class="block" id="trend-block">
-      <h2>Average stars by week</h2>
-      <p class="block-note">An arrow means the average has really changed since last week. “Steady” means the change is too small to matter.</p>
-      <div id="trend"><div class="card sk-card tall"></div></div>
-      <p class="bad-days" id="bad-days" hidden></p>
-      <p class="fine">This average counts written reviews only. The rating on the Play Store also counts people who give stars without writing anything, so the two numbers are different.</p>
+    <section class="block" id="pains-block">
+      <h2>What hurts most</h2>
+      <p class="block-note" id="pains-note">From the last 4 weeks of reviews. Complaints include the unhappy part of 4 and 5 star reviews.</p>
+      <div id="pains"><div class="card sk-card"></div><div class="card sk-card"></div><div class="card sk-card"></div></div>
     </section>
 
-    <section class="block" id="problems-block">
-      <h2>Problems to look at first</h2>
-      <p class="block-note" id="problems-note">The problems that are growing fastest come first. Each bar shows how many reviews mentioned the problem in one week, and the coloured bar is this week.</p>
-      <div id="problems"><div class="card sk-card"></div><div class="card sk-card"></div><div class="card sk-card"></div></div>
-    </section>
-
-    <section class="block" id="rival-problems-block">
-      <h2>The main problem at each rival</h2>
-      <p class="block-note">This is what users of the other apps complain about most right now.</p>
-      <div id="rival-problems"><div class="card sk-card"></div></div>
+    <section class="block" id="spike-block">
+      <h2>Unusual days</h2>
+      <div id="spike"><div class="card sk-card short"></div></div>
     </section>
 
     <section class="block" id="compare-block">
       <h2>How the five apps compare</h2>
-      <p class="block-note">This table shows what the users of each app complained about in the last 4 weeks. A stronger colour means a bigger share of the complaints.</p>
+      <p class="block-note">Each app's complaints over the last 4 weeks, split by topic. A lower share means fewer complaints about it.</p>
       <div id="compare"><div class="card sk-card tall"></div></div>
     </section>
 
     <section class="block" id="rivals-block">
-      <h2>What users say about other apps</h2>
-      <p class="block-note">Some users compare apps in their reviews. These are their own words from the last 4 weeks.</p>
+      <h2>What users say about rivals</h2>
+      <p class="block-note">Reviews from the last 4 weeks that name another app, in users' own words.</p>
       <div id="rivals"><div class="card sk-card short"></div></div>
+    </section>
+
+    <section class="block" id="trend-block">
+      <h2>Rating by week</h2>
+      <p class="block-note">Average star rating for each full week of reviews. An arrow means the rating has really changed since last week. Steady means the change is too small to matter.</p>
+      <div id="trend"></div>
     </section>
 
     <section class="block" id="launches-block">
       <h2>AI and new launches</h2>
-      <p class="block-note">This table shows how often users mentioned new features in the last 4 weeks, and whether they praised them or complained.</p>
+      <p class="block-note">How users react to recent launches. Small numbers mean few reviews mention them.</p>
       <div id="launches"><div class="card sk-card short"></div></div>
+    </section>
+
+    <section class="block" id="ideas-block">
+      <h2>Product ideas</h2>
+      <div id="ideas"><div class="card sk-card short"></div></div>
     </section>
   </main>
 
   <footer class="footer">
     <div class="footer-inner">
-      <p>This is an unofficial website built on public Play Store reviews. It is not linked to any of these companies.</p>
-      <p>Every number is calculated by code. Every quote is copied word for word. Personal details are removed before any AI reads a review.</p>
+      <p>Unofficial, built on public Play Store reviews. Not linked to any of these companies.</p>
+      <p>Every number is computed in code. Every quote is word for word. Personal details are removed before any AI sees a review.</p>
       <p>Built by Pritesh Vijay Kabra · <a href="https://github.com/priteshvkabra/investing-app-review-insights" target="_blank" rel="noopener">How it works</a></p>
     </div>
   </footer>

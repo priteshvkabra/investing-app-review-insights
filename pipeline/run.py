@@ -89,23 +89,21 @@ def add_ai(app: dict, report: dict, reviews: dict, stability: bool):
     labels, models = classify.label(app, rows)
     table = insights.category_table(rows, labels, weights)
 
-    counted, bad, more = problems.find(app, rows, labels, report)
-    models |= more
-    insights.verify_quotes([p["quote"]["text"] for p in counted if p["quote"]], reviews)
-
-    if bad:
-        bad["text"] = present.bad_days(bad)
+    pains, spike, ideas, more = problems.find(app, rows, labels, weights, report)
+    insights.verify_quotes([p["quote"]["text"] for p in pains if p["quote"]], reviews)
 
     ai = {
         "status": "ok",
-        "models": sorted(models),
+        "models": sorted(models | more),
         "coverage": {"labelled": sum(1 for r in rows if r["id"] in labels), "eligible": len(rows)},
         "sample": sample,
-        "problems": counted,
+        "other_share": next((c["complaint_share"] for c in table if c["key"] == "other"), None),
         "categories": table,
         "top_topics": insights.top_topics(table),
+        "top_pains": pains,
         "launches": insights.launch_table(rows, labels, app.get("launches", [])),
-        "bad_days": bad,
+        "spike": spike,
+        "ideas": ideas,
     }
     spot = insights.spot_check(app, rows, labels, report["data_through"], stability=stability)
     return ai, spot
@@ -132,7 +130,7 @@ def run_app(app_key: str, trigger: str, focus: str) -> dict:
         report["category_trend"] = category_trend(app_key, report)
     else:
         report["ai"] = {"status": "not_configured"}
-    report["verdict"] = present.verdict(report)
+    report["headline"] = present.headline(report)
 
     # Every check has passed, so the new report may replace the old one.
     save_json(folder / "latest.json", report)
@@ -177,7 +175,7 @@ def main():
         rep = load_json(app_dir(a["key"]) / "latest.json")
         if rep and rep.get("ai", {}).get("status") == "ok" and a["key"] in keys:
             try:
-                brief.make_pdf(rep, app_dir(a["key"]) / "brief.pdf", comp)
+                brief.make_pdf(rep, app_dir(a["key"]) / "brief.pdf", a["better"])
             except Exception as e:
                 problems.append(f"{a['name']} PDF: {redact(e)}")
 

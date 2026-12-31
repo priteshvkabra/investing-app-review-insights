@@ -42,6 +42,16 @@ def test_rival_mentions_ignore_own_name_and_spot_switching():
     assert all(x["rival"] != "dhan" for x in out)        # "dhanyavad" is thanks, not Dhan
 
 
+def test_rating_drag_points_at_the_topic_that_costs_stars():
+    rows, labels = [], {}
+    for i in range(40):
+        bad = i < 10
+        rows.append(rev(i, "x y z", 1 if bad else 5))
+        labels[str(i)] = {"category": "payments" if bad else "design"}
+    drag = signals.rating_drag(rows, labels, ["payments", "design", "kyc"])
+    assert drag["payments"] == 1.0 and drag["design"] < 0 and drag["kyc"] is None
+
+
 def test_reply_rate_skips_the_last_days_and_old_rows_without_data():
     end = "2026-12-18"
     rows = [rev(i, "bad", 1, "2026-12-05", replied=i % 2 == 0,

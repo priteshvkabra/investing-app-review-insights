@@ -1,7 +1,7 @@
 """Broad topics (for comparing apps), launches and the spot check. The exact problems are in problems.py."""
 import random
 
-from pipeline import classify
+from pipeline import classify, signals
 from pipeline.problems import COMPLAINT
 
 
@@ -10,9 +10,10 @@ from pipeline.problems import COMPLAINT
 def category_table(rows: list[dict], labels: dict, weights: dict) -> list[dict]:
     """Counts are the reviews actually read. In the shares, a sampled review stands for `weights[id]` reviews."""
     cats = classify.categories()["categories"]
+    drag = signals.rating_drag(rows, labels, [c["key"] for c in cats], weights)
     lab_rows = [(r, labels[r["id"]]) for r in rows if r["id"] in labels and classify.eligible(r)]
     weigh = lambda pairs: sum(weights[r["id"]] for r, _ in pairs)
-    everything = weigh([(r, l) for r, l in lab_rows if l["feeling"] in COMPLAINT]) or 1
+    all_complaints = weigh([(r, l) for r, l in lab_rows if l["feeling"] in COMPLAINT]) or 1
     out = []
     for c in cats:
         mine = [(r, l) for r, l in lab_rows if l["category"] == c["key"]]
@@ -22,7 +23,9 @@ def category_table(rows: list[dict], labels: dict, weights: dict) -> list[dict]:
             "mentions": len(mine),
             "complaints": len(comp),
             "praise": sum(1 for _, l in mine if l["feeling"] == "praise"),
-            "complaint_share": round(weigh(comp) / everything, 3),
+            "complaint_share": round(weigh(comp) / all_complaints, 3),
+            "happy_complaints": sum(1 for r, _ in comp if r["stars"] >= 4),
+            "rating_drag": drag[c["key"]],
         })
     return out
 

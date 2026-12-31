@@ -18,13 +18,14 @@ def build() -> dict:
             entry.update({
                 "data_through": rep["data_through"], "generated_at": rep["generated_at"],
                 "summary": rep["summary"], "baseline": rep["baseline"],
-                "weekly_trend": [{k: w[k] for k in ("week_ending", "avg_rating", "reviews")} for w in rep["weekly_trend"]],
+                "weekly_trend": [{"week_ending": w["week_ending"], "avg_rating": w["avg_rating"]} for w in rep["weekly_trend"]],
                 "change": rep.get("change"),
                 "unusual_days": [{"day": u["day"], "reasons": u["reasons"]} for u in rep["unusual_days"]],
                 "ai_ok": ai.get("status") == "ok" and ai["coverage"]["labelled"] >= MIN_LABELLED,
                 "shares": {c["key"]: c["complaint_share"] for c in ai.get("categories", [])},
-                "topics": ai.get("top_topics", []),
-                "top_problem": next(iter(ai.get("problems", [])), None),
+                "drag": {c["key"]: c.get("rating_drag") for c in ai.get("categories", [])},
+                "pains": ai.get("top_topics", []),
+                "other_share": ai.get("other_share"),
                 "topic_window": rep.get("topic_window"),
                 **{k: (rep.get("signals") or {}).get(k) for k in ("campaign", "replies", "rivals")},
             })
@@ -35,11 +36,11 @@ def build() -> dict:
 
 
 def better_rivals(app: dict, apps: list[dict]) -> list[dict]:
-    """For each topic the app's users complain about most, the rival with a clearly lower share of complaints there."""
+    """For each of the app's top pain points, the rival with a clearly lower share of complaints there."""
     if not app.get("ai_ok"):
         return []
     out = []
-    for key in app["topics"]:
+    for key in app["pains"]:
         mine = app["shares"].get(key)
         rivals = [(r["shares"][key], r) for r in apps
                   if r["key"] != app["key"] and r.get("ai_ok") and key in r["shares"]]

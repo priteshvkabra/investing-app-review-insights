@@ -2,7 +2,7 @@ import json
 
 import pytest
 
-from pipeline import grade, llm, present, problems, textrules
+from pipeline import grade, llm, present, problems
 
 APP = {"name": "Groww", "launches": []}
 
@@ -16,31 +16,47 @@ def test_weeks_are_counted_from_the_last_day():
     assert problems.weekly_counts(rows, "2026-12-26") == [1, 0, 1, 2]
 
 
-def test_rising_problems_come_first_then_the_biggest():
-    def p(name, weeks):
-        days = ["2026-12-02", "2026-12-09", "2026-12-16", "2026-12-23"]
-        return {"name": name, "idea": "Fix it.",
-                "reviews": [rev(f"{name}{d}{i}", d) for d, n in zip(days, weeks) for i in range(n)]}
-    out = problems.tally([p("Charges", [9, 11, 6, 11]), p("Small", [1, 0, 1, 2]), p("Exit button", [0, 0, 1, 6]),
-                          p("Tablets", [5, 7, 7, 5]), p("Rare", [0, 0, 0, 2])], "2026-12-26")
+def problem(name, weeks):
+    days = ["2026-12-02", "2026-12-09", "2026-12-16", "2026-12-23"]
+    return {"name": name, "idea": f"Fix {name}.", "reviews": [rev(f"{name}{d}{i}", d) for d, n in zip(days, weeks) for i in range(n)]}
+
+
+def tallied(found, weights=None):
+    rows = list({r["id"]: r for p in found for r in p["reviews"]}.values())
+    labels = {r["id"]: {"category": "orders", "feeling": "complaint"} for r in rows}
+    return problems.tally(found, rows, labels, weights or {}, "2026-12-26")
+
+
+def test_growing_problems_come_first_then_the_biggest():
+    out = tallied([problem("Charges", [9, 11, 6, 11]), problem("Small", [1, 0, 1, 2]), problem("Exit button", [0, 0, 1, 6]),
+                   problem("Tablets", [5, 7, 7, 5]), problem("Rare", [0, 0, 0, 2])])
     assert [x["name"] for x in out] == ["Exit button", "Charges", "Tablets", "Small"]      # "Rare" is under 3 reviews
-    assert [x["signal"] for x in out] == ["early", "strong", "strong", "early"] and out[0]["rising"]
+    assert [x["signal"] for x in out] == ["early", "strong", "strong", "early"] and out[0]["growing"]
+    assert sum(x["complaint_share"] for x in out) == pytest.approx(72 / 74, abs=0.01)        # the two "Rare" reviews are complaints too
 
 
 def test_growing_means_above_every_week_before():
-    assert problems.rising([0, 0, 1, 6]) and not problems.rising([0, 0, 0, 4])       # four reviews are too few
-    assert not problems.rising([8, 3, 2, 7])                                          # it was higher three weeks ago
+    assert problems.growing([0, 0, 1, 6]) and not problems.growing([0, 0, 0, 4])       # four reviews are too few
+    assert not problems.growing([8, 3, 2, 7])                                           # it was higher three weeks ago
 
 
 def test_the_page_never_shows_more_than_ten():
-    many = [{"name": f"Problem {i}", "idea": "x", "reviews": [rev(f"{i}-{k}", "2026-12-22") for k in range(3)]} for i in range(25)]
-    assert len(problems.tally(many, "2026-12-26")) == problems.SHOWN == 10
+    assert len(tallied([problem(f"Problem {i}", [0, 0, 0, 3]) for i in range(25)])) == problems.SHOWN == 10
 
 
-def test_quotes_prefer_this_week_and_skip_names():
-    rows = [rev(1, "2026-12-02", "old complaint about the exit button here", thumbs=50), rev(2, "2026-12-22"),
-            rev(3, "2026-12-23", "Ravi Kumar from support never called me back")]
-    assert [r["id"] for r in problems.quotes(rows, "2026-12-26")] == ["2", "1"]
+def test_quotes_prefer_this_week_skip_names_and_never_repeat():
+    text = "the exit button vanished right after my order today morning".replace("today ", "")
+    rows = [rev(1, "2026-12-02", "an old complaint about the exit button right here", thumbs=50), rev(2, "2026-12-22", text),
+            rev(3, "2026-12-23", "Ravi Kumar from support never called me back about it")]
+    used = set()
+    assert problems.pick_quote(rows, "2026-12-26", set(), used)["text"] == text
+    assert problems.pick_quote(rows, "2026-12-26", set(), used)["text"].startswith("an old")
+    assert problems.pick_quote(rows, "2026-12-26", set(), used) is None
+
+
+def test_ideas_carry_the_number_behind_them():
+    out = problems.ideas(tallied([problem("Charges are high", [9, 11, 6, 11]), problem("Exit button fails", [0, 0, 1, 6])]))
+    assert out[0] == {"title": "Fix Charges are high", "why": "37 reviews in the last 4 weeks say: “Charges are high.”"}
 
 
 def ask(monkeypatch, *answers):
@@ -90,22 +106,15 @@ def test_bad_ai_answers_are_refused():
             check({"sorted": bad})
 
 
-def test_verdict_claims_only_what_the_numbers_show():
+def test_headline_claims_only_what_the_numbers_show():
     base = {"app_name": "Groww", "summary": {"avg_rating": 4.28},
             "change": {"before": 4.46, "now": 4.28, "delta": -0.18, "real": True}}
-    top = {"name": "Trades do not appear on the screen.", "weeks": [0, 0, 1, 6], "rising": True}
-    assert present.verdict({**base, "ai": {"problems": [top]}}) == (
-        "Groww's average fell from 4.46 to 4.28 stars this week. "
+    top = {"name": "Trades do not appear on the screen", "weeks": [0, 0, 1, 6], "growing": True}
+    assert present.headline({**base, "ai": {"top_pains": [top]}}) == (
+        "Groww's average rating fell from 4.46 to 4.28 this week. "
         "The complaint growing fastest is “Trades do not appear on the screen.” 6 reviews mention it this week.")
-    calm = {**base, "change": {**base["change"], "real": False}, "ai": {"problems": [{**top, "rising": False}]}}
-    assert present.verdict(calm) == "Groww's average stayed about the same this week, at 4.28 stars."
-
-
-def test_problem_numbers_read_as_sentences():
-    p = {"weeks": [2, 1, 3, 5], "signal": "medium"}
-    assert present.problem_numbers(p) == "5 reviews mention it this week, compared with 6 in the 3 weeks before. This is a fair signal."
-    assert present.problem_numbers({"weeks": [0, 0, 3, 1], "signal": "early"}).startswith("1 review mentions it this week")
-    assert present.problem_numbers({"weeks": [0, 0, 3, 0], "signal": "early"}).startswith("No review mentions it this week")
+    calm = {**base, "change": {**base["change"], "real": False}, "ai": {"top_pains": [{**top, "growing": False}]}}
+    assert present.headline(calm) == "Groww's average rating stayed about the same this week, at 4.28."
 
 
 def test_grade_counts_shared_reviews():
@@ -118,37 +127,18 @@ def test_grade_counts_shared_reviews():
     assert [r["both"] for r in merged] == [2, 0]                    # joining two problems is not rewarded
 
 
-def test_bad_days_count_problems_on_those_days_only():
+def test_unusual_days_count_only_what_was_said_on_them():
     day = {"reviews": 100, "stars": {"1": 17}, "reasons": ["1-star share 17% vs usual 9%"]}
     report = {"baseline": {"one_star_share": 0.09}, "unusual_days": [
         {**day, "day": "2026-12-22"}, {**day, "day": "2026-12-23"}, {**day, "day": "2026-12-24"},
         {**day, "day": "2026-12-26", "reasons": ["586 reviews vs usual 123"]}]}
-    found = [{"name": "The exit button fails.", "rows": [rev(i, "2026-12-22") for i in range(4)] + [rev(9, "2026-12-26")]},
-             {"name": "Rare", "rows": [rev(20, "2026-12-23")]}]
-    b = problems.bad_days(report, found)
-    assert present.bad_days(b) == (
-        "Reviews were worse than usual on 22 to 24 Dec. On those days, 17% of reviews gave 1 star, and the usual share is 9%. "
-        "The most common complaint was “The exit button fails” (4 reviews).")
-    assert problems.bad_days({**report, "unusual_days": report["unusual_days"][3:]}, found) is None
+    found = [{"name": "The exit button fails", "reviews": [rev(i, "2026-12-22") for i in range(4)] + [rev(9, "2026-12-26")]},
+             {"name": "Rare", "reviews": [rev(20, "2026-12-23")]}]
+    u = problems.unusual(report, found)
+    assert u["label"] == "22 to 24 Dec" and u["reasons"] == ["17% of reviews gave 1 star. The usual share is 9%."]
+    assert u["summary"] == "The most common complaints were “The exit button fails” (4 reviews)."
+    assert problems.unusual({**report, "unusual_days": report["unusual_days"][3:]}, found) is None
     assert present.day_list(["2026-12-03", "2026-12-09"]) == "3 Dec and 9 Dec"
-
-
-def test_a_quote_is_never_shown_twice():
-    shared = rev(1, "2026-12-22", "the app hangs and the charges are far too high", thumbs=9)
-    others = [rev(i, "2026-12-22", f"number {i} of many different complaints about this app") for i in range(2, 8)]
-    t = problems.tally([{"name": "Hangs", "idea": "x", "reviews": [shared] + others[:3]},
-                        {"name": "Charges", "idea": "x", "reviews": [shared] + others[3:]}], "2026-12-26")
-    out = problems.public(t, {"p1": 0, "p2": 0})
-    assert out[0]["quote"]["text"] == shared["text"] != out[1]["quote"]["text"] and "rows" not in out[0]
-    assert problems.public(t, {"p1": 2})[0]["quote"]["text"] == t[0]["choices"][2]["text"]      # the AI's choice, word for word
-
-def test_a_refused_answer_is_explained_on_the_next_try(monkeypatch):
-    asked, bad = [], {"problems": [{**NAMED["problems"][0], "name": "It failed 20 times."}]}
-    answers = [bad, NAMED]
-    monkeypatch.setattr(llm, "CALLERS", {"gemini": lambda m, p: asked.append(p) or json.dumps(answers.pop(0))})
-    monkeypatch.setattr(llm.time, "sleep", lambda s: None)
-    obj, _ = llm.ask_json("problems", "List them.", problems._validate_names([]))
-    assert obj == NAMED and "refused" not in asked[0] and "contains a number" in asked[1]
 
 
 def test_a_topic_with_many_complaints_cannot_be_skipped(monkeypatch):
@@ -183,34 +173,10 @@ def test_a_failed_second_look_does_not_stop_the_report(monkeypatch):
     assert [len(p["reviews"]) for p in found] == [3]
 
 
-def test_plain_wording_changes_words_but_never_counts(monkeypatch):
-    p = {"name": "Users experience extremely long waiting times.", "idea": "Add a queue indicator.", "weeks": [0, 1, 1, 5], "choices": []}
-    good = {"name": "Users wait too long for support chat", "idea": "Show the waiting time", "quote": 1}
-    ask(monkeypatch, {"plain": {"p1": {**good, "name": "Customers wait too long"}}}, {"plain": {"p1": good}},   # "customers" is refused
-        {"same": {"p1 name": True, "p1 idea": True}})
-    picked, _ = problems.reword(APP, [p])
-    assert p["name"] == "Users wait too long for support chat." and p["weeks"] == [0, 1, 1, 5] and picked == {"p1": 1}
-    monkeypatch.setattr(llm, "CALLERS", {"gemini": lambda m, q: "busy", "groq": lambda m, q: "busy"})
-    assert problems.reword(APP, [p]) == ({}, set()) and p["name"].startswith("Users wait")
-
-
-def test_simpler_words_never_change_the_meaning(monkeypatch):
-    first = "Users cannot select sibling relationships when adding family members."
-    p = {"name": first, "idea": "Restore sibling options.", "weeks": [5, 3, 2, 1], "choices": []}
-    vague = {"plain": {"p1": {"name": "Users cannot switch between accounts", "idea": "Let users add a brother or sister", "quote": -1}}}
-    ask(monkeypatch, vague, {"same": {"p1 name": False, "p1 idea": True}})
-    problems.reword(APP, [p])
-    assert p["name"] == first and p["idea"] == "Let users add a brother or sister."
-    p["idea"], answers = "Restore sibling options.", [vague]                      # and when the check itself cannot run
-
-    def reply(model, prompt):
-        if answers:
-            return json.dumps(answers.pop(0))
-        raise RuntimeError("busy")
-    monkeypatch.setattr(llm, "CALLERS", {"gemini": reply, "groq": reply})
-    problems.reword(APP, [p])
-    assert p["name"] == first and p["idea"] == "Restore sibling options."
-    assert textrules.uniform("The application fails.") == "The app fails."
-    assert textrules.uniform("IPO application payments fail.") == "IPO application payments fail."        # not a synonym here
-    assert textrules.uniform("The mobile application is slow.") == "The app is slow."
-    assert textrules.uniform("Customer support is slow.") == "Customer support is slow."
+def test_wording_is_refused_twice_but_a_right_answer_is_never_thrown_away():
+    check = problems._validate_names(["Groww"])
+    clumsy = {"problems": [{**NAMED["problems"][0], "name": "Users experience extremely long waiting times."}]}
+    for _ in range(2):
+        with pytest.raises(ValueError, match="plainer"):
+            check(clumsy)
+    check(clumsy)

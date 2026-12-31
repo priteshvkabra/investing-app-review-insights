@@ -79,7 +79,7 @@ def unusual_days(window_rows, baseline_rows) -> list[dict]:
         if s["one_star_share"] >= s_mean + max(2 * s_sd, 0.05):
             reasons.append(f"1-star share {s['one_star_share']:.0%} vs usual {s_mean:.0%}")
         if s["avg_rating"] <= r_mean - max(2 * r_sd, 0.15):
-            reasons.append(f"average stars {s['avg_rating']:.2f} vs usual {r_mean:.2f}")
+            reasons.append(f"average rating {s['avg_rating']:.2f} vs usual {r_mean:.2f}")
         if s["reviews"] >= n_mean + max(3 * n_sd, 30):
             reasons.append(f"{s['reviews']} reviews vs usual {n_mean:.0f}")
         if reasons:

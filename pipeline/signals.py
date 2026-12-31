@@ -1,4 +1,4 @@
-"""Signals computed in code only, no AI: campaigns, duplicates,
+"""Signals computed in code only, no AI: campaigns, duplicates, rating drag,
 rival mentions and how fast each company replies to bad reviews."""
 import hashlib
 import re
@@ -66,6 +66,26 @@ def safe_quote(text: str) -> bool:
         return False
     # Two capitalised words in a row, neither of them a common word, looks like a name ("Ravi Kumar").
     return not any(a.lower() not in _COMMON and b.lower() not in _COMMON for a, b in _PAIR.findall(text))
+
+
+def _mean(rows: list[dict], weights: dict) -> float:
+    return sum(r["stars"] * weights.get(r["id"], 1) for r in rows) / sum(weights.get(r["id"], 1) for r in rows)
+
+
+def star_cost(mine: list[dict], rest: list[dict], weights: dict) -> float | None:
+    """(Share of reviews in `mine`) x (average of the rest - average of `mine`), with sampled reviews weighted back."""
+    if len(mine) < 5 or not rest:
+        return None
+    a, b = (sum(weights.get(r["id"], 1) for r in part) for part in (mine, rest))
+    return round(a / (a + b) * (_mean(rest, weights) - _mean(mine, weights)), 3)
+
+
+def rating_drag(rows: list[dict], labels: dict, keys: list[str], weights: dict | None = None) -> dict:
+    """How many stars each topic costs: (its share of reviews) x (other reviews' average - its average).
+    0.10 means the app's average would be about 0.10 higher if that topic's reviews scored like the rest."""
+    lab = [(r, labels[r["id"]]) for r in rows if r["id"] in labels]
+    return {key: star_cost([r for r, l in lab if l["category"] == key], [r for r, l in lab if l["category"] != key], weights or {})
+            for key in keys}
 
 
 def _alias_pattern(aliases: list[str]) -> re.Pattern:
