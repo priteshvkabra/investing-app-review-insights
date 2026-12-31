@@ -15,7 +15,7 @@ Play Console already summarises an app's own English reviews over nine generic t
 Each part of the page answers one question a product manager asks.
 
 - **Did we move?** Average stars by week for your app, with every rival on its own row. An arrow appears only when the change is bigger than chance.
-- **What is wrong?** The exact problems, such as "Brother and sister option removed", not a broad topic. The top 3 show first and the rest open on tap. Each has its reviews per week for 4 weeks, a signal strength, a word-for-word quote and an idea.
+- **What is wrong?** The exact problems, such as "Users cannot add a brother or sister to the family account", not a broad topic. The top 3 show first and the rest open on tap. Each one shows how many reviews mentioned it in each of the last 4 weeks, how strong the signal is, a real quote and a possible fix.
 - **What is happening at rivals?** The top problem at each rival, and what users say when they name another app.
 - **How do we compare?** Each topic's share of complaints, reply rate and reply time, side by side.
 - **AI and new launches** (GR-1, Ask Angel, Fuzz and others), **a one-page PDF brief** for any app, and a **Share** button that only opens the visitor's own apps.
@@ -28,7 +28,7 @@ Every Monday morning IST, or Run workflow in GitHub Actions, for each app:
   2. Remove personal details               emails, phones, UPI, PAN, IDs; review IDs hashed
   3. Compute every number in code          average stars, real changes, bad days, replies, campaigns
   4. Label each review once                10 fixed topics + praise / complaint / mixed (AI)
-  5. Name the exact problems               AI names them topic by topic, then sorts every unhappy review
+  5. Name the exact problems               AI names them topic by topic, sorts every unhappy review, then simplifies the wording
   6. Count, sort and quote in code         reviews per week, signal strength, quotes checked word for word
 Then once: compare the apps, make the PDFs, email the weekly summary, publish to the site.
 ```
@@ -37,13 +37,13 @@ Then once: compare the apps, make the PDFs, email the weekly summary, publish to
 
 **What the AI reads.** Every 1 to 3 star review, every longer 4 and 5 star review (those often hide a complaint), and a small random sample of short happy ones. Topic shares are weighted, so the sample does not tilt them. Copied reviews count once, and an app with word-for-word copies in 3% or more of its longer reviews is flagged as a possible campaign.
 
-**What counts as real.** A change in average stars gets an arrow only at 95% confidence. A problem is rising when this week is clearly above its usual week. Strong signal is 20 or more reviews in 4 weeks, medium is 10 to 19, early is under 10.
+**What counts as real.** A change in average stars gets an arrow only at 95% confidence. A problem is rising when this week is clearly above its usual week. A signal is strong when 20 or more reviews mention the problem in 4 weeks. It is fair for 10 to 19 reviews, and early for fewer than 10.
 
 **Trust rules.** Numbers come only from code, and AI text with a digit in it is rejected. The summary sentence is written by code, so it cannot claim more than the numbers show. A quote that is not word for word in the reviews fails the run. Public quotes skip abuse and anything that looks like a name. Personal details are removed before any AI call.
 
-**Checking the AI.** `tests/gold/problems.json` holds reviews sorted by hand for all five apps. Run the workflow with **grade** ticked to have the AI sort them again; the result goes to `data/grade.md`. The target is 80% or better.
+**Checking the AI.** `tests/gold/problems.json` holds reviews sorted by hand for all five apps. Run the workflow with **grade** ticked to have the AI sort them again without seeing the answers. The result goes to `data/grade.md`. On 31 Dec 2026 the AI found 83% of the hand-sorted reviews, and 82% of its picks matched. Results move by a few points between runs. The key was completed after reading where the AI disagreed, so treat these numbers as a guide and not as proof.
 
-**Failure rules.** Each AI model is retried, then the next one takes over. If an app still fails, its last good report stays up, the site says so, the other apps still update, and you get an email.
+**Failure rules.** Each AI model is retried, then the next one takes over. If an app still fails, its last good report stays up, the site says so, the other apps still update, and you get an email. If the AI places almost no reviews under any problem, code treats that answer as a mistake and does not publish it.
 
 **Cost: ₹0.** A public repo on standard GitHub runners, Vercel Hobby, and free Groq and Gemini tiers.
 
@@ -53,7 +53,7 @@ Then once: compare the apps, make the PDFs, email the weekly summary, publish to
 - The Play Store shows reviews about a day late, so each report ends at the last complete day.
 - Average stars covers written reviews only. The Play Store rating also counts people who tap stars without writing, so the two differ.
 - Only reviews with three or more words are read for problems; every written review counts in the average.
-- A campaign that never repeats a sentence is not flagged.
+- A review campaign that never repeats a sentence is not flagged. Some of Dhan's reviews look like this, so read its average with care.
 - Rival comparisons use each app's share of its own complaints, so they compare focus, not volume.
 - Reviews that name a rival are few (a handful per rival per month), so treat them as quotes to read, not a trend.
 - Reply rates skip the last 3 days, since a review needs time to get a reply.
