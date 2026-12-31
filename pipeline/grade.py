@@ -3,8 +3,8 @@
 python -m pipeline.grade      writes data/grade.md, and every pick to data/grade.json so it can be read and checked
 
 The AI gets exactly what it gets in a real run: every unhappy review of those 4 weeks, vague ones
-included, and no hint of the answers. Each hand-sorted problem is paired with one AI problem, then this
-reports:
+included, and no hint of the answers. Each AI problem is matched to the hand-sorted problem it is
+closest to, then this reports:
 - found: how many of the hand-picked reviews the AI also put there
 - right: how many of the AI's reviews were hand-picked too
 """
@@ -17,20 +17,19 @@ from pipeline.paths import DATA, ROOT, app_config, load_json, save_json
 
 
 def score(gold: list[dict], found: list[dict]) -> list[dict]:
-    """Both lists look like [{name, reviews: [id, ...]}]. Pairs them one to one, biggest overlap first,
-    so an AI problem that swallows two real ones only gets credit for one of them."""
-    pairs = sorted(((len(set(g["reviews"]) & set(f["reviews"])), i, j) for i, g in enumerate(gold)
-                    for j, f in enumerate(found)), key=lambda x: (-x[0], x[1], x[2]))
-    match, taken = {}, set()
-    for both, i, j in pairs:
-        if both and i not in match and j not in taken:
-            match[i] = (both, j)
-            taken.add(j)
+    """Both lists look like [{name, reviews: [id, ...]}]. Each AI problem belongs to the one hand-sorted problem
+    it shares most reviews with. So a finer split still counts, but joining two problems only gets credit for one."""
+    mine = {}
+    for f in found:
+        shared = [len(set(g["reviews"]) & set(f["reviews"])) for g in gold]
+        if shared and max(shared):
+            mine.setdefault(shared.index(max(shared)), []).append(f)
     out = []
     for i, g in enumerate(gold):
-        both, j = match.get(i, (0, None))
-        out.append({"name": g["name"], "ai_name": found[j]["name"] if both else "not found",
-                    "hand": len(set(g["reviews"])), "ai": len(set(found[j]["reviews"])) if both else 0, "both": both})
+        parts = mine.get(i, [])
+        picks = set().union(*(f["reviews"] for f in parts)) if parts else set()
+        out.append({"name": g["name"], "ai_name": "; ".join(f["name"] for f in parts) or "not found",
+                    "hand": len(set(g["reviews"])), "ai": len(picks), "both": len(picks & set(g["reviews"]))})
     return out
 
 
@@ -44,11 +43,10 @@ def main() -> int:
         rows, _, _ = run.topic_rows({"topic_window": window}, reviews)
         labels, _ = classify.label(app, rows)
         found, _ = problems.find(app, rows, labels)
-        picks[key] = [{"name": p["name"], "covers": p["covers"], "reviews": [r["id"] for r in p["reviews"]],
-                       "dropped": [r["id"] for r in p["dropped"]]} for p in found]
+        picks[key] = [{"name": p["name"], "covers": p["covers"], "reviews": [r["id"] for r in p["reviews"]]} for p in found]
         rows = score(answer, [{"name": p["name"], "reviews": [r["id"] for r in p["reviews"]]} for p in found])
         tables += [f"## {app['name']}", "", "| By hand | By AI | Hand | AI | Both |", "|---|---|---|---|---|"]
-        matched = {r["ai_name"] for r in rows}
+        matched = "; ".join(r["ai_name"] for r in rows).split("; ")
         extra = [f"{p['name']} ({len(p['reviews'])})" for p in found if p["name"] not in matched]
         tables += [f"| {r['name']} | {r['ai_name']} | {r['hand']} | {r['ai']} | {r['both']} |" for r in rows] + [""]
         tables += ["Also found by the AI: " + "; ".join(extra) + ".", ""] if extra else []

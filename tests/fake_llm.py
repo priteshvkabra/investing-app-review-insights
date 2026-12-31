@@ -18,8 +18,6 @@ def fake_call(model, prompt):
             topic = "gr-1" if cat == "launches" else f"{cat} issue"
             out.append({"id": rid, "category": cat, "feeling": feel, "topic": topic})
         return json.dumps({"labels": out})
-    if '"wrong"' in prompt:            # the second pass: every match is right
-        return json.dumps({"wrong": {k: [] for k in re.findall(r'^Problem "(p\d+)"', prompt, flags=re.M)}})
     if '"sorted"' in prompt:
         menu = dict(re.findall(r"^(p\d+): Trouble with (\w+)\.", prompt, flags=re.M))
         reviews = re.findall(r"^(r\d+) \(\d stars\): (.*)$", prompt, flags=re.M)

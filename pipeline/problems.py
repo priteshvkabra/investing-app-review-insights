@@ -1,12 +1,12 @@
 """Stage 3: find the exact problems, such as "Brother and sister option removed".
 
 Broad topics ("Features and design: 53 complaints") do not tell a product team what to fix.
-AI does three small jobs, because one big job made it merge different problems and skip small ones:
+AI does two small jobs, because one big job made it merge different problems and skip small ones:
   1. read all unhappy reviews, topic by topic, and name the problems, with one suggested fix each;
      code refuses an answer that leaves out a topic with several complaints
-  2. go through the reviews in small batches and say which problems each one describes;
-     reviews that fit nowhere go through 1 and 2 once more, so a missed problem still gets a name
-  3. re-read every match and drop the wrong ones
+  2. go through the reviews in small batches and say which problems each one describes
+Reviews that fit nowhere go through both once more, so a missed problem still gets a name.
+There is no "find the mistakes" pass: tested on hand-sorted reviews, it removed twice as many right matches as wrong ones.
 Code does: every count, the order, the signal strength, and picking the quote.
 """
 import re
@@ -20,12 +20,13 @@ COMPLAINT = {"complaint", "mixed"}
 MIN_REVIEWS = 3       # fewer than this in 4 weeks is one person's bad day, not a problem to report
 MAX_PROBLEMS = 16
 MUST_NAME = 5        # a topic with this many complaints must get at least one problem
-BATCH = 50           # reviews sorted per call
+BATCH = 30           # reviews sorted per call
+LEAST_PLACED = 0.2   # if fewer unhappy reviews than this fit any problem, the AI misread the task
 PAUSE = 7            # seconds between calls, to stay under the free requests-per-minute limits
 STRONG, MEDIUM = 20, 10
 
 
-# ---------- AI: name, sort, check ----------
+# ---------- AI: name, then sort ----------
 
 def _listing(rows, ids) -> str:
     return "\n".join(f"{i} ({r['stars']} stars): {' '.join(r['text'].split())[:240]}" for i, r in zip(ids, rows))
@@ -57,6 +58,8 @@ Below are its unhappy Play Store reviews from the last 4 weeks, grouped by topic
 - A bad name is a broad topic or a feeling, such as "Features and design", "Bad experience" or "App issues".
 - Different fix means different problem. If two complaints would need different fixes or go to different teams, list them
   separately. Never join two problems with "and" to save space.
+- One fix means one problem. Do not split a fault by how strongly, where or how often it is felt: "High brokerage" and "High
+  delivery charges" are one problem.
 - If something was removed, broke suddenly or changed in an update, give it its own problem.
 {needed}- Include small problems too: anything at least {MIN_REVIEWS} different reviews describe. List at most {MAX_PROBLEMS}.
 - "topic": the topic it belongs to, copied from the headings.
@@ -92,20 +95,6 @@ Reviews:
 """
 
 
-def check_prompt(app: dict, found: list[dict], by_id: dict) -> str:
-    blocks = "\n\n".join(f'Problem "p{n}": {p["name"]}\n{_listing([by_id[i] for i in p["reviews"]], p["reviews"])}'
-                         for n, p in enumerate(found, 1))
-    return f"""Check this sorting of {app['name']} Play Store reviews. Each problem is followed by the reviews placed under it.
-For each problem, list the ids of reviews that do NOT say this goes wrong. A review that only names the same area, is only
-angry, or describes a different fault is wrong. Short but clear reviews are right. Use an empty list if all are right.
-
-{blocks}
-
-Return only JSON with one entry for every problem:
-{{"wrong": {{"p1": [], "p2": ["r7"]}}}}
-"""
-
-
 def _validate_names(allowed: list[str], must: list[str] = (), known: list[dict] = ()):
     def validate(obj):
         got = obj.get("problems")
@@ -136,17 +125,6 @@ def _validate_sorted(ids: list[str], count: int):
         for i, ps in got.items():
             if not isinstance(ps, list) or not set(ps) <= known:
                 raise ValueError(f"{i} lists an unknown problem")
-    return validate
-
-
-def _validate_check(found: list[dict]):
-    def validate(obj):
-        wrong = obj.get("wrong")
-        if not isinstance(wrong, dict) or set(wrong) != {f"p{n}" for n in range(1, len(found) + 1)}:
-            raise ValueError("need one entry for every problem")
-        for n, p in enumerate(found, 1):
-            if not isinstance(wrong[f"p{n}"], list) or not set(wrong[f"p{n}"]) <= set(p["reviews"]):
-                raise ValueError(f"p{n} lists reviews that were not under it")
     return validate
 
 
@@ -190,15 +168,11 @@ def group(app: dict, rows: list[dict], labels: dict) -> tuple[list[dict], set]:
         found += new
         placed = {x for p in found for x in p["reviews"]}
         left = [x for x in ids if x not in placed]
-    found = [p for p in found if len(p["reviews"]) >= MIN_REVIEWS]
-    if not found:
-        return [], models
-    obj, model = llm.ask_json("check", check_prompt(app, found, by_id), _validate_check(found), pause=PAUSE)
-    for n, p in enumerate(found, 1):
-        wrong = set(obj["wrong"][f"p{n}"])
-        p["dropped"] = [by_id[x] for x in p["reviews"] if x in wrong]
-        p["reviews"] = [by_id[x] for x in p["reviews"] if x not in wrong]
-    return found, models | {model}
+    if len(rows) >= 30 and len(ids) - len(left) < LEAST_PLACED * len(ids):
+        raise llm.LLMError(f"Only {len(ids) - len(left)} of {len(ids)} unhappy reviews were placed under a problem")
+    for p in found:
+        p["reviews"] = [by_id[x] for x in p["reviews"]]
+    return [p for p in found if len(p["reviews"]) >= MIN_REVIEWS], models
 
 
 # ---------- code: count, order, quote ----------

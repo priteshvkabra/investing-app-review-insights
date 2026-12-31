@@ -47,11 +47,10 @@ def labelled(rows, category="orders"):
 NAMED = {"problems": [{"topic": "orders", "name": "Exit button fails", "covers": "Cannot leave a trade.", "idea": "Keep it working."}]}
 
 
-def test_reviews_are_sorted_in_batches_then_checked(monkeypatch):
+def test_reviews_are_sorted_in_batches(monkeypatch):
     rows = [rev(i, "2026-12-22") for i in range(5)]
     monkeypatch.setattr(problems, "BATCH", 3)
-    ask(monkeypatch, NAMED, {"sorted": {"r1": ["p1"], "r2": ["p1", "p1"], "r3": []}}, {"sorted": {"r4": ["p1"], "r5": ["p1"]}},
-        {"wrong": {"p1": ["r5"]}})
+    ask(monkeypatch, NAMED, {"sorted": {"r1": ["p1"], "r2": ["p1", "p1"], "r3": []}}, {"sorted": {"r4": ["p1"], "r5": []}})
     found, _ = problems.group(APP, rows, labelled(rows))
     assert [r["id"] for r in found[0]["reviews"]] == ["0", "1", "3"]
 
@@ -60,7 +59,7 @@ def test_leftover_reviews_get_a_second_look(monkeypatch):
     rows = [rev(i, "2026-12-22") for i in range(6)]
     more = {"problems": [{"topic": "orders", "name": "Support never replies", "covers": "No answer.", "idea": "Show a waiting time."}]}
     ask(monkeypatch, NAMED, {"sorted": {f"r{i}": ["p1"] if i < 4 else [] for i in range(1, 7)}},
-        more, {"sorted": {"r4": ["p1"], "r5": ["p1"], "r6": ["p1"]}}, {"wrong": {"p1": [], "p2": []}})
+        more, {"sorted": {"r4": ["p1"], "r5": ["p1"], "r6": ["p1"]}})
     found, _ = problems.group(APP, rows, labelled(rows))
     assert [(p["name"], [r["id"] for r in p["reviews"]]) for p in found] == [
         ("Exit button fails", ["0", "1", "2"]), ("Support never replies", ["3", "4", "5"])]
@@ -97,6 +96,8 @@ def test_grade_counts_shared_reviews():
     out = grade.score([{"name": "A", "reviews": ["1", "2", "3"]}, {"name": "B", "reviews": ["9"]}],
                       [{"name": "x", "reviews": ["1", "2", "7"]}])
     assert out[0]["both"] == 2 and out[0]["ai"] == 3 and out[1]["ai_name"] == "not found"
+    split = grade.score([{"name": "A", "reviews": ["1", "2", "3"]}], [{"name": "x", "reviews": ["1", "2"]}, {"name": "y", "reviews": ["3"]}])
+    assert split[0]["both"] == 3                                    # a finer split is fine
     merged = grade.score([{"name": "A", "reviews": ["1", "2"]}, {"name": "B", "reviews": ["3"]}], [{"name": "x", "reviews": ["1", "2", "3"]}])
     assert [r["both"] for r in merged] == [2, 0]                    # joining two problems is not rewarded
 
@@ -139,3 +140,11 @@ def test_a_topic_with_many_complaints_cannot_be_skipped(monkeypatch):
     monkeypatch.setattr(problems, "MUST_NAME", 5)
     found, _ = problems._name(APP, rows, labels, [])                   # the first answer has no "charges" problem
     assert [p["name"] for p in found] == ["Exit button fails", "Charges are too high"]
+
+
+def test_an_answer_that_places_almost_nothing_is_a_failure(monkeypatch):
+    rows = [rev(i, "2026-12-22") for i in range(40)]
+    empty = lambda a, b: {"sorted": {f"r{i}": [] for i in range(a, b)}}
+    ask(monkeypatch, NAMED, empty(1, 31), empty(31, 41), {"problems": []})
+    with pytest.raises(llm.LLMError):
+        problems.group(APP, rows, labelled(rows))

@@ -28,7 +28,7 @@ Every Monday morning IST, or Run workflow in GitHub Actions, for each app:
   2. Remove personal details               emails, phones, UPI, PAN, IDs; review IDs hashed
   3. Compute every number in code          average stars, real changes, bad days, replies, campaigns
   4. Label each review once                10 fixed topics + praise / complaint / mixed (AI)
-  5. Name the exact problems               AI names them, sorts every unhappy review, then re-reads each match
+  5. Name the exact problems               AI names them topic by topic, then sorts every unhappy review
   6. Count, sort and quote in code         reviews per week, signal strength, quotes checked word for word
 Then once: compare the apps, make the PDFs, email the weekly summary, publish to the site.
 ```
