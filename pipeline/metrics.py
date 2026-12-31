@@ -26,8 +26,8 @@ def summarise(rows: list[dict]) -> dict:
         "reviews": n,
         "avg_rating": round(sum(r["stars"] for r in rows) / n, 2) if n else None,
         "stars": {str(i + 1): stars[i] for i in range(5)},
-        "one_star_share": round(stars[0] / n, 3) if n else None,
-        "happy_share": round((stars[3] + stars[4]) / n, 3) if n else None,
+        "one_star_share": round(stars[0] / n, 4) if n else None,
+        "happy_share": round((stars[3] + stars[4]) / n, 4) if n else None,
     }
 
 

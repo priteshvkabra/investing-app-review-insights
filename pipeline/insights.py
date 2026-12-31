@@ -23,7 +23,7 @@ def category_table(rows: list[dict], labels: dict, weights: dict) -> list[dict]:
             "mentions": len(mine),
             "complaints": len(comp),
             "praise": sum(1 for _, l in mine if l["feeling"] == "praise"),
-            "complaint_share": round(weigh(comp) / all_complaints, 3),
+            "complaint_share": round(weigh(comp) / all_complaints, 4),
             "happy_complaints": sum(1 for r, _ in comp if r["stars"] >= 4),
             "rating_drag": drag[c["key"]],
         })

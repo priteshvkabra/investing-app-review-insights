@@ -5,7 +5,7 @@ from pipeline import emailer, paths
 REPORT = {"app_name": "Groww", "window": {"start": "2026-12-12", "end": "2026-12-18"},
           "summary": {"reviews": 810, "avg_rating": 4.46, "one_star_share": 0.088},
           "headline": "Withdrawals <worry> users most.", "ai": {"status": "ok", "spike": None,
-                 "top_pains": [{"topic": "payments", "signal": "strong", "name": "Withdrawals and payments", "complaints": 20,
+                 "top_pains": [{"topic": "payments", "signal": "strong", "growing": False, "name": "Withdrawals and payments", "complaints": 20,
                                 "complaint_share": 0.2, "happy_complaints": 3, "idea": "Show the arrival date."}]}}
 COMP = {"focus": "groww", "apps": [
     {"key": "groww", "name": "Groww", "accent": "#00D09C", "summary": REPORT["summary"], "unusual_days": [],

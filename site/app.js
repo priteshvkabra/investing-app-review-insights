@@ -99,7 +99,7 @@
   function renderPains(ai) {
     const better = Object.fromEntries((focus.better || []).map((x) => [x.category, x]));
     const smp = ai.sample || {};
-    let note = `From the last 4 weeks: ${num(ai.coverage.labelled)} reviews with text. Complaints include the unhappy part of 4 and 5 star reviews. The fastest growing problems come first. The bars show the last 4 weeks, and the coloured bar is this week.`;
+    let note = `From the last 4 weeks: ${num(ai.coverage.labelled)} reviews with text. Complaints include the unhappy part of 4 and 5 star reviews. The biggest problems come first. The bars show the last 4 weeks, and the coloured bar is this week.`;
     if (ai.other_share > 0.25) note += ` ${pct(ai.other_share)} of complaints fit no topic, so the topic list may be missing one.`;
     $('pains-note').textContent = note;
     const list = ai.top_pains, top = Math.max(8, ...list.flatMap((p) => p.weeks || [])), told = new Set();
@@ -108,7 +108,7 @@
       told.add(topic);
       return `<article class="card">
         <div class="card-head${p.weeks ? ' with-bars' : ''}"><div><span class="card-title">${i + 1}. ${esc(p.name)}</span>
-          <span class="card-nums">${p.complaints} complaints · ${pct(p.complaint_share)} of all${p.signal ? ` · ${p.signal} signal` : ''}</span></div>
+          <span class="card-nums">${p.complaints} complaints · ${pct(p.complaint_share)} of all${p.signal ? ` · ${esc(p.signal)} signal${p.growing ? ' · growing' : ''}` : ''}</span></div>
           ${p.weeks ? bars(p.weeks, top) : ''}</div>
         ${p.summary ? `<p>${esc(p.summary)}</p>` : ''}
         ${p.rating_drag >= 0.01 ? `<p class="topics">Costs the app about ${p.rating_drag.toFixed(2)} stars in its average rating${p.happy_complaints ? ` · ${p.happy_complaints} from 4–5 star users` : ''}</p>` : ''}

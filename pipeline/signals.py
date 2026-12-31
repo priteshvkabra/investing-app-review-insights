@@ -40,7 +40,7 @@ def campaign(rows: list[dict]) -> dict:
         return {"flag": False, "duplicate_share": None}
     counts = Counter(texts)
     share = sum(c for c in counts.values() if c > 1) / len(texts)
-    return {"flag": share >= CAMPAIGN_SHARE, "duplicate_share": round(share, 3)}
+    return {"flag": share >= CAMPAIGN_SHARE, "duplicate_share": round(share, 4)}
 
 
 def dedupe(rows) -> list[dict]:
@@ -123,5 +123,5 @@ def replies(rows: list[dict], end_day: str) -> dict:
             t0 = datetime.strptime(r["at"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
             t1 = datetime.strptime(r["replied_at"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
             hours.append(max(0.0, (t1 - t0).total_seconds() / 3600))
-    return {"reviews": len(bad), "rate": round(len(done) / len(bad), 3),
+    return {"reviews": len(bad), "rate": round(len(done) / len(bad), 4),
             "median_hours": round(median(hours), 1) if hours else None}

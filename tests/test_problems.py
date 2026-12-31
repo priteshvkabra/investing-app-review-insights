@@ -27,17 +27,31 @@ def tallied(found, weights=None):
     return problems.tally(found, rows, labels, weights or {}, "2026-12-26")
 
 
-def test_growing_problems_come_first_then_the_biggest():
+def test_the_biggest_problems_come_first():
     out = tallied([problem("Charges", [9, 11, 6, 11]), problem("Small", [1, 0, 1, 2]), problem("Exit button", [0, 0, 1, 6]),
                    problem("Tablets", [5, 7, 7, 5]), problem("Rare", [0, 0, 0, 2])])
-    assert [x["name"] for x in out] == ["Exit button", "Charges", "Tablets", "Small"]      # "Rare" is under 3 reviews
-    assert [x["signal"] for x in out] == ["early", "strong", "strong", "early"] and out[0]["growing"]
+    assert [x["name"] for x in out] == ["Charges", "Tablets", "Exit button", "Small"]      # "Rare" is under 3 reviews
+    assert [x["signal"] for x in out] == ["strong", "strong", "early", "early"] and out[2]["growing"]
     assert sum(x["complaint_share"] for x in out) == pytest.approx(72 / 74, abs=0.01)        # the two "Rare" reviews are complaints too
 
 
 def test_growing_means_above_every_week_before():
     assert problems.growing([0, 0, 1, 6]) and not problems.growing([0, 0, 0, 4])       # four reviews are too few
     assert not problems.growing([8, 3, 2, 7])                                           # it was higher three weeks ago
+
+
+def test_ideas_never_repeat_the_top_three_and_the_growing_problem_leads():
+    out = tallied([problem(n, w) for n, w in (("A", [9, 9, 9, 9]), ("B", [8, 8, 8, 8]), ("C", [7, 7, 7, 7]), ("D", [4, 4, 4, 4]), ("E", [0, 0, 1, 6]))])
+    assert [x["title"] for x in problems.ideas(out)] == ["Fix E", "Fix D"]
+
+
+def test_a_share_reads_the_same_on_the_page_and_in_the_pdf():
+    assert [present.pct(x) for x in (612 / 742, 0.125, 0.045, 0, 1, None)] == ["82%", "13%", "5%", "0%", "100%", "–"]     # Math.round in the page
+
+
+def test_a_growing_problem_is_never_cut():
+    out = tallied([problem(f"Problem {i}", [3, 3, 3, 3]) for i in range(12)] + [problem("New", [0, 0, 0, 5])])
+    assert len(out) == problems.SHOWN and out[-1]["name"] == "New"
 
 
 def test_the_page_never_shows_more_than_ten():
@@ -56,7 +70,7 @@ def test_quotes_prefer_this_week_skip_names_and_never_repeat():
 
 def test_ideas_carry_the_number_behind_them():
     out = problems.ideas(tallied([problem("Charges are high", [9, 11, 6, 11]), problem("Exit button fails", [0, 0, 1, 6])]))
-    assert out[0] == {"title": "Fix Charges are high", "why": "37 reviews in the last 4 weeks say: “Charges are high.”"}
+    assert {"title": "Fix Charges are high", "why": "37 reviews in the last 4 weeks say: “Charges are high.”"} in out
 
 
 def ask(monkeypatch, *answers):

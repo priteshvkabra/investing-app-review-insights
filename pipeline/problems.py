@@ -17,7 +17,7 @@ from datetime import date, timedelta
 
 from pipeline import llm, signals
 from pipeline.metrics import ist_day
-from pipeline.present import day_list, join
+from pipeline.present import day_list, join, pct
 from pipeline.textrules import DATED, no_numbers, plain_sentence, sentence, short, uniform
 
 COMPLAINT = {"complaint", "mixed"}
@@ -259,7 +259,7 @@ def pick_quote(rows: list[dict], end_day: str, shared: set, used: set) -> dict |
 
 
 def tally(found: list[dict], rows: list[dict], labels: dict, weights: dict, end_day: str) -> list[dict]:
-    """The numbers for the page, at most SHOWN problems. Growing ones come first, fastest first; then the biggest."""
+    """The numbers for the page, at most SHOWN problems. The biggest come first. A growing one is never cut."""
     everything = sum(weights.get(r["id"], 1) for r in unhappy(rows, labels)) or 1
     seen = Counter(r["id"] for p in found for r in p["reviews"])
     shared, used, out = {i for i, n in seen.items() if n > 1}, set(), []
@@ -271,19 +271,20 @@ def tally(found: list[dict], rows: list[dict], labels: dict, weights: dict, end_
         out.append({"name": p["name"].rstrip("."), "idea": p["idea"],
                     "topic": Counter(labels[i]["category"] for i in sorted(mine)).most_common(1)[0][0],
                     "weeks": weeks, "complaints": sum(weeks), "signal": signal(sum(weeks)), "growing": growing(weeks),
-                    "complaint_share": round(sum(weights.get(i, 1) for i in mine) / everything, 3),
+                    "complaint_share": round(sum(weights.get(i, 1) for i in mine) / everything, 4),
                     "happy_complaints": sum(r["stars"] >= 4 for r in p["reviews"]),
                     "rating_drag": signals.star_cost(p["reviews"], [r for r in rows if r["id"] not in mine], weights),
                     "reviews": p["reviews"]})
-    out.sort(key=lambda p: (not p["growing"], -rise(p["weeks"]) if p["growing"] else 0, -p["complaints"], p["name"]))
+    out = sorted(out, key=lambda p: (not p["growing"], -p["complaints"], p["name"]))[:SHOWN]
+    out.sort(key=lambda p: (-p["complaints"], p["name"]))
     for p in out:
         p["quote"] = pick_quote(p["reviews"], end_day, shared, used)
-    return out[:SHOWN]
+    return out
 
 
 def ideas(problems: list[dict], n: int = 3) -> list[dict]:
-    """The fixes with the most reviews behind them, each with its number, so the reader can judge how strong it is."""
-    top = sorted(problems, key=lambda p: (-p["complaints"], p["name"]))[:n]
+    """Fixes beyond the top 3 problems, which already show theirs. Growing problems first, then the biggest."""
+    top = sorted(problems[3:] or problems, key=lambda p: (not p["growing"], -p["complaints"], p["name"]))[:n]
     return [{"title": p["idea"].rstrip("."), "why": f"{p['complaints']} reviews in the last 4 weeks say: “{p['name']}.”"} for p in top]
 
 
@@ -297,7 +298,7 @@ def unusual(report: dict, problems: list[dict]) -> dict | None:
     common = [f"“{name}” ({n} reviews)" for n, name in seen if n >= MIN_REVIEWS][:2]
     share = sum(u["stars"]["1"] for u in days) / sum(u["reviews"] for u in days)
     return {"label": day_list(sorted(dates)),
-            "reasons": [f"{share:.0%} of reviews gave 1 star. The usual share is {report['baseline']['one_star_share']:.0%}."],
+            "reasons": [f"{pct(share)} of reviews gave 1 star. The usual share is {pct(report['baseline']['one_star_share'])}."],
             "summary": ("The most common complaints were " + join(common) + ".") if common else "Users reported many different problems.",
             "top_categories": []}
 

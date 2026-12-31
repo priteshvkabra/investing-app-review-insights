@@ -23,3 +23,11 @@ def test_every_fact_the_page_showed_is_still_drawn():
               "At rivals:", "Reviews this week", "Replies to 1–2 star reviews", "Time to reply (median)", "Possible review campaign",
               "About switching", "users name these apps", "Mentions", "ai.ideas", "This is the last good report"):
         assert x in JS, x
+
+
+def test_text_from_reviews_or_the_ai_is_always_cleaned_before_it_is_shown():
+    """A review can hold HTML. Every text field must pass through esc()."""
+    import re
+    fields = r"(?:p\.(?:name|idea|signal|summary)|p\.quote\.text|sp\.(?:label|summary)|i\.(?:title|why)|l\.name|r\.rival)"
+    raw = re.findall(r"\$\{" + fields + r"\}", JS)
+    assert raw == []

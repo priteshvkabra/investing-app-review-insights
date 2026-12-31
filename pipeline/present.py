@@ -14,7 +14,8 @@ def d(iso: str) -> str:
 
 
 def pct(x) -> str:
-    return "–" if x is None else f"{x * 100:.0f}%"
+    """Half goes up, exactly as the web page does it, so the same share never shows as two numbers."""
+    return "–" if x is None else f"{int(x * 100 + 0.5)}%"
 
 
 def period(report) -> str:
@@ -56,15 +57,16 @@ def headline(report) -> str:
         out = f"{name}'s average rating stayed about the same this week, at {avg:.2f}."
     else:
         out = f"{name}'s average rating this week was {avg:.2f}."
-    top = next(iter((report.get("ai") or {}).get("top_pains", [])), None)
-    if top and top["growing"]:
+    rising = [p for p in (report.get("ai") or {}).get("top_pains", []) if p["growing"]]
+    if rising:
+        top = max(rising, key=lambda p: (p["weeks"][3] - max(p["weeks"][:3]), p["weeks"][3]))
         now = top["weeks"][3]
         out += f" The complaint growing fastest is “{top['name']}.” {plural(now)} {'mentions' if now == 1 else 'mention'} it this week."
     return out
 
 
 def pain_numbers(p, better: list | None = None) -> str:
-    out = f"{p['complaints']} complaints · {pct(p['complaint_share'])} of all · {p['signal']} signal"
+    out = f"{p['complaints']} complaints · {pct(p['complaint_share'])} of all · {p['signal']} signal{' · growing' if p['growing'] else ''}"
     if (p.get("rating_drag") or 0) >= 0.01:
         out += f" · costs {p['rating_drag']:.2f} stars"
     rival = next((b for b in better or [] if b["category"] == p["topic"]), None)
