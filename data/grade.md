@@ -2,84 +2,84 @@
 
 Hand-sorted reviews from the 4 weeks to 2026-12-26, sorted again by the AI from every unhappy review, without seeing the answers.
 
-Found 82% of the hand-sorted reviews. 81% of the AI's picks were right. The target is at least 80% for both.
+Found 76% of the hand-sorted reviews. 82% of the AI's picks were right. The target is at least 80% for both.
 
 ## Groww
 
 | By hand | By AI | Hand | AI | Both |
 |---|---|---|---|---|
-| Trades missing on screen, exit button failing | Exit button fails or delays during scalping | 10 | 8 | 6 |
-| App hangs or runs slowly | App hangs and lags frequently during market hours | 32 | 40 | 32 |
-| Withdrawals and refunds take too long | Withdrawals delayed or frozen for months; Net banking and UPI deposit failures | 16 | 18 | 12 |
-| Customer support is hard to reach | Customer support chat unresponsive and unhelpful; Unresolved portfolio mismatch and ticket escalation delays; Aadhaar and digital KYC verification buffering | 52 | 59 | 50 |
-| Charges are too high | Charts do not save added technical indicators; High brokerage charges on F and O trades; Unexplained negative balances and hidden charges | 60 | 73 | 58 |
-| Orders and stop loss execute late or at the wrong price | Stop loss and target not reflecting or triggering correctly; Slippage on limit and market orders | 21 | 21 | 15 |
-| Brother and sister option removed | Family account feature removes brother and sister relationship | 12 | 14 | 12 |
-| Charts do not load or refresh | Charts require multiple refreshes to load properly | 8 | 6 | 6 |
-| Unwanted sales and spam calls | not found | 6 | 0 | 0 |
-| Portfolio or holdings shown wrongly | Accumulated networth feature removed from profile; Mutual fund installment and redemption portfolio syncing bugs | 12 | 7 | 5 |
-| Money deducted or balance negative without reason | not found | 7 | 0 | 0 |
+| Trades missing on screen, exit button failing | Users cannot exit active positions immediately during high volatility. | 10 | 9 | 7 |
+| App hangs or runs slowly | The mobile application frequently lags and hangs during trading hours. | 32 | 44 | 32 |
+| Withdrawals and refunds take too long | Users are unable to withdraw their funds after selling investments.; UPI deposit sections fail frequently during transactions.; Mutual fund redemption requests fail or repeat incorrectly. | 16 | 25 | 16 |
+| Customer support is hard to reach | Customer support agents provide unhelpful and repetitive scripted responses.; Users experience extremely long waiting times to connect with live chat support.; Account opening and KYC verification processes take excessively long. | 52 | 48 | 45 |
+| Charges are too high | Trading brokerage and transaction charges are excessively high. | 60 | 59 | 56 |
+| Orders and stop loss execute late or at the wrong price | Stop loss and target orders experience severe price slippage. | 21 | 15 | 14 |
+| Brother and sister option removed | Users cannot select sibling relationships when adding family members. | 12 | 15 | 12 |
+| Charts do not load or refresh | Charts fail to load properly and require manual refreshing. | 8 | 6 | 6 |
+| Unwanted sales and spam calls | Users receive excessive promotional and third party spam calls. | 6 | 8 | 6 |
+| Portfolio or holdings shown wrongly | Mutual fund installment deductions do not update correctly on the dashboard. | 12 | 3 | 2 |
+| Money deducted or balance negative without reason | Users experience unexpected negative balances in their accounts. | 7 | 3 | 3 |
 
-Also found by the AI: App does not rotate on tablets (3); Confusing UI for beginners (4).
+Also found by the AI: The charts lack advanced technical indicators and drawing tools. (5); Watchlist capacity and stock data details are extremely limited. (3); Tablet interface does not support landscape orientation mode. (3); Users cannot set stop loss and target from charts. (7); The application frequently crashes or fails to launch. (6).
 
 ## Angel One
 
 | By hand | By AI | Hand | AI | Both |
 |---|---|---|---|---|
-| App does not open on tablets | App freezes and crashes on tablets | 24 | 27 | 24 |
-| App does not open or log in | not found | 10 | 0 | 0 |
-| App hangs or runs slowly | App hangs during high market volatility; Need scalper mode for options trading; Orders delayed or automatically mismanaged | 40 | 35 | 25 |
-| Charts freeze or do not load | Charts freeze and lag during trading | 20 | 22 | 19 |
-| Charges are too high or unclear | Exorbitant brokerage and hidden charges; Monthly deductions missing from app ledger | 45 | 45 | 41 |
-| Customer support does not respond | Customer support and ticket resolution unresponsive | 18 | 17 | 16 |
-| Withdrawals are slow | Fund withdrawal requests delayed or stuck | 6 | 7 | 6 |
-| Too many loan and trading calls | Unsolicited spam calls and loan marketing | 5 | 5 | 4 |
-| Referral reward not paid | Referral reward vouchers not credited | 4 | 3 | 3 |
+| App does not open on tablets | Tablets crash immediately when opening the application. | 24 | 25 | 24 |
+| App does not open or log in | The application displays a loading screen and fails to open. | 10 | 3 | 3 |
+| App hangs or runs slowly | The mobile app lags during high market volatility.; Trade execution is delayed and causes unexpected financial losses. | 40 | 43 | 29 |
+| Charts freeze or do not load | Price charts freeze and require manual refreshing. | 20 | 18 | 15 |
+| Charges are too high or unclear | Brokerage and delivery fees are too expensive.; Hidden transaction charges are deducted without clear explanation. | 45 | 43 | 41 |
+| Customer support does not respond | Customer service tickets and emails remain unanswered for months.; Account opening requests and kyc updates take weeks to complete. | 18 | 20 | 16 |
+| Withdrawals are slow | Fund withdrawals take too many days to process.; Added funds fail to reflect in the trading wallet immediately. | 6 | 9 | 6 |
+| Too many loan and trading calls | Sales agents spam users with unrequested loan and advisory calls. | 5 | 4 | 4 |
+| Referral reward not paid | Users do not receive their promised referral rewards. | 4 | 4 | 4 |
 | US stocks disappeared from the app | not found | 3 | 0 | 0 |
-| Stop loss does not work | Stop loss orders fail to execute | 4 | 4 | 4 |
-| Features removed in updates | Useful portfolio and market lists removed | 6 | 9 | 5 |
+| Stop loss does not work | Stop loss orders fail to execute at the specified price. | 4 | 5 | 4 |
+| Features removed in updates | Essential market watchlists and wealth options were removed. | 6 | 12 | 6 |
 | Portfolio not shown correctly | not found | 4 | 0 | 0 |
-| No stop loss and target on the chart | Missing stop loss and target on charts | 5 | 10 | 5 |
+| No stop loss and target on the chart | The interface lacks direct stoploss setting on charts. | 5 | 8 | 5 |
 
 ## Zerodha Kite
 
 | By hand | By AI | Hand | AI | Both |
 |---|---|---|---|---|
-| New layout is cluttered and harder to use | New UI update feels cluttered and confusing | 53 | 51 | 47 |
-| Portfolio value shows on the Home tab | New home tab exposes portfolio value publicly | 10 | 12 | 10 |
-| Prices update late | Option prices and candles update slowly; App hangs and lags during high volatility | 14 | 18 | 10 |
-| Charts do not load | Charts fail to load during market hours | 21 | 20 | 19 |
-| Chart drawings are not saved | Chart drawings disappear after app restart | 9 | 11 | 9 |
-| No stop loss and target on the chart | Cannot place stop loss and target on charts | 9 | 6 | 6 |
-| Charges are too high | Trading brokerage and transaction charges are high | 9 | 7 | 7 |
-| Unwanted calls after signing up | Unknown spam calls received after account opening | 4 | 4 | 4 |
-| Withdrawals fail or take long | Instant fund withdrawal shows error frequently | 3 | 3 | 3 |
+| New layout is cluttered and harder to use | The recent layout update rearranged bottom navigation tabs.; Sticky pins automatically reset after a few days. | 53 | 14 | 12 |
+| Portfolio value shows on the Home tab | The new home screen exposes private portfolio values.; Multiple account management requires logging out repeatedly. | 10 | 15 | 10 |
+| Prices update late | Option prices and live data update slowly. | 14 | 15 | 10 |
+| Charts do not load | Charts fail to load during market hours. | 21 | 20 | 18 |
+| Chart drawings are not saved | Users cannot save chart drawings permanently.; Stop loss orders fail to trigger correctly. | 9 | 11 | 8 |
+| No stop loss and target on the chart | Users cannot place target and stop loss on charts. | 9 | 6 | 6 |
+| Charges are too high | Transaction fees and annual maintenance charges are high. | 9 | 9 | 9 |
+| Unwanted calls after signing up | Users receive unsolicited sales calls after account creation. | 4 | 4 | 4 |
+| Withdrawals fail or take long | not found | 3 | 0 | 0 |
 | Holdings cannot be separated by type | not found | 3 | 0 | 0 |
 
-Also found by the AI: Separate apps required for kite and coin (4); Stop loss orders fail to trigger (3); Stock SIP and basket SIP features missing (3); Connect with TradingView platform (3).
+Also found by the AI: Mutual fund investments require a separate app. (5); Stock SIP features lack simple setup steps. (3); Customer support takes too long to reply. (3).
 
 ## Upstox
 
 | By hand | By AI | Hand | AI | Both |
 |---|---|---|---|---|
-| Updates made placing orders harder | Option chain and order placement UI is confusing | 9 | 20 | 7 |
-| New look is confusing | Color scheme changed to grey instead of green and red | 9 | 3 | 1 |
-| Charges are too high or unexpected | Unexpected AMC and hidden fees charged; High brokerage and additional transaction fees; Account balance goes negative without explanation | 22 | 27 | 22 |
-| Customer support is hard to reach | Customer support is unreachable and relies only on bots | 10 | 12 | 10 |
-| App hangs or does not open | App displays something went wrong and fails to open; Charts and option prices freeze or lag during market hours; Scalper chart and ticker menu fail to load | 10 | 15 | 10 |
-| Referral reward not paid | Referral rewards and bonus payouts are ignored | 5 | 5 | 5 |
-| Withdrawals are slow or cost extra | Fund withdrawal requests are heavily delayed; Payment gateway requests and fund additions take too long | 6 | 7 | 6 |
-| App asks for updates too often | not found | 3 | 0 | 0 |
-| Orders executed wrongly | Orders fail to execute or get stuck during square off | 4 | 4 | 2 |
+| Updates made placing orders harder | Frequent updates keep changing familiar trading workflows. | 9 | 10 | 7 |
+| New look is confusing | The new interface is too confusing and cluttered.; The color scheme makes charts hard to read.; Users cannot find specific options and tools easily. | 9 | 17 | 7 |
+| Charges are too high or unexpected | Unexpected annual maintenance charges are deducted from accounts.; Trading brokerage fees are extremely high.; Hidden fees cause account balances to go negative.; Platform charges extra fees for basic account modifications. | 22 | 24 | 20 |
+| Customer support is hard to reach | Users cannot reach human customer support executives easily. | 10 | 11 | 9 |
+| App hangs or does not open | Live charts and prices freeze during trading hours.; The application frequently displays connection error messages. | 10 | 11 | 8 |
+| Referral reward not paid | not found | 5 | 0 | 0 |
+| Withdrawals are slow or cost extra | Fund withdrawal requests experience significant delays.; Deposited money takes too long to reflect in the app. | 6 | 6 | 5 |
+| App asks for updates too often | Forced updates prevent users from accessing the app. | 3 | 3 | 2 |
+| Orders executed wrongly | Pending orders fail to execute or square off properly. | 4 | 6 | 3 |
 | Holdings need filters and analysis | not found | 3 | 0 | 0 |
 
 ## Dhan
 
 | By hand | By AI | Hand | AI | Both |
 |---|---|---|---|---|
-| Orders rejected or executed wrongly | App hangs during high volatility trading; Open positions close unexpectedly | 7 | 7 | 5 |
-| App is confusing to use | App interface is cluttered and confusing | 10 | 10 | 10 |
-| Withdrawals are slow | Fund withdrawals take too many days; Sold shares funds delayed in ledger | 13 | 14 | 13 |
-| Customer support does not help | Customer support chat is unresponsive | 9 | 7 | 7 |
-| App and charts lag | Trading charts lag and freeze frequently | 11 | 11 | 9 |
-| Login code does not arrive | not found | 3 | 0 | 0 |
+| Orders rejected or executed wrongly | not found | 7 | 0 | 0 |
+| App is confusing to use | The mobile app interface feels cluttered and confusing. | 10 | 9 | 8 |
+| Withdrawals are slow | Fund withdrawals take too many days to process. | 13 | 10 | 10 |
+| Customer support does not help | Customer support chat responses are very slow and unhelpful. | 9 | 6 | 6 |
+| App and charts lag | Trading charts freeze and lag during live market hours. | 11 | 9 | 8 |
+| Login code does not arrive | Users experience login loops and missing OTP messages. | 3 | 3 | 3 |

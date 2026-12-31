@@ -1,8 +1,8 @@
 {
  "groww": [
   {
-   "name": "Family account feature removes brother and sister relationship",
-   "covers": "brother and sister options are no longer available in the add family member feature, sibling account option removed from family accounts",
+   "name": "Users cannot select sibling relationships when adding family members.",
+   "covers": "relationship options brother and sister are no longer available add my brother account add family member feature add brother option sibling account option removed",
    "reviews": [
     "32c53c4ecb158b66",
     "a2f517197739e16e",
@@ -17,30 +17,24 @@
     "459cb2db71aa4ae7",
     "fa4041b488047f83",
     "3826b98b4bdfe1ee",
+    "6a1c48cb7e45b588",
     "7d33a2c8907d8a39"
    ]
   },
   {
-   "name": "Charts do not save added technical indicators",
-   "covers": "indicators added to the chart are not saved and automatically disappear whenever the app is closed and reopened",
+   "name": "The charts lack advanced technical indicators and drawing tools.",
+   "covers": "VWAP can't use in this app pro indicator chart part order footprint in f o chart active devices section indicators added to the chart are not saved",
    "reviews": [
-    "daff1b2873b47e5a",
-    "56733289e8cea4f2",
+    "aa4a07742cf3ecc4",
+    "98822d561bc9d7d2",
+    "cc18d5765df0e86a",
+    "afec9cc0933cd8e5",
     "125b07ed499551b1"
    ]
   },
   {
-   "name": "Accumulated networth feature removed from profile",
-   "covers": "total networth wla ui kyu hta diye yrr wo best tha, networth tab on my profile is not working, bring back accumulated networth feature",
-   "reviews": [
-    "d2443c2d12a72e44",
-    "6e78b2501cd16a14",
-    "15c6f487c92c7bff"
-   ]
-  },
-  {
-   "name": "High brokerage charges on F and O trades",
-   "covers": "too much broker charges, brokerage and pricing is on higher side, f and o trading brokerage as rs per trade, high brokerage changes",
+   "name": "Trading brokerage and transaction charges are excessively high.",
+   "covers": "too much broker charges brokerage and pricing is on higher side brokerage charge is very very high high brokerage charges heavy charges",
    "reviews": [
     "59c5dab66c945783",
     "bc06504e13a63ad7",
@@ -55,6 +49,7 @@
     "af0395bfca7099f5",
     "5bf512ca0ac1f460",
     "ddcd7b95439c5a66",
+    "b5a730e482824b3d",
     "6cb94b969fc1b1d7",
     "c4c8de75f165b08d",
     "fc67c841eaf55342",
@@ -70,6 +65,7 @@
     "2ba0a221952cf47b",
     "42db816d58820fca",
     "856eaa31caa8c1ca",
+    "b300c66375b3fb3e",
     "ff47392143565d50",
     "48bd69c738e4ab8a",
     "812d6b2138d67c15",
@@ -80,11 +76,9 @@
     "ed29501a51474885",
     "516d92eb68e2b1f9",
     "e10ea8eb3356ef4b",
-    "d757771df8a181e0",
     "4926638072427455",
     "bdf8721d7b591a76",
     "adb98dcd46f0204e",
-    "56e86a6f10b3cc35",
     "a74a3a9543e93ef5",
     "469abb74c0d376f1",
     "75c1d0e6514b65bd",
@@ -96,39 +90,16 @@
     "6d033a648ca96372",
     "8ee0f608a1b49f41",
     "d0c0c5671c218a4e",
-    "877851ed43a6ba0b",
     "761d66b535a24c36",
+    "3a9e9c07b749ec3f",
     "3d87eaa971294975",
     "ad869d5ceee3acc9",
     "42a97f8ed7a6a837"
    ]
   },
   {
-   "name": "Unexplained negative balances and hidden charges",
-   "covers": "unexpected negative balance, deducted unnecessary amount, pledge to unpledge charges, hidden and high charges",
-   "reviews": [
-    "e8844197de630f30",
-    "f5311d60db321f31",
-    "a300eedc0c85fbbb",
-    "7481866519f15801",
-    "6b34081f85320528",
-    "ddcd7b95439c5a66",
-    "b5a730e482824b3d",
-    "ad6cfadfcdce2b98",
-    "09acc69c69f0c7c2",
-    "27d144b0bdb2cb87",
-    "b300c66375b3fb3e",
-    "a09d54b4260a3cf7",
-    "e7b181da2a48d03c",
-    "e502e2fdf2ad59a7",
-    "094bddfb8f91f9ce",
-    "3a9e9c07b749ec3f",
-    "42a97f8ed7a6a837"
-   ]
-  },
-  {
-   "name": "App hangs and lags frequently during market hours",
-   "covers": "app is not working properly, screen hangs, lagging problem, app hangs on the time of trade, application is slow",
+   "name": "The mobile application frequently lags and hangs during trading hours.",
+   "covers": "app is not working properly screen hangs today all time hang system app is very slow always hang on the time of trade lagging a lot",
    "reviews": [
     "f9474003d752633d",
     "e0b543c00a4a089f",
@@ -143,12 +114,14 @@
     "26cca19860ff158d",
     "897a10c62d31e71c",
     "e4810f844ebd1c2c",
+    "27d144b0bdb2cb87",
     "140fbd0730e0ba04",
     "cd6e4e17796a5163",
     "534f6a85ee86ae38",
     "1b4fd76186785abe",
     "233f9e675f9a14f5",
     "a424d316e6b90e9f",
+    "b66403ecc92caa9f",
     "601126fcde4992f6",
     "08919a3f9b2c0502",
     "8ae15b27c86d7f8c",
@@ -158,6 +131,7 @@
     "41d441de3b914ba0",
     "2d1aa149cb8a6111",
     "7baa58278c61a80c",
+    "d681e2f41eecac5b",
     "7dacdf93ef50065f",
     "39646bdf10e491e2",
     "fdc12e48faaa25da",
@@ -165,6 +139,7 @@
     "1cae28ac326a1646",
     "91e4a322a56ebf90",
     "c189d2ad4da44f74",
+    "534263c9ca5dd82e",
     "8e762fe52d7e503c",
     "fe230396540babbe",
     "82c4d8d03c0db6d2",
@@ -173,8 +148,8 @@
    ]
   },
   {
-   "name": "Charts require multiple refreshes to load properly",
-   "covers": "every time i open the chart need two three refresh, data is not refreshing, chart never opens in one go",
+   "name": "Charts fail to load properly and require manual refreshing.",
+   "covers": "everytime i open the chart need two three time refresh the chart never load properly data is not refreshing in fno option chain chart never opens in one go",
    "reviews": [
     "7b844e989bb36d62",
     "6ad3e0820d91e9bc",
@@ -185,65 +160,51 @@
    ]
   },
   {
-   "name": "Stop loss and target not reflecting or triggering correctly",
-   "covers": "stop loss triggered at wrong price, sl order is confusing, stop loss hit before price reaches, target hit not working",
+   "name": "Stop loss and target orders experience severe price slippage.",
+   "covers": "stoploss had triggered at wrong price slippage almost every time SL hit before price reached huge difference between SL and triggred price",
    "reviews": [
     "79d9ce6f9160c3c4",
+    "10b55f874e73f9dc",
     "69c9107aca9a4b7b",
+    "7b11ea46628b060e",
     "130453f2e9fc294a",
     "475c6febfad4f4dc",
+    "19ace4b412722c63",
     "ed744c724cb0e8c3",
-    "ca93ea0f266bba21",
+    "d09394fe0b568650",
     "62b45c1576c984fa",
     "8ca41aeb1a545919",
-    "cbff8c1ea2265682",
-    "b3d3a0ea509cbce6",
-    "d19849698625ae6d",
     "d681e2f41eecac5b",
+    "39646bdf10e491e2",
     "f117d83f79d84233",
     "95084c44291be5d6"
    ]
   },
   {
-   "name": "Exit button fails or delays during scalping",
-   "covers": "exit button disappeared, exit process are too bad, when we click on exit during scalping it won't exit immediately",
+   "name": "Users cannot exit active positions immediately during high volatility.",
+   "covers": "exit button disappeared take 2-3 iterations exit my position many times but they exit my position in loss sell/exit button fails",
    "reviews": [
+    "3dc2ecb9fa396c1c",
     "69c9107aca9a4b7b",
     "282cc24d942edbe9",
-    "b66403ecc92caa9f",
+    "233f9e675f9a14f5",
     "a5127fd9b86be8af",
     "21c6114552a725d6",
-    "2d1aa149cb8a6111",
+    "39646bdf10e491e2",
     "fd00ac49dae0fd0e",
     "91e4a322a56ebf90"
    ]
   },
   {
-   "name": "Slippage on limit and market orders",
-   "covers": "slippage almost every time when i set limit order, executes target below target price, buying higher price selling lower",
+   "name": "Customer support agents provide unhelpful and repetitive scripted responses.",
+   "covers": "unhelpful customer support same repeated and scripted responses customer support is zero no support from customer support",
    "reviews": [
-    "10b55f874e73f9dc",
-    "7b11ea46628b060e",
-    "a8c305b22adf42ae",
-    "19ace4b412722c63",
-    "ed744c724cb0e8c3",
-    "d09394fe0b568650",
-    "62b45c1576c984fa",
-    "41d441de3b914ba0",
-    "39646bdf10e491e2"
-   ]
-  },
-  {
-   "name": "Customer support chat unresponsive and unhelpful",
-   "covers": "customer service is worst, chat support is fraud, waiting in chat for hours with no replying, scripted responses",
-   "reviews": [
-    "c9d0a0c7017663d6",
-    "bc06504e13a63ad7",
     "36a1a329320ea023",
-    "a300eedc0c85fbbb",
+    "01a4471ecc0c9a71",
     "59a6c8b8fe0e02f9",
     "1d29774f68d13082",
     "b4f9596f626cdadd",
+    "8638f78765d04005",
     "ddcd7b95439c5a66",
     "1998862280835df6",
     "3175aa91ffc7810c",
@@ -257,79 +218,81 @@
     "642bad88329994c3",
     "0d654174d17192b9",
     "f17b17b50e482ea3",
-    "744fdefe5abcd530",
+    "c5b2c0603b5b04c4",
     "36fad8dd07a76f6d",
     "584b8d8b84511a1c",
     "0a11c38367ded8dc",
     "deb1b209c12adf3c",
     "23b431f4e004a331",
     "440f9b984c429372",
-    "5ab8bd49c86748b8",
     "4227e9548261ba85",
     "3f43bd2cb18e754b",
-    "5ba324bfbaa41212",
     "ab9bf54053359644",
     "d0cea301f4556708",
     "5cd778926de41220",
     "2bada5f974229448",
-    "56e86a6f10b3cc35",
     "e262ed54cc0ae625",
-    "eceaef025ee3290a",
     "a8502fe4b1d3f655",
     "0851807c808953f6",
     "19160d2095dc9990",
     "520b77563b445609",
     "c975b848d3819756",
-    "c154a33fb9d10de8",
     "cdab731f978a9cf1",
     "3a9e9c07b749ec3f",
-    "6e4dbc5366ca5c44",
-    "e26441bd3da7a4e9",
-    "25add3a0ec72767f"
-   ]
-  },
-  {
-   "name": "Unresolved portfolio mismatch and ticket escalation delays",
-   "covers": "absolute mismatch in portfolio figures not resolved, no resolution even after repeated followups and raising tickets",
-   "reviews": [
-    "f8a365c8c5c67860",
-    "01a4471ecc0c9a71",
-    "eb01ce1b87a14fb3",
-    "b597bf0f87dc773b",
-    "498d5c5c345e06e5",
-    "c5b2c0603b5b04c4",
-    "36fad8dd07a76f6d",
-    "5ab8bd49c86748b8",
-    "3f43bd2cb18e754b",
-    "936ee3317dfc0ce9",
     "6e4dbc5366ca5c44",
     "e26441bd3da7a4e9"
    ]
   },
   {
-   "name": "Withdrawals delayed or frozen for months",
-   "covers": "unable to withdraw money, pending over months, cannot redeem my money last 3 month, withdrawal is also lose your patience",
+   "name": "Users experience extremely long waiting times to connect with live chat support.",
+   "covers": "taking 25 minutes to join to agent no response for hours waiting for the support executive chat support is fraud",
+   "reviews": [
+    "01a4471ecc0c9a71",
+    "1d29774f68d13082",
+    "b4f9596f626cdadd",
+    "8638f78765d04005",
+    "d4be1c4b03621dd8",
+    "0a11c38367ded8dc",
+    "deb1b209c12adf3c",
+    "5ba324bfbaa41212",
+    "d0cea301f4556708",
+    "5cd778926de41220",
+    "2bada5f974229448",
+    "a8502fe4b1d3f655",
+    "0851807c808953f6",
+    "c154a33fb9d10de8",
+    "3a9e9c07b749ec3f",
+    "25add3a0ec72767f"
+   ]
+  },
+  {
+   "name": "Users are unable to withdraw their funds after selling investments.",
+   "covers": "withdrawal issues unable to add or withdraw money cannot withdraw our own money during weekend days redeem amount get credit is very difficult",
    "reviews": [
     "7d2756d1b213ea25",
     "35fba1ff478f6587",
     "dbbdb67693bd954a",
+    "3dc2ecb9fa396c1c",
     "766ff81a68f8df29",
     "ab40c953058c4ed9",
     "67f51710f9209968",
     "a7f84a185c927051",
     "03965ffb56314bff",
     "19015333221ea456",
+    "b93ca2abb5b219b7",
+    "dd531680ba09e802",
+    "e331b7e7128104af",
     "30ccd44140bd359b",
     "e53a8a61f9d655af",
     "4c7978e7911253ab",
-    "c7b2b59da39af073",
     "520b77563b445609",
+    "edec5f24b4f5436e",
     "c975b848d3819756"
    ]
   },
   {
-   "name": "Net banking and UPI deposit failures",
-   "covers": "net banking add money payment failing otp not triggered, upi section doesn't work most of the times",
+   "name": "UPI deposit sections fail frequently during transactions.",
+   "covers": "upi section doesn't work most of the times upi section doesn't working net banking add money payment failing otp not triggered",
    "reviews": [
     "7d2756d1b213ea25",
     "ebaa63304eb4d687",
@@ -338,29 +301,35 @@
    ]
   },
   {
-   "name": "Aadhaar and digital KYC verification buffering",
-   "covers": "aadhaar verification is not working, buffering infinitely, kyc says we could not process your request",
-   "reviews": [
-    "05b922139b5b6b59",
-    "789f1f1f5577da34",
-    "65f25411a744f870",
-    "2bada5f974229448",
-    "f92fe1ca5da17152"
-   ]
-  },
-  {
-   "name": "Mutual fund installment and redemption portfolio syncing bugs",
-   "covers": "unit allocated but not updated in dashboard, single redemption appears twice with units reduced twice",
+   "name": "Mutual fund installment deductions do not update correctly on the dashboard.",
+   "covers": "instalment is cut from liquid funds or unit allocated but not updated SIP ka amount update nhi hota SIP amount not showing",
    "reviews": [
     "f8a365c8c5c67860",
     "0755f6ef18836584",
-    "f9fb30cea0fde9f4",
-    "3babee0d69dacce5"
+    "1fa611769f408d92"
    ]
   },
   {
-   "name": "App does not rotate on tablets",
-   "covers": "The application does not rotate to landscape mode on tablets, preventing users from viewing charts or content effectively.",
+   "name": "Mutual fund redemption requests fail or repeat incorrectly.",
+   "covers": "reject redeem bar bar ho raha hai single redemption appears twice with units reduced twice redemption flow has bug",
+   "reviews": [
+    "f9fb30cea0fde9f4",
+    "a55aeac986c5984b",
+    "6e4dbc5366ca5c44"
+   ]
+  },
+  {
+   "name": "Watchlist capacity and stock data details are extremely limited.",
+   "covers": "Watch List is Small, increase the capacity of Watch List, detailed view of shares purchased is not available",
+   "reviews": [
+    "5d8f4d09b7558646",
+    "774bdd1fb8c0bf45",
+    "6b360a7a82ead9e8"
+   ]
+  },
+  {
+   "name": "Tablet interface does not support landscape orientation mode.",
+   "covers": "doesn't rotate application on my oneplus pad 2, add landscape mode for tablets",
    "reviews": [
     "007a72b98dda5d1b",
     "99a48ac9c7e1a0ee",
@@ -368,20 +337,106 @@
    ]
   },
   {
-   "name": "Confusing UI for beginners",
-   "covers": "The user interface is confusing for new users, particularly distinguishing between intraday and delivery trading.",
+   "name": "Users cannot set stop loss and target from charts.",
+   "covers": "stoploss could not be moved frim the chart, stop loss and target in the lots you take in scalping mode",
    "reviews": [
-    "1c938ed418b22fe4",
-    "da9c9eb55c9865b9",
-    "52de47aac8f9a7ba",
-    "90133ae8590e070f"
+    "84b1031e496f45ee",
+    "355da45b03f722de",
+    "ca93ea0f266bba21",
+    "14d290abb0e0d61c",
+    "124965d05996bc64",
+    "c87e1d2b942b5f5a",
+    "bc2af02e26547c57"
+   ]
+  },
+  {
+   "name": "Account opening and KYC verification processes take excessively long.",
+   "covers": "takes almost 2 weeks in account opening, No professionalism full of time waste",
+   "reviews": [
+    "66adca20ae0ae8dc",
+    "744fdefe5abcd530",
+    "65f25411a744f870"
+   ]
+  },
+  {
+   "name": "Users experience unexpected negative balances in their accounts.",
+   "covers": "118 rupee negative balance, my account show -170.59 how my balance negative, account show negative balance",
+   "reviews": [
+    "e8844197de630f30",
+    "09acc69c69f0c7c2",
+    "e502e2fdf2ad59a7"
+   ]
+  },
+  {
+   "name": "Users receive excessive promotional and third party spam calls.",
+   "covers": "getting calls from stock advisor without consent, sold my personal number on which I logged in, daily unwanted unusual calls",
+   "reviews": [
+    "851c842d1e19f53c",
+    "9739ca5ed0d1d3d0",
+    "435f811b102349b1",
+    "fc818013d79caa52",
+    "2c4844414f1061bf",
+    "c2910200afddef52",
+    "eceaef025ee3290a",
+    "20e6781ea1db7d64"
+   ]
+  },
+  {
+   "name": "The application frequently crashes or fails to launch.",
+   "covers": "app open nahi ho raha hai, application was not able to open and asking me to reset pin, not open app",
+   "reviews": [
+    "6d7fa2643e24e785",
+    "6f8dfbf4334da036",
+    "535bbb6f8561bea3",
+    "608e3a3ca0aa4a34",
+    "bef88793c3b16c3c",
+    "4f80dd24159f862e"
    ]
   }
  ],
  "angelone": [
   {
-   "name": "App freezes and crashes on tablets",
-   "covers": "App not tablet friendly, crashes unnecessarily, app keeps closing, not opening in tablet, app doesn't work on tablet, force closes with shell errors on tablet, keeps on crashing in my redmi tab, samsung galaxy tab crash",
+   "name": "The mobile app lags during high market volatility.",
+   "covers": "App very slow when movement in market, not refreshing on time, option premiums are very laggy, chart freezing automatic",
+   "reviews": [
+    "87b26a8eeac62164",
+    "f2e81c0a0781ce33",
+    "479f17687f6baad3",
+    "5732a1017433f768",
+    "321d2ef0dfd9e4dc",
+    "e6de06b161450819",
+    "72ad5ae254457b82",
+    "296eb584ae41d398",
+    "0c62c804a5d6a125",
+    "0d70468e7cc03758",
+    "4d94f6bd00ecd6d1",
+    "20e84ccb18167ee0",
+    "79343dfd1a80f3cd",
+    "1365d0d50c458c6b",
+    "7f7a3627b1bfbe4d",
+    "45f1bd82a756b7cf",
+    "95624d8d9022fad1",
+    "cec1632d66237711",
+    "820d48b45711b009",
+    "9967e1bd7af79eb6",
+    "2043bbf26909b238",
+    "e6b9f00be83cd6ba",
+    "e9997426f6b17956",
+    "ac1b0c446f2fe5eb",
+    "dca8f23737c6d310",
+    "e25e0ba38f8809dd",
+    "3eb23d99a086e636",
+    "4f4d1b8f31ccafe9",
+    "ce2007bcf70fda65",
+    "6ec531a1686e62f0",
+    "01b7bdd360ba0c79",
+    "07429c8b2d0fc4ae",
+    "ee008a8c96dbac9f"
+   ]
+  },
+  {
+   "name": "Tablets crash immediately when opening the application.",
+   "covers": "Not tablet friendly, crashes unnecessarily, app keeps closing on galaxy tab, not opening in lenovo tab, force closes with shell errors",
    "reviews": [
     "38396cb7b913f277",
     "c9ee4bdf0bc75a93",
@@ -391,7 +446,6 @@
     "039c9a386abe580a",
     "a092541d9d84da4d",
     "b421d1e503b0418c",
-    "7f7a3627b1bfbe4d",
     "9e05c048e4260ad3",
     "2bb7d22d99cb1380",
     "08c640b4a2736cd2",
@@ -402,7 +456,6 @@
     "47932f4980dc4495",
     "e96ffd13e1f22715",
     "9ad47827ea70429d",
-    "168c7752e60d1cf3",
     "b416d39526f2b744",
     "200fb164ac2d03e8",
     "d108c5f3d35ac3ee",
@@ -413,10 +466,9 @@
    ]
   },
   {
-   "name": "Charts freeze and lag during trading",
-   "covers": "Candle freezing automatic, charts get stuck every few seconds, price chart not moving, charts never gets loaded, chart lag a lot, chart loading takes lot of time, option premiums are very laggy, chart load nahi hota poora struck hojata hai",
+   "name": "Price charts freeze and require manual refreshing.",
+   "covers": "Candle freezing automatic, charts get stuck every few seconds, price chart not moving, charts lag a lot, need to log out and login again",
    "reviews": [
-    "f2e81c0a0781ce33",
     "dd90f5de0c039a95",
     "67d7eb12d7eebd33",
     "296eb584ae41d398",
@@ -426,14 +478,11 @@
     "1365d0d50c458c6b",
     "f6482b50f6501a60",
     "7f7a3627b1bfbe4d",
-    "cec1632d66237711",
     "820d48b45711b009",
     "425cf1ec549b2866",
     "4674da89b8815427",
     "11e14253109536d1",
-    "dca8f23737c6d310",
-    "e25e0ba38f8809dd",
-    "3eb23d99a086e636",
+    "ce2007bcf70fda65",
     "0c7a66fe3fb63009",
     "07429c8b2d0fc4ae",
     "c373153ffc614058",
@@ -441,46 +490,10 @@
    ]
   },
   {
-   "name": "App hangs during high market volatility",
-   "covers": "App very slow when movement in market, app hang and technical error, gets hang multiple times, app pauses not working for exit and entry, app has become very slow during active trading, slow app add script take a more time",
-   "reviews": [
-    "87b26a8eeac62164",
-    "479f17687f6baad3",
-    "5732a1017433f768",
-    "e6de06b161450819",
-    "72ad5ae254457b82",
-    "296eb584ae41d398",
-    "0c62c804a5d6a125",
-    "4d94f6bd00ecd6d1",
-    "20e84ccb18167ee0",
-    "79343dfd1a80f3cd",
-    "1365d0d50c458c6b",
-    "45f1bd82a756b7cf",
-    "95624d8d9022fad1",
-    "9967e1bd7af79eb6",
-    "2043bbf26909b238",
-    "e6b9f00be83cd6ba",
-    "e9997426f6b17956",
-    "be5375bdc1a31460",
-    "ac1b0c446f2fe5eb",
-    "dca8f23737c6d310",
-    "e25e0ba38f8809dd",
-    "4f4d1b8f31ccafe9",
-    "65a27520863ace9a",
-    "ce2007bcf70fda65",
-    "6ec531a1686e62f0",
-    "07429c8b2d0fc4ae",
-    "0ac811dfe23b521f",
-    "ee008a8c96dbac9f"
-   ]
-  },
-  {
-   "name": "Missing stop loss and target on charts",
-   "covers": "No option to set stoploss in amount, no stop plus and target on chart, add stop loss feature, no any tp and sl option on chart, trailing stop loss features needed",
+   "name": "The interface lacks direct stoploss setting on charts.",
+   "covers": "No option to set Stoploss in Amount, chart par stop loss or target, no tp and sl option on chart, add trailing stop loss features",
    "reviews": [
     "2965f449193774c9",
-    "5b2c868584d3895b",
-    "76114f8173c4e748",
     "edade4c31a1cebb7",
     "c86ad178d2e43c12",
     "5c37a118968e377e",
@@ -491,58 +504,45 @@
    ]
   },
   {
-   "name": "Useful portfolio and market lists removed",
-   "covers": "Top gainers list removed, wealth option is not visible, us stock options disappeared, removed most traded and high volume option, previous wealth option removed",
+   "name": "Essential market watchlists and wealth options were removed.",
+   "covers": "Wealth option is not visible, top gainers list removed, stock discovery removed, us stock options disappeared",
    "reviews": [
     "b12b22e5b8846998",
     "38fdb1a8e81d7716",
+    "06afd8e4514ec7e1",
     "2559edc3ddc156ad",
     "ba91ec79191fe797",
     "c0eb7262cbeb1d56",
     "0a2ffd0efed74a17",
     "9f664d351fe7cfea",
     "912a27a0b2ffc0a2",
-    "7ca25bc675e6331e"
+    "7ca25bc675e6331e",
+    "3def1be92eaaf18a",
+    "f95c4466685215e5"
    ]
   },
   {
-   "name": "Need scalper mode for options trading",
-   "covers": "Need simple scalping interface for option trading, provide scalper mode in angel one application",
-   "reviews": [
-    "cd7a0e1fff04bbaf",
-    "6611307d1d1983bc",
-    "ee008a8c96dbac9f"
-   ]
-  },
-  {
-   "name": "Exorbitant brokerage and hidden charges",
-   "covers": "Very high charges per order, brokerage is too high, extra charges bina puchhe kaat lete hai, high charges compared to other platforms, delivery charges for small quantity, too much brokerage and amc",
+   "name": "Brokerage and delivery fees are too expensive.",
+   "covers": "Brokerage is too high, 0.3% on delivery transactions, high charges compared to other platforms, extra trade charge, too much brokerage and amc",
    "reviews": [
     "dd2604441814b227",
     "2170673d4f48b67e",
     "3317e52108ad5294",
     "604b109d230b4380",
-    "9914904985ff1d26",
     "182e029df2ff9d44",
     "bf2855a33aacc3f1",
-    "c513d2a2bb21d802",
     "446d992ef6664244",
     "5a3102490d1ae7ce",
     "61d6d520b819768c",
     "205223a5ec461d43",
-    "a3cac5ad7a4a53af",
     "de06ac5b45e29d4d",
     "5373474510216a36",
-    "ab58b134de2fca1b",
     "e8def2f414ab61ca",
     "420922ace4d3f997",
     "507d9258a63ee047",
     "ca54537aab64e94e",
-    "04f5eb2137aa1a59",
     "0db829bc68720766",
     "cb52fa97366919ed",
-    "bceffbc46dc069e8",
-    "4674da89b8815427",
     "719654e15912e3db",
     "77fa41a501937c6d",
     "706b9eb65ee49702",
@@ -551,10 +551,8 @@
     "e9ad35beb399c4c7",
     "9e1bfc3d55b61a9b",
     "d8a0789ecf57988e",
-    "9f664d351fe7cfea",
     "8b7d2a475f743019",
     "26ad1abb5e82d2b7",
-    "fba9c214e5d359ef",
     "ac1b0c446f2fe5eb",
     "cda32267a3ee5543",
     "9062ea0919abf938",
@@ -563,97 +561,163 @@
    ]
   },
   {
-   "name": "Stop loss orders fail to execute",
-   "covers": "Stop plus set but not execute same price, stop loss is the worst service, stop loss fail, sl nahi lagata, stop loss not executed properly",
+   "name": "Hidden transaction charges are deducted without clear explanation.",
+   "covers": "Deduct large amounts under the guise of charges, charge too much hidden, unable to understand why charge taken, charge extra money",
+   "reviews": [
+    "9914904985ff1d26",
+    "182e029df2ff9d44",
+    "c513d2a2bb21d802",
+    "a3cac5ad7a4a53af",
+    "de06ac5b45e29d4d",
+    "5373474510216a36",
+    "ab58b134de2fca1b",
+    "04f5eb2137aa1a59",
+    "bceffbc46dc069e8",
+    "897164c3c2dd7f88",
+    "f1c16fefb7f53515",
+    "e9ad35beb399c4c7",
+    "9f664d351fe7cfea",
+    "8b7d2a475f743019",
+    "26ad1abb5e82d2b7",
+    "fba9c214e5d359ef",
+    "49503d3e31917b75"
+   ]
+  },
+  {
+   "name": "Stop loss orders fail to execute at the specified price.",
+   "covers": "Stop plus set but not execute, stop loss fail, stoploss is the wrost service, stop loss not allowed on expiry date",
    "reviews": [
     "787e2e3e3ec878ef",
     "19eba8698b0caddc",
+    "5b2c868584d3895b",
     "7b1320b88a37ebcf",
     "6611307d1d1983bc"
    ]
   },
   {
-   "name": "Orders delayed or automatically mismanaged",
-   "covers": "Order ko delay kr deta h, automatic exit position after loss, error in order history showing wrong lots, auto sell executing profitable trades as loss",
+   "name": "Trade execution is delayed and causes unexpected financial losses.",
+   "covers": "Order ko delay kr karta h, rejected my trading loose, automatic exit position after 80 percent loss, error in order history",
    "reviews": [
+    "4de92843fb53e482",
     "77dca0f0e60f5d5f",
     "e6de06b161450819",
+    "34a2450cb432ddf4",
+    "19eba8698b0caddc",
+    "7f7a3627b1bfbe4d",
     "ed0c5e433c13a705",
     "c953b32c8ebb5f8e",
+    "4674da89b8815427",
     "dc5bbe0a5b596410",
-    "be654acda6cd306c"
+    "e9997426f6b17956",
+    "be654acda6cd306c",
+    "ec45f6f69f1e8a7b"
    ]
   },
   {
-   "name": "Customer support and ticket resolution unresponsive",
-   "covers": "Customer care block karne lage he, raise so many tickets no response, support team is completely unresponsive, closing tickets without resolving issue, no reply from customer service",
+   "name": "Customer service tickets and emails remain unanswered for months.",
+   "covers": "No response from angel one, customer service team is completely unresponsive, raised tickets no response, 6 months no reply",
    "reviews": [
-    "8203df356a002d1d",
     "0828b261514bb1c3",
-    "fd4ff770d465553b",
     "45d800c2c726c08f",
     "3b3a39d26c978237",
     "b356134bad8939af",
     "8789abb2cc21c083",
     "c8f28a22305fbef1",
     "61d6d520b819768c",
-    "e7e9ec76c5fd7c67",
     "19eba8698b0caddc",
     "d1278045fdb87d66",
     "db1968f41250cfc5",
     "f1c16fefb7f53515",
     "9cc7f201ae55b59a",
     "8a330d7ebb7c5a6d",
-    "616b69688268a6ad"
+    "7e78e73d1a7337c5",
+    "f3d51353ea23dbf7",
+    "616b69688268a6ad",
+    "6fa515561ebca220"
    ]
   },
   {
-   "name": "Unsolicited spam calls and loan marketing",
-   "covers": "Loan bech rhe hai din mai bar bar call krke, shameless spamming from multiple numbers, calling me again and again, please don't call me",
+   "name": "Sales agents spam users with unrequested loan and advisory calls.",
+   "covers": "Loan bech rhe hai din mai bar bar call krke, shameless spamming from multiple numbers, calling me again and again",
    "reviews": [
     "d8e3418daa410b53",
     "0db8e6171d1a5809",
     "a8f23e59b2cb2f8f",
-    "49bf5afc702db2ad",
     "c69cd64bcfc5891f"
    ]
   },
   {
-   "name": "Fund withdrawal requests delayed or stuck",
-   "covers": "Money withdraw nahi ho raha hai, withdrawal process too much lagging and slow, withdraw nhi ho rha h, fund add krne ke baad ushi din same day transaction nahi hota hai",
+   "name": "Fund withdrawals take too many days to process.",
+   "covers": "Money withdraw nahi ho paraha hai, withdrawal process too much lagging and slow, withdraw nahi ho raha h",
    "reviews": [
     "45d800c2c726c08f",
     "ab58b134de2fca1b",
     "2da0dbdf6044ca35",
     "f79fd11b427c3a0b",
-    "5865d3ffb9e7f5b5",
     "6eaa7cf7f60f9876",
     "a37b27ea763f72d6"
    ]
   },
   {
-   "name": "Monthly deductions missing from app ledger",
-   "covers": "Money deducted every month from my account but details not showing on app, profit are not added in fund on today",
+   "name": "Added funds fail to reflect in the trading wallet immediately.",
+   "covers": "Profit are not added in fund on today, same day transaction nahi hota hai, difficulty add money",
    "reviews": [
-    "897164c3c2dd7f88",
-    "49503d3e31917b75",
-    "c23353f1ffbb0af4"
+    "5865d3ffb9e7f5b5",
+    "d5656b9e59a00ef0",
+    "c23353f1ffbb0af4",
+    "a37b27ea763f72d6"
    ]
   },
   {
-   "name": "Referral reward vouchers not credited",
-   "covers": "it doesn't give referal reward, referral program, don't detect referrals, didn't get your voucher",
+   "name": "Account opening requests and kyc updates take weeks to complete.",
+   "covers": "Account open nahi hua hai, reply 9 din baad aaya, very poor service unable to update linked account",
    "reviews": [
+    "ba24252364659672",
+    "45d800c2c726c08f",
+    "8789abb2cc21c083",
+    "e7e9ec76c5fd7c67",
+    "0ac811dfe23b521f"
+   ]
+  },
+  {
+   "name": "Users do not receive their promised referral rewards.",
+   "covers": "very poor experience by angle one referral system i shared angle one to another one but i can't get and referral reward, it doesn't give referal reward, it doesn't give voucher they promote for which we refer, fake referral program don't detect referrals",
+   "reviews": [
+    "8203df356a002d1d",
     "cd796ee6d085644d",
     "35354b4082f7ea95",
     "04671b36fb823b00"
+   ]
+  },
+  {
+   "name": "The application displays a loading screen and fails to open.",
+   "covers": "angel one app is now not opening, showing only loading page only, many times i try to open the app it doesn't work, now not working",
+   "reviews": [
+    "168c7752e60d1cf3",
+    "041ee59c8d74214d",
+    "2e6ddb533220232f"
    ]
   }
  ],
  "zerodha": [
   {
-   "name": "New home tab exposes portfolio value publicly",
-   "covers": "exposing your portfolio at home tab, account overview is now visible on the home page, portfolio value on login which is a security issue, hide option in account overview in home tab",
+   "name": "Users cannot save chart drawings permanently.",
+   "covers": "chart saving is really difficult, drawings are not saved at all, chart drawings disappear next day, error saving chart preferences",
+   "reviews": [
+    "8fbce2aa76433beb",
+    "08837565e9946b09",
+    "69e5c5abcd3516d0",
+    "476bf9e9bd80d6eb",
+    "e74b768358b257c7",
+    "360cde77ebe46de4",
+    "63d46bd1c5f1cd08",
+    "0caf4aeac3ab5584",
+    "35f627cee50d1801"
+   ]
+  },
+  {
+   "name": "The new home screen exposes private portfolio values.",
+   "covers": "exposing your portfolio at home tab, account overview is now visible on the home page, exposing portfolio value on login",
    "reviews": [
     "a06eb63bfed6f3aa",
     "508f73998da80632",
@@ -670,92 +734,25 @@
    ]
   },
   {
-   "name": "Chart drawings disappear after app restart",
-   "covers": "chart saving is really difficult, chart drawings are not being saved, error saving chart preferences, lines always have to redraw, support resistance trend line disappear",
-   "reviews": [
-    "8fbce2aa76433beb",
-    "08837565e9946b09",
-    "69e5c5abcd3516d0",
-    "476bf9e9bd80d6eb",
-    "e74b768358b257c7",
-    "360cde77ebe46de4",
-    "63d46bd1c5f1cd08",
-    "0caf4aeac3ab5584",
-    "661b9e70cedc1c4d",
-    "4d3cd10ae66a2009",
-    "35f627cee50d1801"
-   ]
-  },
-  {
-   "name": "New UI update feels cluttered and confusing",
-   "covers": "new app feels so cluttered, new update is very worst, ui is very complicated, old simple is better, over engineered complex and bug ridden, unnecessary changes to an interface",
+   "name": "The recent layout update rearranged bottom navigation tabs.",
+   "covers": "bottom bar menu redesign is very worst, order home page laga k confusion kr diya, bottom menu option order changed",
    "reviews": [
     "1e0671d6f12b9b56",
     "4982993015a675e3",
-    "c2442e2087b79c74",
-    "64ea6427876a2c7b",
-    "04da7490aab3850d",
-    "0f9a83e06e6a00f4",
-    "920b1d225bb750ac",
-    "6be9ce21c60392de",
-    "fda77ae9793fdd15",
-    "a1bdd2f30c54796d",
     "4b2f0fbbd79f6343",
-    "657fef96bb6e75ef",
-    "aa9c39332e06bfe3",
-    "ee1dc11075482c81",
-    "fb537bf6b18dc006",
-    "f5dfc29b6da0bf05",
     "d2f2c79e14fc0e8d",
-    "e7c2b13a54fa1ad5",
-    "82c12722b69b3c64",
     "8b8ae7ba09941fbf",
     "8374b274da334819",
-    "acf431fa319c5759",
-    "5ebd53739532556d",
-    "a13b33bf77c7f239",
-    "86559625a34a3d30",
-    "4cef5d0daaa85c14",
-    "9a32b5da483b8ecf",
-    "24ec287aac76f706",
     "8311d988f62320ed",
-    "91e3ac75e1b501bd",
-    "32dddcd1db79ecdc",
     "c23ba9132c6221ce",
-    "b61e60b011b47da1",
     "b0999849d5d2ea83",
     "aa36cf502fda460a",
-    "4d3cd10ae66a2009",
-    "f39a8715c1821d4f",
-    "bd58c84c5e1d051d",
-    "7694389777749ce8",
-    "345c6879a7945a39",
-    "863421032475795a",
-    "2b96877177b3754a",
-    "0319e50b2a12d4b1",
-    "e93ac37f7aac4f7e",
-    "3b9f0a47c999f985",
-    "a2e2629fce560705",
-    "30afd1bb4effdc60",
-    "353ebc4f3cfce6f4",
-    "912535186dff5257",
-    "e21496256fb5c39e",
-    "89e3621f374c7b50"
+    "bd58c84c5e1d051d"
    ]
   },
   {
-   "name": "Separate apps required for kite and coin",
-   "covers": "download separate apps for everything Kite Coin Console, need stocks and mutual fund in a single app, provide only a single app for mutual fund and trade",
-   "reviews": [
-    "197fa4521176555f",
-    "fb7655083222909a",
-    "c906e8b04ccb4fcf",
-    "91e3ac75e1b501bd"
-   ]
-  },
-  {
-   "name": "Charts fail to load during market hours",
-   "covers": "charts don't load at all, chart not loading after new updation, charts not opening during market hours just buffering, view chart kai baar khulte hi nahi",
+   "name": "Charts fail to load during market hours.",
+   "covers": "charts don't load at all, chart not loading after new updation, charts not opening during the market hours, view chart kai baar khulte hi nahi",
    "reviews": [
     "f97bb3dbe838fc1e",
     "c038fdb46211e414",
@@ -772,56 +769,46 @@
     "36b82ddaf3aa92bb",
     "bc8cfd8bc1e8897f",
     "b0a8a586fa94a44e",
-    "a139c12bee9543e6",
     "5be0ae1da9c15828",
     "61caf746f7f2e784",
+    "4d3cd10ae66a2009",
     "c7dfbf2450532928",
     "3d88d64a14ab08dd"
    ]
   },
   {
-   "name": "Option prices and candles update slowly",
-   "covers": "option trade live value very slow, price got stuck for 2 second, option prices so delayed, stock price almost instantly but now it doesn't update, fix lagging issue",
+   "name": "Option prices and live data update slowly.",
+   "covers": "option trade live value very slow, price got stuck for 2 second, option prices so delayed, latest update makes app sluggish to update figures",
    "reviews": [
     "6233f6fedbd9c069",
     "0bceb99284091814",
+    "3328d5ba484b7f8a",
+    "e7af294e2a49238a",
+    "6b085d3ece7a9deb",
+    "a139c12bee9543e6",
+    "4659d69edc2d06fe",
     "126bde78ba7f1836",
-    "cb80006e9fe025f1",
     "aa914546d83926da",
     "45c8407e9ad58cfd",
     "4d3cd10ae66a2009",
+    "3a66ca45e45bb76b",
     "25ef57b95f939da3",
     "8f3969b0c390566f",
     "b9021992f13a7818"
    ]
   },
   {
-   "name": "App hangs and lags during high volatility",
-   "covers": "app is hanging frequently, too much glitches face loss many times, just app stuck i loose my profit, app is sluggish to update figures",
+   "name": "Stop loss orders fail to trigger correctly.",
+   "covers": "stop-loss orders in Sensex and Nifty options did not get triggered, my stop loss did not worked",
    "reviews": [
-    "06cd23c6211f01b2",
-    "3328d5ba484b7f8a",
-    "e7af294e2a49238a",
-    "6b085d3ece7a9deb",
-    "4659d69edc2d06fe",
-    "2198e6a03fac272c",
-    "174a8cb8fc3ca67b",
-    "3a66ca45e45bb76b",
-    "8f3969b0c390566f"
-   ]
-  },
-  {
-   "name": "Stop loss orders fail to trigger",
-   "covers": "stop-loss orders in Sensex and Nifty options did not get triggered, my stop loss did not worked, exit is not allow",
-   "reviews": [
+    "08837565e9946b09",
     "ed2e5caa3f3a6a5f",
-    "795cd196a74877fb",
-    "174a8cb8fc3ca67b"
+    "795cd196a74877fb"
    ]
   },
   {
-   "name": "Cannot place stop loss and target on charts",
-   "covers": "no option to set both a stop-loss and a take-profit directly on the chart, couldn't place the SL and TG at same time in chart",
+   "name": "Users cannot place target and stop loss on charts.",
+   "covers": "no option to set both a stop-loss and a take-profit directly on the chart, give Stop loss and target on chart",
    "reviews": [
     "b4962acf238bdc63",
     "4f420fe6424e2a02",
@@ -832,8 +819,8 @@
    ]
   },
   {
-   "name": "Trading brokerage and transaction charges are high",
-   "covers": "chargers are too high, brokerage and other charges keep adding up, brokerage is very higher then other apps, commission is taking very very high",
+   "name": "Transaction fees and annual maintenance charges are high.",
+   "covers": "brokerage is very higher, charges are too high, charging yearly of 300+, heavy charges",
    "reviews": [
     "fce851311e3da181",
     "fd05b1a3012d27f4",
@@ -841,12 +828,25 @@
     "2198e6a03fac272c",
     "93768c1f78a37acf",
     "3141badb6f778de9",
-    "67ae35e981564a3a"
+    "67ae35e981564a3a",
+    "8b2667fa799766f5",
+    "b0220bdfa4e02d47"
    ]
   },
   {
-   "name": "Stock SIP and basket SIP features missing",
-   "covers": "stock SIP and quantity together in a single basket order, tough to add SIP need some improvement, easy interface for stock sip",
+   "name": "Mutual fund investments require a separate app.",
+   "covers": "download separate apps for everything Kite Coin Console, need stocks and mutual fund in a single app, provide only a single app for mutual fund and trade",
+   "reviews": [
+    "197fa4521176555f",
+    "fb7655083222909a",
+    "c906e8b04ccb4fcf",
+    "e6ac9b301bf1822e",
+    "91e3ac75e1b501bd"
+   ]
+  },
+  {
+   "name": "Stock SIP features lack simple setup steps.",
+   "covers": "better SIP features are available in the previous version, very tough to add SIP, make easy interface for stock sip",
    "reviews": [
     "60307c0ced6e1339",
     "ed4b0b773ce87067",
@@ -854,17 +854,27 @@
    ]
   },
   {
-   "name": "Instant fund withdrawal shows error frequently",
-   "covers": "amount withdrawal process is very bad, instant transfer won't work always shows error, when no orders pending still we can't withdraw",
+   "name": "Customer support takes too long to reply.",
+   "covers": "no reply immediately in the support, customer service is sooo bad",
    "reviews": [
-    "6e7d4ab8d33c63cc",
-    "7a24e9aaf24577ee",
-    "249999c8f6e3582a"
+    "1e6573bce9024889",
+    "aed1083f64c71a87",
+    "c0ac0a8b8fe50454"
    ]
   },
   {
-   "name": "Unknown spam calls received after account opening",
-   "covers": "unknown advisors are starting to call, data breach or leak from zerodha, selling customer data to trading brokers, too many calls for trading",
+   "name": "Multiple account management requires logging out repeatedly.",
+   "covers": "having to download separate apps, multiple accounts handle using switch profile method instead of logout and login, multiple accounts management",
+   "reviews": [
+    "79edf11386009dee",
+    "60f43ac1bd626498",
+    "9a11f6249302dbdc",
+    "508f73998da80632"
+   ]
+  },
+  {
+   "name": "Users receive unsolicited sales calls after account creation.",
+   "covers": "everyday someone is calling me about stock market investment, unknown advisors are starting to call, selling customer data",
    "reviews": [
     "da33b37c91e38798",
     "229a8287d1d701f8",
@@ -873,24 +883,21 @@
    ]
   },
   {
-   "name": "Connect with TradingView platform",
-   "covers": "User wants Zerodha Kite to connect with the TradingView platform for enhanced features.",
+   "name": "Sticky pins automatically reset after a few days.",
+   "covers": "automatically sticky pins spot 2 getting changed, Ive set it multiple time, after some days I dont why, the Nifty Bank gets as spot two?, Not able to disabke Sticky Pins",
    "reviews": [
-    "8aabfb637ecb704e",
-    "142e40978d669b03",
-    "22b7668b250d64a7"
+    "f8541d1660ddc373",
+    "6e987da8ee551d88",
+    "b61e60b011b47da1"
    ]
   }
  ],
  "upstox": [
   {
-   "name": "Option chain and order placement UI is confusing",
-   "covers": "very complicated ui after recent updates, very hard to find stock option chain, old oi chain interface, UI is getting more complicated after each update, order placement screen, GTT and Regular orders were more user-friendly",
+   "name": "The new interface is too confusing and cluttered.",
+   "covers": "very complicated ui after recent updates, confusing app, current update is very confusing, unnecessary options, UI is getting more complicated after each update, very unprofessional and not user friendly",
    "reviews": [
-    "0d10f19d40903e28",
-    "b312a6e89690fe21",
-    "29431d0f29a5a13d",
-    "293c44c1bd846082",
+    "a4ad469eb84a4a2a",
     "366e25b63375c2f8",
     "4149081c191eade6",
     "17aaeeea75942834",
@@ -898,46 +905,65 @@
     "a341b8243ddf1bbe",
     "5deff752ae1610c6",
     "8b9783cac6258795",
-    "f56f068ef996e927",
     "c9718af128eea366",
     "886a331ef8f97609",
     "7d3f82b385c07ecf",
     "47b66cfb546fae61",
     "721200deb91a7ad1",
     "1b0410933ffa6498",
-    "bd43f65a81c518e5",
     "a4aaec47368c4339"
    ]
   },
   {
-   "name": "Color scheme changed to grey instead of green and red",
-   "covers": "everything is greyed out instead of red and green, change all to green colour",
+   "name": "The color scheme makes charts hard to read.",
+   "covers": "everything is greyed out instead of red and green, change all to Green colour, font is modified very difficult",
    "reviews": [
-    "1de4d6448f9d7025",
     "a4ad469eb84a4a2a",
+    "886a331ef8f97609",
     "a4968c6ca1c3fed5"
    ]
   },
   {
-   "name": "Unexpected AMC and hidden fees charged",
-   "covers": "AMC charges are being charged which was earlier said not to be charged, 350 every year amc charges, overcharging misinformation and ridiculously high AMC charges, scam when u open demate account they say lifetime free",
+   "name": "Users cannot find specific options and tools easily.",
+   "covers": "hard to find stock option chain, hard to find commodity current value, missing weekly time frame in screener feature",
+   "reviews": [
+    "366e25b63375c2f8",
+    "17aaeeea75942834",
+    "a341b8243ddf1bbe",
+    "5192567cf6029b57"
+   ]
+  },
+  {
+   "name": "Frequent updates keep changing familiar trading workflows.",
+   "covers": "please do not keep changing interface design every fortnight, changing flows every now and then, new GTT orders to pathetic process",
+   "reviews": [
+    "0e561f1a315c64af",
+    "57abb9405e3fd362",
+    "e9751c03cb931692",
+    "606fa2442dd99571",
+    "f56f068ef996e927",
+    "c9718af128eea366",
+    "7d3f82b385c07ecf",
+    "721200deb91a7ad1",
+    "1b0410933ffa6498",
+    "bd43f65a81c518e5"
+   ]
+  },
+  {
+   "name": "Unexpected annual maintenance charges are deducted from accounts.",
+   "covers": "AMC charges are being charged which was earlier said not to be charged, 350 every year amc charges, pressed amc for yr, ridiculously high AMC charges",
    "reviews": [
     "43ab39096daaf81c",
     "484e7d82b68455dd",
     "d2f779fe78fac762",
-    "50663608884e0822",
-    "d8bf4ad0e049aafa",
     "47b66cfb546fae61",
-    "a9e5c9e622ee48b4",
-    "e3beb04a004b7363",
-    "b63bfee805ab9498"
+    "e3beb04a004b7363"
    ]
   },
   {
-   "name": "High brokerage and additional transaction fees",
-   "covers": "brokerage is too high, high brokerages on equity delivery purchase, high charges and also not having any proper customer support, charges a lot, unnecessary charges debit pledge unpledge charges",
+   "name": "Trading brokerage fees are extremely high.",
+   "covers": "brokerage is too high, take big amount for brokege, high brokerages on equity delivery purchase, overcharging",
    "reviews": [
-    "43ab39096daaf81c",
     "c59d0fe05ee54b6b",
     "52e18b3f0e749232",
     "d0bc6d8a6c8295c2",
@@ -945,74 +971,85 @@
     "4149081c191eade6",
     "59048e6beef26c78",
     "e28385576296ec61",
-    "32caad3e5af3db3a",
     "539736b58f16692f",
     "28aa173dc5e8dd10",
     "d3f44109362e20a6",
     "0c13e645ebf8fb03",
     "47b66cfb546fae61",
-    "b1df4737f8376bac",
-    "51e6fb3eb6a88a17",
     "bc239d34d12cb66f"
    ]
   },
   {
-   "name": "Account balance goes negative without explanation",
-   "covers": "getting negative balance daily just again opening account and Even after doing nothing, paise minus mein chale jaate Hain",
+   "name": "Hidden fees cause account balances to go negative.",
+   "covers": "getting negative balance daily, hidden charges, paise minus mein chale jaate Hain, undeclared money",
    "reviews": [
     "679940f95a424bd6",
     "50663608884e0822",
+    "d8bf4ad0e049aafa",
+    "47b66cfb546fae61",
     "37e6d6a5e3eb4799",
-    "1bf0b8818bbb8e40",
     "2ec6f67b4b46f6d6"
    ]
   },
   {
-   "name": "App displays something went wrong and fails to open",
-   "covers": "app is not open now facing this issue more than 3 days, technical issues, It always shows Something went wrong while using the app",
+   "name": "Platform charges extra fees for basic account modifications.",
+   "covers": "pay money even to add bank account, 60 rupees charges to add bank account, instant withdrwal of 20 rupees, ISFC modification of Bank account",
    "reviews": [
-    "a305ce824e8cbb13",
-    "fff1d4d786bfb433",
-    "e65be62381b890b8",
-    "787a4af843a52de2",
-    "95d39b87d054fc7c",
-    "ab1a18dbfba6e86b"
+    "43ab39096daaf81c",
+    "32caad3e5af3db3a",
+    "800e324022ff9848",
+    "a9e5c9e622ee48b4"
    ]
   },
   {
-   "name": "Charts and option prices freeze or lag during market hours",
-   "covers": "scalping mode pe spot chart glitch karta h, chart is lagging, chart stop working like a still photo, app is hang",
+   "name": "Live charts and prices freeze during trading hours.",
+   "covers": "market chart stop working like a still photo, chart is lagging, chart or prices it is happening from last 1 month, app has glitch",
    "reviews": [
+    "a305ce824e8cbb13",
+    "b312a6e89690fe21",
     "bbc8e929b37f9931",
-    "b6a019a7dadb41a0",
+    "8b21c4bcba0e5638",
     "9bab5abe3bcf8943",
     "885541af3d4d4f39",
     "8c4d373d62c0895b",
-    "38f808d055759e25"
+    "38f808d055759e25",
+    "7d9b8687331b0e1a"
    ]
   },
   {
-   "name": "Scalper chart and ticker menu fail to load",
-   "covers": "Scalper chart sometimes doesn't load properly, Scalper has Internet Connection issues, us stock is not working properly",
+   "name": "The application frequently displays connection error messages.",
+   "covers": "Something went wrong while using the app, app is not open now, Scalper has Internet Connection issues",
    "reviews": [
-    "8b21c4bcba0e5638",
-    "8586c31659716f07",
-    "294b6024b22b1904"
+    "fff1d4d786bfb433",
+    "787a4af843a52de2",
+    "b312a6e89690fe21",
+    "8b21c4bcba0e5638"
    ]
   },
   {
-   "name": "Orders fail to execute or get stuck during square off",
-   "covers": "trg aane pr bhi trade book nhi krta hai, when you square off not happen another orders were placed, MY ORDER NOT LISTED FOR CARLSBERG DUE TO GLITCH",
+   "name": "Forced updates prevent users from accessing the app.",
+   "covers": "upstox app chalta nahi hai, required update every 2 days, without update upstox app chalta nahi hai",
    "reviews": [
+    "95d39b87d054fc7c",
+    "57abb9405e3fd362",
+    "fb6c0fdb086c79f5"
+   ]
+  },
+  {
+   "name": "Pending orders fail to execute or square off properly.",
+   "covers": "when you square off not happen another orders were placed, trade book nhi krta hai, MY ORDER NOT LISTED, only some orders placed",
+   "reviews": [
+    "412791b128f7740b",
     "0dc9922d314ed879",
+    "539736b58f16692f",
     "d3f44109362e20a6",
     "cb737f8525dd154d",
     "7d9b8687331b0e1a"
    ]
   },
   {
-   "name": "Customer support is unreachable and relies only on bots",
-   "covers": "hard to connect support team, poor customer support, spend hours dealing with bots, impossible to reach customer support",
+   "name": "Users cannot reach human customer support executives easily.",
+   "covers": "hard to connect support team, spend hours dealing with bots, impossible to reach customer support, no proper way to contact customer support",
    "reviews": [
     "a305ce824e8cbb13",
     "3c8d37cf15a8ed9b",
@@ -1024,98 +1061,71 @@
     "e2f2ea85af83f6a7",
     "0e1752e83f57b8ea",
     "985c3bb4d7eb6fb9",
-    "9949e87a4f0dbb28",
-    "b63bfee805ab9498"
+    "9949e87a4f0dbb28"
    ]
   },
   {
-   "name": "Referral rewards and bonus payouts are ignored",
-   "covers": "referral ke paise bolkar referral Kiya dost ka koi response hi nahin dete, referral reward bhi nahin dete scam",
+   "name": "Fund withdrawal requests experience significant delays.",
+   "covers": "delay payout till next week over the weekend, not allowing to do immediate withdrawal, cancelled my withdrawal but money has still not returned",
    "reviews": [
-    "d8bf4ad0e049aafa",
-    "d3f44109362e20a6",
-    "e2f2ea85af83f6a7",
-    "191ff9bd3bf23e01",
-    "30d450faa654482b"
-   ]
-  },
-  {
-   "name": "Fund withdrawal requests are heavily delayed",
-   "covers": "not allowing to do immediate withdrawal, withdrawal request on Friday morning they will delay payout till next week over the weekend",
-   "reviews": [
-    "32caad3e5af3db3a",
     "b6a019a7dadb41a0",
-    "800e324022ff9848",
     "a9b1c8d37efe2b27",
     "dccd8393c3a2590d"
    ]
   },
   {
-   "name": "Payment gateway requests and fund additions take too long",
-   "covers": "Initiated the payment request. The Payment request came after 20 minutes, money is hold, Transaction history is not showing properly",
+   "name": "Deposited money takes too long to reflect in the app.",
+   "covers": "Payment request came after 20 minutes, my money is hold, money get deducted without any reason",
    "reviews": [
     "27c7472fac8317da",
     "8cc504370c71cca0",
-    "a9b1c8d37efe2b27"
+    "1bf0b8818bbb8e40"
    ]
   }
  ],
  "dhan": [
   {
-   "name": "App interface is cluttered and confusing",
-   "covers": "interface is not reliable, Dhan app ka interface confusing hai, filled completely with completely useless features, UI is not clean at all, layout and settings are quite complex",
+   "name": "The mobile app interface feels cluttered and confusing.",
+   "covers": "app ka interface confusing hai, filled completely with completely useless features, Ul is not clean at all",
    "reviews": [
     "6d1206d1951ef722",
+    "66cee2b0a84cc5cc",
     "abe352c9dff7be72",
     "5a32802063cdc455",
     "d3417d54ba6e66d6",
     "8e9fbd002c18daf5",
     "0236bf16e3b179a2",
     "0a7785f2f694a726",
-    "4e409cfcc98f886e",
-    "eebb808772dcb57d",
-    "2d7f4ecec4129a6c"
+    "eebb808772dcb57d"
    ]
   },
   {
-   "name": "Trading charts lag and freeze frequently",
-   "covers": "trading charts bahot bkwas hai kabhi lag hota hai kabi glt chart dikata hai, lagging plateform hai, facing hang problem every time, Slower Chart issue",
+   "name": "Trading charts freeze and lag during live market hours.",
+   "covers": "trading chart still lags, charts not work and position also hang, getting hanged while making orders",
    "reviews": [
     "19876d88f733b6e0",
     "41b69fcc165214dd",
     "865fe6efe9b5cd79",
     "98d1cbee7f065e69",
+    "8cfcdd077ab8681d",
     "dfd83dabfaf9e557",
-    "91305017745e2435",
     "528f21a45f8d3c5b",
     "b640abdb4e822bf5",
-    "3031fd22938b28ea",
-    "152c11e828400694",
-    "5de4828de94cb83d"
+    "3031fd22938b28ea"
    ]
   },
   {
-   "name": "App hangs during high volatility trading",
-   "covers": "Power Scalper and chart trading feel completely broken and unreliable, getting hanged while making orders and booking profit, many time charts not work and position also hang",
+   "name": "Users experience login loops and missing OTP messages.",
+   "covers": "once login and out in mobile again again required pass, no OTP send, it shows again from scratch",
    "reviews": [
-    "19876d88f733b6e0",
-    "8cfcdd077ab8681d",
-    "dfd83dabfaf9e557"
+    "d603267c36d50918",
+    "4af6fad6656f960f",
+    "d7f2063c68ccd55b"
    ]
   },
   {
-   "name": "Open positions close unexpectedly",
-   "covers": "all sheres automatic selling investers all thiss not instling West app, if you place order, not necessary it will be executed, if you exit intraday, not necessary you will exit",
-   "reviews": [
-    "550bdae1f239a8a0",
-    "a9e12b2c6cd649f4",
-    "4e409cfcc98f886e",
-    "d59ae3c708e4c0c2"
-   ]
-  },
-  {
-   "name": "Fund withdrawals take too many days",
-   "covers": "withdrawls and settlement is a biggest problem, withdrawal process is very poor 7 day time take, More than 24hr me bhi mera payout process nahi hua, taking 1 week for withdrawal",
+   "name": "Fund withdrawals take too many days to process.",
+   "covers": "withdrawal process is very poor 7 day time take, More than 24hr me bhi mera payout process nahi hua, taking 1 week for withdrawal",
    "reviews": [
     "86bbbf53c8043d0a",
     "d019bb7bf308362f",
@@ -1126,30 +1136,18 @@
     "79008cfc8e6121b5",
     "bfa449df93fd9164",
     "2e55f163974fdd17",
-    "adad60ba0eb9e49a",
-    "f6ba90dbde4ea4cc",
-    "6725a354ffb204c3"
+    "adad60ba0eb9e49a"
    ]
   },
   {
-   "name": "Sold shares funds delayed in ledger",
-   "covers": "YOUR FUND IN APP, DISAPPEARS, YOU CANT SEE NOWHERE IN THE APP, stock sell karne ke baad bhi paisa fund me add nahi hota 1 din baad hota hai",
-   "reviews": [
-    "abe352c9dff7be72",
-    "eaeb659088a82074",
-    "87a13a95b74a4063"
-   ]
-  },
-  {
-   "name": "Customer support chat is unresponsive",
-   "covers": "customer care is bad they don't want to listen anything, only AI chait, very slow chat and some time not working properly, third class team",
+   "name": "Customer support chat responses are very slow and unhelpful.",
+   "covers": "poor response from customer service, very slow chat and some time not working properly, third class team",
    "reviews": [
     "a2db77bd1de43645",
     "b53a1896e79f2179",
     "d019bb7bf308362f",
     "a150d1d363f30aad",
     "0565b90ab017f722",
-    "1ba7dc414d49fb07",
     "0fdee054347f3e6f"
    ]
   }
