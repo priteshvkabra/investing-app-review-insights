@@ -2,9 +2,9 @@
  "app": "zerodha",
  "app_name": "Zerodha Kite",
  "trigger": "manual",
- "generated_at": "2027-01-01T14:47:18Z",
- "fetched": 503,
- "new_or_edited": 163,
+ "generated_at": "2027-01-01T14:57:49Z",
+ "fetched": 502,
+ "new_or_edited": 0,
  "window": {
   "start": "2026-12-20",
   "end": "2026-12-26"
@@ -478,8 +478,8 @@
      "stars": 1,
      "day": "2026-12-20"
     },
-    "summary": "Users state the home screen update crowds too many items and covers the spot price.",
-    "idea": "Remove extra data from the home screen and place the profile tab elsewhere."
+    "summary": "Users state the latest home page and technical screens feel crowded with too much new data and clutter.",
+    "idea": "Remove extra items and restore the clean user interface on the home page."
    },
    {
     "key": "charts",
@@ -502,8 +502,8 @@
      "stars": 1,
      "day": "2026-12-24"
     },
-    "summary": "Users report that chart candles freeze and graphs fail to load during market hours.",
-    "idea": "Fix the chart loading errors and stop candles from freezing during real-time movement."
+    "summary": "Users report that candlestick charts fail to open or load during live trading sessions.",
+    "idea": "Fix the loading errors so graphs open properly on mobile devices."
    },
    {
     "key": "slow",
@@ -526,8 +526,8 @@
      "stars": 1,
      "day": "2026-12-26"
     },
-    "summary": "Users notice the app lags, runs slowly, and gets stuck in infinite loops on graphs.",
-    "idea": "Speed up app response times and fix the lagging digit fluctuations on prices."
+    "summary": "Users notice the app hangs, lags, and struggles to sync data during market hours.",
+    "idea": "Optimize app speed so digit fluctuation and screen loading happen instantly."
    },
    {
     "key": "charges",
@@ -550,8 +550,8 @@
      "stars": 1,
      "day": "2026-12-11"
     },
-    "summary": "Users complain that yearly fees, brokerage, and transaction costs are too high.",
-    "idea": "Lower the brokerage rates and add an option to control upfront AMC payments manually."
+    "summary": "Users complain that brokerage fees, yearly maintenance costs, and transaction charges are too high.",
+    "idea": "Reduce brokerage rates and add an option to stop auto debit for yearly fees."
    },
    {
     "key": "privacy",
@@ -574,8 +574,8 @@
      "stars": 3,
      "day": "2026-12-24"
     },
-    "summary": "Users find their total portfolio value exposed on the home screen right upon login.",
-    "idea": "Add a privacy toggle to hide the invested amount and account overview on the home tab."
+    "summary": "Users find their total portfolio value exposed on the home screen as soon as they log in.",
+    "idea": "Add a toggle switch on the account overview section to hide invested amounts."
    },
    {
     "key": "drawings",
@@ -598,8 +598,8 @@
      "stars": 4,
      "day": "2026-12-16"
     },
-    "summary": "Users mention that lines, text, and chart drawings disappear after closing the app.",
-    "idea": "Implement an automatic save feature so chart drawings and trend lines stay intact."
+    "summary": "Users report that trend lines and support markings disappear after closing the chart or app.",
+    "idea": "Build an automatic save feature for all chart drawings and preferences."
    },
    {
     "key": "data",
@@ -622,8 +622,8 @@
      "stars": 3,
      "day": "2026-12-11"
     },
-    "summary": "Users miss company short names, proper ratios, and technical data in stock details.",
-    "idea": "Show full company names and bring back detailed fundamental ratios for every stock."
+    "summary": "Users see missing fundamentals, confusing stock ticker names, and unavailable technical data on stock pages.",
+    "idea": "Show full company names and bring back complete fundamental data on stock pages."
    },
    {
     "key": "tools",
@@ -642,8 +642,8 @@
     "rating_drag": 0.034,
     "version": null,
     "quote": null,
-    "summary": "Users feel restricted by third-party charts and missing closing prices on intraday views.",
-    "idea": "Add closing prices to intraday charts and make index option chains easier to access."
+    "summary": "Users find it hard to check option chains without closing active charts or finding closing prices.",
+    "idea": "Add option chain access directly inside the chart view."
    },
    {
     "key": "support",
@@ -666,8 +666,8 @@
      "stars": 1,
      "day": "2026-12-22"
     },
-    "summary": "Users report that the support chat fails to load and customer service responses are slow.",
-    "idea": "Fix the chat loading errors and speed up customer support replies for settlements."
+    "summary": "Users state that customer support chat fails to load and replies take too long.",
+    "idea": "Fix the chat loading issue and ensure faster support responses."
    },
    {
     "key": "prices",
@@ -690,8 +690,8 @@
      "stars": 1,
      "day": "2026-12-23"
     },
-    "summary": "Users see delayed option and stock prices that require manual refreshing to update.",
-    "idea": "Fix the live price delay bug so option values update instantly without manual refreshing."
+    "summary": "Users notice stock and option prices freeze or update with a delay during live trading.",
+    "idea": "Fix the lag so stock and option prices update instantly on the screen."
    }
   ],
   "launches": [
@@ -717,15 +717,15 @@
   "spike": null,
   "ideas": [
    {
-    "title": "Add a privacy toggle to hide the invested amount and account overview on the home tab",
+    "title": "Add a toggle switch on the account overview section to hide invested amounts",
     "why": "9 reviews in the last 4 weeks say: “Portfolio value is visible to people nearby.”"
    },
    {
-    "title": "Lower the brokerage rates and add an option to control upfront AMC payments manually",
+    "title": "Reduce brokerage rates and add an option to stop auto debit for yearly fees",
     "why": "9 reviews in the last 4 weeks say: “Charges are too high.”"
    },
    {
-    "title": "Implement an automatic save feature so chart drawings and trend lines stay intact",
+    "title": "Build an automatic save feature for all chart drawings and preferences",
     "why": "8 reviews in the last 4 weeks say: “Chart drawings or settings are not saved.”"
    }
   ]

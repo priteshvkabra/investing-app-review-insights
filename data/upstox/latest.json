@@ -2,9 +2,9 @@
  "app": "upstox",
  "app_name": "Upstox",
  "trigger": "manual",
- "generated_at": "2027-01-01T14:49:57Z",
+ "generated_at": "2027-01-01T14:57:53Z",
  "fetched": 343,
- "new_or_edited": 53,
+ "new_or_edited": 1,
  "window": {
   "start": "2026-12-20",
   "end": "2026-12-26"
@@ -469,8 +469,8 @@
      "stars": 2,
      "day": "2026-12-23"
     },
-    "summary": "Users face unexpected fees like bank account changes, demat maintenance, and pledge charges without any prior notice.",
-    "idea": "Show all upcoming account charges and maintenance fees clearly before users open an account."
+    "summary": "Users face unexpected account fees like inactivity charges, pledge fees, and annual maintenance charges without prior notice.",
+    "idea": "List every fee amount clearly on the account page before users make changes."
    },
    {
     "key": "support",
@@ -493,8 +493,8 @@
      "stars": 2,
      "day": "2026-12-01"
     },
-    "summary": "Users face chat bots and unresponsive support teams when they reach out for help with trades or rewards.",
-    "idea": "Connect users directly to human customer care agents during market hours for urgent issues."
+    "summary": "Users trying to reach help during trades only get automated bot replies or no response at all.",
+    "idea": "Connect users to a real chat agent instantly from the trade screen."
    },
    {
     "key": "layout",
@@ -517,8 +517,8 @@
      "stars": 1,
      "day": "2026-12-02"
     },
-    "summary": "Users find recent updates have made the font, order screens, and option chain interfaces messy and confusing.",
-    "idea": "Bring back the previous interface design for option chains and order placement screens."
+    "summary": "Users finding the latest update report confusing fonts, messy option chain screens, and hard-to-use order pages.",
+    "idea": "Restore the previous clean layout and font style for the option chain."
    },
    {
     "key": "orders",
@@ -541,8 +541,8 @@
      "stars": 1,
      "day": "2026-12-24"
     },
-    "summary": "Users face glitches where limit prices only take one value, orders fail to execute, or trades do not square off.",
-    "idea": "Allow entering multiple limit prices correctly on the order placement screen without errors."
+    "summary": "Users placing intraday market or limit orders face delayed execution, wrong buy prices, and rejected positions.",
+    "idea": "Show live market execution status clearly on the order book page."
    },
    {
     "key": "charts",
@@ -565,8 +565,8 @@
      "stars": 2,
      "day": "2026-12-11"
     },
-    "summary": "Users notice scalper charts and ticker menus freeze, lag, or fail to load prices properly.",
-    "idea": "Fix internet connection loading issues on scalper spot charts to prevent freezing."
+    "summary": "Users looking at scalper charts and ticker menus find them freezing, lagging, or failing to load.",
+    "idea": "Fix the chart loading glitch on the scalping mode screen."
    },
    {
     "key": "balance",
@@ -589,8 +589,8 @@
      "stars": 1,
      "day": "2026-12-25"
     },
-    "summary": "Users see random negative balances and missing withdrawal funds without clear transaction history details.",
-    "idea": "Display clear breakdown reasons for every balance deduction directly in the transaction history."
+    "summary": "Users checking their funds see unexplained deductions and negative balances appearing in their accounts.",
+    "idea": "Show a clear breakdown of every debit transaction in the funds history tab."
    },
    {
     "key": "order_steps",
@@ -613,8 +613,8 @@
      "stars": 1,
      "day": "2026-12-24"
     },
-    "summary": "Users struggle with changes to stop loss settings, trigger flows, and target percentage calculations.",
-    "idea": "Keep stop loss and target setting steps consistent across app updates without manual calculations."
+    "summary": "Users setting stop-losses and target prices find the new process forces manual math instead of percentages.",
+    "idea": "Add back the percentage option for setting stop loss and targets on order forms."
    },
    {
     "key": "referral",
@@ -637,8 +637,8 @@
      "stars": 1,
      "day": "2026-12-09"
     },
-    "summary": "Users do not receive referral rewards because invite links fail to track successfully when friends join.",
-    "idea": "Add a manual referral code entry option to track invite rewards reliably."
+    "summary": "Users sharing invite links report that rewards are never paid and links fail to track signups.",
+    "idea": "Add a referral code box on the invite screen to track friends reliably."
    },
    {
     "key": "missing",
@@ -661,8 +661,8 @@
      "stars": 1,
      "day": "2026-12-07"
     },
-    "summary": "Users find buy and sell buttons, holdings authorization, and US stocks completely missing after recent updates.",
-    "idea": "Restore buy and sell buttons and holdings authorization options on the trading screen."
+    "summary": "Users updating the app find buy and sell buttons missing, holdings unauthorisable, and US stocks wiped out.",
+    "idea": "Place the buy and sell buttons back visibly on the option chain screen."
    },
    {
     "key": "updates",
@@ -685,8 +685,8 @@
      "stars": 1,
      "day": "2026-12-08"
     },
-    "summary": "Users are forced to install new app updates every few days before they can trade.",
-    "idea": "Allow users to skip app updates and trade on the current version."
+    "summary": "Users opening the app are forced to download new updates every few days before trading.",
+    "idea": "Let users continue trading on the current app version without forcing updates."
    }
   ],
   "launches": [
@@ -700,15 +700,15 @@
   "spike": null,
   "ideas": [
    {
-    "title": "Allow entering multiple limit prices correctly on the order placement screen without errors",
+    "title": "Show live market execution status clearly on the order book page",
     "why": "8 reviews in the last 4 weeks say: “Orders execute late or wrongly.”"
    },
    {
-    "title": "Fix internet connection loading issues on scalper spot charts to prevent freezing",
+    "title": "Fix the chart loading glitch on the scalping mode screen",
     "why": "5 reviews in the last 4 weeks say: “Charts do not load or freeze.”"
    },
    {
-    "title": "Display clear breakdown reasons for every balance deduction directly in the transaction history",
+    "title": "Show a clear breakdown of every debit transaction in the funds history tab",
     "why": "5 reviews in the last 4 weeks say: “Money is deducted or the balance is wrong without a clear reason.”"
    }
   ]
