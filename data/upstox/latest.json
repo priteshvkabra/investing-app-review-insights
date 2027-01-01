@@ -2,7 +2,7 @@
  "app": "upstox",
  "app_name": "Upstox",
  "trigger": "manual",
- "generated_at": "2027-01-01T15:08:38Z",
+ "generated_at": "2027-01-01T15:13:55Z",
  "fetched": 342,
  "new_or_edited": 0,
  "window": {
@@ -469,8 +469,8 @@
      "stars": 2,
      "day": "2026-12-23"
     },
-    "summary": "Users see unexpected fees like high AMC charges and sudden negative balances without prior notice.",
-    "idea": "List all potential fees clearly on the account page before users sign up."
+    "summary": "Users face unexpected debit charges for inactivity, bank account modifications, pledge actions, and high annual maintenance fees without prior notice.",
+    "idea": "List all potential charges and fees clearly on the account page before users make any changes."
    },
    {
     "key": "support",
@@ -493,8 +493,8 @@
      "stars": 2,
      "day": "2026-12-01"
     },
-    "summary": "Users talking to support agents or bots during trade discrepancies get ignored or no response.",
-    "idea": "Add a direct callback button inside the app for active trade issues."
+    "summary": "Users dealing with trade discrepancies and failed option orders cannot reach live agents and only get unhelpful automated bot replies.",
+    "idea": "Add a direct button to connect with a human support agent during active live market hours."
    },
    {
     "key": "layout",
@@ -517,8 +517,8 @@
      "stars": 1,
      "day": "2026-12-02"
     },
-    "summary": "Users finding the updated app interface too complicated mention fonts and the OI chain look messy.",
-    "idea": "Restore the previous clean OI chain interface and simpler font style."
+    "summary": "Users find the new font, option chain interface, and order placement screens messy, overly complicated, and difficult to navigate.",
+    "idea": "Restore the previous clean user interface and simpler order placement layout for trading."
    },
    {
     "key": "orders",
@@ -541,8 +541,8 @@
      "stars": 1,
      "day": "2026-12-24"
     },
-    "summary": "Users trying to square off positions see orders fail to execute or place wrongly during live market hours.",
-    "idea": "Add a confirmation prompt to ensure market exit orders execute instantly."
+    "summary": "Users trying to execute limit prices, square off positions, or place trades find that orders get rejected or fail to book.",
+    "idea": "Fix the order placement screen so limit price inputs and market exit buttons work smoothly."
    },
    {
     "key": "charts",
@@ -565,8 +565,8 @@
      "stars": 2,
      "day": "2026-12-11"
     },
-    "summary": "Users looking at scalper charts on sensex find them freezing or failing to load properly.",
-    "idea": "Fix the scalper chart loading loop so spot data updates without freezing."
+    "summary": "Users viewing spot charts and scalper menus find that the data freezes, lags, or fails to load completely.",
+    "idea": "Refresh the scalper chart component to fix loading failures and persistent freezing issues."
    },
    {
     "key": "balance",
@@ -589,8 +589,8 @@
      "stars": 1,
      "day": "2026-12-03"
     },
-    "summary": "Users checking transaction history see funds missing, withdrawals delayed, and unexpected negative balances.",
-    "idea": "Show a clear breakdown of every fund deduction directly in the transaction history."
+    "summary": "Users checking their funds and transaction history notice unexplained money deductions and negative account balances.",
+    "idea": "Show a transparent breakdown of every fund movement directly inside the transaction history screen."
    },
    {
     "key": "order_steps",
@@ -613,8 +613,8 @@
      "stars": 1,
      "day": "2026-12-24"
     },
-    "summary": "Users placing GTT and stop loss orders must use manual calculations because flows keep changing.",
-    "idea": "Bring back percentage based targets and stop losses on the order screen."
+    "summary": "Users setting stop losses and GTT orders face flow changes that require manual percentage calculations instead of automated ones.",
+    "idea": "Bring back the percentage based stop loss and target entry fields on the order screen."
    },
    {
     "key": "referral",
@@ -637,8 +637,8 @@
      "stars": 1,
      "day": "2026-12-09"
     },
-    "summary": "Users sharing referral links find that successful friend sign ups fail to track rewards.",
-    "idea": "Add a referral code box on the signup page to track rewards properly."
+    "summary": "Users inviting friends via referral links do not receive their rewards because the system fails to track properly.",
+    "idea": "Add a manual referral code entry box on the invite screen to track rewards properly."
    },
    {
     "key": "missing",
@@ -661,8 +661,8 @@
      "stars": 1,
      "day": "2026-12-07"
     },
-    "summary": "Users checking option chains find buy and sell buttons disappearing after recent updates.",
-    "idea": "Keep buy and sell buttons fixed at the bottom of the option chain screen."
+    "summary": "Users checking their portfolio after recent updates find that holdings authorizations, option chain prices, and buy or sell buttons disappear.",
+    "idea": "Keep buy and sell buttons permanently visible on the option chain trading screen."
    },
    {
     "key": "updates",
@@ -685,8 +685,8 @@
      "stars": 1,
      "day": "2026-12-08"
     },
-    "summary": "Users trying to open the app are forced to download new updates every couple of days.",
-    "idea": "Allow users to trade on older app versions without forcing updates."
+    "summary": "Users find it annoying that the app forces them to install new updates every couple of days before letting them trade.",
+    "idea": "Remove the forced update block so users can continue trading on their current app version."
    }
   ],
   "launches": [
@@ -700,15 +700,15 @@
   "spike": null,
   "ideas": [
    {
-    "title": "Add a confirmation prompt to ensure market exit orders execute instantly",
+    "title": "Fix the order placement screen so limit price inputs and market exit buttons work smoothly",
     "why": "8 reviews in the last 4 weeks say: “Orders execute late or wrongly.”"
    },
    {
-    "title": "Fix the scalper chart loading loop so spot data updates without freezing",
+    "title": "Refresh the scalper chart component to fix loading failures and persistent freezing issues",
     "why": "5 reviews in the last 4 weeks say: “Charts do not load or freeze.”"
    },
    {
-    "title": "Show a clear breakdown of every fund deduction directly in the transaction history",
+    "title": "Show a transparent breakdown of every fund movement directly inside the transaction history screen",
     "why": "5 reviews in the last 4 weeks say: “Money is deducted or the balance is wrong without a clear reason.”"
    }
   ]

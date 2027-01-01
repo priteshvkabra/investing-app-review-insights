@@ -2,7 +2,7 @@
  "app": "angelone",
  "app_name": "Angel One",
  "trigger": "manual",
- "generated_at": "2027-01-01T15:06:52Z",
+ "generated_at": "2027-01-01T15:13:48Z",
  "fetched": 1889,
  "new_or_edited": 1,
  "window": {
@@ -478,8 +478,8 @@
      "stars": 1,
      "day": "2026-12-14"
     },
-    "summary": "Users see unexpected broker fees, high brokerage amounts, and extra maintenance costs deducted from their accounts.",
-    "idea": "List every applicable charge and brokerage fee clearly on the order review screen."
+    "summary": "Users see unexpected brokerage and annual maintenance fees deducted from their accounts.",
+    "idea": "List every charge clearly on the order screen before trade confirmation."
    },
    {
     "key": "slow",
@@ -502,8 +502,8 @@
      "stars": 3,
      "day": "2026-12-22"
     },
-    "summary": "Users face sudden app crashes, freezing screens, and unexpected returns to the home screen on mobile devices and tablets.",
-    "idea": "Fix the crashing bugs and screen freezing issues on mobile and tablet devices."
+    "summary": "Users face sudden app crashes and freezing screens while trading on tablets and mobile devices.",
+    "idea": "Fix screen freezing and app crashes on tablets and mobile devices."
    },
    {
     "key": "tablet",
@@ -526,8 +526,8 @@
      "stars": 2,
      "day": "2026-12-23"
     },
-    "summary": "Users find the app crashing, showing error messages, or failing to open entirely on their tablet devices.",
-    "idea": "Update the app package to support popular tablet screens without force closing."
+    "summary": "Users face app crashes and shell errors immediately upon opening the app on various tablets.",
+    "idea": "Make the app compatible with Lenovo, Xiaomi, Redmi, and Galaxy tablet models."
    },
    {
     "key": "support",
@@ -550,8 +550,8 @@
      "stars": 1,
      "day": "2026-12-03"
     },
-    "summary": "Users report that customer support phone lines are unreachable, tickets close without resolution, and email queries remain unanswered.",
-    "idea": "Add a direct chat button inside the app to connect users with support agents."
+    "summary": "Users wait months for ticket resolutions and find toll free numbers unreachable through customer care.",
+    "idea": "Add a direct chat button inside the app to reach support agents instantly."
    },
    {
     "key": "tools",
@@ -574,8 +574,8 @@
      "stars": 1,
      "day": "2026-12-21"
     },
-    "summary": "Users miss technical features like trailing stop loss, scalper mode, specific indicators, and larger time frame charts.",
-    "idea": "Add a scalper mode and trailing stop loss options to the trading screen."
+    "summary": "Users miss features like scalper mode, trailing stop loss, bigger time frames, and more indicators.",
+    "idea": "Add scalper mode and trailing stop loss options to the trading screen."
    },
    {
     "key": "charts",
@@ -598,8 +598,8 @@
      "stars": 3,
      "day": "2026-12-22"
     },
-    "summary": "Users watch option premium charts freeze, candles get stuck, and load times fail during volatile market sessions.",
-    "idea": "Optimize the chart loading process to prevent freezing during high volatility."
+    "summary": "Users watch option premium charts and candles freeze or fail to load during volatile market hours.",
+    "idea": "Speed up chart loading times and keep candle movements smooth during market hours."
    },
    {
     "key": "orders",
@@ -622,8 +622,8 @@
      "stars": 1,
      "day": "2026-12-22"
     },
-    "summary": "Users face delayed order execution, hidden trades, failed stop loss triggers, and trouble selling shares.",
-    "idea": "Show a clear confirmation box when stop loss orders fail to trigger."
+    "summary": "Users face order execution delays and stop loss failures that result in unexpected trading losses.",
+    "idea": "Ensure stop loss orders execute instantly without any delay on the order screen."
    },
    {
     "key": "login",
@@ -646,8 +646,8 @@
      "stars": 1,
      "day": "2026-12-22"
     },
-    "summary": "Users see endless loading pages, error messages, or wrong pin notices when trying to open the app.",
-    "idea": "Remove the endless loading screen and fix login pin errors."
+    "summary": "Users face infinite loading pages, forty three forbidden errors, and login pin rejection errors.",
+    "idea": "Remove infinite loading screens and fix login pin acceptance issues."
    },
    {
     "key": "balance",
@@ -670,8 +670,8 @@
      "stars": 2,
      "day": "2026-12-17"
     },
-    "summary": "Users see negative balances, missing profit additions, and unexplained deductions in their fund summaries.",
-    "idea": "Display a detailed transaction breakdown for every fund deduction on the wallet screen."
+    "summary": "Users notice negative fund balances, missing daily profits, and unclear deductions on option trades.",
+    "idea": "Show a clear breakdown of fund deductions and profit settlements on the balance page."
    },
    {
     "key": "chart_sl",
@@ -694,8 +694,8 @@
      "stars": 1,
      "day": "2026-12-20"
     },
-    "summary": "Users look for target and stop loss options directly on the price charts during live trades.",
-    "idea": "Add draggable stop loss and target lines directly onto the price chart."
+    "summary": "Users cannot set stop loss and target points directly on the price chart during trading.",
+    "idea": "Add drag and drop stop loss and target points directly onto the live chart."
    }
   ],
   "launches": [
@@ -715,15 +715,15 @@
   "spike": null,
   "ideas": [
    {
-    "title": "Remove the endless loading screen and fix login pin errors",
+    "title": "Remove infinite loading screens and fix login pin acceptance issues",
     "why": "12 reviews in the last 4 weeks say: “App does not open or log in.”"
    },
    {
-    "title": "Add a direct chat button inside the app to connect users with support agents",
+    "title": "Add a direct chat button inside the app to reach support agents instantly",
     "why": "19 reviews in the last 4 weeks say: “Customer support is hard to reach or does not help.”"
    },
    {
-    "title": "Add a scalper mode and trailing stop loss options to the trading screen",
+    "title": "Add scalper mode and trailing stop loss options to the trading screen",
     "why": "16 reviews in the last 4 weeks say: “Chart tools or indicators are missing.”"
    }
   ]

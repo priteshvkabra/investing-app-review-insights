@@ -2,9 +2,9 @@
  "app": "groww",
  "app_name": "Groww",
  "trigger": "manual",
- "generated_at": "2027-01-01T15:04:57Z",
- "fetched": 3851,
- "new_or_edited": 0,
+ "generated_at": "2027-01-01T15:13:01Z",
+ "fetched": 3850,
+ "new_or_edited": 1,
  "window": {
   "start": "2026-12-20",
   "end": "2026-12-26"
@@ -561,8 +561,8 @@
      "stars": 1,
      "day": "2026-12-24"
     },
-    "summary": "Users face high fees during margin trade funding and brokerage for trades.",
-    "idea": "Show all trade charges clearly before order confirmation."
+    "summary": "Users report high trade fees and extra charges during margin trading and mutual fund investments.",
+    "idea": "Show all brokerage fees and charges upfront on the order confirmation screen."
    },
    {
     "key": "support",
@@ -585,8 +585,8 @@
      "stars": 1,
      "day": "2026-12-25"
     },
-    "summary": "Users wait long on calls and get no replies from help agents.",
-    "idea": "Add a callback request button inside the help section."
+    "summary": "Users wait on calls for long durations and receive no replies from the customer care team.",
+    "idea": "Add a direct callback request button inside the help section of the app."
    },
    {
     "key": "slow",
@@ -605,12 +605,12 @@
     "rating_drag": 0.079,
     "version": null,
     "quote": {
-     "text": "Minus stats. you don't give any notice for updates. suddenly the app crashes. then we check. then update. then b**********\"*",
+     "text": "not working properly always hand when do trading. 😡 use other app if you want smooth experience.... otherwise as you wish 👍",
      "stars": 1,
-     "day": "2026-12-22"
+     "day": "2026-12-24"
     },
-    "summary": "The app hangs and stutters while scrolling or during active trading hours.",
-    "idea": "Fix screen stuttering during list scrolling."
+    "summary": "The app freezes and stutters while scrolling through pages or running live trading sessions.",
+    "idea": "Remove scrolling animations on the trading screen to stop the app from lagging."
    },
    {
     "key": "orders",
@@ -633,8 +633,8 @@
      "stars": 5,
      "day": "2026-12-23"
     },
-    "summary": "Stop loss triggers wrongly and exit buttons fail during market hours.",
-    "idea": "Add a direct confirmation pop up for the exit button."
+    "summary": "Stop loss triggers happen at wrong prices and sell buttons fail during market hours.",
+    "idea": "Show a clear confirmation pop-up before executing exit orders during high volatility."
    },
    {
     "key": "kyc",
@@ -657,8 +657,8 @@
      "stars": 1,
      "day": "2026-12-24"
     },
-    "summary": "Users cannot go back to fix wrong details during account setup and esign fails.",
-    "idea": "Add a back button on the document sign step."
+    "summary": "Users cannot go back to fix typing mistakes during the document signing and personal details step.",
+    "idea": "Add a back button on every personal details and esign verification screen."
    },
    {
     "key": "sibling",
@@ -681,8 +681,8 @@
      "stars": 1,
      "day": "2026-12-24"
     },
-    "summary": "Users cannot add brothers and sisters to family accounts in the switch option.",
-    "idea": "Add a sibling option back to family account sharing."
+    "summary": "Users cannot find the option to add a brother or sister under family account settings.",
+    "idea": "Put back the brother and sister relationship selection in the family members list."
    },
    {
     "key": "withdrawal",
@@ -705,8 +705,8 @@
      "stars": 1,
      "day": "2026-12-24"
     },
-    "summary": "Users wait months for money to reach their bank account after a withdrawal request.",
-    "idea": "Show exact bank transfer dates on withdrawal status screens."
+    "summary": "Users wait for months to receive their redeemed amounts and fund transfer requests back into bank accounts.",
+    "idea": "Display the exact bank transfer date next to the pending withdrawal request."
    },
    {
     "key": "layout",
@@ -729,8 +729,8 @@
      "stars": 1,
      "day": "2026-12-24"
     },
-    "summary": "New charts miss details and the trade layout feels messy and confusing.",
-    "idea": "Let users switch back to the old chart layout."
+    "summary": "The app screen looks cluttered with scalper options and new charts hiding important details.",
+    "idea": "Let users choose between the old chart view and the new scalper panel layout."
    },
    {
     "key": "funds",
@@ -753,8 +753,8 @@
      "stars": 2,
      "day": "2026-12-26"
     },
-    "summary": "Direct mutual fund plans are missing and redemption requests fail repeatedly.",
-    "idea": "Keep direct growth plan links visible on fund pages."
+    "summary": "Direct mutual fund plans are missing and regular plans show up instead during investment steps.",
+    "idea": "Add a direct plan filter right at the top of the mutual fund search page."
    },
    {
     "key": "order_steps",
@@ -777,8 +777,8 @@
      "stars": 3,
      "day": "2026-12-21"
     },
-    "summary": "Fast mode order placement leads to accidental taps on option screens.",
-    "idea": "Add an order confirmation screen for fast mode trades."
+    "summary": "Users accidentally touch fast mode order buttons and close futures and options positions by mistake.",
+    "idea": "Turn off one tap order placement by default for futures and options trading."
    }
   ],
   "launches": [
@@ -829,15 +829,15 @@
   },
   "ideas": [
    {
-    "title": "Add a direct confirmation pop up for the exit button",
+    "title": "Show a clear confirmation pop-up before executing exit orders during high volatility",
     "why": "27 reviews in the last 4 weeks say: “Orders execute late or wrongly.”"
    },
    {
-    "title": "Let users switch back to the old chart layout",
+    "title": "Let users choose between the old chart view and the new scalper panel layout",
     "why": "11 reviews in the last 4 weeks say: “Layout is cluttered or confusing to use.”"
    },
    {
-    "title": "Keep direct growth plan links visible on fund pages",
+    "title": "Add a direct plan filter right at the top of the mutual fund search page",
     "why": "9 reviews in the last 4 weeks say: “Mutual fund or SIP options are missing or confusing.”"
    }
   ]

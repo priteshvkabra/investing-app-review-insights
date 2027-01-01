@@ -8,7 +8,7 @@
    "accent": "#00D09C",
    "ok": true,
    "data_through": "2026-12-26",
-   "generated_at": "2027-01-01T15:04:57Z",
+   "generated_at": "2027-01-01T15:13:01Z",
    "summary": {
     "reviews": 742,
     "avg_rating": 4.29,
@@ -275,7 +275,7 @@
    "accent": "#3D5AFE",
    "ok": true,
    "data_through": "2026-12-26",
-   "generated_at": "2027-01-01T15:06:52Z",
+   "generated_at": "2027-01-01T15:13:48Z",
    "summary": {
     "reviews": 440,
     "avg_rating": 4.1,
@@ -503,7 +503,7 @@
    "accent": "#387ED1",
    "ok": true,
    "data_through": "2026-12-26",
-   "generated_at": "2027-01-01T15:07:46Z",
+   "generated_at": "2027-01-01T15:13:52Z",
    "summary": {
     "reviews": 124,
     "avg_rating": 3.31,
@@ -733,7 +733,7 @@
    "accent": "#5A298B",
    "ok": true,
    "data_through": "2026-12-26",
-   "generated_at": "2027-01-01T15:08:38Z",
+   "generated_at": "2027-01-01T15:13:55Z",
    "summary": {
     "reviews": 66,
     "avg_rating": 3.88,
@@ -963,7 +963,7 @@
    "accent": "#5B4CF0",
    "ok": true,
    "data_through": "2026-12-26",
-   "generated_at": "2027-01-01T15:09:15Z",
+   "generated_at": "2027-01-01T15:15:08Z",
    "summary": {
     "reviews": 2826,
     "avg_rating": 4.93,
@@ -978,17 +978,17 @@
     "happy_share": 0.982
    },
    "baseline": {
-    "reviews": 3281,
+    "reviews": 3280,
     "avg_rating": 4.82,
     "stars": {
      "1": 102,
      "2": 27,
      "3": 26,
      "4": 62,
-     "5": 3064
+     "5": 3063
     },
     "one_star_share": 0.0311,
-    "happy_share": 0.9528
+    "happy_share": 0.9527
    },
    "weekly_trend": [
     {

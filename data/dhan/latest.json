@@ -2,9 +2,9 @@
  "app": "dhan",
  "app_name": "Dhan",
  "trigger": "manual",
- "generated_at": "2027-01-01T15:09:15Z",
- "fetched": 5416,
- "new_or_edited": 0,
+ "generated_at": "2027-01-01T15:15:08Z",
+ "fetched": 5446,
+ "new_or_edited": 28,
  "window": {
   "start": "2026-12-20",
   "end": "2026-12-26"
@@ -28,17 +28,17 @@
   "happy_share": 0.982
  },
  "baseline": {
-  "reviews": 3281,
+  "reviews": 3280,
   "avg_rating": 4.82,
   "stars": {
    "1": 102,
    "2": 27,
    "3": 26,
    "4": 62,
-   "5": 3064
+   "5": 3063
   },
   "one_star_share": 0.0311,
-  "happy_share": 0.9528
+  "happy_share": 0.9527
  },
  "days": [
   {
@@ -221,14 +221,14 @@
   },
   {
    "week_ending": "2026-12-12",
-   "reviews": 715,
+   "reviews": 714,
    "avg_rating": 4.81,
    "stars": {
     "1": 20,
     "2": 8,
     "3": 6,
     "4": 22,
-    "5": 659
+    "5": 658
    },
    "one_star_share": 0.028,
    "happy_share": 0.9524
@@ -524,8 +524,8 @@
      "stars": 1,
      "day": "2026-12-22"
     },
-    "summary": "Users wait days for funds to reach their bank accounts after clicking the withdrawal button.",
-    "idea": "Add an instant transfer button on the fund withdrawal screen for faster payouts."
+    "summary": "Users wait days for funds to reach their bank account after requesting a payout from the app.",
+    "idea": "Add an instant transfer button to the payout screen."
    },
    {
     "key": "slow",
@@ -548,8 +548,8 @@
      "stars": 2,
      "day": "2026-12-20"
     },
-    "summary": "The app freezes and tabs fail to switch smoothly when users swipe left or right.",
-    "idea": "Fix swipe gestures so tabs switch instantly without freezing the app."
+    "summary": "The app freezes and left-to-right swipes fail when users try to switch between tabs or place orders.",
+    "idea": "Fix swipe gestures on the main navigation bar."
    },
    {
     "key": "charts",
@@ -572,8 +572,8 @@
      "stars": 2,
      "day": "2026-12-03"
     },
-    "summary": "Trading charts lag, load slowly, or fail to open completely after installing app updates.",
-    "idea": "Upgrade the chart loader to display candles immediately without lagging."
+    "summary": "Trading charts freeze, load slowly, or show different candle prices on the one-minute timeframe.",
+    "idea": "Upgrade the chart loading engine for faster candle rendering."
    },
    {
     "key": "support",
@@ -596,8 +596,8 @@
      "stars": 2,
      "day": "2026-12-23"
     },
-    "summary": "The live chat is very slow, and customer care agents fail to resolve account issues.",
-    "idea": "Assign active support staff to answer chat messages quickly."
+    "summary": "Customer service chat replies slowly and support agents fail to resolve account or interest issues.",
+    "idea": "Put a direct callback request button inside the help menu."
    },
    {
     "key": "layout",
@@ -620,8 +620,8 @@
      "stars": 3,
      "day": "2026-12-22"
     },
-    "summary": "The interface feels cluttered, and users cannot easily find the stock purchase date in holdings.",
-    "idea": "Move the stock purchase date directly into the holdings report screen."
+    "summary": "The app interface feels cluttered and lacks purchase date details in the holdings report.",
+    "idea": "Show purchase dates clearly on the holdings screen."
    },
    {
     "key": "orders",
@@ -644,8 +644,8 @@
      "stars": 3,
      "day": "2026-12-14"
     },
-    "summary": "Option sell orders get rejected for insufficient funds even when lots are available in the account.",
-    "idea": "Show the exact available lot count clearly on the order placement screen."
+    "summary": "Option sale orders get rejected for insufficient funds and cancelled orders execute unexpectedly.",
+    "idea": "Show accurate available funds directly on the order placement screen."
    },
    {
     "key": "kyc",
@@ -668,8 +668,8 @@
      "stars": 1,
      "day": "2026-11-29"
     },
-    "summary": "The face scan step fails repeatedly, and users cannot find an option to close their accounts.",
-    "idea": "Add a clear account closure button inside the profile settings screen."
+    "summary": "Account opening fails because the face scan step does not work and closing accounts is difficult.",
+    "idea": "Simplify the face scan step on the account opening screen."
    },
    {
     "key": "charges",
@@ -692,8 +692,8 @@
      "stars": 1,
      "day": "2026-12-07"
     },
-    "summary": "Users get charged unexpected interest because the margin trading feature stays active by default.",
-    "idea": "Add a simple toggle switch to turn off margin trading on the profile screen."
+    "summary": "Users find unexpected shipping fees on gold purchases and mandatory interest charges on mutual funds.",
+    "idea": "Display all extra charges on the payment summary screen."
    },
    {
     "key": "tools",
@@ -712,8 +712,8 @@
     "rating_drag": null,
     "version": null,
     "quote": null,
-    "summary": "The scalper mode lacks an option to view the option chain directly on mobile.",
-    "idea": "Add the option chain view directly into the scalper mode screen."
+    "summary": "The scalper mode lacks an option chain and desktop layouts do not support a six-column view.",
+    "idea": "Add the option chain directly into the mobile scalper mode screen."
    },
    {
     "key": "prices",
@@ -736,8 +736,8 @@
      "stars": 1,
      "day": "2026-12-23"
     },
-    "summary": "Candle prices and index drawings fail to save and show delayed data during live market hours.",
-    "idea": "Sync live candle prices instantly with the exchange data feed."
+    "summary": "Candle prices and index charts update late or show wrong high and low values during live market hours.",
+    "idea": "Sync live price data ticks faster on the chart screen."
    }
   ],
   "launches": [
@@ -763,15 +763,15 @@
   "spike": null,
   "ideas": [
    {
-    "title": "Assign active support staff to answer chat messages quickly",
+    "title": "Put a direct callback request button inside the help menu",
     "why": "8 reviews in the last 4 weeks say: “Customer support is hard to reach or does not help.”"
    },
    {
-    "title": "Move the stock purchase date directly into the holdings report screen",
+    "title": "Show purchase dates clearly on the holdings screen",
     "why": "8 reviews in the last 4 weeks say: “Layout is cluttered or confusing to use.”"
    },
    {
-    "title": "Show the exact available lot count clearly on the order placement screen",
+    "title": "Show accurate available funds directly on the order placement screen",
     "why": "7 reviews in the last 4 weeks say: “Orders execute late or wrongly.”"
    }
   ]

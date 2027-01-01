@@ -2,7 +2,7 @@
  "app": "zerodha",
  "app_name": "Zerodha Kite",
  "trigger": "manual",
- "generated_at": "2027-01-01T15:07:46Z",
+ "generated_at": "2027-01-01T15:13:52Z",
  "fetched": 502,
  "new_or_edited": 0,
  "window": {
@@ -478,8 +478,8 @@
      "stars": 1,
      "day": "2026-12-20"
     },
-    "summary": "Users report that the recent home screen update feels cluttered and crowds the technical details with too much data.",
-    "idea": "Remove the flashing elements and let users hide the home tab."
+    "summary": "Users report that the recent home screen update feels crowded and cluttered with unnecessary market tickers.",
+    "idea": "Remove extra flashing widgets from the home tab and let users hide unwanted elements."
    },
    {
     "key": "charts",
@@ -502,8 +502,8 @@
      "stars": 1,
      "day": "2026-12-24"
     },
-    "summary": "Users mention that price candles and graphs fail to open or load slowly during active trading sessions.",
-    "idea": "Fix the chart loading lag and ensure candles appear instantly."
+    "summary": "Users report that charts fail to load, freeze, or display laggy candle movements during live trading hours.",
+    "idea": "Fix the chart loading failures and reduce lag on short time frame candles."
    },
    {
     "key": "slow",
@@ -526,8 +526,8 @@
      "stars": 3,
      "day": "2026-12-21"
     },
-    "summary": "Users face sluggish performance and delayed price figures when navigating across various screens and date ranges.",
-    "idea": "Speed up the app response time and fix the infinite loop in date selection."
+    "summary": "Users report that the app runs sluggishly, takes too long to load, and lags while updating live figures.",
+    "idea": "Speed up data syncing on the home screen and reduce loading times across tabs."
    },
    {
     "key": "privacy",
@@ -555,8 +555,8 @@
      "stars": 3,
      "day": "2026-12-24"
     },
-    "summary": "Users state that their portfolio value and invested amount are directly visible on the home page right after login.",
-    "idea": "Add a setting to hide portfolio values and account overview on the home tab."
+    "summary": "Users report that their portfolio value and invested amount are directly exposed on the home screen right after login.",
+    "idea": "Add a privacy toggle to hide portfolio values and invested amounts on the home page."
    },
    {
     "key": "charges",
@@ -579,8 +579,8 @@
      "stars": 1,
      "day": "2026-12-11"
     },
-    "summary": "Users complain about high brokerage fees, annual maintenance payments, and extra transaction costs cutting into profits.",
-    "idea": "Lower the intraday brokerage rates and provide manual control over annual fee payments."
+    "summary": "Users report that brokerage fees, yearly charges, and transaction costs are too high compared to other platforms.",
+    "idea": "Lower brokerage rates for intraday trades and offer manual control over annual maintenance fee payments."
    },
    {
     "key": "data",
@@ -603,8 +603,8 @@
      "stars": 5,
      "day": "2026-12-23"
     },
-    "summary": "Users find that fundamental ratios are missing or incorrect, and the top gainers list shows only a few stocks.",
-    "idea": "Show a complete list of top movers and add company revenue details."
+    "summary": "Users report that company fundamentals, P ratios, and top gainer lists on the home tab show limited stock data.",
+    "idea": "Expand the top gainers list and include detailed fundamental metrics directly inside stock details."
    },
    {
     "key": "drawings",
@@ -627,8 +627,8 @@
      "stars": 4,
      "day": "2026-12-16"
     },
-    "summary": "Users report that trend lines and support markings disappear or show error messages when reopening charts.",
-    "idea": "Build an automatic save feature for all chart drawings and line markers."
+    "summary": "Users report that chart drawings, trend lines, and support marks disappear or fail to save after closing the app.",
+    "idea": "Implement an automatic save feature for all chart drawings and technical lines."
    },
    {
     "key": "tools",
@@ -651,8 +651,8 @@
      "stars": 5,
      "day": "2026-12-24"
     },
-    "summary": "Users note that index charts lack quick access to option chains and the mobile app misses advanced scalping tools.",
-    "idea": "Add an option to open the option chain directly from index charts."
+    "summary": "Users report that finding option chains from index charts is difficult and intraday charts miss closing prices.",
+    "idea": "Add quick access buttons to open option chains directly from active index charts."
    },
    {
     "key": "support",
@@ -675,8 +675,8 @@
      "stars": 1,
      "day": "2026-12-22"
     },
-    "summary": "Users state that the chat support feature fails to load and customer service replies slowly to settlement queries.",
-    "idea": "Fix the chat loading errors and provide faster responses to support tickets."
+    "summary": "Users report that chat support fails to load, takes too long to reply, and account opening requests face multiple rejections.",
+    "idea": "Fix the chat loading errors and speed up support response times for settlement issues."
    },
    {
     "key": "chart_sl",
@@ -699,8 +699,8 @@
      "stars": 3,
      "day": "2026-12-20"
     },
-    "summary": "Users explain they cannot place and adjust stop loss and take profit targets directly on the chart screen.",
-    "idea": "Enable direct stop loss and target placement on the chart."
+    "summary": "Users report that they cannot place stop loss and take profit orders directly on the chart at the same time.",
+    "idea": "Add direct chart trading options to set stop loss and target levels simultaneously."
    }
   ],
   "launches": [
@@ -726,15 +726,15 @@
   "spike": null,
   "ideas": [
    {
-    "title": "Add a setting to hide portfolio values and account overview on the home tab",
+    "title": "Add a privacy toggle to hide portfolio values and invested amounts on the home page",
     "why": "11 reviews in the last 4 weeks say: “Portfolio value is visible to people nearby.”"
    },
    {
-    "title": "Show a complete list of top movers and add company revenue details",
+    "title": "Expand the top gainers list and include detailed fundamental metrics directly inside stock details",
     "why": "9 reviews in the last 4 weeks say: “Stock information or watchlist options are missing.”"
    },
    {
-    "title": "Lower the intraday brokerage rates and provide manual control over annual fee payments",
+    "title": "Lower brokerage rates for intraday trades and offer manual control over annual maintenance fee payments",
     "why": "9 reviews in the last 4 weeks say: “Charges are too high.”"
    }
   ]
