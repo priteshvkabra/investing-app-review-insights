@@ -164,7 +164,7 @@ def test_only_reviews_marked_new_are_read_again_when_the_list_grows(env, monkeyp
     asked = []
     monkeypatch.setattr(classify, "load_labels", lambda key: dict(saved))
     monkeypatch.setattr(classify, "save_labels", lambda *a: None)
-    monkeypatch.setattr(classify, "label_batch", lambda app, batch: (asked.extend(r["id"] for r in batch) or [saved[r["id"]] for r in batch], "m"))
+    monkeypatch.setattr(classify, "label_batch", lambda app, batch: (asked.extend(r["id"] for r in batch) or [{**saved[r["id"]], "list": run.problems.version()} for r in batch], "m"))
     classify.label({"key": "groww"}, rows)
     assert asked == []
     monkeypatch.setattr(run.problems, "version", lambda: 2)

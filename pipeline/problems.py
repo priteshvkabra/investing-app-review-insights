@@ -63,15 +63,15 @@ def trend(weeks: list[int]) -> str:
 
 
 def pick_quote(rows: list[dict], end_day: str, shared: set, used: set) -> dict | None:
-    """A real review, word for word. This week's first, then unhappy ones, then those any reader of the English page can
-    read, then those about this problem only, then a readable length, then the most liked. No quote shows twice."""
+    """A real review, word for word. Those about this problem only come first, then this week's, then unhappy
+    ones, then those any reader of the English page can read, then a readable length, then the most liked. No quote shows twice."""
     week = (date.fromisoformat(end_day) - timedelta(days=6)).isoformat()
     ok = [r for r in rows if 8 <= len(r["text"].split()) <= 30 and "[removed]" not in r["text"] and r["id"] not in used
           and signals.safe_quote(r["text"]) and not DATED.search(r["text"])]
     if not ok:
         return None
-    best = min(ok, key=lambda r: (ist_day(r["at"]) < week, r["stars"] >= 4, bool(re.search("[\u0900-\u0DFF]", r["text"])),
-                                  r["id"] in shared, abs(len(r["text"].split()) - 18) // 6, -r["thumbs"], r["at"]))
+    best = min(ok, key=lambda r: (r["id"] in shared, ist_day(r["at"]) < week, r["stars"] >= 4, bool(re.search("[\u0900-\u0DFF]", r["text"])),
+                                  abs(len(r["text"].split()) - 18) // 6, -r["thumbs"], r["at"]))
     used.add(best["id"])
     return {"text": best["text"], "stars": best["stars"], "day": ist_day(best["at"])}
 

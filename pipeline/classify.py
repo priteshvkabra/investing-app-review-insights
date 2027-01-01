@@ -10,6 +10,8 @@ import json
 from pipeline import llm, problems
 from pipeline.paths import CONFIG, app_dir, load_json
 
+ROUNDS = 3          # ask again for the labels that came back bad or missing
+MISSING = 0.02      # a report may go out when at most 2% of reviews have no label; the page shows how many were read
 BATCH = 25
 PAUSE = 7       # seconds between batches, to stay under the free requests-per-minute limits
 
@@ -80,28 +82,38 @@ Reviews:
 
 
 def make_validator(n: int):
+    """Keep every good label. A bad or missing one costs only itself: label() asks for it again in a new batch.
+    The whole answer is refused only when most of it is unusable."""
     cfg = categories()
     keys = {c["key"] for c in cfg["categories"]}
     feelings, known = set(cfg["feelings"]), problems.listed()
+
+    def fault(x):
+        if x.get("category") in known and x["category"] not in keys:      # a problem was named as the topic: use its topic
+            x["category"] = known[x["category"]]["topic"]
+        if x.get("category") not in keys:
+            return f"unknown category {x.get('category')!r}"
+        if x.get("feeling") not in feelings:
+            return f"unknown feeling {x.get('feeling')!r}"
+        if not isinstance(x.get("topic"), str) or not 0 < len(x["topic"]) <= 60:
+            return "bad topic"
+        if not isinstance(x.get("problems"), list):
+            return "every label needs a problems list, which may be empty"
 
     def validate(obj):
         labels = obj.get("labels")
         if not isinstance(labels, list):
             raise ValueError("no labels list")
-        ids = [x.get("id") for x in labels]
-        if sorted(ids) != sorted(f"r{i + 1}" for i in range(n)):
-            raise ValueError(f"expected {n} labels with ids r1..r{n}, got {len(ids)}")
+        ids, good, faults = {f"r{i + 1}" for i in range(n)}, {}, []
         for x in labels:
-            if x.get("category") in known and x["category"] not in keys:      # a problem was named as the topic: use its topic
-                x["category"] = known[x["category"]]["topic"]
-            if x.get("category") not in keys:
-                raise ValueError(f"unknown category {x.get('category')!r}")
-            if x.get("feeling") not in feelings:
-                raise ValueError(f"unknown feeling {x.get('feeling')!r}")
-            if not isinstance(x.get("topic"), str) or not 0 < len(x["topic"]) <= 60:
-                raise ValueError("bad topic")
-            if not isinstance(x.get("problems"), list):
-                raise ValueError("every label needs a problems list, which may be empty")
+            why = fault(x) if isinstance(x, dict) else "a label must be an object"
+            if why:
+                faults.append(why)
+            elif x.get("id") in ids:
+                good.setdefault(x["id"], x)
+        if len(good) * 2 < n:
+            raise ValueError(f"expected {n} labels with ids r1..r{n}, got {len(good)} good ones. {'; '.join(sorted(set(faults)))[:200]}")
+        obj["labels"] = list(good.values())
     return validate
 
 
@@ -111,7 +123,9 @@ def label_batch(app: dict, batch: list[dict], pause: float | None = None) -> tup
     by_id, known = {x["id"]: x for x in obj["labels"]}, problems.listed()
     out = []
     for i, r in enumerate(batch):
-        x = by_id[f"r{i + 1}"]
+        x = by_id.get(f"r{i + 1}")
+        if not x:
+            continue
         out.append({"id": r["id"], "h": text_hash(r["text"]), "category": x["category"],
                     "feeling": x["feeling"], "topic": x["topic"].strip().lower(),
                     "problems": [k for k in dict.fromkeys(map(str, x["problems"])) if k in known][:3] or ([problems.NEW] if problems.NEW in x["problems"] else []),
@@ -131,12 +145,16 @@ def label(app: dict, rows: list[dict]) -> tuple[dict, set]:
             return True                             # praise reports no problem
         # A longer list matters only to reviews that fitted nothing on the old one.
         return "problems" in lab and (lab["problems"] != [problems.NEW] or lab["list"] == latest)
-    todo = [r for r in rows if eligible(r) and not current(r)]
     models = set()
-    for i in range(0, len(todo), BATCH):
-        new, model = label_batch(app, todo[i:i + BATCH])
-        models.add(model)
-        for lab in new:
-            labels[lab["id"]] = lab
-        save_labels(app["key"], labels)      # progress survives a later failure
+    for _ in range(ROUNDS):
+        todo = [r for r in rows if eligible(r) and not current(r)]
+        for i in range(0, len(todo), BATCH):
+            new, model = label_batch(app, todo[i:i + BATCH])
+            models.add(model)
+            for lab in new:
+                labels[lab["id"]] = lab
+            save_labels(app["key"], labels)      # progress survives a later failure
+    left = sum(eligible(r) and not current(r) for r in rows)
+    if left > len(rows) * MISSING:
+        raise llm.LLMError(f"{left} of {len(rows)} reviews could not be labelled")
     return labels, models

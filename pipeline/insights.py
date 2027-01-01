@@ -78,7 +78,7 @@ For every problem write, in simple plain English and complete sentences:
   Good: "Show every fee in rupees on the order screen before the user confirms."
   Bad, because they fit any app: "Optimize app performance." "Improve customer support." "Ensure timely execution."
 - Use everyday words: "show" and not "display", "faster" and not "expedite", "make sure" and not "ensure".
-Rules: no digits and no numbers. No quotes and no names of people. Say only what the reviews say.
+Rules: no digits and no numbers. No quotes and no names of people. Say only what the reviews say. Never guess a technical cause, such as "memory leaks".
 
 Return only JSON with every problem key, in the same order:
 {{"pains": [{{"key": "...", "summary": "...", "idea": "..."}}]}}
@@ -123,14 +123,15 @@ def spot_check(app, rows, labels, seed: str, n: int = 50, stability: bool = True
             for i in range(0, len(pick), classify.BATCH):
                 new, _ = classify.label_batch(app, pick[i:i + classify.BATCH])
                 fresh.update({x["id"]: x for x in new})
-            agree = sum(1 for r in pick if fresh[r["id"]]["category"] == labels[r["id"]]["category"])
-            same = sum(1 for r in pick if set(fresh[r["id"]]["problems"]) == set(labels[r["id"]].get("problems") or []))
+            again = [r for r in pick if r["id"] in fresh]
+            agree = sum(1 for r in again if fresh[r["id"]]["category"] == labels[r["id"]]["category"])
+            same = sum(1 for r in again if set(fresh[r["id"]]["problems"]) == set(labels[r["id"]].get("problems") or []))
         except Exception as e:
             print(f"Stability re-label skipped: {e}")
     lines = [f"# Category spot check: {app['name']}", "",
              f"{len(pick)} random reviews from the 4 weeks to {seed}. Mark each row right or wrong; the target is at least 45 of 50.", ""]
     if agree is not None:
-        lines += [f"Stability: labelling the same {len(pick)} reviews again gave the same category for {agree} and the same exact problems for {same}.", ""]
+        lines += [f"Stability: labelling the same {len(again)} reviews again gave the same category for {agree} and the same exact problems for {same}.", ""]
     lines += ["| # | Stars | Review | Category | Feeling | Topic | Problems | Right? |", "|---|---|---|---|---|---|---|---|"]
     names = {c["key"]: c["name"] for c in classify.categories()["categories"]}
     for i, r in enumerate(pick, 1):

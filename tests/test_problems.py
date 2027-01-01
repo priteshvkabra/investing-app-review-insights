@@ -87,6 +87,11 @@ def test_quotes_prefer_this_week_skip_names_and_never_repeat():
     assert problems.pick_quote(rows, "2026-12-26", set(), used) is None
 
 
+def test_a_quote_about_this_problem_only_beats_a_newer_mixed_one():
+    rows = [rev(1, "2026-12-22", "the app is slow and the brokerage charges are high too"), rev(2, "2026-12-09", "brokerage charges are far too high for small traders like me")]
+    assert problems.pick_quote(rows, "2026-12-26", {"1"}, set())["text"] == rows[1]["text"]
+
+
 def test_ideas_never_repeat_the_top_three_and_carry_their_number():
     out, _, _ = tallied({"charges": [9, 9, 9, 9], "slow": [8, 8, 8, 8], "support": [7, 7, 7, 7], "charts": [4, 4, 4, 4], "missing": [0, 0, 1, 6]})
     for p in out:
@@ -148,6 +153,35 @@ def test_a_problem_named_as_the_topic_never_fails_the_batch(monkeypatch):
     ask(monkeypatch, {"labels": [{"id": "r1", "category": "us_stocks", "feeling": "complaint", "topic": "us stocks", "problems": ["us_stocks"]}]})
     out, _ = classify.label_batch(APP, [rev(1, "2026-12-22")], pause=0)
     assert out[0]["category"] == "design" and out[0]["problems"] == ["us_stocks"]
+
+
+def test_bad_labels_cost_only_themselves_and_are_asked_again(monkeypatch):
+    """1 Jan 2027: one bad label in 25 failed the whole report, twice, in two different ways."""
+    rows, saved, asked = [rev(i, "2026-12-22", f"the app is slow again today number {i}") for i in range(10)], {}, []
+    good = lambda n: {"id": f"r{n}", "category": "speed", "feeling": "complaint", "topic": "slow app", "problems": ["slow"]}
+
+    def reply(model, prompt, **how):
+        n = prompt.count(" stars): ")
+        asked.append(n)
+        labels = [good(i + 1) for i in range(n)]
+        if len(asked) == 1:
+            labels[0]["feeling"] = "other"                     # one bad, one missing
+            labels.pop()
+        return json.dumps({"labels": labels})
+    monkeypatch.setattr(llm, "CALLERS", {"gemini": reply, "groq": reply})
+    monkeypatch.setattr(llm.time, "sleep", lambda s: None)
+    monkeypatch.setattr(classify, "load_labels", lambda key: {})
+    monkeypatch.setattr(classify, "save_labels", lambda key, labels: saved.update(labels))
+    labels, _ = classify.label(APP, rows)
+    assert asked == [10, 2] and len(labels) == len(saved) == 10
+
+
+def test_a_report_never_goes_out_with_many_reviews_unread(monkeypatch):
+    monkeypatch.setattr(classify, "load_labels", lambda key: {})
+    monkeypatch.setattr(classify, "save_labels", lambda *a: None)
+    monkeypatch.setattr(classify, "label_batch", lambda app, batch: ([], "m"))
+    with pytest.raises(llm.LLMError, match="could not be labelled"):
+        classify.label(APP, [rev(i, "2026-12-22") for i in range(10)])
 
 
 def test_one_faulty_sentence_never_costs_the_whole_report(monkeypatch):
