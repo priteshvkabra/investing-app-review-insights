@@ -18,7 +18,7 @@ def fake_call(model, prompt, **how):
                 "mixed" if int(stars) >= 4 else "complaint")
             topic = "gr-1" if cat == "launches" else f"{cat} issue"
             out.append({"id": rid, "category": cat, "feeling": feel, "topic": topic,
-                        "problems": [EXACT[k] for k, pat in KEYWORDS if k in EXACT and re.search(pat, text, re.I)] if feel != "praise" else []})
+                        "complaints": [{"says": k, "problem": EXACT[k]} for k, pat in KEYWORDS if k in EXACT and re.search(pat, text, re.I)] if feel != "praise" else []})
         return json.dumps({"labels": out})
     if '"pains"' in prompt:
         return json.dumps({"pains": [{"key": k, "summary": "Users wait for days and get no clear answer.", "idea": "Show a clear status for every request."}

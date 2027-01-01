@@ -17,7 +17,7 @@
   {
    "key": "slow",
    "name": "App hangs or runs slowly",
-   "about": "The whole app freezes, lags, hangs, crashes or closes, or takes long to load. When only the charts do this, use charts.",
+   "about": "The whole app freezes, lags, hangs, crashes, closes, is full of glitches or takes long to load. When only the charts or prices do this, use charts or prices.",
    "topic": "speed"
   },
   {
@@ -35,13 +35,13 @@
   {
    "key": "charts",
    "name": "Charts do not load or freeze",
-   "about": "Charts stay blank, freeze, glitch, do not refresh or need a restart.",
+   "about": "Charts stay blank, freeze, lag, glitch, do not refresh or need a restart, or an indicator does not show on them.",
    "topic": "speed"
   },
   {
    "key": "prices",
    "name": "Prices update late",
-   "about": "Live prices, option values or profit and loss move late or differ from other platforms.",
+   "about": "Live prices, holdings value or profit and loss move late, freeze, need a manual refresh, or show wrong at first and then correct themselves.",
    "topic": "speed"
   },
   {
@@ -83,7 +83,7 @@
   {
    "key": "portfolio",
    "name": "Portfolio or profit is shown wrongly",
-   "about": "Holdings, average price, returns, profit or loss, or SIP status are wrong, missing or not updated.",
+   "about": "Holdings, quantity, average price, returns, net worth or SIP status are missing or wrong and stay wrong, or a portfolio page is blank. When only the live value is late, use prices.",
    "topic": "design"
   },
   {
@@ -94,14 +94,14 @@
   },
   {
    "key": "chart_sl",
-   "name": "Stop loss and target cannot be set on the chart",
-   "about": "Wants to place, see or move stop loss, target or orders directly on the chart.",
+   "name": "Stop loss and target are hard to set",
+   "about": "Cannot place, see or move stop loss, target or orders directly on the chart, or cannot set stop loss and target together.",
    "topic": "design"
   },
   {
    "key": "layout",
    "name": "Layout is cluttered or confusing to use",
-   "about": "The new look, Home tab, menu, option chain or screens are confusing, crowded, ugly or harder to use than before. For the order screen, use order_steps.",
+   "about": "Any screen, tab, icon, font or menu is confusing, crowded, too small, ugly or harder to use, or the user wants the old look back or wants to hide the Home tab. For the order screen, use order_steps.",
    "topic": "design"
   },
   {
@@ -167,7 +167,7 @@
   {
    "key": "calls",
    "name": "Unwanted sales and spam calls",
-   "about": "Repeated calls or messages selling loans, trading tips or advice.",
+   "about": "Repeated calls, messages or emails selling loans, trading tips or offers, or contact details passed to others.",
    "topic": "other"
   },
   {

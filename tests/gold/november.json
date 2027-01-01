@@ -1,0 +1,792 @@
+{
+ "_note": "Unseen reviews of 14 to 28 Nov 2026 (up to 50 unhappy and 20 happy for each app, chosen at random). Claude read and sorted them before any AI had labelled them. 'read' lists every review that was read, including those with no exact problem.",
+ "start": "2026-11-14",
+ "end": "2026-11-28",
+ "read": {
+  "groww": [
+   "015e19aa67bdd2f1",
+   "0358aae860474b2b",
+   "03a30883c6e16459",
+   "069f290f9064577a",
+   "07cdddc6922f8baa",
+   "181ccb40b19cedc4",
+   "20a2567fced4030b",
+   "243bd4b25b7b4d08",
+   "2cfa903424e28252",
+   "2e1f18830c9aed4c",
+   "2e826acb54c52e5c",
+   "32fb2bff5af212bc",
+   "355770a0e8838727",
+   "357b814cff14b4af",
+   "372f8dd20746a74d",
+   "37e93aba54afdcab",
+   "3a15c970739e96e7",
+   "3b63bc2f98805a83",
+   "49c49d86b3608d9d",
+   "4d75018b85848f51",
+   "57a2ae4749d4af42",
+   "5962ea639ce91310",
+   "5c5566c9b8d82846",
+   "602a328052d5ceb2",
+   "6082118f5018a0d8",
+   "60cb6d1b7c068704",
+   "69057feeb83170a9",
+   "6c4277b9935953a9",
+   "70c189dd5d55db85",
+   "75f0e43507539b53",
+   "79bc70d6a768e4db",
+   "7a61f9f8fa1770bd",
+   "7afe1522f33261a7",
+   "7b94bb02a76a8444",
+   "7d89e0ce8e466b65",
+   "8442b4084ca6ca54",
+   "85f8ab115f92e38c",
+   "873df3b6fe4f43d3",
+   "8b33ab54ff5c9ee2",
+   "903b9f03b78f52d3",
+   "90fcbdc860c4c6a3",
+   "9431ef835ca9e315",
+   "997fc506baf7ad3a",
+   "99cdc92442a1b8bc",
+   "a1f129cc57769106",
+   "a8a57e2331b5eecd",
+   "a92cf54c116dcaee",
+   "b06845a9e0ae74cb",
+   "bacb7e2689d4e416",
+   "be985954de19614e",
+   "bf01aad3f7591a87",
+   "bf5d7cab8555d0ba",
+   "c0b1223cf8e4ff7d",
+   "c1e7a664459dba14",
+   "c1eb61f49b16d40a",
+   "c5356fcf2747a000",
+   "cc29393c64feabf2",
+   "d5e5217a170f6171",
+   "e8c58002a20e7929",
+   "e9b37db5274a533f",
+   "ea5f63aec97bffd7",
+   "eaa3c4a909e552c8",
+   "eac3d88ac5d0c2fa",
+   "f1f024ad4e2cadc9",
+   "f66470d6ca5ad556",
+   "f7b35abc0e8f536d",
+   "f9b31415b7b56e06",
+   "fa49ff526ec26f78",
+   "fb46f27c5cfb8595",
+   "ffad96c26648490b"
+  ],
+  "angelone": [
+   "00ec9eca88472f42",
+   "0482627618f1cbf5",
+   "085f5945c477e95f",
+   "08ac1cc1e3bda321",
+   "1cd457e8428a369f",
+   "29990d9363211799",
+   "3194bebfe8bb5fa9",
+   "35b45c3a70f32c27",
+   "3968b58b3d830d27",
+   "3c319b97dd1a7a76",
+   "3e5a38be622a3b3f",
+   "3f2df9b24e71151b",
+   "3fdbbcc61edce01b",
+   "407e168b3005fd84",
+   "408aff8a7e6f6764",
+   "4166be18fe65a429",
+   "41da51ed06576a71",
+   "43ab3e5bff2f725f",
+   "495b2f23d4ebac02",
+   "49920f19aa07ab78",
+   "4aea86c2b863c208",
+   "5917beb7d95ec56c",
+   "5cf9500be17aa139",
+   "5e6da23e2e55fb3c",
+   "6307bb13237234a1",
+   "6396459aa819820f",
+   "659b9c7ecb6cc5de",
+   "6664dba5a65f747d",
+   "6c87332c29f987eb",
+   "6fe750a8943afac9",
+   "72074b4f0da8c96e",
+   "771697249336917c",
+   "7e17bd389466c880",
+   "7ee105ab841c12d2",
+   "7f7f90bf0769283a",
+   "81ee7a50eb94f3fe",
+   "88cf7775e294897c",
+   "9629f68d13d5f913",
+   "978f9af0c8399ba0",
+   "97d010367c77b41e",
+   "99da135764611a06",
+   "9ae0440ba5024b87",
+   "9befab935144af5d",
+   "9f638e99333472ef",
+   "a046350dce5cfa02",
+   "a4adb3d1008b8891",
+   "a76f9a8979a0a5f3",
+   "a8cc57b16e787e13",
+   "b12ca653acab5324",
+   "b25aff32a24c31cc",
+   "b47c7926f2d99e40",
+   "b5c5f0636b873252",
+   "b877b89aa053d69f",
+   "ba7898739fddc38e",
+   "bbc78b92d9c4b930",
+   "be4093ce29779806",
+   "c357ffd452d24d8d",
+   "c50ce5bfbda2fd2e",
+   "c66b29f38ffcd9de",
+   "c7e05c51fa6e275a",
+   "c800f3829b9dd753",
+   "d61814a29588305e",
+   "d7bd25fee7498551",
+   "dcfcf49d870a876f",
+   "dd117e4965611055",
+   "e204ccee139a0a50",
+   "e53a76a946a84c3f",
+   "f824d9f567f27357",
+   "f9c106f52c64220a",
+   "ffe53893068b7a7c"
+  ],
+  "zerodha": [
+   "002399a040f1328f",
+   "00c722d814f8536e",
+   "08718b46c0638499",
+   "09008ed6c63237f9",
+   "09584a25001e87f7",
+   "133264fb58bc6938",
+   "18f0419aa6e9f031",
+   "24d95d653f18a14f",
+   "2a72e2d426bc8337",
+   "2ae73b1dbcc822e0",
+   "30ef14633d7c8b44",
+   "34f562a0401e8b44",
+   "374710ffce0fce87",
+   "3a9f861f43128641",
+   "3cd3bcd3723154b7",
+   "433fc4505d92b989",
+   "4451b11ba38e03dd",
+   "4639969485266ab2",
+   "4b737ca2cb642c24",
+   "4dea85bc78050d0e",
+   "4e83d95a1a6c3ac3",
+   "566f453aae60dba3",
+   "56addd9c4c7ae728",
+   "5734b58b718a5dfa",
+   "5a632182e94c090f",
+   "5bddff031bed45a0",
+   "622813f038f5b65c",
+   "649dac809f8bb499",
+   "6b303fdd1963afa7",
+   "7d7988a61e028197",
+   "81e8942184a18139",
+   "84bc487ebff0d0b1",
+   "8a40712183bcabe1",
+   "8d31797f54d914dd",
+   "9831950fed2ef093",
+   "986fae4fa75f8ab5",
+   "988fea453e0b667a",
+   "9aec6e1147db5ec8",
+   "9f860c402903bff4",
+   "a189bca565fd50d5",
+   "a6b334609f811df7",
+   "a84079c67fa6c696",
+   "a87b59ad5bd2bc95",
+   "b27207bc74317d61",
+   "b6f4a0b2f52837eb",
+   "b76b3bd29c077846",
+   "c1b7aca45932a2f5",
+   "c230778bb0f35d88",
+   "c28190bc4d4b7251",
+   "c9e6695d0b87061d",
+   "d191c4a917c0bad7",
+   "d295264f451adc0a",
+   "d2cdcc6b26746fca",
+   "d4b7b140ce965190",
+   "d98f69e39ec70713",
+   "db92b07f639382ea",
+   "debd56d31fc9127b",
+   "e2c79b04243566f6",
+   "e34387a169b99aa5",
+   "e3c076a4556c9e7c",
+   "e46e9b245a3b1fbb",
+   "eaad76acc6f331a9",
+   "ec206cba44f5f39f",
+   "f261800aad3d1a3f",
+   "f47005ad0e6e7cb7",
+   "f51c548cc64994f9",
+   "f6ec35aa9699a1cb",
+   "fcb376d4d9fa30a9",
+   "ff8f7dbc1c62d7e2",
+   "ff9cd182b4ceec48"
+  ],
+  "upstox": [
+   "00959843ee2b6167",
+   "00c4337f4d25b2b2",
+   "0af1936d5960a902",
+   "0afb1e717668190c",
+   "1bd28628e569859a",
+   "1c6370d54456da0a",
+   "1df5475a9774cb34",
+   "1df69e39d6085025",
+   "1ed7a7f334d7f84c",
+   "1f35cae48084b47d",
+   "24847ed8738be368",
+   "27997b7b325cb0a0",
+   "2820ec6966f7c4dd",
+   "29bba33c163a9fb5",
+   "2e084e4bdea8a69a",
+   "2fe268cf17eff909",
+   "31bf3df4a7af4e8e",
+   "3586570caeeac86b",
+   "44d8326005d20787",
+   "472822721c8d2930",
+   "4729a9699c3183ff",
+   "4815832029bd8208",
+   "4ef29d397e6c9b17",
+   "540cdfc9ad96c36c",
+   "59b32573ef2cb579",
+   "5ae805dd1db2fca9",
+   "67df57bc5e7fbd9c",
+   "6b71013c9c47edce",
+   "71fa52189c39e19a",
+   "758820254c00290b",
+   "7693f2f3fbb683b4",
+   "7b252e27fe842543",
+   "7b428d661c32d5fa",
+   "7b851cc17da0694a",
+   "7ee25638ee15b45c",
+   "823089d9b06392a7",
+   "82c78b2f74b6e9db",
+   "82db52c6b99eb2f1",
+   "8d6dc94139eedf48",
+   "90d8fb95fb4c811c",
+   "925a4b77128efbc8",
+   "952f8cca0b7d77b5",
+   "9a618019f0a9aff4",
+   "9db9bee878fe90f7",
+   "a186fd72cbb5d2de",
+   "a18d56d1d0bf2635",
+   "a4d2a23f37a91f42",
+   "ac5e742c390b40b0",
+   "b18e5e4978bad424",
+   "b3105fcc71c1c872",
+   "b8c35502fb3eddec",
+   "baea377aa5b9bfb3",
+   "bc28a18b28453223",
+   "bc8d96a83e7156c2",
+   "bf501715ce3ecce7",
+   "c22673f30b6b2c62",
+   "c8dc6009eee2a77d",
+   "cd3c19e1f7c9b078",
+   "d0dc8bb9e0575d83",
+   "d4c52b13d78e2188",
+   "de0560f86a28e201",
+   "e70ccac733c4104b",
+   "eed692a812b2570c",
+   "f449b31e15567c41",
+   "fd57ccb9c1f9d54d"
+  ],
+  "dhan": [
+   "054e42f3b0f3241d",
+   "082760e18ae563f0",
+   "09cd7e82e138d972",
+   "13bee2abbfdd59a5",
+   "1e5b2379bffdde1e",
+   "20548747fa300da0",
+   "2414d91e3b357edc",
+   "272fa2d98d06fc13",
+   "286db1aaab82f2ef",
+   "2a981f08f02e1be4",
+   "2e66647eb5897a65",
+   "322288f29927d6cf",
+   "3a3657321667a23e",
+   "3ada29249c267eb4",
+   "457204f1ffc655e0",
+   "4e14d9e8095c0dda",
+   "501c26b7c77af623",
+   "507e8e62b916e942",
+   "51d35025f7e66bab",
+   "51e27fc0d4701df9",
+   "523ddbb4af9b8d42",
+   "52c6378a91af1924",
+   "54aecf2fd17cee6b",
+   "567101d743d7c250",
+   "582dd7cd9621be14",
+   "5bbdc7a13f0825e5",
+   "608b3022f4865a5e",
+   "63a40b9621662f3e",
+   "63fd2602b4a28bd7",
+   "6a64943bc75d7af4",
+   "6af3d6462ff7b2c5",
+   "718173a1d57956d9",
+   "722451134dc3f9d6",
+   "77a73f3470345669",
+   "77bd9067ebc53f27",
+   "7a65375f49b5dc07",
+   "7b8a543adc5b03e8",
+   "7d9d85868a6e880e",
+   "8839397562d2b010",
+   "8bee23fc7f70f05a",
+   "911e4f9bd58ef823",
+   "9123c2a431a20674",
+   "98e8f036abeeb7c3",
+   "9ab5d46e48e5596d",
+   "9acd7c7bc9e78229",
+   "9bf53ffe86b4f7bb",
+   "9f0902c5eb99912f",
+   "a5e105bbc171d7ef",
+   "a61401082e4022e8",
+   "b9285f4eeb919651",
+   "bc957ec1b7d033df",
+   "c0e4a8fe5313fc16",
+   "c14e57f4ae1d7e2b",
+   "c8d94f8db13dd081",
+   "c92ed640d046c82d",
+   "c938a99668157999",
+   "cb3edc0052dffaf8",
+   "d0f71f30cde0766a",
+   "d1b92783633481d2",
+   "d3331d85fa1d0f45",
+   "d971f5e5a72a8fcb",
+   "ea84902575f7c7af",
+   "f09b504c1e7ea75a",
+   "f2dcd881e1339f21",
+   "f383dacac2fd003c",
+   "f43d526bcd100f23",
+   "f43fe3b640ad5997",
+   "f7a7c15bcbfb4c34",
+   "fdfbc3ba27df1c53",
+   "ffdee784d1094e25"
+  ]
+ },
+ "apps": {
+  "groww": {
+   "add_money": [
+    "03a30883c6e16459",
+    "4d75018b85848f51"
+   ],
+   "balance": [
+    "70c189dd5d55db85"
+   ],
+   "calls": [
+    "3b63bc2f98805a83",
+    "6082118f5018a0d8",
+    "a8a57e2331b5eecd",
+    "c5356fcf2747a000"
+   ],
+   "charges": [
+    "181ccb40b19cedc4",
+    "2cfa903424e28252",
+    "49c49d86b3608d9d",
+    "5c5566c9b8d82846",
+    "7b94bb02a76a8444",
+    "7d89e0ce8e466b65",
+    "9431ef835ca9e315",
+    "bacb7e2689d4e416",
+    "bf01aad3f7591a87",
+    "c1eb61f49b16d40a",
+    "d5e5217a170f6171",
+    "eac3d88ac5d0c2fa"
+   ],
+   "chart_sl": [
+    "903b9f03b78f52d3"
+   ],
+   "charts": [
+    "c1e7a664459dba14"
+   ],
+   "data": [
+    "69057feeb83170a9",
+    "f1f024ad4e2cadc9"
+   ],
+   "kyc": [
+    "07cdddc6922f8baa"
+   ],
+   "layout": [
+    "e8c58002a20e7929"
+   ],
+   "login": [
+    "a92cf54c116dcaee"
+   ],
+   "orders": [
+    "357b814cff14b4af",
+    "bf01aad3f7591a87",
+    "ffad96c26648490b"
+   ],
+   "slow": [
+    "0358aae860474b2b",
+    "bf01aad3f7591a87",
+    "f7b35abc0e8f536d"
+   ],
+   "support": [
+    "069f290f9064577a",
+    "a8a57e2331b5eecd",
+    "a92cf54c116dcaee",
+    "cc29393c64feabf2"
+   ],
+   "tools": [
+    "60cb6d1b7c068704",
+    "75f0e43507539b53",
+    "85f8ab115f92e38c",
+    "b06845a9e0ae74cb"
+   ]
+  },
+  "angelone": {
+   "balance": [
+    "6664dba5a65f747d",
+    "f9c106f52c64220a",
+    "ffe53893068b7a7c"
+   ],
+   "charges": [
+    "00ec9eca88472f42",
+    "408aff8a7e6f6764",
+    "43ab3e5bff2f725f",
+    "5cf9500be17aa139",
+    "6396459aa819820f",
+    "7f7f90bf0769283a",
+    "a046350dce5cfa02",
+    "a4adb3d1008b8891",
+    "a76f9a8979a0a5f3",
+    "b12ca653acab5324",
+    "f9c106f52c64220a",
+    "ffe53893068b7a7c"
+   ],
+   "chart_sl": [
+    "99da135764611a06"
+   ],
+   "data": [
+    "6307bb13237234a1",
+    "b877b89aa053d69f"
+   ],
+   "login": [
+    "7e17bd389466c880",
+    "f824d9f567f27357"
+   ],
+   "orders": [
+    "6fe750a8943afac9",
+    "771697249336917c",
+    "9ae0440ba5024b87",
+    "dd117e4965611055",
+    "e204ccee139a0a50"
+   ],
+   "prices": [
+    "6664dba5a65f747d"
+   ],
+   "referral": [
+    "dcfcf49d870a876f"
+   ],
+   "removed": [
+    "3c319b97dd1a7a76",
+    "3fdbbcc61edce01b",
+    "a8cc57b16e787e13"
+   ],
+   "slow": [
+    "0482627618f1cbf5",
+    "3194bebfe8bb5fa9",
+    "35b45c3a70f32c27",
+    "495b2f23d4ebac02",
+    "4aea86c2b863c208",
+    "a046350dce5cfa02",
+    "b5c5f0636b873252",
+    "ba7898739fddc38e",
+    "bbc78b92d9c4b930"
+   ],
+   "support": [
+    "3e5a38be622a3b3f",
+    "72074b4f0da8c96e",
+    "c7e05c51fa6e275a",
+    "c800f3829b9dd753",
+    "e53a76a946a84c3f"
+   ],
+   "tablet": [
+    "1cd457e8428a369f",
+    "29990d9363211799",
+    "5917beb7d95ec56c",
+    "5e6da23e2e55fb3c",
+    "978f9af0c8399ba0",
+    "be4093ce29779806",
+    "c50ce5bfbda2fd2e"
+   ],
+   "tools": [
+    "659b9c7ecb6cc5de",
+    "9befab935144af5d"
+   ],
+   "withdrawal": [
+    "0482627618f1cbf5",
+    "3e5a38be622a3b3f",
+    "a046350dce5cfa02",
+    "c357ffd452d24d8d",
+    "e53a76a946a84c3f"
+   ]
+  },
+  "zerodha": {
+   "accounts": [
+    "e2c79b04243566f6"
+   ],
+   "add_money": [
+    "374710ffce0fce87",
+    "fcb376d4d9fa30a9"
+   ],
+   "charges": [
+    "133264fb58bc6938"
+   ],
+   "chart_sl": [
+    "34f562a0401e8b44",
+    "566f453aae60dba3",
+    "a84079c67fa6c696"
+   ],
+   "charts": [
+    "08718b46c0638499",
+    "4451b11ba38e03dd",
+    "5a632182e94c090f",
+    "5bddff031bed45a0",
+    "8d31797f54d914dd",
+    "a189bca565fd50d5",
+    "a6b334609f811df7"
+   ],
+   "data": [
+    "649dac809f8bb499",
+    "d2cdcc6b26746fca",
+    "d98f69e39ec70713",
+    "e2c79b04243566f6"
+   ],
+   "drawings": [
+    "2a72e2d426bc8337"
+   ],
+   "holdings": [
+    "c9e6695d0b87061d",
+    "ec206cba44f5f39f",
+    "ff9cd182b4ceec48"
+   ],
+   "kyc": [
+    "00c722d814f8536e"
+   ],
+   "layout": [
+    "18f0419aa6e9f031",
+    "9f860c402903bff4",
+    "a6b334609f811df7",
+    "a87b59ad5bd2bc95",
+    "c9e6695d0b87061d",
+    "eaad76acc6f331a9"
+   ],
+   "login": [
+    "09584a25001e87f7",
+    "b6f4a0b2f52837eb",
+    "d4b7b140ce965190"
+   ],
+   "order_steps": [
+    "433fc4505d92b989",
+    "9aec6e1147db5ec8"
+   ],
+   "orders": [
+    "56addd9c4c7ae728",
+    "986fae4fa75f8ab5",
+    "b76b3bd29c077846",
+    "c1b7aca45932a2f5"
+   ],
+   "portfolio": [
+    "e3c076a4556c9e7c"
+   ],
+   "removed": [
+    "3cd3bcd3723154b7",
+    "b27207bc74317d61",
+    "f47005ad0e6e7cb7"
+   ],
+   "slow": [
+    "7d7988a61e028197",
+    "f51c548cc64994f9"
+   ],
+   "support": [
+    "00c722d814f8536e",
+    "374710ffce0fce87",
+    "b76b3bd29c077846",
+    "ff9cd182b4ceec48"
+   ],
+   "tools": [
+    "30ef14633d7c8b44",
+    "8a40712183bcabe1",
+    "988fea453e0b667a"
+   ],
+   "us_stocks": [
+    "374710ffce0fce87",
+    "fcb376d4d9fa30a9"
+   ],
+   "withdrawal": [
+    "2ae73b1dbcc822e0",
+    "4b737ca2cb642c24",
+    "c230778bb0f35d88",
+    "e2c79b04243566f6"
+   ]
+  },
+  "upstox": {
+   "add_money": [
+    "a4d2a23f37a91f42"
+   ],
+   "balance": [
+    "823089d9b06392a7",
+    "9db9bee878fe90f7"
+   ],
+   "calls": [
+    "1f35cae48084b47d"
+   ],
+   "charges": [
+    "0afb1e717668190c",
+    "27997b7b325cb0a0",
+    "2fe268cf17eff909",
+    "4ef29d397e6c9b17",
+    "59b32573ef2cb579",
+    "82c78b2f74b6e9db",
+    "bc8d96a83e7156c2",
+    "d0dc8bb9e0575d83",
+    "de0560f86a28e201",
+    "eed692a812b2570c"
+   ],
+   "chart_sl": [
+    "f449b31e15567c41"
+   ],
+   "charts": [
+    "7693f2f3fbb683b4"
+   ],
+   "data": [
+    "82db52c6b99eb2f1"
+   ],
+   "install": [
+    "cd3c19e1f7c9b078"
+   ],
+   "kyc": [
+    "2fe268cf17eff909",
+    "bf501715ce3ecce7",
+    "fd57ccb9c1f9d54d"
+   ],
+   "layout": [
+    "2820ec6966f7c4dd",
+    "2e084e4bdea8a69a",
+    "952f8cca0b7d77b5",
+    "b18e5e4978bad424",
+    "c8dc6009eee2a77d"
+   ],
+   "orders": [
+    "2820ec6966f7c4dd"
+   ],
+   "portfolio": [
+    "00959843ee2b6167",
+    "9a618019f0a9aff4",
+    "a18d56d1d0bf2635",
+    "ac5e742c390b40b0"
+   ],
+   "referral": [
+    "1c6370d54456da0a",
+    "67df57bc5e7fbd9c",
+    "925a4b77128efbc8"
+   ],
+   "removed": [
+    "d4c52b13d78e2188"
+   ],
+   "slow": [
+    "3586570caeeac86b",
+    "472822721c8d2930",
+    "4815832029bd8208",
+    "baea377aa5b9bfb3"
+   ],
+   "support": [
+    "00959843ee2b6167",
+    "1f35cae48084b47d",
+    "2fe268cf17eff909",
+    "5ae805dd1db2fca9",
+    "71fa52189c39e19a",
+    "82db52c6b99eb2f1",
+    "925a4b77128efbc8",
+    "ac5e742c390b40b0",
+    "fd57ccb9c1f9d54d"
+   ],
+   "tools": [
+    "1df69e39d6085025",
+    "7b851cc17da0694a"
+   ],
+   "updates": [
+    "24847ed8738be368",
+    "a186fd72cbb5d2de"
+   ],
+   "us_stocks": [
+    "a4d2a23f37a91f42"
+   ],
+   "withdrawal": [
+    "1ed7a7f334d7f84c",
+    "29bba33c163a9fb5",
+    "472822721c8d2930",
+    "6b71013c9c47edce",
+    "d0dc8bb9e0575d83"
+   ]
+  },
+  "dhan": {
+   "add_money": [
+    "507e8e62b916e942"
+   ],
+   "charges": [
+    "7b8a543adc5b03e8",
+    "b9285f4eeb919651",
+    "d0f71f30cde0766a"
+   ],
+   "charts": [
+    "8839397562d2b010",
+    "c0e4a8fe5313fc16",
+    "d0f71f30cde0766a",
+    "d3331d85fa1d0f45",
+    "ffdee784d1094e25"
+   ],
+   "data": [
+    "272fa2d98d06fc13",
+    "322288f29927d6cf",
+    "6af3d6462ff7b2c5"
+   ],
+   "holdings": [
+    "52c6378a91af1924",
+    "c92ed640d046c82d"
+   ],
+   "kyc": [
+    "a61401082e4022e8",
+    "bc957ec1b7d033df",
+    "f383dacac2fd003c"
+   ],
+   "layout": [
+    "09cd7e82e138d972",
+    "286db1aaab82f2ef",
+    "2a981f08f02e1be4",
+    "6a64943bc75d7af4",
+    "d1b92783633481d2",
+    "f43fe3b640ad5997"
+   ],
+   "login": [
+    "8bee23fc7f70f05a",
+    "9123c2a431a20674"
+   ],
+   "order_steps": [
+    "054e42f3b0f3241d"
+   ],
+   "orders": [
+    "718173a1d57956d9",
+    "f7a7c15bcbfb4c34"
+   ],
+   "portfolio": [
+    "567101d743d7c250",
+    "cb3edc0052dffaf8",
+    "d971f5e5a72a8fcb"
+   ],
+   "prices": [
+    "722451134dc3f9d6",
+    "d3331d85fa1d0f45"
+   ],
+   "slow": [
+    "582dd7cd9621be14",
+    "911e4f9bd58ef823"
+   ],
+   "support": [
+    "d971f5e5a72a8fcb",
+    "f383dacac2fd003c"
+   ],
+   "withdrawal": [
+    "7b8a543adc5b03e8",
+    "ea84902575f7c7af"
+   ]
+  }
+ }
+}

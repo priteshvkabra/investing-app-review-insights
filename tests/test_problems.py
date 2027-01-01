@@ -137,11 +137,22 @@ def ask(monkeypatch, *answers):
     monkeypatch.setattr(llm.time, "sleep", lambda s: None)
 
 
+def says(*keys):
+    return [{"says": "words from the review", "problem": k} for k in keys]
+
+
+def test_a_wish_in_a_happy_review_is_counted(monkeypatch):
+    """1 Jan 2027: the AI skipped polite requests in happy reviews, so real demand was missed."""
+    ask(monkeypatch, {"labels": [{"id": "r1", "category": "design", "feeling": "praise", "topic": "orb indicator", "complaints": says("tools")}]})
+    out, _ = classify.label_batch(APP, [rev(1, "2026-12-22", stars=5)], pause=0)
+    assert out[0]["feeling"] == "mixed" and out[0]["problems"] == ["tools"]
+
+
 def test_the_ai_can_pick_only_from_the_list(monkeypatch):
     lab = {"category": "speed", "feeling": "complaint", "topic": "slow app"}
     rows = [rev(i, "2026-12-22") for i in range(4)]
-    ask(monkeypatch, {"labels": [{"id": "r1", **lab, "problems": ["slow", "slow", "made_up"]}, {"id": "r2", **lab, "problems": ["new"]},
-                                 {"id": "r3", **lab, "problems": ["new", "charts"]}, {"id": "r4", **lab, "problems": []}]})
+    ask(monkeypatch, {"labels": [{"id": "r1", **lab, "complaints": says("slow", "slow", "made_up")}, {"id": "r2", **lab, "complaints": says("new")},
+                                 {"id": "r3", **lab, "complaints": says("new", "charts")}, {"id": "r4", **lab, "complaints": []}]})
     out, _ = classify.label_batch(APP, rows, pause=0)
     assert [x["problems"] for x in out] == [["slow"], ["new"], ["charts"], []] and out[0]["list"] == problems.version()
 
@@ -150,7 +161,7 @@ def test_a_problem_named_as_the_topic_never_fails_the_batch(monkeypatch):
     """1 Jan 2027: one "us_stocks" in the topic box threw away 25 good labels, again and again, until the run failed."""
     cats = {c["key"] for c in classify.categories()["categories"]}
     assert all(p["topic"] in cats for p in problems.listed().values())
-    ask(monkeypatch, {"labels": [{"id": "r1", "category": "us_stocks", "feeling": "complaint", "topic": "us stocks", "problems": ["us_stocks"]}]})
+    ask(monkeypatch, {"labels": [{"id": "r1", "category": "us_stocks", "feeling": "complaint", "topic": "us stocks", "complaints": says("us_stocks")}]})
     out, _ = classify.label_batch(APP, [rev(1, "2026-12-22")], pause=0)
     assert out[0]["category"] == "design" and out[0]["problems"] == ["us_stocks"]
 
@@ -158,7 +169,7 @@ def test_a_problem_named_as_the_topic_never_fails_the_batch(monkeypatch):
 def test_bad_labels_cost_only_themselves_and_are_asked_again(monkeypatch):
     """1 Jan 2027: one bad label in 25 failed the whole report, twice, in two different ways."""
     rows, saved, asked = [rev(i, "2026-12-22", f"the app is slow again today number {i}") for i in range(10)], {}, []
-    good = lambda n: {"id": f"r{n}", "category": "speed", "feeling": "complaint", "topic": "slow app", "problems": ["slow"]}
+    good = lambda n: {"id": f"r{n}", "category": "speed", "feeling": "complaint", "topic": "slow app", "complaints": says("slow")}
 
     def reply(model, prompt, **how):
         n = prompt.count(" stars): ")

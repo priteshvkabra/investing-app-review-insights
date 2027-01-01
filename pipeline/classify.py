@@ -62,19 +62,20 @@ For each review choose:
 {cats}
 2. feeling: "praise", "complaint" or "mixed". Judge by the words, not the stars. A 5-star review that complains about something is "mixed".
 3. topic: 2 to 5 lowercase English words for the specific issue or praise, such as "withdrawal delay", "crash on login", "low brokerage". For category "launches", the topic must be one of {launches} or "other ai tool".
-4. problems: every problem from this list that the review clearly reports, as a list of keys. Most have one, some have two or three.
+4. complaints: read the whole review and write down every separate complaint, request or wish in it, one by one. Many reviews have two or three.
+   For each one give "says": 2 to 6 words from the review, and "problem": the one key from this list that fits it best.
 {menu}
-- {problems.NEW}: use this alone, only when the review reports a clear and exact problem or wish that is not on the list.
+- {problems.NEW}: a clear and exact complaint or wish that is not on the list.
 
 Rules:
 {rules}
-- For problems, read to the end of the review: a second complaint often comes last. The review must report that exact problem.
-  Naming the same area is not enough: "worst charts" does not say that charts fail to load.
-- Use an empty list for praise and for vague anger with no exact problem, such as "worst app", "fraud" or "not working".
+- A happy 5 star review that asks for something also has a complaint to write down, and its feeling is "mixed".
+- The review must report that exact problem. Naming the same area is not enough: "worst charts" does not say that charts fail to load.
+- Use an empty list when there is only praise, or only vague anger such as "worst app", "fraud", "bad update" or "not working".
 - Reviews may be in English or Hinglish. Do not guess beyond what the review says.
 
 Return only JSON in this shape, with one entry for every review id:
-{{"labels": [{{"id": "r1", "category": "...", "feeling": "...", "topic": "...", "problems": ["..."]}}]}}
+{{"labels": [{{"id": "r1", "category": "...", "feeling": "...", "topic": "...", "complaints": [{{"says": "...", "problem": "..."}}]}}]}}
 
 Reviews:
 {reviews}
@@ -97,8 +98,8 @@ def make_validator(n: int):
             return f"unknown feeling {x.get('feeling')!r}"
         if not isinstance(x.get("topic"), str) or not 0 < len(x["topic"]) <= 60:
             return "bad topic"
-        if not isinstance(x.get("problems"), list):
-            return "every label needs a problems list, which may be empty"
+        if not isinstance(x.get("complaints"), list) or not all(isinstance(c, dict) for c in x["complaints"]):
+            return "every label needs a complaints list, which may be empty"
 
     def validate(obj):
         labels = obj.get("labels")
@@ -126,9 +127,13 @@ def label_batch(app: dict, batch: list[dict], pause: float | None = None) -> tup
         x = by_id.get(f"r{i + 1}")
         if not x:
             continue
+        named = list(dict.fromkeys(str(c.get("problem")) for c in x["complaints"]))
+        listed = [k for k in named if k in known][:4]
+        if listed and x["feeling"] == "praise":
+            x["feeling"] = "mixed"              # praise with a clear complaint or wish in it
         out.append({"id": r["id"], "h": text_hash(r["text"]), "category": x["category"],
                     "feeling": x["feeling"], "topic": x["topic"].strip().lower(),
-                    "problems": [k for k in dict.fromkeys(map(str, x["problems"])) if k in known][:3] or ([problems.NEW] if problems.NEW in x["problems"] else []),
+                    "problems": listed or ([problems.NEW] if problems.NEW in named else []),
                     "list": problems.version(), "model": model})
     return out, model
 
