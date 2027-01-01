@@ -43,7 +43,7 @@ jobs:
       - name: Run report
         id: run
         continue-on-error: true
-        run: python -m pipeline.run --app "$APP" --trigger "$TRIGGER"
+        run: python -m pipeline.fair
       - name: Save results to the repo
         if: always()
         run: |
