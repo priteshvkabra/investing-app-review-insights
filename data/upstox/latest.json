@@ -2,115 +2,45 @@
  "app": "upstox",
  "app_name": "Upstox",
  "trigger": "manual",
- "generated_at": "2027-01-01T17:23:39Z",
+ "generated_at": "2027-01-01T18:05:33Z",
  "fetched": 341,
- "new_or_edited": 5,
+ "new_or_edited": 3,
  "window": {
-  "start": "2026-12-20",
-  "end": "2026-12-26"
+  "start": "2026-12-25",
+  "end": "2026-12-31"
  },
- "data_through": "2026-12-26",
+ "data_through": "2026-12-31",
  "topic_window": {
-  "start": "2026-11-29",
-  "end": "2026-12-26"
+  "start": "2026-12-04",
+  "end": "2026-12-31"
  },
  "summary": {
-  "reviews": 66,
-  "avg_rating": 3.88,
+  "reviews": 74,
+  "avg_rating": 3.23,
   "stars": {
-   "1": 15,
-   "2": 2,
-   "3": 2,
+   "1": 28,
+   "2": 3,
+   "3": 3,
    "4": 4,
-   "5": 43
+   "5": 36
   },
-  "one_star_share": 0.2273,
-  "happy_share": 0.7121
+  "one_star_share": 0.3784,
+  "happy_share": 0.5405
  },
  "baseline": {
-  "reviews": 314,
-  "avg_rating": 3.39,
+  "reviews": 312,
+  "avg_rating": 3.56,
   "stars": {
-   "1": 105,
-   "2": 12,
-   "3": 9,
-   "4": 32,
-   "5": 156
+   "1": 90,
+   "2": 14,
+   "3": 8,
+   "4": 30,
+   "5": 170
   },
-  "one_star_share": 0.3344,
-  "happy_share": 0.5987
+  "one_star_share": 0.2885,
+  "happy_share": 0.641
  },
  "days": [
-  {
-   "day": "2026-12-20",
-   "reviews": 9,
-   "avg_rating": 5.0,
-   "stars": {
-    "1": 0,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 9
-   },
-   "one_star_share": 0.0,
-   "happy_share": 1.0
-  },
-  {
-   "day": "2026-12-21",
-   "reviews": 12,
-   "avg_rating": 4.5,
-   "stars": {
-    "1": 1,
-    "2": 0,
-    "3": 0,
-    "4": 2,
-    "5": 9
-   },
-   "one_star_share": 0.0833,
-   "happy_share": 0.9167
-  },
-  {
-   "day": "2026-12-22",
-   "reviews": 9,
-   "avg_rating": 4.33,
-   "stars": {
-    "1": 1,
-    "2": 0,
-    "3": 1,
-    "4": 0,
-    "5": 7
-   },
-   "one_star_share": 0.1111,
-   "happy_share": 0.7778
-  },
-  {
-   "day": "2026-12-23",
-   "reviews": 11,
-   "avg_rating": 3.73,
-   "stars": {
-    "1": 1,
-    "2": 2,
-    "3": 1,
-    "4": 2,
-    "5": 5
-   },
-   "one_star_share": 0.0909,
-   "happy_share": 0.6364
-  },
-  {
-   "day": "2026-12-24",
-   "reviews": 11,
-   "avg_rating": 3.18,
-   "stars": {
-    "1": 5,
-    "2": 0,
-    "3": 0,
-    "4": 0,
-    "5": 6
-   },
-   "one_star_share": 0.4545,
-   "happy_share": 0.5455
-  },
   {
    "day": "2026-12-25",
    "reviews": 9,
@@ -138,109 +68,179 @@
    },
    "one_star_share": 0.6,
    "happy_share": 0.4
+  },
+  {
+   "day": "2026-12-27",
+   "reviews": 6,
+   "avg_rating": 4.17,
+   "stars": {
+    "1": 1,
+    "2": 0,
+    "3": 0,
+    "4": 1,
+    "5": 4
+   },
+   "one_star_share": 0.1667,
+   "happy_share": 0.8333
+  },
+  {
+   "day": "2026-12-28",
+   "reviews": 15,
+   "avg_rating": 3.4,
+   "stars": {
+    "1": 4,
+    "2": 1,
+    "3": 2,
+    "4": 1,
+    "5": 7
+   },
+   "one_star_share": 0.2667,
+   "happy_share": 0.5333
+  },
+  {
+   "day": "2026-12-29",
+   "reviews": 18,
+   "avg_rating": 3.33,
+   "stars": {
+    "1": 7,
+    "2": 0,
+    "3": 1,
+    "4": 0,
+    "5": 10
+   },
+   "one_star_share": 0.3889,
+   "happy_share": 0.5556
+  },
+  {
+   "day": "2026-12-30",
+   "reviews": 12,
+   "avg_rating": 2.75,
+   "stars": {
+    "1": 5,
+    "2": 2,
+    "3": 0,
+    "4": 1,
+    "5": 4
+   },
+   "one_star_share": 0.4167,
+   "happy_share": 0.4167
+  },
+  {
+   "day": "2026-12-31",
+   "reviews": 9,
+   "avg_rating": 3.11,
+   "stars": {
+    "1": 4,
+    "2": 0,
+    "3": 0,
+    "4": 1,
+    "5": 4
+   },
+   "one_star_share": 0.4444,
+   "happy_share": 0.5556
   }
  ],
  "unusual_days": [],
  "weekly_trend": [
   {
-   "week_ending": "2026-11-21",
-   "reviews": 80,
-   "avg_rating": 3.3,
+   "week_ending": "2026-11-26",
+   "reviews": 78,
+   "avg_rating": 3.03,
    "stars": {
-    "1": 27,
+    "1": 33,
+    "2": 0,
+    "3": 6,
+    "4": 10,
+    "5": 29
+   },
+   "one_star_share": 0.4231,
+   "happy_share": 0.5
+  },
+  {
+   "week_ending": "2026-12-03",
+   "reviews": 78,
+   "avg_rating": 3.37,
+   "stars": {
+    "1": 25,
     "2": 4,
     "3": 4,
-    "4": 8,
-    "5": 37
-   },
-   "one_star_share": 0.3375,
-   "happy_share": 0.5625
-  },
-  {
-   "week_ending": "2026-11-28",
-   "reviews": 72,
-   "avg_rating": 3.1,
-   "stars": {
-    "1": 29,
-    "2": 2,
-    "3": 4,
     "4": 7,
-    "5": 30
+    "5": 38
    },
-   "one_star_share": 0.4028,
-   "happy_share": 0.5139
+   "one_star_share": 0.3205,
+   "happy_share": 0.5769
   },
   {
-   "week_ending": "2026-12-05",
-   "reviews": 72,
-   "avg_rating": 3.57,
+   "week_ending": "2026-12-10",
+   "reviews": 61,
+   "avg_rating": 3.28,
    "stars": {
-    "1": 21,
-    "2": 2,
+    "1": 24,
+    "2": 1,
+    "3": 1,
+    "4": 4,
+    "5": 31
+   },
+   "one_star_share": 0.3934,
+   "happy_share": 0.5738
+  },
+  {
+   "week_ending": "2026-12-17",
+   "reviews": 89,
+   "avg_rating": 3.66,
+   "stars": {
+    "1": 23,
+    "2": 5,
+    "3": 0,
+    "4": 12,
+    "5": 49
+   },
+   "one_star_share": 0.2584,
+   "happy_share": 0.6854
+  },
+  {
+   "week_ending": "2026-12-24",
+   "reviews": 84,
+   "avg_rating": 3.85,
+   "stars": {
+    "1": 18,
+    "2": 4,
     "3": 3,
     "4": 7,
-    "5": 39
+    "5": 52
    },
-   "one_star_share": 0.2917,
-   "happy_share": 0.6389
+   "one_star_share": 0.2143,
+   "happy_share": 0.7024
   },
   {
-   "week_ending": "2026-12-12",
-   "reviews": 67,
-   "avg_rating": 2.97,
+   "week_ending": "2026-12-31",
+   "reviews": 74,
+   "avg_rating": 3.23,
    "stars": {
-    "1": 29,
+    "1": 28,
     "2": 3,
-    "3": 1,
-    "4": 9,
-    "5": 25
-   },
-   "one_star_share": 0.4328,
-   "happy_share": 0.5075
-  },
-  {
-   "week_ending": "2026-12-19",
-   "reviews": 103,
-   "avg_rating": 3.74,
-   "stars": {
-    "1": 26,
-    "2": 5,
-    "3": 1,
-    "4": 9,
-    "5": 62
-   },
-   "one_star_share": 0.2524,
-   "happy_share": 0.6893
-  },
-  {
-   "week_ending": "2026-12-26",
-   "reviews": 66,
-   "avg_rating": 3.88,
-   "stars": {
-    "1": 15,
-    "2": 2,
-    "3": 2,
+    "3": 3,
     "4": 4,
-    "5": 43
+    "5": 36
    },
-   "one_star_share": 0.2273,
-   "happy_share": 0.7121
+   "one_star_share": 0.3784,
+   "happy_share": 0.5405
   }
  ],
  "change": {
-  "before": 3.74,
-  "now": 3.88,
-  "delta": 0.14,
-  "real": false
+  "before": 3.85,
+  "now": 3.23,
+  "delta": -0.62,
+  "real": true
  },
  "signals": {
   "campaign": {
    "flag": false,
-   "duplicate_share": null
+   "duplicate_share": 0.0
   },
   "replies": {
-   "reviews": 91,
-   "rate": 0.978,
+   "reviews": 88,
+   "rate": 0.9659,
    "median_hours": 0.2
   },
   "rivals": [
@@ -252,6 +252,19 @@
     "quotes": []
    },
    {
+    "rival": "zerodha",
+    "name": "Zerodha Kite",
+    "reviews": 2,
+    "switching": 2,
+    "quotes": [
+     {
+      "text": "high brokerages on equity delivery purchase compare to zerodha. so I request to upstox team to set the brokerages chages nil on equity delivery purchase like zerodha",
+      "stars": 1,
+      "day": "2026-12-04"
+     }
+    ]
+   },
+   {
     "rival": "angelone",
     "name": "Angel One",
     "reviews": 1,
@@ -261,19 +274,6 @@
       "text": "very bad app - hard to use, hard to find commodity current value, confusing app angel one is much better in this area but angel does not show real time data faster and slow",
       "stars": 1,
       "day": "2026-12-12"
-     }
-    ]
-   },
-   {
-    "rival": "zerodha",
-    "name": "Zerodha Kite",
-    "reviews": 1,
-    "switching": 1,
-    "quotes": [
-     {
-      "text": "high brokerages on equity delivery purchase compare to zerodha. so I request to upstox team to set the brokerages chages nil on equity delivery purchase like zerodha",
-      "stars": 1,
-      "day": "2026-12-04"
      }
     ]
    },
@@ -298,56 +298,56 @@
    "gemini/gemini-2.5-flash"
   ],
   "coverage": {
-   "labelled": 189,
-   "eligible": 189
+   "labelled": 186,
+   "eligible": 186
   },
   "sample": {
-   "unhappy": 96,
-   "happy": 93,
-   "too_short": 14,
-   "happy_read": 93
+   "unhappy": 98,
+   "happy": 88,
+   "too_short": 15,
+   "happy_read": 88
   },
-  "other_share": 0.1148,
+  "other_share": 0.1311,
   "categories": [
    {
     "key": "kyc",
     "name": "Account opening and KYC",
-    "mentions": 4,
-    "complaints": 3,
+    "mentions": 3,
+    "complaints": 2,
     "praise": 1,
-    "complaint_share": 0.0246,
+    "complaint_share": 0.0164,
     "happy_complaints": 0,
     "rating_drag": null
    },
    {
     "key": "speed",
     "name": "Speed and crashes",
-    "mentions": 19,
-    "complaints": 19,
+    "mentions": 16,
+    "complaints": 16,
     "praise": 0,
-    "complaint_share": 0.1557,
-    "happy_complaints": 5,
-    "rating_drag": 0.099
+    "complaint_share": 0.1311,
+    "happy_complaints": 4,
+    "rating_drag": 0.08
    },
    {
     "key": "orders",
     "name": "Orders and execution",
-    "mentions": 21,
-    "complaints": 19,
-    "praise": 2,
-    "complaint_share": 0.1557,
+    "mentions": 19,
+    "complaints": 18,
+    "praise": 1,
+    "complaint_share": 0.1475,
     "happy_complaints": 4,
-    "rating_drag": 0.106
+    "rating_drag": 0.085
    },
    {
     "key": "charges",
     "name": "Charges and fees",
-    "mentions": 17,
-    "complaints": 17,
+    "mentions": 20,
+    "complaints": 20,
     "praise": 0,
-    "complaint_share": 0.1393,
+    "complaint_share": 0.1639,
     "happy_complaints": 0,
-    "rating_drag": 0.186
+    "rating_drag": 0.212
    },
    {
     "key": "payments",
@@ -357,37 +357,37 @@
     "praise": 2,
     "complaint_share": 0.0574,
     "happy_complaints": 0,
-    "rating_drag": 0.044
+    "rating_drag": 0.041
    },
    {
     "key": "support",
     "name": "Customer support",
-    "mentions": 14,
-    "complaints": 14,
+    "mentions": 16,
+    "complaints": 16,
     "praise": 0,
-    "complaint_share": 0.1148,
+    "complaint_share": 0.1311,
     "happy_complaints": 2,
-    "rating_drag": 0.114
+    "rating_drag": 0.138
    },
    {
     "key": "mf",
     "name": "Mutual funds and SIP",
-    "mentions": 2,
-    "complaints": 2,
-    "praise": 0,
-    "complaint_share": 0.0164,
-    "happy_complaints": 1,
+    "mentions": 1,
+    "complaints": 0,
+    "praise": 1,
+    "complaint_share": 0.0,
+    "happy_complaints": 0,
     "rating_drag": null
    },
    {
     "key": "design",
     "name": "Features and design",
-    "mentions": 48,
+    "mentions": 47,
     "complaints": 27,
-    "praise": 21,
+    "praise": 20,
     "complaint_share": 0.2213,
     "happy_complaints": 14,
-    "rating_drag": -0.264
+    "rating_drag": -0.29
    },
    {
     "key": "launches",
@@ -403,52 +403,52 @@
     "key": "other",
     "name": "General / other",
     "mentions": 55,
-    "complaints": 14,
-    "praise": 41,
-    "complaint_share": 0.1148,
+    "complaints": 16,
+    "praise": 39,
+    "complaint_share": 0.1311,
     "happy_complaints": 1,
-    "rating_drag": -0.435
+    "rating_drag": -0.397
    }
   ],
   "problem_shares": {
-   "charges": 0.1721,
+   "charges": 0.1967,
    "support": 0.1393,
-   "slow": 0.0492,
-   "login": 0.0246,
+   "slow": 0.041,
+   "login": 0.0164,
    "tablet": 0.0,
-   "charts": 0.0328,
-   "prices": 0.0082,
+   "charts": 0.0246,
+   "prices": 0.0164,
    "drawings": 0.0,
-   "orders": 0.082,
-   "missing": 0.0082,
+   "orders": 0.0902,
+   "missing": 0.0,
    "withdrawal": 0.0246,
-   "add_money": 0.0082,
-   "balance": 0.041,
+   "add_money": 0.0,
+   "balance": 0.0574,
    "portfolio": 0.0164,
-   "holdings": 0.0164,
+   "holdings": 0.0082,
    "chart_sl": 0.0082,
-   "layout": 0.0984,
-   "order_steps": 0.0738,
+   "layout": 0.0902,
+   "order_steps": 0.0902,
    "privacy": 0.0,
    "sibling": 0.0,
    "accounts": 0.0,
-   "removed": 0.0164,
-   "tools": 0.0492,
-   "data": 0.0246,
+   "removed": 0.0246,
+   "tools": 0.0574,
+   "data": 0.0328,
    "us_stocks": 0.0082,
-   "funds": 0.0164,
-   "kyc": 0.0164,
+   "funds": 0.0,
+   "kyc": 0.0082,
    "calls": 0.0164,
-   "referral": 0.041,
-   "updates": 0.0328,
+   "referral": 0.0574,
+   "updates": 0.0246,
    "install": 0.0
   },
   "unlisted": {
-   "complaints": 6,
+   "complaints": 5,
    "quote": {
-    "text": "not displaying app why I am clone app used",
-    "stars": 4,
-    "day": "2026-12-23"
+    "text": "why is my US stocks completely liquidated in all the companies.what is wrong with this app",
+    "stars": 1,
+    "day": "2026-12-07"
    }
   },
   "top_pains": [
@@ -456,226 +456,226 @@
     "key": "charges",
     "name": "Charges are too high",
     "weeks": [
-     6,
-     8,
+     7,
+     5,
      4,
-     3
+     8
     ],
-    "complaints": 21,
+    "complaints": 24,
     "signal": "strong",
-    "trend": "falling",
-    "complaint_share": 0.1721,
+    "trend": "growing",
+    "complaint_share": 0.1967,
     "happy_complaints": 1,
-    "rating_drag": 0.22,
+    "rating_drag": 0.246,
     "version": null,
     "quote": {
-     "text": "there was a scam when u open demate account they say lifetime free no amc after one year amc will be charged",
+     "text": "for sip also they charging some amount and also we have keep minimum amount for monthly charges",
      "stars": 2,
-     "day": "2026-12-23"
+     "day": "2026-12-30"
     },
-    "summary": "Users see unexpected account modification fees, double DP fees, and extra withdrawal charges without prior notice.",
-    "idea": "Show all applicable fees clearly on the order and profile screens."
+    "summary": "Users see unexpected high fees on stock sales, pledges, and UPI instant payouts.",
+    "idea": "Show all brokerage, AMC, and payout fees on the trade confirmation screen."
    },
    {
     "key": "support",
     "name": "Customer support is hard to reach or does not help",
     "weeks": [
      3,
-     3,
-     7,
-     4
+     4,
+     4,
+     6
     ],
     "complaints": 17,
     "signal": "fair",
-    "trend": "steady",
+    "trend": "growing",
     "complaint_share": 0.1393,
     "happy_complaints": 4,
-    "rating_drag": 0.11,
+    "rating_drag": 0.109,
     "version": null,
     "quote": {
-     "text": "hard to connect support team and hard to understand about missing stocks",
-     "stars": 2,
-     "day": "2026-12-01"
+     "text": "They have their own rules; you cannot buy a hedge after selling a position. Customer care is useless.",
+     "stars": 1,
+     "day": "2026-12-29"
     },
-    "summary": "Users face unresponsive customer care and bots on chat during urgent trading hours and ticket queries.",
-    "idea": "Connect users directly to human agents during live trading hours."
+    "summary": "Users face unhelpful bots and long delays when trying to reach human customer care.",
+    "idea": "Add a direct button to connect with a human agent in the chat window."
    },
    {
     "key": "layout",
     "name": "Layout is cluttered or confusing to use",
     "weeks": [
+     3,
+     5,
      2,
-     4,
-     4,
-     2
+     1
     ],
-    "complaints": 12,
+    "complaints": 11,
     "signal": "fair",
-    "trend": "steady",
-    "complaint_share": 0.0984,
+    "trend": "falling",
+    "complaint_share": 0.0902,
     "happy_complaints": 3,
-    "rating_drag": 0.079,
+    "rating_drag": 0.051,
     "version": null,
     "quote": {
-     "text": "very complicated ui after recent updates. very hard to find stock option chain. make app simple and user friendly.",
+     "text": "this is not a friendly app with so many unnecessary options, Grow is far better than this.",
      "stars": 1,
-     "day": "2026-12-02"
+     "day": "2026-12-15"
     },
-    "summary": "Users find the user interface and font changes confusing after recent app updates on the main screens.",
-    "idea": "Restore the previous clean font and simpler interface design layout."
+    "summary": "Users find the updated app interface confusing and stocks opening on BSE charts.",
+    "idea": "Restore the previous simpler interface and set NSE charts as the default option."
    },
    {
     "key": "orders",
     "name": "Orders execute late or wrongly",
     "weeks": [
-     0,
-     5,
-     3,
-     2
+     4,
+     4,
+     2,
+     1
     ],
-    "complaints": 10,
+    "complaints": 11,
     "signal": "fair",
-    "trend": "steady",
-    "complaint_share": 0.082,
+    "trend": "falling",
+    "complaint_share": 0.0902,
     "happy_complaints": 3,
-    "rating_drag": 0.05,
+    "rating_drag": 0.057,
     "version": null,
     "quote": {
-     "text": "MY ORDER NOT LISTED FOR CARLSBERG DUE TO GLITCH FROM UPSTOX. VERY BAD EXPERIENCE. DURING SALE THEY SAY TRY AGAIN.",
+     "text": "mtf sell has become an issue you keep updating your app without any testing",
      "stars": 1,
-     "day": "2026-12-24"
+     "day": "2026-12-31"
     },
-    "summary": "Users face delayed order execution, failed square offs, and wrong trade books during market hours.",
-    "idea": "Fix order book sync errors on the trade placement screen."
+    "summary": "Users face wrong order placements, square off failures, and unlisted IPOs.",
+    "idea": "Add a confirmation step before executing square off orders during live trading."
    },
    {
     "key": "order_steps",
     "name": "Placing an order has become harder",
     "weeks": [
      0,
-     0,
-     8,
-     1
+     5,
+     4,
+     2
     ],
-    "complaints": 9,
-    "signal": "early",
+    "complaints": 11,
+    "signal": "fair",
     "trend": "steady",
-    "complaint_share": 0.0738,
+    "complaint_share": 0.0902,
     "happy_complaints": 2,
-    "rating_drag": 0.055,
+    "rating_drag": 0.063,
     "version": null,
     "quote": {
      "text": "stick to one flow for adding riggers and sl, its frustating, changing flows every now and then",
      "stars": 1,
      "day": "2026-12-24"
     },
-    "summary": "Users struggle with flow changes for stop loss, target setting, and GTT orders.",
-    "idea": "Keep a single fixed flow for stop loss and target orders."
-   },
-   {
-    "key": "slow",
-    "name": "App hangs or runs slowly",
-    "weeks": [
-     2,
-     2,
-     1,
-     1
-    ],
-    "complaints": 6,
-    "signal": "early",
-    "trend": "steady",
-    "complaint_share": 0.0492,
-    "happy_complaints": 2,
-    "rating_drag": 0.016,
-    "version": null,
-    "quote": {
-     "text": "sometimes it's hang , please correct it, otherwise overall good....",
-     "stars": 3,
-     "day": "2026-12-22"
-    },
-    "summary": "Users face app hanging issues, chart lags, and unexpected error messages during navigation.",
-    "idea": "Reduce chart loading times and stop random app crashes."
+    "summary": "Users struggle with complex buying flows and manual percentage calculations for stop loss.",
+    "idea": "Bring back percentage inputs for target and stop loss on the order screen."
    },
    {
     "key": "tools",
     "name": "Chart tools or indicators are missing",
     "weeks": [
-     1,
      3,
-     2,
-     0
+     3,
+     0,
+     1
     ],
-    "complaints": 6,
+    "complaints": 7,
     "signal": "early",
-    "trend": "falling",
-    "complaint_share": 0.0492,
-    "happy_complaints": 5,
-    "rating_drag": -0.038,
+    "trend": "steady",
+    "complaint_share": 0.0574,
+    "happy_complaints": 6,
+    "rating_drag": -0.048,
     "version": null,
     "quote": {
      "text": "please add ut bot indicator for smooth option trading in ce pe also",
      "stars": 2,
      "day": "2026-12-07"
     },
-    "summary": "Users cannot find specific chart tools like earning dates, delta volume, and updated TradingView charts.",
-    "idea": "Add volume delta and earning dates to the chart view options."
+    "summary": "Users want specific indicators like volume delta and opening range breakout on charts.",
+    "idea": "Add opening range breakout and volume delta indicators to the charting tools menu."
    },
    {
     "key": "balance",
     "name": "Money is deducted or the balance is wrong without a clear reason",
     "weeks": [
      1,
-     1,
-     2,
-     1
+     0,
+     3,
+     3
     ],
-    "complaints": 5,
+    "complaints": 7,
     "signal": "early",
     "trend": "steady",
-    "complaint_share": 0.041,
+    "complaint_share": 0.0574,
     "happy_complaints": 0,
-    "rating_drag": 0.049,
+    "rating_drag": 0.069,
     "version": null,
     "quote": {
-     "text": "don't download this application my money is hold",
+     "text": "I don't think this app is good it shows my wallet in negative even before i started investment or etc.",
      "stars": 1,
-     "day": "2026-12-08"
+     "day": "2026-12-29"
     },
-    "summary": "Users see unexpected negative balances and delayed fund reflections in their transaction history.",
-    "idea": "Show clear breakdown of ledger funds on the balance screen."
+    "summary": "Users see negative wallet balances and missing transaction history without clear reasons.",
+    "idea": "List clear explanations for every negative balance and fee deduction in the wallet."
    },
    {
     "key": "referral",
     "name": "Referral reward is not paid",
     "weeks": [
-     0,
+     1,
+     1,
      2,
-     2,
-     1
+     3
+    ],
+    "complaints": 7,
+    "signal": "early",
+    "trend": "steady",
+    "complaint_share": 0.0574,
+    "happy_complaints": 1,
+    "rating_drag": 0.052,
+    "version": null,
+    "quote": {
+     "text": "Refer ka reword nahi milta hai ...wakwash hai company",
+     "stars": 1,
+     "day": "2026-12-28"
+    },
+    "summary": "Users report that referral links fail to track and reward vouchers are missing.",
+    "idea": "Add a manual referral code box in the invite screen to track shared accounts."
+   },
+   {
+    "key": "slow",
+    "name": "App hangs or runs slowly",
+    "weeks": [
+     3,
+     1,
+     1,
+     0
     ],
     "complaints": 5,
     "signal": "early",
-    "trend": "steady",
+    "trend": "falling",
     "complaint_share": 0.041,
-    "happy_complaints": 1,
-    "rating_drag": 0.032,
+    "happy_complaints": 2,
+    "rating_drag": 0.003,
     "version": null,
     "quote": {
-     "text": "very very bad I had a very bad experience with upstox and they charge hidden charges and also do not give the referral amount. 😔😔",
-     "stars": 1,
-     "day": "2026-12-09"
+     "text": "sometimes it's hang , please correct it, otherwise overall good....",
+     "stars": 3,
+     "day": "2026-12-22"
     },
-    "summary": "Users report that referral links fail to track successfully and promised rewards are not paid.",
-    "idea": "Add a manual referral code entry option on the invite screen."
+    "summary": "Users face app hanging and chart lagging during regular market hours.",
+    "idea": "Fix chart lagging and app freezes during peak trading hours."
    },
    {
-    "key": "updates",
-    "name": "App asks for updates too often",
+    "key": "data",
+    "name": "Stock information or watchlist options are missing",
     "weeks": [
-     1,
+     0,
      2,
-     1,
-     0
+     0,
+     2
     ],
     "complaints": 4,
     "signal": "early",
@@ -684,13 +684,9 @@
     "happy_complaints": 1,
     "rating_drag": null,
     "version": null,
-    "quote": {
-     "text": "why don't you update every minute, why are you updating every second day, it looks like you'll don't have any other work just keep on updating the app.",
-     "stars": 1,
-     "day": "2026-12-08"
-    },
-    "summary": "Users are forced to install app updates every few days before using the app.",
-    "idea": "Make app updates optional so users can trade without forced downloads."
+    "quote": null,
+    "summary": "Users notice outdated news dates, missing weekly timeframes, and watchlist sorting issues.",
+    "idea": "Add weekly timeframes to the screener and update the news tab with current dates."
    }
   ],
   "launches": [
@@ -704,16 +700,16 @@
   "spike": null,
   "ideas": [
    {
-    "title": "Fix order book sync errors on the trade placement screen",
-    "why": "10 reviews in the last 4 weeks say: “Orders execute late or wrongly.”"
+    "title": "Add a confirmation step before executing square off orders during live trading",
+    "why": "11 reviews in the last 4 weeks say: “Orders execute late or wrongly.”"
    },
    {
-    "title": "Keep a single fixed flow for stop loss and target orders",
-    "why": "9 reviews in the last 4 weeks say: “Placing an order has become harder.”"
+    "title": "Bring back percentage inputs for target and stop loss on the order screen",
+    "why": "11 reviews in the last 4 weeks say: “Placing an order has become harder.”"
    },
    {
-    "title": "Reduce chart loading times and stop random app crashes",
-    "why": "6 reviews in the last 4 weeks say: “App hangs or runs slowly.”"
+    "title": "Add opening range breakout and volume delta indicators to the charting tools menu",
+    "why": "7 reviews in the last 4 weeks say: “Chart tools or indicators are missing.”"
    }
   ]
  },
@@ -721,7 +717,7 @@
   "weeks": [
    "2026-12-19",
    "2026-12-25",
-   "2026-12-26"
+   "2026-12-31"
   ],
   "rows": [
    {
@@ -730,7 +726,7 @@
     "shares": [
      0.022,
      0.025,
-     0.0246
+     0.0164
     ]
    },
    {
@@ -739,7 +735,7 @@
     "shares": [
      0.157,
      0.174,
-     0.1557
+     0.1311
     ]
    },
    {
@@ -748,7 +744,7 @@
     "shares": [
      0.082,
      0.091,
-     0.1557
+     0.1475
     ]
    },
    {
@@ -757,7 +753,7 @@
     "shares": [
      0.172,
      0.207,
-     0.1393
+     0.1639
     ]
    },
    {
@@ -775,7 +771,7 @@
     "shares": [
      0.075,
      0.058,
-     0.1148
+     0.1311
     ]
    },
    {
@@ -784,7 +780,7 @@
     "shares": [
      0.022,
      0.017,
-     0.0164
+     0.0
     ]
    },
    {
@@ -811,10 +807,10 @@
     "shares": [
      0.119,
      0.116,
-     0.1148
+     0.1311
     ]
    }
   ]
  },
- "headline": "Upstox's average rating stayed about the same this week, at 3.88."
+ "headline": "Upstox's average rating fell from 3.85 to 3.23 this week. The complaint growing fastest is “Customer support is hard to reach or does not help.” 6 reviews mention it this week."
 }

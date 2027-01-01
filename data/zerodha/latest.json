@@ -2,115 +2,45 @@
  "app": "zerodha",
  "app_name": "Zerodha Kite",
  "trigger": "manual",
- "generated_at": "2027-01-01T17:23:36Z",
- "fetched": 502,
- "new_or_edited": 2,
+ "generated_at": "2027-01-01T18:05:22Z",
+ "fetched": 500,
+ "new_or_edited": 0,
  "window": {
-  "start": "2026-12-20",
-  "end": "2026-12-26"
+  "start": "2026-12-25",
+  "end": "2026-12-31"
  },
- "data_through": "2026-12-26",
+ "data_through": "2026-12-31",
  "topic_window": {
-  "start": "2026-11-29",
-  "end": "2026-12-26"
+  "start": "2026-12-04",
+  "end": "2026-12-31"
  },
  "summary": {
-  "reviews": 124,
-  "avg_rating": 3.31,
+  "reviews": 127,
+  "avg_rating": 3.06,
   "stars": {
-   "1": 33,
-   "2": 11,
+   "1": 43,
+   "2": 8,
    "3": 18,
-   "4": 8,
-   "5": 54
+   "4": 15,
+   "5": 43
   },
-  "one_star_share": 0.2661,
-  "happy_share": 0.5
+  "one_star_share": 0.3386,
+  "happy_share": 0.4567
  },
  "baseline": {
-  "reviews": 351,
-  "avg_rating": 3.61,
+  "reviews": 389,
+  "avg_rating": 3.49,
   "stars": {
-   "1": 82,
-   "2": 18,
-   "3": 32,
-   "4": 42,
-   "5": 177
+   "1": 95,
+   "2": 27,
+   "3": 45,
+   "4": 38,
+   "5": 184
   },
-  "one_star_share": 0.2336,
-  "happy_share": 0.6239
+  "one_star_share": 0.2442,
+  "happy_share": 0.5707
  },
  "days": [
-  {
-   "day": "2026-12-20",
-   "reviews": 11,
-   "avg_rating": 3.0,
-   "stars": {
-    "1": 4,
-    "2": 0,
-    "3": 3,
-    "4": 0,
-    "5": 4
-   },
-   "one_star_share": 0.3636,
-   "happy_share": 0.3636
-  },
-  {
-   "day": "2026-12-21",
-   "reviews": 24,
-   "avg_rating": 3.29,
-   "stars": {
-    "1": 6,
-    "2": 3,
-    "3": 4,
-    "4": 0,
-    "5": 11
-   },
-   "one_star_share": 0.25,
-   "happy_share": 0.4583
-  },
-  {
-   "day": "2026-12-22",
-   "reviews": 14,
-   "avg_rating": 2.86,
-   "stars": {
-    "1": 5,
-    "2": 0,
-    "3": 5,
-    "4": 0,
-    "5": 4
-   },
-   "one_star_share": 0.3571,
-   "happy_share": 0.2857
-  },
-  {
-   "day": "2026-12-23",
-   "reviews": 26,
-   "avg_rating": 3.31,
-   "stars": {
-    "1": 7,
-    "2": 4,
-    "3": 2,
-    "4": 0,
-    "5": 13
-   },
-   "one_star_share": 0.2692,
-   "happy_share": 0.5
-  },
-  {
-   "day": "2026-12-24",
-   "reviews": 23,
-   "avg_rating": 3.91,
-   "stars": {
-    "1": 2,
-    "2": 3,
-    "3": 2,
-    "4": 4,
-    "5": 12
-   },
-   "one_star_share": 0.087,
-   "happy_share": 0.6957
-  },
   {
    "day": "2026-12-25",
    "reviews": 17,
@@ -138,123 +68,186 @@
    },
    "one_star_share": 0.5556,
    "happy_share": 0.4444
+  },
+  {
+   "day": "2026-12-27",
+   "reviews": 4,
+   "avg_rating": 4.0,
+   "stars": {
+    "1": 1,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 3
+   },
+   "one_star_share": 0.25,
+   "happy_share": 0.75
+  },
+  {
+   "day": "2026-12-28",
+   "reviews": 25,
+   "avg_rating": 3.16,
+   "stars": {
+    "1": 6,
+    "2": 4,
+    "3": 4,
+    "4": 2,
+    "5": 9
+   },
+   "one_star_share": 0.24,
+   "happy_share": 0.44
+  },
+  {
+   "day": "2026-12-29",
+   "reviews": 23,
+   "avg_rating": 2.87,
+   "stars": {
+    "1": 9,
+    "2": 0,
+    "3": 5,
+    "4": 3,
+    "5": 6
+   },
+   "one_star_share": 0.3913,
+   "happy_share": 0.3913
+  },
+  {
+   "day": "2026-12-30",
+   "reviews": 32,
+   "avg_rating": 2.91,
+   "stars": {
+    "1": 13,
+    "2": 1,
+    "3": 4,
+    "4": 4,
+    "5": 10
+   },
+   "one_star_share": 0.4062,
+   "happy_share": 0.4375
+  },
+  {
+   "day": "2026-12-31",
+   "reviews": 17,
+   "avg_rating": 3.0,
+   "stars": {
+    "1": 5,
+    "2": 2,
+    "3": 3,
+    "4": 2,
+    "5": 5
+   },
+   "one_star_share": 0.2941,
+   "happy_share": 0.4118
   }
  ],
  "unusual_days": [],
  "weekly_trend": [
   {
-   "week_ending": "2026-11-21",
-   "reviews": 93,
-   "avg_rating": 3.61,
+   "week_ending": "2026-11-26",
+   "reviews": 87,
+   "avg_rating": 3.87,
    "stars": {
-    "1": 24,
-    "2": 3,
+    "1": 17,
+    "2": 2,
     "3": 7,
     "4": 10,
-    "5": 49
+    "5": 51
    },
-   "one_star_share": 0.2581,
-   "happy_share": 0.6344
+   "one_star_share": 0.1954,
+   "happy_share": 0.7011
   },
   {
-   "week_ending": "2026-11-28",
-   "reviews": 81,
-   "avg_rating": 4.11,
+   "week_ending": "2026-12-03",
+   "reviews": 69,
+   "avg_rating": 4.16,
    "stars": {
-    "1": 13,
-    "2": 1,
-    "3": 4,
-    "4": 9,
-    "5": 54
+    "1": 10,
+    "2": 2,
+    "3": 3,
+    "4": 6,
+    "5": 48
    },
-   "one_star_share": 0.1605,
-   "happy_share": 0.7778
+   "one_star_share": 0.1449,
+   "happy_share": 0.7826
   },
   {
-   "week_ending": "2026-12-05",
-   "reviews": 61,
-   "avg_rating": 3.95,
+   "week_ending": "2026-12-10",
+   "reviews": 82,
+   "avg_rating": 3.45,
    "stars": {
-    "1": 11,
-    "2": 3,
-    "3": 2,
-    "4": 7,
-    "5": 38
+    "1": 22,
+    "2": 4,
+    "3": 8,
+    "4": 11,
+    "5": 37
    },
-   "one_star_share": 0.1803,
-   "happy_share": 0.7377
+   "one_star_share": 0.2683,
+   "happy_share": 0.5854
   },
   {
-   "week_ending": "2026-12-12",
-   "reviews": 111,
-   "avg_rating": 3.4,
-   "stars": {
-    "1": 30,
-    "2": 7,
-    "3": 12,
-    "4": 13,
-    "5": 49
-   },
-   "one_star_share": 0.2703,
-   "happy_share": 0.5586
-  },
-  {
-   "week_ending": "2026-12-19",
-   "reviews": 98,
-   "avg_rating": 3.22,
-   "stars": {
-    "1": 28,
-    "2": 7,
-    "3": 14,
-    "4": 13,
-    "5": 36
-   },
-   "one_star_share": 0.2857,
-   "happy_share": 0.5
-  },
-  {
-   "week_ending": "2026-12-26",
-   "reviews": 124,
-   "avg_rating": 3.31,
+   "week_ending": "2026-12-17",
+   "reviews": 116,
+   "avg_rating": 3.24,
    "stars": {
     "1": 33,
+    "2": 10,
+    "3": 14,
+    "4": 14,
+    "5": 45
+   },
+   "one_star_share": 0.2845,
+   "happy_share": 0.5086
+  },
+  {
+   "week_ending": "2026-12-24",
+   "reviews": 122,
+   "avg_rating": 3.36,
+   "stars": {
+    "1": 30,
     "2": 11,
-    "3": 18,
-    "4": 8,
+    "3": 20,
+    "4": 7,
     "5": 54
    },
-   "one_star_share": 0.2661,
+   "one_star_share": 0.2459,
    "happy_share": 0.5
+  },
+  {
+   "week_ending": "2026-12-31",
+   "reviews": 127,
+   "avg_rating": 3.06,
+   "stars": {
+    "1": 43,
+    "2": 8,
+    "3": 18,
+    "4": 15,
+    "5": 43
+   },
+   "one_star_share": 0.3386,
+   "happy_share": 0.4567
   }
  ],
  "change": {
-  "before": 3.22,
-  "now": 3.31,
-  "delta": 0.09,
+  "before": 3.36,
+  "now": 3.06,
+  "delta": -0.3,
   "real": false
  },
  "signals": {
   "campaign": {
    "flag": false,
-   "duplicate_share": 0.0227
+   "duplicate_share": 0.0
   },
   "replies": {
-   "reviews": 115,
-   "rate": 0.8609,
+   "reviews": 132,
+   "rate": 0.8182,
    "median_hours": 25.0
   },
   "rivals": [
    {
-    "rival": "dhan",
-    "name": "Dhan",
-    "reviews": 11,
-    "switching": 1,
-    "quotes": []
-   },
-   {
     "rival": "groww",
     "name": "Groww",
-    "reviews": 9,
+    "reviews": 10,
     "switching": 1,
     "quotes": [
      {
@@ -263,6 +256,13 @@
       "day": "2026-12-12"
      }
     ]
+   },
+   {
+    "rival": "dhan",
+    "name": "Dhan",
+    "reviews": 10,
+    "switching": 1,
+    "quotes": []
    },
    {
     "rival": "angelone",
@@ -298,16 +298,16 @@
    "gemini/gemini-2.5-flash"
   ],
   "coverage": {
-   "labelled": 328,
-   "eligible": 328
+   "labelled": 379,
+   "eligible": 379
   },
   "sample": {
-   "unhappy": 170,
-   "happy": 158,
-   "too_short": 6,
-   "happy_read": 158
+   "unhappy": 213,
+   "happy": 166,
+   "too_short": 7,
+   "happy_read": 166
   },
-  "other_share": 0.0317,
+  "other_share": 0.0256,
   "categories": [
    {
     "key": "kyc",
@@ -322,52 +322,52 @@
    {
     "key": "speed",
     "name": "Speed and crashes",
-    "mentions": 52,
-    "complaints": 47,
+    "mentions": 55,
+    "complaints": 50,
     "praise": 5,
-    "complaint_share": 0.2127,
-    "happy_complaints": 9,
-    "rating_drag": 0.175
+    "complaint_share": 0.1832,
+    "happy_complaints": 6,
+    "rating_drag": 0.154
    },
    {
     "key": "orders",
     "name": "Orders and execution",
-    "mentions": 15,
-    "complaints": 12,
-    "praise": 3,
-    "complaint_share": 0.0543,
-    "happy_complaints": 1,
-    "rating_drag": 0.047
+    "mentions": 18,
+    "complaints": 14,
+    "praise": 4,
+    "complaint_share": 0.0513,
+    "happy_complaints": 3,
+    "rating_drag": 0.015
    },
    {
     "key": "charges",
     "name": "Charges and fees",
-    "mentions": 17,
-    "complaints": 11,
+    "mentions": 19,
+    "complaints": 13,
     "praise": 6,
-    "complaint_share": 0.0498,
-    "happy_complaints": 1,
-    "rating_drag": 0.016
+    "complaint_share": 0.0476,
+    "happy_complaints": 3,
+    "rating_drag": 0.002
    },
    {
     "key": "payments",
     "name": "Withdrawals and payments",
-    "mentions": 3,
-    "complaints": 2,
+    "mentions": 5,
+    "complaints": 4,
     "praise": 1,
-    "complaint_share": 0.009,
+    "complaint_share": 0.0147,
     "happy_complaints": 0,
-    "rating_drag": null
+    "rating_drag": 0.014
    },
    {
     "key": "support",
     "name": "Customer support",
-    "mentions": 32,
+    "mentions": 30,
     "complaints": 8,
-    "praise": 24,
-    "complaint_share": 0.0362,
+    "praise": 22,
+    "complaint_share": 0.0293,
     "happy_complaints": 2,
-    "rating_drag": -0.113
+    "rating_drag": -0.1
    },
    {
     "key": "mf",
@@ -375,19 +375,19 @@
     "mentions": 6,
     "complaints": 6,
     "praise": 0,
-    "complaint_share": 0.0271,
+    "complaint_share": 0.022,
     "happy_complaints": 2,
-    "rating_drag": 0.0
+    "rating_drag": -0.002
    },
    {
     "key": "design",
     "name": "Features and design",
-    "mentions": 168,
-    "complaints": 126,
+    "mentions": 211,
+    "complaints": 169,
     "praise": 42,
-    "complaint_share": 0.5701,
-    "happy_complaints": 34,
-    "rating_drag": -0.002
+    "complaint_share": 0.619,
+    "happy_complaints": 42,
+    "rating_drag": 0.099
    },
    {
     "key": "launches",
@@ -395,7 +395,7 @@
     "mentions": 3,
     "complaints": 2,
     "praise": 1,
-    "complaint_share": 0.009,
+    "complaint_share": 0.0073,
     "happy_complaints": 2,
     "rating_drag": null
    },
@@ -405,50 +405,50 @@
     "mentions": 31,
     "complaints": 7,
     "praise": 24,
-    "complaint_share": 0.0317,
+    "complaint_share": 0.0256,
     "happy_complaints": 1,
-    "rating_drag": -0.103
+    "rating_drag": -0.101
    }
   ],
   "problem_shares": {
-   "charges": 0.0452,
-   "support": 0.0226,
-   "slow": 0.0498,
-   "login": 0.0271,
-   "tablet": 0.0045,
-   "charts": 0.0995,
-   "prices": 0.0498,
-   "drawings": 0.0407,
-   "orders": 0.0317,
-   "missing": 0.0136,
-   "withdrawal": 0.0136,
-   "add_money": 0.0,
-   "balance": 0.0045,
-   "portfolio": 0.009,
-   "holdings": 0.0181,
-   "chart_sl": 0.0362,
-   "layout": 0.2398,
-   "order_steps": 0.0045,
-   "privacy": 0.0498,
+   "charges": 0.0403,
+   "support": 0.0256,
+   "slow": 0.0659,
+   "login": 0.022,
+   "tablet": 0.0037,
+   "charts": 0.0733,
+   "prices": 0.0476,
+   "drawings": 0.033,
+   "orders": 0.0256,
+   "missing": 0.011,
+   "withdrawal": 0.0183,
+   "add_money": 0.0037,
+   "balance": 0.0037,
+   "portfolio": 0.011,
+   "holdings": 0.0293,
+   "chart_sl": 0.0403,
+   "layout": 0.3077,
+   "order_steps": 0.0037,
+   "privacy": 0.0403,
    "sibling": 0.0,
-   "accounts": 0.0136,
-   "removed": 0.0407,
-   "tools": 0.0452,
-   "data": 0.0724,
-   "us_stocks": 0.0136,
-   "funds": 0.0226,
+   "accounts": 0.011,
+   "removed": 0.0476,
+   "tools": 0.044,
+   "data": 0.0696,
+   "us_stocks": 0.0147,
+   "funds": 0.0183,
    "kyc": 0.0,
-   "calls": 0.0181,
+   "calls": 0.0147,
    "referral": 0.0,
    "updates": 0.0,
-   "install": 0.0136
+   "install": 0.011
   },
   "unlisted": {
    "complaints": 9,
    "quote": {
-    "text": "without watermark kindly make available a free edition for free with little options",
-    "stars": 3,
-    "day": "2026-12-23"
+    "text": "can you please enable system default as an option in the light mode dark mode panel of the app so it can follow my auto dark settings of the phone",
+    "stars": 4,
+    "day": "2026-12-25"
    }
   },
   "top_pains": [
@@ -456,256 +456,246 @@
     "key": "layout",
     "name": "Layout is cluttered or confusing to use",
     "weeks": [
-     0,
-     6,
-     17,
-     30
+     1,
+     19,
+     26,
+     38
     ],
-    "complaints": 53,
+    "complaints": 84,
     "signal": "strong",
     "trend": "growing",
-    "complaint_share": 0.2398,
-    "happy_complaints": 9,
-    "rating_drag": 0.183,
+    "complaint_share": 0.3077,
+    "happy_complaints": 14,
+    "rating_drag": 0.253,
     "version": {
      "version": "3.12",
-     "share": 0.325,
-     "other_share": 0.092,
+     "share": 0.3367,
+     "other_share": 0.0968,
      "first_seen": "2026-12-10"
     },
     "quote": {
-     "text": "I chose zerodha because of the neat and clean app interface but the new update made us very disappointed.",
+     "text": "horrible update. there was no need to move the funds etc tab. very chaotic now",
      "stars": 1,
-     "day": "2026-12-20"
+     "day": "2026-12-28"
     },
-    "summary": "Users state the home screen and watchlist show too many crowded elements, flashing items, and confusing tabs after the update.",
-    "idea": "Allow users to hide the home tab and customize the watchlist and layout view."
+    "summary": "Users report the latest homepage update feels cluttered with the portfolio display and the ipo tab placed prominently.",
+    "idea": "Revert the home screen layout to the previous clean style or let users hide extra tabs."
    },
    {
     "key": "charts",
     "name": "Charts do not load or freeze",
     "weeks": [
-     9,
      7,
+     3,
      4,
-     2
+     6
     ],
-    "complaints": 22,
+    "complaints": 20,
     "signal": "strong",
-    "trend": "falling",
-    "complaint_share": 0.0995,
-    "happy_complaints": 6,
-    "rating_drag": 0.052,
-    "version": {
-     "version": "3.11",
-     "share": 0.1126,
-     "other_share": 0.0233,
-     "first_seen": null
-    },
+    "trend": "steady",
+    "complaint_share": 0.0733,
+    "happy_complaints": 4,
+    "rating_drag": 0.049,
+    "version": null,
     "quote": {
-     "text": "latest update : chart not opening in my mobile, worst update",
+     "text": "ChartIQ not loading frequently just showing blank page and loading for long time",
      "stars": 1,
-     "day": "2026-12-24"
+     "day": "2026-12-31"
     },
-    "summary": "Users report that index and stock charts fail to load, take too long, or go into infinite loops when changing timeframes.",
-    "idea": "Fix chart loading errors and ensure timeframe switching works smoothly without loops."
+    "summary": "Users opening charts on mobile see blank screens or loading errors instead of graphs.",
+    "idea": "Fix the chart loading failure so graphs open reliably on every time frame."
    },
    {
     "key": "data",
     "name": "Stock information or watchlist options are missing",
     "weeks": [
-     0,
-     4,
-     4,
-     8
+     1,
+     5,
+     7,
+     6
     ],
-    "complaints": 16,
+    "complaints": 19,
     "signal": "fair",
-    "trend": "growing",
-    "complaint_share": 0.0724,
-    "happy_complaints": 9,
-    "rating_drag": -0.023,
+    "trend": "steady",
+    "complaint_share": 0.0696,
+    "happy_complaints": 12,
+    "rating_drag": -0.04,
     "version": null,
     "quote": {
-     "text": "ONE OF TOP BROKING APP ZERODHA BEST SERVICE BEST APP... RECENTLY ADD FEATURE HOMEPAGE GAINERS AND LOOSER ONLY SEE 5 STOCK PLEASE SHOW BIG LIST",
-     "stars": 5,
-     "day": "2026-12-23"
+     "text": "good plateform, everything is fine. Only one improvement I wish for to provide revenue, profit other important details in company so we do need to google so much about company.",
+     "stars": 4,
+     "day": "2026-12-25"
     },
-    "summary": "Users note that company fundamentals show incorrect metrics, and the gainers and losers list shows only five stocks.",
-    "idea": "Show the full list of gainers and losers and correct the fundamental ratios."
+    "summary": "Users find the market watch and company details missing fundamental metrics, proper sorting, and full gainer lists.",
+    "idea": "Add company financial details and complete lists of top movers directly to the home screen."
    },
    {
     "key": "slow",
     "name": "App hangs or runs slowly",
     "weeks": [
-     2,
-     5,
+     6,
      1,
-     3
+     2,
+     9
     ],
-    "complaints": 11,
-    "signal": "fair",
-    "trend": "steady",
-    "complaint_share": 0.0498,
-    "happy_complaints": 0,
-    "rating_drag": 0.057,
-    "version": null,
-    "quote": {
-     "text": "Facing blurred view in kite app and its happening continuously..Please fix this issue",
-     "stars": 3,
-     "day": "2026-12-22"
-    },
-    "summary": "Users face app lagging, freezing, and hanging issues when checking charts and candles during trading hours.",
-    "idea": "Resolve app hanging and lagging issues during chart viewing and trading."
-   },
-   {
-    "key": "privacy",
-    "name": "Portfolio value is visible to people nearby",
-    "weeks": [
-     0,
-     0,
-     3,
-     8
-    ],
-    "complaints": 11,
+    "complaints": 18,
     "signal": "fair",
     "trend": "growing",
-    "complaint_share": 0.0498,
-    "happy_complaints": 4,
-    "rating_drag": 0.019,
-    "version": {
-     "version": "3.12",
-     "share": 0.075,
-     "other_share": 0.0,
-     "first_seen": "2026-12-10"
-    },
+    "complaint_share": 0.0659,
+    "happy_complaints": 2,
+    "rating_drag": 0.063,
+    "version": null,
     "quote": {
-     "text": "Hello Zerodha team, please add hide option in account overview in home tab",
+     "text": "The new version is quite clumsy. There are some glitches too which is very bad. liked the older version.",
      "stars": 3,
-     "day": "2026-12-24"
+     "day": "2026-12-28"
     },
-    "summary": "Users complain that their portfolio balance and invested amounts are fully visible on the home screen immediately upon login.",
-    "idea": "Add a setting to hide the portfolio overview and account balance on the home screen."
+    "summary": "Users face lagging, freezing, and flickering portfolio pages across the app during market hours.",
+    "idea": "Remove the app lag so screens refresh instantly without freezing during heavy market moves."
    },
    {
     "key": "prices",
     "name": "Prices update late",
     "weeks": [
-     4,
      1,
-     1,
+     2,
+     5,
      5
     ],
-    "complaints": 11,
+    "complaints": 13,
     "signal": "fair",
-    "trend": "growing",
-    "complaint_share": 0.0498,
-    "happy_complaints": 1,
-    "rating_drag": 0.05,
+    "trend": "steady",
+    "complaint_share": 0.0476,
+    "happy_complaints": 2,
+    "rating_drag": 0.028,
     "version": null,
     "quote": {
-     "text": "a bug is seen from last 10 days, the new update makes app slugish to update figures. resolve it asap.",
+     "text": "so since last update i have to clear data, or uninstall reinstall and re login to see my pnl to change dynamically every morning..",
      "stars": 1,
-     "day": "2026-12-23"
+     "day": "2026-12-30"
     },
-    "summary": "Users notice that stock and option prices update very slowly or show wrong figures that require manual refreshing.",
-    "idea": "Speed up price updates so they match current market rates without manual refreshing."
+    "summary": "Users notice stock prices and profit or loss figures fail to update live unless they manually reload.",
+    "idea": "Force real-time price updates on the portfolio and holdings screen without requiring manual reloads."
+   },
+   {
+    "key": "removed",
+    "name": "Useful features were removed",
+    "weeks": [
+     1,
+     1,
+     6,
+     5
+    ],
+    "complaints": 13,
+    "signal": "fair",
+    "trend": "steady",
+    "complaint_share": 0.0476,
+    "happy_complaints": 4,
+    "rating_drag": 0.028,
+    "version": null,
+    "quote": {
+     "text": "search option is not available within the new mobile app it's really hard to find our desired stock",
+     "stars": 1,
+     "day": "2026-12-29"
+    },
+    "summary": "Users state that recent updates removed helpful search tools, technical indicators, and bulk alert deletion options.",
+    "idea": "Restore the deleted technical indicators and bulk alert management features to the mobile app."
+   },
+   {
+    "key": "tools",
+    "name": "Chart tools or indicators are missing",
+    "weeks": [
+     1,
+     6,
+     1,
+     4
+    ],
+    "complaints": 12,
+    "signal": "fair",
+    "trend": "steady",
+    "complaint_share": 0.044,
+    "happy_complaints": 8,
+    "rating_drag": -0.013,
+    "version": null,
+    "quote": {
+     "text": "please update option ⛓️ chain show at chart down side as like kotek neo and groww app..",
+     "stars": 3,
+     "day": "2026-12-31"
+    },
+    "summary": "Users miss advanced features like quick option chain access from charts and dedicated scalper modes.",
+    "idea": "Add an embedded option chain button directly beneath the open chart screen."
    },
    {
     "key": "charges",
     "name": "Charges are too high",
     "weeks": [
-     0,
-     5,
-     4,
+     2,
+     7,
+     1,
      1
     ],
-    "complaints": 10,
+    "complaints": 11,
     "signal": "fair",
     "trend": "steady",
-    "complaint_share": 0.0452,
-    "happy_complaints": 1,
-    "rating_drag": 0.043,
+    "complaint_share": 0.0403,
+    "happy_complaints": 2,
+    "rating_drag": 0.031,
     "version": null,
     "quote": {
      "text": "very outdated and full of laggy app is Zamane me bhi itna outdated and commission is taking very very high",
      "stars": 1,
      "day": "2026-12-11"
     },
-    "summary": "Users feel that the yearly maintenance fees and brokerage charges are too high compared to other investing platforms.",
-    "idea": "Lower brokerage and yearly maintenance charges for traders and small investors."
+    "summary": "Users complain about high brokerage fees and yearly maintenance charges compared to competing platforms.",
+    "idea": "Lower the brokerage and yearly account maintenance fees for small retail investors."
    },
    {
-    "key": "tools",
-    "name": "Chart tools or indicators are missing",
-    "weeks": [
-     2,
-     4,
-     3,
-     1
-    ],
-    "complaints": 10,
-    "signal": "fair",
-    "trend": "falling",
-    "complaint_share": 0.0452,
-    "happy_complaints": 8,
-    "rating_drag": -0.016,
-    "version": null,
-    "quote": {
-     "text": "good platform easy to use and generally maximum features added but not connected with tradingview platform pls connect with tradingview in next update.",
-     "stars": 5,
-     "day": "2026-11-29"
-    },
-    "summary": "Users find it hard to open option chains or split charts without manually searching for strike prices.",
-    "idea": "Add a shortcut to view option chains directly from the opened stock chart."
-   },
-   {
-    "key": "drawings",
-    "name": "Chart drawings or settings are not saved",
-    "weeks": [
-     1,
-     2,
-     5,
-     1
-    ],
-    "complaints": 9,
-    "signal": "early",
-    "trend": "steady",
-    "complaint_share": 0.0407,
-    "happy_complaints": 3,
-    "rating_drag": 0.011,
-    "version": null,
-    "quote": {
-     "text": "Most of the time not working properly.. Sort SAVE not working properly",
-     "stars": 2,
-     "day": "2026-12-10"
-    },
-    "summary": "Users state that trend lines, support markings, and chart drawings disappear or give error messages when saving.",
-    "idea": "Implement automatic saving for all chart drawings and trend lines so they stay."
-   },
-   {
-    "key": "removed",
-    "name": "Useful features were removed",
+    "key": "privacy",
+    "name": "Portfolio value is visible to people nearby",
     "weeks": [
      0,
-     1,
-     3,
-     5
+     2,
+     8,
+     1
     ],
-    "complaints": 9,
-    "signal": "early",
-    "trend": "growing",
-    "complaint_share": 0.0407,
-    "happy_complaints": 2,
-    "rating_drag": 0.033,
+    "complaints": 11,
+    "signal": "fair",
+    "trend": "steady",
+    "complaint_share": 0.0403,
+    "happy_complaints": 4,
+    "rating_drag": 0.012,
     "version": null,
     "quote": {
-     "text": "last update good bat spot 1 and spot 2 pahle jaysa kar do hide ho sake",
-     "stars": 1,
-     "day": "2026-12-20"
+     "text": "Hello Zerodha team, please add hide option in account overview in home tab",
+     "stars": 3,
+     "day": "2026-12-24"
     },
-    "summary": "Users mention that useful features, clean tabs, and specific spot prices were removed or hidden in the recent update.",
-    "idea": "Bring back previous tab designs and the option to hide spot prices and tickers."
+    "summary": "Users find their total portfolio value exposed immediately on the home screen when opening the app near others.",
+    "idea": "Add a privacy toggle button to hide account overview and invested amounts on the home tab."
+   },
+   {
+    "key": "chart_sl",
+    "name": "Stop loss and target are hard to set",
+    "weeks": [
+     1,
+     4,
+     3,
+     3
+    ],
+    "complaints": 11,
+    "signal": "fair",
+    "trend": "steady",
+    "complaint_share": 0.0403,
+    "happy_complaints": 4,
+    "rating_drag": -0.002,
+    "version": null,
+    "quote": {
+     "text": "when we buy any stock we cannot pu Stop loss and target at same time please upgrade like in lemon app",
+     "stars": 3,
+     "day": "2026-12-31"
+    },
+    "summary": "Users struggle to set stop loss, target, and trailing stop loss directly from the active chart screen.",
+    "idea": "Enable direct chart trading with draggable stop loss and take profit lines on the graph."
    }
   ],
   "launches": [
@@ -731,23 +721,24 @@
   "spike": null,
   "ideas": [
    {
-    "title": "Add a setting to hide the portfolio overview and account balance on the home screen",
-    "why": "11 reviews in the last 4 weeks say: “Portfolio value is visible to people nearby.”"
+    "title": "Remove the app lag so screens refresh instantly without freezing during heavy market moves",
+    "why": "18 reviews in the last 4 weeks say: “App hangs or runs slowly.”"
    },
    {
-    "title": "Speed up price updates so they match current market rates without manual refreshing",
-    "why": "11 reviews in the last 4 weeks say: “Prices update late.”"
+    "title": "Force real-time price updates on the portfolio and holdings screen without requiring manual reloads",
+    "why": "13 reviews in the last 4 weeks say: “Prices update late.”"
    },
    {
-    "title": "Bring back previous tab designs and the option to hide spot prices and tickers",
-    "why": "9 reviews in the last 4 weeks say: “Useful features were removed.”"
+    "title": "Restore the deleted technical indicators and bulk alert management features to the mobile app",
+    "why": "13 reviews in the last 4 weeks say: “Useful features were removed.”"
    }
   ]
  },
  "category_trend": {
   "weeks": [
    "2026-12-19",
-   "2026-12-26"
+   "2026-12-26",
+   "2026-12-31"
   ],
   "rows": [
    {
@@ -755,6 +746,7 @@
     "name": "Account opening and KYC",
     "shares": [
      0.006,
+     0.004,
      0.0
     ]
    },
@@ -763,7 +755,8 @@
     "name": "Speed and crashes",
     "shares": [
      0.159,
-     0.2127
+     0.156,
+     0.1832
     ]
    },
    {
@@ -771,7 +764,8 @@
     "name": "Orders and execution",
     "shares": [
      0.074,
-     0.0543
+     0.054,
+     0.0513
     ]
    },
    {
@@ -779,7 +773,8 @@
     "name": "Charges and fees",
     "shares": [
      0.045,
-     0.0498
+     0.036,
+     0.0476
     ]
    },
    {
@@ -787,7 +782,8 @@
     "name": "Withdrawals and payments",
     "shares": [
      0.028,
-     0.009
+     0.013,
+     0.0147
     ]
    },
    {
@@ -795,7 +791,8 @@
     "name": "Customer support",
     "shares": [
      0.017,
-     0.0362
+     0.009,
+     0.0293
     ]
    },
    {
@@ -803,7 +800,8 @@
     "name": "Mutual funds and SIP",
     "shares": [
      0.017,
-     0.0271
+     0.022,
+     0.022
     ]
    },
    {
@@ -811,7 +809,8 @@
     "name": "Features and design",
     "shares": [
      0.585,
-     0.5701
+     0.661,
+     0.619
     ]
    },
    {
@@ -819,7 +818,8 @@
     "name": "AI and new launches",
     "shares": [
      0.011,
-     0.009
+     0.004,
+     0.0073
     ]
    },
    {
@@ -827,10 +827,11 @@
     "name": "General / other",
     "shares": [
      0.057,
-     0.0317
+     0.04,
+     0.0256
     ]
    }
   ]
  },
- "headline": "Zerodha Kite's average rating stayed about the same this week, at 3.31. The complaint growing fastest is “Layout is cluttered or confusing to use.” 30 reviews mention it this week."
+ "headline": "Zerodha Kite's average rating stayed about the same this week, at 3.06. The complaint growing fastest is “Layout is cluttered or confusing to use.” 38 reviews mention it this week."
 }

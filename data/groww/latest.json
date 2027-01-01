@@ -2,115 +2,45 @@
  "app": "groww",
  "app_name": "Groww",
  "trigger": "manual",
- "generated_at": "2027-01-01T17:23:02Z",
- "fetched": 3844,
- "new_or_edited": 14,
+ "generated_at": "2027-01-01T18:03:53Z",
+ "fetched": 3847,
+ "new_or_edited": 5,
  "window": {
-  "start": "2026-12-20",
-  "end": "2026-12-26"
+  "start": "2026-12-25",
+  "end": "2026-12-31"
  },
- "data_through": "2026-12-26",
+ "data_through": "2026-12-31",
  "topic_window": {
-  "start": "2026-11-29",
-  "end": "2026-12-26"
+  "start": "2026-12-04",
+  "end": "2026-12-31"
  },
  "summary": {
-  "reviews": 742,
-  "avg_rating": 4.29,
+  "reviews": 655,
+  "avg_rating": 4.38,
   "stars": {
-   "1": 98,
-   "2": 11,
-   "3": 21,
-   "4": 61,
-   "5": 551
+   "1": 75,
+   "2": 8,
+   "3": 11,
+   "4": 57,
+   "5": 504
   },
-  "one_star_share": 0.1321,
-  "happy_share": 0.8248
+  "one_star_share": 0.1145,
+  "happy_share": 0.8565
  },
  "baseline": {
-  "reviews": 3178,
-  "avg_rating": 4.47,
+  "reviews": 3230,
+  "avg_rating": 4.44,
   "stars": {
-   "1": 282,
-   "2": 40,
-   "3": 77,
-   "4": 276,
-   "5": 2503
+   "1": 315,
+   "2": 41,
+   "3": 78,
+   "4": 274,
+   "5": 2522
   },
-  "one_star_share": 0.0887,
-  "happy_share": 0.8744
+  "one_star_share": 0.0975,
+  "happy_share": 0.8656
  },
  "days": [
-  {
-   "day": "2026-12-20",
-   "reviews": 87,
-   "avg_rating": 4.61,
-   "stars": {
-    "1": 6,
-    "2": 0,
-    "3": 0,
-    "4": 10,
-    "5": 71
-   },
-   "one_star_share": 0.069,
-   "happy_share": 0.931
-  },
-  {
-   "day": "2026-12-21",
-   "reviews": 143,
-   "avg_rating": 4.38,
-   "stars": {
-    "1": 14,
-    "2": 3,
-    "3": 6,
-    "4": 11,
-    "5": 109
-   },
-   "one_star_share": 0.0979,
-   "happy_share": 0.8392
-  },
-  {
-   "day": "2026-12-22",
-   "reviews": 128,
-   "avg_rating": 4.15,
-   "stars": {
-    "1": 20,
-    "2": 4,
-    "3": 5,
-    "4": 7,
-    "5": 92
-   },
-   "one_star_share": 0.1562,
-   "happy_share": 0.7734
-  },
-  {
-   "day": "2026-12-23",
-   "reviews": 113,
-   "avg_rating": 4.2,
-   "stars": {
-    "1": 19,
-    "2": 1,
-    "3": 2,
-    "4": 7,
-    "5": 84
-   },
-   "one_star_share": 0.1681,
-   "happy_share": 0.8053
-  },
-  {
-   "day": "2026-12-24",
-   "reviews": 121,
-   "avg_rating": 4.21,
-   "stars": {
-    "1": 19,
-    "2": 0,
-    "3": 4,
-    "4": 11,
-    "5": 87
-   },
-   "one_star_share": 0.157,
-   "happy_share": 0.8099
-  },
   {
    "day": "2026-12-25",
    "reviews": 73,
@@ -138,65 +68,79 @@
    },
    "one_star_share": 0.0649,
    "happy_share": 0.8442
-  }
- ],
- "unusual_days": [
+  },
   {
-   "day": "2026-12-22",
-   "reviews": 128,
-   "avg_rating": 4.15,
+   "day": "2026-12-27",
+   "reviews": 62,
+   "avg_rating": 4.61,
    "stars": {
-    "1": 20,
-    "2": 4,
-    "3": 5,
-    "4": 7,
+    "1": 4,
+    "2": 0,
+    "3": 0,
+    "4": 8,
+    "5": 50
+   },
+   "one_star_share": 0.0645,
+   "happy_share": 0.9355
+  },
+  {
+   "day": "2026-12-28",
+   "reviews": 108,
+   "avg_rating": 4.54,
+   "stars": {
+    "1": 9,
+    "2": 2,
+    "3": 1,
+    "4": 6,
+    "5": 90
+   },
+   "one_star_share": 0.0833,
+   "happy_share": 0.8889
+  },
+  {
+   "day": "2026-12-29",
+   "reviews": 119,
+   "avg_rating": 4.39,
+   "stars": {
+    "1": 13,
+    "2": 3,
+    "3": 1,
+    "4": 10,
     "5": 92
    },
-   "one_star_share": 0.1562,
-   "happy_share": 0.7734,
-   "usual_reviews": 128,
-   "reasons": [
-    "1-star share 16% vs usual 9%",
-    "average rating 4.15 vs usual 4.46"
-   ]
+   "one_star_share": 0.1092,
+   "happy_share": 0.8571
   },
   {
-   "day": "2026-12-23",
-   "reviews": 113,
-   "avg_rating": 4.2,
+   "day": "2026-12-30",
+   "reviews": 99,
+   "avg_rating": 4.44,
    "stars": {
-    "1": 19,
-    "2": 1,
-    "3": 2,
-    "4": 7,
-    "5": 84
-   },
-   "one_star_share": 0.1681,
-   "happy_share": 0.8053,
-   "usual_reviews": 128,
-   "reasons": [
-    "1-star share 17% vs usual 9%",
-    "average rating 4.20 vs usual 4.46"
-   ]
-  },
-  {
-   "day": "2026-12-24",
-   "reviews": 121,
-   "avg_rating": 4.21,
-   "stars": {
-    "1": 19,
+    "1": 9,
     "2": 0,
     "3": 4,
     "4": 11,
-    "5": 87
+    "5": 75
    },
-   "one_star_share": 0.157,
-   "happy_share": 0.8099,
-   "usual_reviews": 128,
-   "reasons": [
-    "1-star share 16% vs usual 9%"
-   ]
+   "one_star_share": 0.0909,
+   "happy_share": 0.8687
   },
+  {
+   "day": "2026-12-31",
+   "reviews": 117,
+   "avg_rating": 4.24,
+   "stars": {
+    "1": 20,
+    "2": 0,
+    "3": 1,
+    "4": 7,
+    "5": 89
+   },
+   "one_star_share": 0.1709,
+   "happy_share": 0.8205
+  }
+ ],
+ "unusual_days": [
   {
    "day": "2026-12-25",
    "reviews": 73,
@@ -210,104 +154,104 @@
    },
    "one_star_share": 0.2055,
    "happy_share": 0.7945,
-   "usual_reviews": 128,
+   "usual_reviews": 129,
    "reasons": [
-    "1-star share 21% vs usual 9%",
-    "average rating 4.05 vs usual 4.46"
+    "1-star share 21% vs usual 10%",
+    "average rating 4.05 vs usual 4.41"
    ]
   }
  ],
  "weekly_trend": [
   {
-   "week_ending": "2026-11-21",
-   "reviews": 838,
-   "avg_rating": 4.47,
+   "week_ending": "2026-11-26",
+   "reviews": 792,
+   "avg_rating": 4.46,
    "stars": {
-    "1": 78,
-    "2": 11,
-    "3": 21,
-    "4": 60,
-    "5": 668
+    "1": 72,
+    "2": 10,
+    "3": 23,
+    "4": 65,
+    "5": 622
    },
-   "one_star_share": 0.0931,
-   "happy_share": 0.8687
+   "one_star_share": 0.0909,
+   "happy_share": 0.8674
   },
   {
-   "week_ending": "2026-11-28",
-   "reviews": 753,
-   "avg_rating": 4.5,
+   "week_ending": "2026-12-03",
+   "reviews": 808,
+   "avg_rating": 4.43,
    "stars": {
-    "1": 62,
-    "2": 8,
-    "3": 21,
-    "4": 63,
-    "5": 599
+    "1": 80,
+    "2": 12,
+    "3": 18,
+    "4": 65,
+    "5": 633
    },
-   "one_star_share": 0.0823,
-   "happy_share": 0.8792
+   "one_star_share": 0.099,
+   "happy_share": 0.8639
   },
   {
-   "week_ending": "2026-12-05",
-   "reviews": 799,
-   "avg_rating": 4.45,
-   "stars": {
-    "1": 75,
-    "2": 15,
-    "3": 16,
-    "4": 66,
-    "5": 627
-   },
-   "one_star_share": 0.0939,
-   "happy_share": 0.8673
-  },
-  {
-   "week_ending": "2026-12-12",
+   "week_ending": "2026-12-10",
    "reviews": 814,
    "avg_rating": 4.48,
    "stars": {
-    "1": 75,
-    "2": 7,
-    "3": 16,
-    "4": 73,
-    "5": 643
+    "1": 73,
+    "2": 10,
+    "3": 15,
+    "4": 68,
+    "5": 648
    },
-   "one_star_share": 0.0921,
+   "one_star_share": 0.0897,
    "happy_share": 0.8796
   },
   {
-   "week_ending": "2026-12-19",
-   "reviews": 812,
-   "avg_rating": 4.47,
+   "week_ending": "2026-12-17",
+   "reviews": 800,
+   "avg_rating": 4.5,
    "stars": {
-    "1": 70,
-    "2": 10,
-    "3": 24,
-    "4": 74,
-    "5": 634
+    "1": 66,
+    "2": 8,
+    "3": 20,
+    "4": 75,
+    "5": 631
    },
-   "one_star_share": 0.0862,
-   "happy_share": 0.8719
+   "one_star_share": 0.0825,
+   "happy_share": 0.8825
   },
   {
-   "week_ending": "2026-12-26",
-   "reviews": 742,
-   "avg_rating": 4.29,
+   "week_ending": "2026-12-24",
+   "reviews": 808,
+   "avg_rating": 4.34,
    "stars": {
-    "1": 98,
+    "1": 96,
     "2": 11,
-    "3": 21,
-    "4": 61,
-    "5": 551
+    "3": 25,
+    "4": 66,
+    "5": 610
    },
-   "one_star_share": 0.1321,
-   "happy_share": 0.8248
+   "one_star_share": 0.1188,
+   "happy_share": 0.8366
+  },
+  {
+   "week_ending": "2026-12-31",
+   "reviews": 655,
+   "avg_rating": 4.38,
+   "stars": {
+    "1": 75,
+    "2": 8,
+    "3": 11,
+    "4": 57,
+    "5": 504
+   },
+   "one_star_share": 0.1145,
+   "happy_share": 0.8565
   }
  ],
  "change": {
-  "before": 4.47,
-  "now": 4.29,
-  "delta": -0.18,
-  "real": true
+  "before": 4.34,
+  "now": 4.38,
+  "delta": 0.04,
+  "real": false
  },
  "signals": {
   "campaign": {
@@ -315,41 +259,28 @@
    "duplicate_share": 0.0
   },
   "replies": {
-   "reviews": 319,
-   "rate": 1.0,
+   "reviews": 301,
+   "rate": 0.9967,
    "median_hours": 0.1
   },
   "rivals": [
    {
     "rival": "zerodha",
     "name": "Zerodha Kite",
-    "reviews": 5,
-    "switching": 2,
+    "reviews": 8,
+    "switching": 3,
     "quotes": [
      {
-      "text": "Everything is okay and user friendly but brokerage and pricing is on higher side compared to Zerodha. I don't understand what's that groww DP charges, when there is CDSL.",
-      "stars": 4,
-      "day": "2026-12-02"
-     }
-    ]
-   },
-   {
-    "rival": "dhan",
-    "name": "Dhan",
-    "reviews": 4,
-    "switching": 1,
-    "quotes": [
-     {
-      "text": "Overall Best application but mf expense ratio , brokerage charge is more compared to other applications like Dhan",
+      "text": "Good Experience... but brokerage too high compare to zerodha... Zerodha is better",
       "stars": 5,
-      "day": "2026-12-24"
+      "day": "2026-12-27"
      }
     ]
    },
    {
     "rival": "angelone",
     "name": "Angel One",
-    "reviews": 3,
+    "reviews": 4,
     "switching": 2,
     "quotes": [
      {
@@ -365,20 +296,33 @@
     ]
    },
    {
-    "rival": "upstox",
-    "name": "Upstox",
+    "rival": "dhan",
+    "name": "Dhan",
     "reviews": 3,
-    "switching": 0,
+    "switching": 1,
     "quotes": [
      {
-      "text": "it is best platform for biggeners.any one can use it wisely while angle and upstox have many features so begginers got problem for understanding.",
+      "text": "Overall Best application but mf expense ratio , brokerage charge is more compared to other applications like Dhan",
       "stars": 5,
-      "day": "2026-11-29"
-     },
+      "day": "2026-12-24"
+     }
+    ]
+   },
+   {
+    "rival": "upstox",
+    "name": "Upstox",
+    "reviews": 2,
+    "switching": 0,
+    "quotes": [
      {
       "text": "change ur layout like upstox. it's very difficult in navigation.. in 1 word .. not user friendly",
       "stars": 1,
       "day": "2026-12-15"
+     },
+     {
+      "text": "Chart ko aur improve Karen upstox or Sahi ki tarah",
+      "stars": 4,
+      "day": "2026-12-19"
      }
     ]
    }
@@ -390,66 +334,66 @@
    "gemini/gemini-2.5-flash"
   ],
   "coverage": {
-   "labelled": 647,
-   "eligible": 647
+   "labelled": 620,
+   "eligible": 620
   },
   "sample": {
-   "unhappy": 344,
-   "happy": 720,
-   "too_short": 90,
-   "happy_read": 303
+   "unhappy": 333,
+   "happy": 690,
+   "too_short": 81,
+   "happy_read": 287
   },
-  "other_share": 0.1057,
+  "other_share": 0.1001,
   "categories": [
    {
     "key": "kyc",
     "name": "Account opening and KYC",
-    "mentions": 23,
-    "complaints": 22,
+    "mentions": 17,
+    "complaints": 16,
     "praise": 1,
-    "complaint_share": 0.0458,
+    "complaint_share": 0.0352,
     "happy_complaints": 0,
-    "rating_drag": 0.048
+    "rating_drag": 0.038
    },
    {
     "key": "speed",
     "name": "Speed and crashes",
-    "mentions": 70,
-    "complaints": 62,
-    "praise": 8,
-    "complaint_share": 0.1589,
-    "happy_complaints": 11,
-    "rating_drag": 0.097
+    "mentions": 69,
+    "complaints": 60,
+    "praise": 9,
+    "complaint_share": 0.1518,
+    "happy_complaints": 7,
+    "rating_drag": 0.111
    },
    {
     "key": "orders",
     "name": "Orders and execution",
-    "mentions": 61,
-    "complaints": 52,
+    "mentions": 60,
+    "complaints": 51,
     "praise": 9,
-    "complaint_share": 0.1082,
+    "complaint_share": 0.1221,
     "happy_complaints": 9,
-    "rating_drag": 0.069
+    "rating_drag": 0.066
    },
    {
     "key": "charges",
     "name": "Charges and fees",
-    "mentions": 71,
-    "complaints": 62,
-    "praise": 9,
-    "complaint_share": 0.1788,
-    "happy_complaints": 18,
-    "rating_drag": 0.06
+    "mentions": 69,
+    "complaints": 63,
+    "praise": 6,
+    "complaint_share": 0.1783,
+    "happy_complaints": 15,
+    "rating_drag": 0.075
    },
    {
     "key": "payments",
     "name": "Withdrawals and payments",
-    "mentions": 32,
-    "complaints": 29,
-    "praise": 3,
-    "complaint_share": 0.0603,
-    "happy_complaints": 3,
-    "rating_drag": 0.056
+    "mentions": 30,
+    "complaints": 24,
+    "praise": 6,
+    "complaint_share": 0.0528,
+    "happy_complaints": 2,
+    "rating_drag": 0.045
    },
    {
     "key": "support",
@@ -457,86 +401,86 @@
     "mentions": 51,
     "complaints": 45,
     "praise": 6,
-    "complaint_share": 0.0936,
-    "happy_complaints": 2,
-    "rating_drag": 0.088
+    "complaint_share": 0.1089,
+    "happy_complaints": 3,
+    "rating_drag": 0.083
    },
    {
     "key": "mf",
     "name": "Mutual funds and SIP",
-    "mentions": 24,
-    "complaints": 17,
-    "praise": 7,
-    "complaint_share": 0.0354,
-    "happy_complaints": 5,
-    "rating_drag": 0.01
+    "mentions": 21,
+    "complaints": 15,
+    "praise": 6,
+    "complaint_share": 0.033,
+    "happy_complaints": 4,
+    "rating_drag": 0.009
    },
    {
     "key": "design",
     "name": "Features and design",
-    "mentions": 189,
-    "complaints": 91,
-    "praise": 98,
-    "complaint_share": 0.2092,
-    "happy_complaints": 38,
-    "rating_drag": -0.311
+    "mentions": 176,
+    "complaints": 87,
+    "praise": 89,
+    "complaint_share": 0.2112,
+    "happy_complaints": 35,
+    "rating_drag": -0.272
    },
    {
     "key": "launches",
     "name": "AI and new launches",
     "mentions": 6,
-    "complaints": 2,
-    "praise": 4,
-    "complaint_share": 0.0042,
+    "complaints": 3,
+    "praise": 3,
+    "complaint_share": 0.0066,
     "happy_complaints": 0,
-    "rating_drag": -0.002
+    "rating_drag": 0.001
    },
    {
     "key": "other",
     "name": "General / other",
-    "mentions": 120,
-    "complaints": 46,
-    "praise": 74,
-    "complaint_share": 0.1057,
+    "mentions": 121,
+    "complaints": 41,
+    "praise": 80,
+    "complaint_share": 0.1001,
     "happy_complaints": 4,
-    "rating_drag": -0.265
+    "rating_drag": -0.302
    }
   ],
   "problem_shares": {
-   "charges": 0.1705,
-   "support": 0.1123,
-   "slow": 0.1135,
-   "login": 0.0266,
-   "tablet": 0.0104,
-   "charts": 0.0166,
-   "prices": 0.0166,
-   "drawings": 0.0062,
-   "orders": 0.0666,
-   "missing": 0.0146,
-   "withdrawal": 0.0354,
-   "add_money": 0.0146,
-   "balance": 0.0416,
-   "portfolio": 0.0329,
-   "holdings": 0.0125,
-   "chart_sl": 0.025,
-   "layout": 0.0333,
-   "order_steps": 0.0062,
-   "privacy": 0.0021,
-   "sibling": 0.027,
-   "accounts": 0.0104,
-   "removed": 0.0146,
-   "tools": 0.0349,
-   "data": 0.0146,
-   "us_stocks": 0.0062,
-   "funds": 0.0208,
-   "kyc": 0.0354,
-   "calls": 0.0125,
-   "referral": 0.0021,
-   "updates": 0.0021,
-   "install": 0.0083
+   "charges": 0.1783,
+   "support": 0.1187,
+   "slow": 0.1145,
+   "login": 0.0154,
+   "tablet": 0.0088,
+   "charts": 0.0198,
+   "prices": 0.0154,
+   "drawings": 0.011,
+   "orders": 0.0792,
+   "missing": 0.0132,
+   "withdrawal": 0.033,
+   "add_money": 0.0154,
+   "balance": 0.0308,
+   "portfolio": 0.0297,
+   "holdings": 0.0088,
+   "chart_sl": 0.022,
+   "layout": 0.0374,
+   "order_steps": 0.0066,
+   "privacy": 0.0022,
+   "sibling": 0.0154,
+   "accounts": 0.011,
+   "removed": 0.0132,
+   "tools": 0.0253,
+   "data": 0.011,
+   "us_stocks": 0.011,
+   "funds": 0.0198,
+   "kyc": 0.033,
+   "calls": 0.0132,
+   "referral": 0.0022,
+   "updates": 0.0044,
+   "install": 0.0066
   },
   "unlisted": {
-   "complaints": 22,
+   "complaints": 24,
    "quote": {
     "text": "very bad service if you choose GROWW Prime. every user please don't choose GROWW Prime",
     "stars": 2,
@@ -548,241 +492,241 @@
     "key": "charges",
     "name": "Charges are too high",
     "weeks": [
-     14,
-     14,
-     14,
-     16
+     18,
+     10,
+     17,
+     18
     ],
-    "complaints": 58,
+    "complaints": 63,
     "signal": "strong",
     "trend": "steady",
-    "complaint_share": 0.1705,
-    "happy_complaints": 16,
-    "rating_drag": 0.072,
+    "complaint_share": 0.1783,
+    "happy_complaints": 14,
+    "rating_drag": 0.092,
     "version": null,
     "quote": {
-     "text": "this app operating easily but charges very high rs 100 profit 120 on the charges heavy loss in app using",
-     "stars": 1,
-     "day": "2026-12-24"
+     "text": "you have to improve yourself groww. lack of indicators. charge for order execution rs. 20 is too high while comparing with others.",
+     "stars": 2,
+     "day": "2026-12-29"
     },
-    "summary": "Users state that brokerage fees, mutual fund expense ratios, and trade charges are too high.",
-    "idea": "List every fee clearly on the trade confirmation screen."
+    "summary": "Users report that brokerage fees and delivery order charges are too high compared to other apps.",
+    "idea": "Show the exact brokerage fee on the order confirmation screen."
    },
    {
     "key": "support",
     "name": "Customer support is hard to reach or does not help",
     "weeks": [
-     11,
-     21,
-     10,
-     12
+     18,
+     12,
+     9,
+     15
     ],
     "complaints": 54,
     "signal": "strong",
     "trend": "steady",
-    "complaint_share": 0.1123,
+    "complaint_share": 0.1187,
     "happy_complaints": 1,
-    "rating_drag": 0.138,
+    "rating_drag": 0.145,
     "version": null,
     "quote": {
      "text": "Redeemed portfolio still showing after 1 month. Worst response from Groww support team. Not fixing it.",
      "stars": 3,
      "day": "2026-12-26"
     },
-    "summary": "Users report long wait times on calls and unhelpful responses from customer support agents.",
-    "idea": "Add a direct callback request button inside the help section."
+    "summary": "Users report that the AI assistant and phone support provide no help and disconnect calls.",
+    "idea": "Connect users to a real support agent directly from the chat screen."
    },
    {
     "key": "slow",
     "name": "App hangs or runs slowly",
     "weeks": [
-     7,
-     11,
-     8,
-     19
+     9,
+     10,
+     16,
+     8
     ],
-    "complaints": 45,
+    "complaints": 43,
     "signal": "strong",
-    "trend": "growing",
-    "complaint_share": 0.1135,
-    "happy_complaints": 7,
-    "rating_drag": 0.079,
+    "trend": "falling",
+    "complaint_share": 0.1145,
+    "happy_complaints": 4,
+    "rating_drag": 0.088,
     "version": null,
     "quote": {
-     "text": "not working properly always hand when do trading. 😡 use other app if you want smooth experience.... otherwise as you wish 👍",
+     "text": "Totally useless, application is breakdown since 1 week.",
      "stars": 1,
-     "day": "2026-12-24"
+     "day": "2026-12-29"
     },
-    "summary": "Users find the app hanging, freezing, and running slowly during trading sessions.",
-    "idea": "Remove heavy animations on the stock chart and trading screens."
+    "summary": "Users state that the app freezes and crashes during trading hours.",
+    "idea": "Fix the app freezing issue on the trading screen."
    },
    {
     "key": "orders",
     "name": "Orders execute late or wrongly",
     "weeks": [
-     6,
      9,
-     5,
-     12
-    ],
-    "complaints": 32,
-    "signal": "strong",
-    "trend": "growing",
-    "complaint_share": 0.0666,
-    "happy_complaints": 2,
-    "rating_drag": 0.068,
-    "version": null,
-    "quote": {
-     "text": "App is having some glitch. I bought 1 share and the transaction was successful, but when I sold it; the app shows the bought transaction was unsuccessful. Quite weird",
-     "stars": 1,
-     "day": "2026-12-22"
-    },
-    "summary": "Users face delayed execution, stuck exit buttons, and unexpected stop loss triggers during options trades.",
-    "idea": "Add a confirmation prompt before executing market orders during high volatility."
-   },
-   {
-    "key": "balance",
-    "name": "Money is deducted or the balance is wrong without a clear reason",
-    "weeks": [
-     8,
      4,
-     3,
-     5
+     13,
+     10
     ],
-    "complaints": 20,
+    "complaints": 36,
     "signal": "strong",
     "trend": "steady",
-    "complaint_share": 0.0416,
+    "complaint_share": 0.0792,
     "happy_complaints": 3,
-    "rating_drag": 0.04,
+    "rating_drag": 0.08,
     "version": null,
     "quote": {
-     "text": "Deducts money for no reason. I think this app steals money from small poor people's accounts.",
+     "text": "bht bekar app h , chor h ye , order executions bht bekar h ,,,install zerodha instead",
      "stars": 1,
-     "day": "2026-12-23"
+     "day": "2026-12-31"
     },
-    "summary": "Users notice money being debited or balances showing negative amounts without permission or reason.",
-    "idea": "Show a clear transaction breakdown before deducting funds from the wallet."
-   },
-   {
-    "key": "kyc",
-    "name": "Account opening or verification does not go through",
-    "weeks": [
-     3,
-     7,
-     5,
-     2
-    ],
-    "complaints": 17,
-    "signal": "fair",
-    "trend": "falling",
-    "complaint_share": 0.0354,
-    "happy_complaints": 0,
-    "rating_drag": 0.041,
-    "version": null,
-    "quote": {
-     "text": "Taken money and opening someone else account in my mobile number and Gmail whom I don't know even",
-     "stars": 1,
-     "day": "2026-12-11"
-    },
-    "summary": "Users get stuck during account opening when they cannot go back to fix wrong details.",
-    "idea": "Add a back button on every step of the verification process."
-   },
-   {
-    "key": "withdrawal",
-    "name": "Withdrawals or refunds take too long",
-    "weeks": [
-     7,
-     2,
-     2,
-     6
-    ],
-    "complaints": 17,
-    "signal": "fair",
-    "trend": "steady",
-    "complaint_share": 0.0354,
-    "happy_complaints": 1,
-    "rating_drag": 0.038,
-    "version": null,
-    "quote": {
-     "text": "Pathetic experience, they didn't settle the amount with bank on time that's why I'm unable to apply for another ipo.",
-     "stars": 1,
-     "day": "2026-12-24"
-    },
-    "summary": "Users face long delays when redeeming portfolios and withdrawing money to their bank accounts.",
-    "idea": "Show the exact settlement date on the withdrawal status screen."
+    "summary": "Users report that limit orders fail and stocks get stuck when trying to sell.",
+    "idea": "Fix the order execution flow on the sell screen."
    },
    {
     "key": "layout",
     "name": "Layout is cluttered or confusing to use",
     "weeks": [
-     3,
      2,
+     4,
      5,
      6
     ],
-    "complaints": 16,
+    "complaints": 17,
     "signal": "fair",
     "trend": "growing",
-    "complaint_share": 0.0333,
-    "happy_complaints": 2,
-    "rating_drag": 0.023,
+    "complaint_share": 0.0374,
+    "happy_complaints": 4,
+    "rating_drag": 0.02,
     "version": null,
     "quote": {
      "text": "it shows wrong dates of amount deducted. sip and first installment ui is confusing.",
      "stars": 2,
      "day": "2026-12-26"
     },
-    "summary": "Users find the new default charts, font size, and cluttered layout confusing to navigate.",
-    "idea": "Let users switch back to the older chart layout in settings."
+    "summary": "Users state that the font size is too small and recent UI updates create confusion.",
+    "idea": "Add a font size toggle button in the app settings."
    },
    {
-    "key": "sibling",
-    "name": "Brother and sister cannot be added to family accounts",
-    "weeks": [
-     6,
-     4,
-     2,
-     1
-    ],
-    "complaints": 13,
-    "signal": "fair",
-    "trend": "falling",
-    "complaint_share": 0.027,
-    "happy_complaints": 4,
-    "rating_drag": 0.015,
-    "version": null,
-    "quote": {
-     "text": "Why can't we add a brother or sister in the switch option? I don't like this. Groww should give this option as my brother is ready to share his portfolio.",
-     "stars": 1,
-     "day": "2026-12-24"
-    },
-    "summary": "Users miss the option to add brothers and sisters to family accounts in the switch menu.",
-    "idea": "Add sibling accounts back to the family members list."
-   },
-   {
-    "key": "tools",
-    "name": "Chart tools or indicators are missing",
+    "key": "kyc",
+    "name": "Account opening or verification does not go through",
     "weeks": [
      5,
-     3,
-     1,
-     3
+     4,
+     5,
+     1
     ],
-    "complaints": 12,
+    "complaints": 15,
     "signal": "fair",
-    "trend": "steady",
-    "complaint_share": 0.0349,
-    "happy_complaints": 7,
-    "rating_drag": 0.002,
+    "trend": "falling",
+    "complaint_share": 0.033,
+    "happy_complaints": 0,
+    "rating_drag": 0.038,
     "version": null,
     "quote": {
-     "text": "please add volume column in option chain please bring an update",
+     "text": "Taken money and opening someone else account in my mobile number and Gmail whom I don't know even",
      "stars": 1,
-     "day": "2026-12-26"
+     "day": "2026-12-11"
     },
-    "summary": "Users miss technical indicators like volume columns, previous day high and low, and option chain filters.",
-    "idea": "Add volume columns and day high indicators to the option chain screen."
+    "summary": "Users report that they cannot go back to fix wrong details during account registration and esign.",
+    "idea": "Add a back button on the esign and personal details screens."
+   },
+   {
+    "key": "withdrawal",
+    "name": "Withdrawals or refunds take too long",
+    "weeks": [
+     4,
+     0,
+     7,
+     4
+    ],
+    "complaints": 15,
+    "signal": "fair",
+    "trend": "steady",
+    "complaint_share": 0.033,
+    "happy_complaints": 1,
+    "rating_drag": 0.033,
+    "version": null,
+    "quote": {
+     "text": "Angel one me 9 baje money withdrawal ho jata he, lekin eska 10 baje hota he. Bakwas.",
+     "stars": 1,
+     "day": "2026-12-28"
+    },
+    "summary": "Users report that withdrawing money takes days and delays other investments like ipos.",
+    "idea": "Speed up the bank transfer process on the withdrawal screen."
+   },
+   {
+    "key": "balance",
+    "name": "Money is deducted or the balance is wrong without a clear reason",
+    "weeks": [
+     5,
+     2,
+     5,
+     2
+    ],
+    "complaints": 14,
+    "signal": "fair",
+    "trend": "steady",
+    "complaint_share": 0.0308,
+    "happy_complaints": 0,
+    "rating_drag": 0.037,
+    "version": null,
+    "quote": {
+     "text": "Deducts money for no reason. I think this app steals money from small poor people's accounts.",
+     "stars": 1,
+     "day": "2026-12-23"
+    },
+    "summary": "Users state that money gets deducted from their wallet without permission and balances show negative numbers.",
+    "idea": "Show a clear breakdown of every deduction on the wallet balance screen."
+   },
+   {
+    "key": "chart_sl",
+    "name": "Stop loss and target are hard to set",
+    "weeks": [
+     1,
+     5,
+     4,
+     0
+    ],
+    "complaints": 10,
+    "signal": "fair",
+    "trend": "falling",
+    "complaint_share": 0.022,
+    "happy_complaints": 5,
+    "rating_drag": 0.004,
+    "version": null,
+    "quote": {
+     "text": "nifty me options trading me entry lete time Stop loss Lagane ki arrange Karo settings me nahi hai.entry Lene ke baad SL Lagane ki setting aata hai",
+     "stars": 3,
+     "day": "2026-12-16"
+    },
+    "summary": "Users report that they cannot set stop loss and target directly on the order screen.",
+    "idea": "Add stop loss and target input fields directly on the order placement screen."
+   },
+   {
+    "key": "charts",
+    "name": "Charts do not load or freeze",
+    "weeks": [
+     1,
+     6,
+     0,
+     2
+    ],
+    "complaints": 9,
+    "signal": "early",
+    "trend": "steady",
+    "complaint_share": 0.0198,
+    "happy_complaints": 2,
+    "rating_drag": 0.014,
+    "version": null,
+    "quote": {
+     "text": "pros: simply a discount broker. easily buy/sell shares from groww platform. cons: worst charts.",
+     "stars": 3,
+     "day": "2026-12-10"
+    },
+    "summary": "Users state that candle charts freeze and fail to load during volatile market hours.",
+    "idea": "Make candle charts load instantly on the analysis screen."
    }
   ],
   "launches": [
@@ -800,9 +744,9 @@
    },
    {
     "name": "AI Insights",
-    "mentions": 2,
+    "mentions": 3,
     "praise": 2,
-    "complaints": 0
+    "complaints": 1
    },
    {
     "name": "US stocks",
@@ -812,8 +756,8 @@
    },
    {
     "name": "Bonds",
-    "mentions": 1,
-    "praise": 1,
+    "mentions": 0,
+    "praise": 0,
     "complaints": 0
    },
    {
@@ -824,32 +768,33 @@
    }
   ],
   "spike": {
-   "label": "22 to 25 Dec",
+   "label": "25 Dec",
    "reasons": [
-    "17% of reviews gave 1 star. The usual share is 9%."
+    "21% of reviews gave 1 star. The usual share is 10%."
    ],
-   "summary": "The most common complaints were “App hangs or runs slowly” (11 reviews) and “Charges are too high” (11 reviews).",
+   "summary": "The most common complaint was “Customer support is hard to reach or does not help” (3 reviews).",
    "top_categories": []
   },
   "ideas": [
    {
-    "title": "Add a confirmation prompt before executing market orders during high volatility",
-    "why": "32 reviews in the last 4 weeks say: “Orders execute late or wrongly.”"
+    "title": "Add a font size toggle button in the app settings",
+    "why": "17 reviews in the last 4 weeks say: “Layout is cluttered or confusing to use.”"
    },
    {
-    "title": "Let users switch back to the older chart layout in settings",
-    "why": "16 reviews in the last 4 weeks say: “Layout is cluttered or confusing to use.”"
+    "title": "Fix the order execution flow on the sell screen",
+    "why": "36 reviews in the last 4 weeks say: “Orders execute late or wrongly.”"
    },
    {
-    "title": "Show a clear transaction breakdown before deducting funds from the wallet",
-    "why": "20 reviews in the last 4 weeks say: “Money is deducted or the balance is wrong without a clear reason.”"
+    "title": "Add a back button on the esign and personal details screens",
+    "why": "15 reviews in the last 4 weeks say: “Account opening or verification does not go through.”"
    }
   ]
  },
  "category_trend": {
   "weeks": [
    "2026-12-19",
-   "2026-12-26"
+   "2026-12-26",
+   "2026-12-31"
   ],
   "rows": [
    {
@@ -857,7 +802,8 @@
     "name": "Account opening and KYC",
     "shares": [
      0.045,
-     0.0458
+     0.056,
+     0.0352
     ]
    },
    {
@@ -865,7 +811,8 @@
     "name": "Speed and crashes",
     "shares": [
      0.14,
-     0.1589
+     0.147,
+     0.1518
     ]
    },
    {
@@ -873,7 +820,8 @@
     "name": "Orders and execution",
     "shares": [
      0.123,
-     0.1082
+     0.139,
+     0.1221
     ]
    },
    {
@@ -881,7 +829,8 @@
     "name": "Charges and fees",
     "shares": [
      0.14,
-     0.1788
+     0.131,
+     0.1783
     ]
    },
    {
@@ -889,7 +838,8 @@
     "name": "Withdrawals and payments",
     "shares": [
      0.074,
-     0.0603
+     0.079,
+     0.0528
     ]
    },
    {
@@ -897,7 +847,8 @@
     "name": "Customer support",
     "shares": [
      0.082,
-     0.0936
+     0.083,
+     0.1089
     ]
    },
    {
@@ -905,7 +856,8 @@
     "name": "Mutual funds and SIP",
     "shares": [
      0.025,
-     0.0354
+     0.028,
+     0.033
     ]
    },
    {
@@ -913,7 +865,8 @@
     "name": "Features and design",
     "shares": [
      0.239,
-     0.2092
+     0.21,
+     0.2112
     ]
    },
    {
@@ -921,7 +874,8 @@
     "name": "AI and new launches",
     "shares": [
      0.021,
-     0.0042
+     0.008,
+     0.0066
     ]
    },
    {
@@ -929,10 +883,11 @@
     "name": "General / other",
     "shares": [
      0.111,
-     0.1057
+     0.119,
+     0.1001
     ]
    }
   ]
  },
- "headline": "Groww's average rating fell from 4.47 to 4.29 this week. The complaint growing fastest is “App hangs or runs slowly.” 19 reviews mention it this week."
+ "headline": "Groww's average rating stayed about the same this week, at 4.38. The complaint growing fastest is “Layout is cluttered or confusing to use.” 6 reviews mention it this week."
 }

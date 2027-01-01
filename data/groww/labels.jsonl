@@ -5,7 +5,9 @@
 {"id": "02420ff874893606", "h": "b4f182b438", "category": "speed", "feeling": "praise", "topic": "fast and clear interface", "problems": [], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "026713d766d43496", "h": "60a1b8f936", "category": "mf", "feeling": "praise", "topic": "learning platform", "problems": [], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "029499b50c5c1458", "h": "c74464d470", "category": "design", "feeling": "praise", "topic": "easy to use app", "problems": [], "list": 1, "model": "gemini/gemini-2.5-flash"}
+{"id": "02fd6b46f967d620", "h": "7578a9bffa", "category": "other", "feeling": "praise", "topic": "very good groww", "problems": [], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "0318dbef498078bd", "h": "24087d6359", "category": "kyc", "feeling": "complaint", "topic": "no back option in account creation", "problems": ["kyc"], "list": 1, "model": "gemini/gemini-2.5-flash"}
+{"id": "031b943fc153b434", "h": "1f42c16a66", "category": "design", "feeling": "praise", "topic": "user friendly interface", "problems": [], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "035c0c1175e12075", "h": "aea92c05c2", "category": "design", "feeling": "praise", "topic": "easy to use platform", "problems": [], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "03965ffb56314bff", "h": "c731b348ba", "category": "charges", "feeling": "complaint", "topic": "hidden brokerage charges", "problems": ["balance"], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "03a779c7df9617a1", "h": "bfdc97dc6e", "category": "speed", "feeling": "complaint", "topic": "error 404 stock options", "problems": [], "list": 1, "model": "gemini/gemini-2.5-flash"}
@@ -51,6 +53,7 @@
 {"id": "136d928f54f1bb0a", "h": "ef95d073b8", "category": "support", "feeling": "praise", "topic": "good service and management", "problems": [], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "13ce3ae9e5798d2b", "h": "b0890815f1", "category": "design", "feeling": "praise", "topic": "good platform", "problems": [], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "13e7260162bd6f9e", "h": "10cc98e0fb", "category": "speed", "feeling": "complaint", "topic": "app glitching", "problems": ["slow"], "list": 1, "model": "gemini/gemini-2.5-flash"}
+{"id": "13fbdf6bd37a2a39", "h": "640f3cd65b", "category": "design", "feeling": "praise", "topic": "nice trading platform", "problems": [], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "140fbd0730e0ba04", "h": "ff010fc97c", "category": "speed", "feeling": "complaint", "topic": "app hanging multiple times", "problems": ["slow"], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "1480714c7441f81b", "h": "066b9110ef", "category": "other", "feeling": "praise", "topic": "market dedication", "problems": [], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "14d290abb0e0d61c", "h": "4b8605370b", "category": "design", "feeling": "mixed", "topic": "stop loss on chart request", "problems": ["chart_sl"], "list": 1, "model": "gemini/gemini-2.5-flash"}
@@ -71,6 +74,7 @@
 {"id": "19acd80644f4c166", "h": "eaf62b7c76", "category": "speed", "feeling": "complaint", "topic": "device compatibility issue", "problems": ["install"], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "19ace4b412722c63", "h": "b5b31e8ea9", "category": "orders", "feeling": "complaint", "topic": "wrong stop loss execution", "problems": ["orders"], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "1a241a3baf53846a", "h": "b16919688c", "category": "design", "feeling": "praise", "topic": "easy to handle", "problems": [], "list": 1, "model": "gemini/gemini-2.5-flash"}
+{"id": "1a8449d6db46c3ee", "h": "66014e26a9", "category": "other", "feeling": "complaint", "topic": "fraud app", "problems": [], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "1b4fd76186785abe", "h": "cf652d3354", "category": "speed", "feeling": "mixed", "topic": "app gets slow", "problems": ["slow"], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "1b6e0c5870a413c0", "h": "06143f81b9", "category": "orders", "feeling": "complaint", "topic": "fno execution and poor grievance", "problems": ["orders", "support"], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "1baf20c00cbc4efd", "h": "7fbf608d5f", "category": "charges", "feeling": "complaint", "topic": "high brokerage charges", "problems": ["charges"], "list": 1, "model": "gemini/gemini-2.5-flash"}
@@ -87,8 +91,10 @@
 {"id": "1e62c748824403fe", "h": "566fb070a9", "category": "orders", "feeling": "complaint", "topic": "poor fo display", "problems": ["prices"], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "1ef74be8ac7d4d6a", "h": "be2d236478", "category": "other", "feeling": "complaint", "topic": "too many ads", "problems": [], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "1f685043b44ad9cd", "h": "92995d836b", "category": "orders", "feeling": "praise", "topic": "fno trading", "problems": [], "list": 1, "model": "gemini/gemini-2.5-flash"}
+{"id": "1f6e0df1ff241ebe", "h": "e63f91594a", "category": "design", "feeling": "praise", "topic": "good for trade", "problems": [], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "1fa611769f408d92", "h": "fb9c22c777", "category": "design", "feeling": "complaint", "topic": "confusing sip ui", "problems": ["layout"], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "1fc2e5f2d633b74f", "h": "e9619cd2d5", "category": "other", "feeling": "praise", "topic": "making money", "problems": [], "list": 1, "model": "gemini/gemini-2.5-flash"}
+{"id": "20257c7976da5951", "h": "508f85bf13", "category": "other", "feeling": "praise", "topic": "best app", "problems": [], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "2064e3795a8e5c07", "h": "2843b44fcd", "category": "design", "feeling": "praise", "topic": "better features", "problems": [], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "20e6781ea1db7d64", "h": "827df133f9", "category": "support", "feeling": "complaint", "topic": "unwanted spam calls", "problems": ["calls"], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "213526786939c04b", "h": "9e2189ef44", "category": "design", "feeling": "praise", "topic": "news bulletin", "problems": [], "list": 1, "model": "gemini/gemini-2.5-flash"}
@@ -114,6 +120,7 @@
 {"id": "26e880d177ec3cc9", "h": "09492882ad", "category": "kyc", "feeling": "complaint", "topic": "cannot go back to correct detail", "problems": ["kyc"], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "274a6161154541d4", "h": "4d16dd6b66", "category": "support", "feeling": "complaint", "topic": "no customer support", "problems": ["support"], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "2780c1df9a8ff60e", "h": "029e8857c5", "category": "payments", "feeling": "praise", "topic": "withdrawal success", "problems": [], "list": 1, "model": "gemini/gemini-2.5-flash"}
+{"id": "27981c29c84ae0f9", "h": "df3c6f2d52", "category": "design", "feeling": "praise", "topic": "easy to use", "problems": [], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "27d144b0bdb2cb87", "h": "08b3fb2906", "category": "orders", "feeling": "complaint", "topic": "wrong profit calculation in f&o", "problems": ["orders"], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "282cc24d942edbe9", "h": "f122ea8651", "category": "orders", "feeling": "complaint", "topic": "exit button delay", "problems": ["orders"], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "2842911547fdc623", "h": "ec4ec02b5e", "category": "other", "feeling": "praise", "topic": "good for investing", "problems": [], "list": 1, "model": "gemini/gemini-2.5-flash"}
@@ -125,6 +132,7 @@
 {"id": "2bda0d4f6d072ec1", "h": "33ed02aade", "category": "orders", "feeling": "complaint", "topic": "automatic exit issue", "problems": ["orders"], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "2c11d664d2a925f5", "h": "590b2bfd3b", "category": "other", "feeling": "praise", "topic": "superb app", "problems": [], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "2c4844414f1061bf", "h": "3271397d0e", "category": "support", "feeling": "complaint", "topic": "spam calls and wrong graph", "problems": ["calls", "prices"], "list": 1, "model": "gemini/gemini-2.5-flash"}
+{"id": "2cca7b1bd73330cb", "h": "59beee20d2", "category": "other", "feeling": "praise", "topic": "like application", "problems": [], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "2cdc84eb25faf00a", "h": "c2e24c2f55", "category": "design", "feeling": "praise", "topic": "ease of use", "problems": [], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "2d1aa149cb8a6111", "h": "58abc62682", "category": "orders", "feeling": "complaint", "topic": "delayed sell execution", "problems": ["orders"], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "2d913b36cf708055", "h": "bbad0b9e68", "category": "design", "feeling": "mixed", "topic": "missing tablet mode", "problems": ["tablet"], "list": 1, "model": "gemini/gemini-2.5-flash"}
@@ -165,6 +173,7 @@
 {"id": "3a9e9c07b749ec3f", "h": "d704822b41", "category": "charges", "feeling": "complaint", "topic": "hidden charges and bad support", "problems": ["charges", "support", "balance"], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "3abeff6b00f76667", "h": "7165f6ede9", "category": "design", "feeling": "praise", "topic": "user friendly", "problems": [], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "3b4e676822241f4c", "h": "34f7a5ae80", "category": "other", "feeling": "praise", "topic": "good app", "problems": [], "list": 1, "model": "gemini/gemini-2.5-flash"}
+{"id": "3b66562af140eed3", "h": "cceef2087f", "category": "other", "feeling": "praise", "topic": "quality apps for trading", "problems": [], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "3b879fdf66b8075f", "h": "bc0fe1fac6", "category": "design", "feeling": "mixed", "topic": "performance section layout", "problems": ["layout"], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "3babee0d69dacce5", "h": "b8194d60dc", "category": "payments", "feeling": "complaint", "topic": "money decreased", "problems": ["balance"], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "3c20bd2793ca611a", "h": "70220dfb1c", "category": "kyc", "feeling": "praise", "topic": "easy account opening", "problems": [], "list": 1, "model": "gemini/gemini-2.5-flash"}
@@ -183,6 +192,7 @@
 {"id": "42a97f8ed7a6a837", "h": "d3b2232365", "category": "charges", "feeling": "complaint", "topic": "expensive charges and app hangs", "problems": ["charges", "slow"], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "42db816d58820fca", "h": "d81eb5f81c", "category": "charges", "feeling": "complaint", "topic": "high charges", "problems": ["charges"], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "435f811b102349b1", "h": "4e10fd249f", "category": "other", "feeling": "complaint", "topic": "spam calls and privacy", "problems": ["calls"], "list": 1, "model": "gemini/gemini-2.5-flash"}
+{"id": "4360648236e346f8", "h": "d7bf41ad61", "category": "orders", "feeling": "complaint", "topic": "trading loss", "problems": [], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "436259542fb29fcb", "h": "1f3e4fadbe", "category": "design", "feeling": "mixed", "topic": "missing high low indicator", "problems": ["tools"], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "43dc4b59cde1a309", "h": "181b6f5106", "category": "mf", "feeling": "praise", "topic": "trading and sip", "problems": [], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "440f9b984c429372", "h": "7cd6c7860f", "category": "kyc", "feeling": "complaint", "topic": "account closing issue", "problems": ["kyc"], "list": 1, "model": "gemini/gemini-2.5-flash"}
@@ -213,6 +223,7 @@
 {"id": "4c7978e7911253ab", "h": "ac4412eb89", "category": "payments", "feeling": "complaint", "topic": "withdrawal stuck", "problems": ["withdrawal"], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "4da59c77cc91759a", "h": "9137edc9dc", "category": "other", "feeling": "praise", "topic": "best app", "problems": [], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "4dad97639e9c0de0", "h": "e2f9cfd7f6", "category": "mf", "feeling": "complaint", "topic": "soa to demat conversion", "problems": ["funds"], "list": 1, "model": "gemini/gemini-2.5-flash"}
+{"id": "4e0f676fb4f1dc11", "h": "14d4c42f1b", "category": "design", "feeling": "praise", "topic": "user friendly app", "problems": [], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "4e2c9c061e5567cc", "h": "4c632aa8a1", "category": "kyc", "feeling": "complaint", "topic": "account showing elsewhere", "problems": ["accounts"], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "4e43d9ef6025ed65", "h": "53110e7eb2", "category": "design", "feeling": "praise", "topic": "beginner friendly app", "problems": [], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "4efbadc98ea63770", "h": "35fb2edb4a", "category": "charges", "feeling": "praise", "topic": "no money charges", "problems": [], "list": 1, "model": "gemini/gemini-2.5-flash"}
@@ -249,6 +260,7 @@
 {"id": "56e1f14c5335c1bb", "h": "75a0977dd0", "category": "speed", "feeling": "mixed", "topic": "improve charts", "problems": ["charts"], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "56e86a6f10b3cc35", "h": "0cc05dfebe", "category": "support", "feeling": "complaint", "topic": "poor chat support", "problems": ["support", "charges"], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "57239e282e862a8f", "h": "ecf69d030c", "category": "design", "feeling": "praise", "topic": "easy user interface", "problems": [], "list": 1, "model": "gemini/gemini-2.5-flash"}
+{"id": "577fb7ff3c85d775", "h": "bd66c189a1", "category": "support", "feeling": "praise", "topic": "good service", "problems": [], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "581238fccac9ec69", "h": "e6c5461598", "category": "design", "feeling": "praise", "topic": "user friendly and stop loss", "problems": [], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "584b8d8b84511a1c", "h": "4c839ac609", "category": "support", "feeling": "complaint", "topic": "worst customer service", "problems": ["support"], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "5875debeb9ffe0b0", "h": "90e7893420", "category": "design", "feeling": "mixed", "topic": "old ui request", "problems": ["layout"], "list": 1, "model": "gemini/gemini-2.5-flash"}
@@ -283,6 +295,7 @@
 {"id": "62819e60d112b806", "h": "dfed9fb71f", "category": "charges", "feeling": "complaint", "topic": "high charges", "problems": ["charges"], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "62b3a4b9e406e4aa", "h": "c72d0f9c8a", "category": "mf", "feeling": "praise", "topic": "mutual fund withdrawals", "problems": [], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "62b45c1576c984fa", "h": "cfa838bf9e", "category": "orders", "feeling": "complaint", "topic": "slippage in orders", "problems": ["orders"], "list": 1, "model": "gemini/gemini-2.5-flash"}
+{"id": "62d0bbbf401d6632", "h": "667d36b444", "category": "other", "feeling": "praise", "topic": "app appreciation", "problems": [], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "636decc137a46cef", "h": "e4a05f69ab", "category": "mf", "feeling": "mixed", "topic": "screener feature request", "problems": ["new"], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "6370949f5fb44aab", "h": "907bb0ef09", "category": "other", "feeling": "complaint", "topic": "scam app allegation", "problems": [], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "642bad88329994c3", "h": "b834c658ff", "category": "support", "feeling": "complaint", "topic": "worst customer care", "problems": ["support"], "list": 1, "model": "gemini/gemini-2.5-flash"}
@@ -290,11 +303,13 @@
 {"id": "64d76b742ed4d1ab", "h": "c6b3f45272", "category": "design", "feeling": "mixed", "topic": "missing audio alert", "problems": ["new"], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "65f1326b68c165ff", "h": "3d40365c78", "category": "design", "feeling": "mixed", "topic": "missing basket features", "problems": ["missing"], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "65f25411a744f870", "h": "2bd029bc16", "category": "kyc", "feeling": "complaint", "topic": "offline kyc documents", "problems": ["kyc"], "list": 1, "model": "gemini/gemini-2.5-flash"}
+{"id": "6610aa0e88ebb4c9", "h": "4ca7272409", "category": "design", "feeling": "praise", "topic": "easy friendly app", "problems": [], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "6695d3ccf027935c", "h": "39b84e76a2", "category": "other", "feeling": "praise", "topic": "good for trading", "problems": [], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "66adca20ae0ae8dc", "h": "4605832983", "category": "kyc", "feeling": "complaint", "topic": "slow account opening", "problems": ["kyc"], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "66e4f8e7f6dc01a7", "h": "a4f9219991", "category": "other", "feeling": "complaint", "topic": "worst trading app", "problems": [], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "66ed339cd35eb739", "h": "ab3493269a", "category": "speed", "feeling": "complaint", "topic": "missing candle chart glitch", "problems": ["charts", "slow"], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "67f51710f9209968", "h": "c664c6994f", "category": "payments", "feeling": "complaint", "topic": "withdrawal issues", "problems": ["withdrawal"], "list": 1, "model": "gemini/gemini-2.5-flash"}
+{"id": "682eb59c9c72ee94", "h": "532b021055", "category": "other", "feeling": "praise", "topic": "very nice", "problems": [], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "685b52ec8718494d", "h": "8cec2feabd", "category": "design", "feeling": "praise", "topic": "easy to use", "problems": [], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "69c9107aca9a4b7b", "h": "0ca0359658", "category": "orders", "feeling": "complaint", "topic": "stop loss and target not working", "problems": ["chart_sl"], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "6a1c48cb7e45b588", "h": "71b45dc87c", "category": "design", "feeling": "mixed", "topic": "family member account switch graph", "problems": ["accounts"], "list": 1, "model": "gemini/gemini-2.5-flash"}
@@ -368,6 +383,7 @@
 {"id": "7f6e9c1cb0f7f2fc", "h": "f6b586d2ad", "category": "design", "feeling": "praise", "topic": "better platform", "problems": [], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "7fc93a11aa4deb60", "h": "c2f4aa1905", "category": "payments", "feeling": "complaint", "topic": "upi section failures", "problems": ["add_money"], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "7fcc375895cb6c42", "h": "a604a80c56", "category": "speed", "feeling": "mixed", "topic": "intermittent lags", "problems": ["slow"], "list": 1, "model": "gemini/gemini-2.5-flash"}
+{"id": "80db1d2b4f9084e9", "h": "7f33204de6", "category": "other", "feeling": "praise", "topic": "super app", "problems": [], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "80f3ed32b4d4dd4f", "h": "5c4740ac00", "category": "design", "feeling": "complaint", "topic": "missing family members option", "problems": ["sibling"], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "810c2751adec6cd4", "h": "9246f1c290", "category": "mf", "feeling": "mixed", "topic": "daily sip feature", "problems": ["funds"], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "812d6b2138d67c15", "h": "36b5aede0f", "category": "charges", "feeling": "complaint", "topic": "brokerage charges too high", "problems": ["charges"], "list": 1, "model": "gemini/gemini-2.5-flash"}
@@ -398,6 +414,7 @@
 {"id": "8b06a19b44d4057b", "h": "d0450957e7", "category": "orders", "feeling": "praise", "topic": "easy to trade", "problems": [], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "8b1e505803a68ce5", "h": "b30c18bb45", "category": "kyc", "feeling": "complaint", "topic": "change bank account missing", "problems": ["kyc"], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "8b887fb5b9ecf3b7", "h": "f7d9251ae5", "category": "other", "feeling": "praise", "topic": "good trading platform", "problems": [], "list": 1, "model": "gemini/gemini-2.5-flash"}
+{"id": "8bf74ad8c0a28d38", "h": "b73905fc3c", "category": "other", "feeling": "praise", "topic": "super broker", "problems": [], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "8ca41aeb1a545919", "h": "de299235ea", "category": "support", "feeling": "mixed", "topic": "bad stop loss execution", "problems": ["orders", "support"], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "8ccd94c98fb22b1e", "h": "aedfdefb73", "category": "design", "feeling": "praise", "topic": "simple language interface", "problems": [], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "8d0c37e775bebda9", "h": "c861c88b0a", "category": "other", "feeling": "complaint", "topic": "fraud allegations", "problems": [], "list": 1, "model": "gemini/gemini-2.5-flash"}
@@ -423,10 +440,12 @@
 {"id": "964b7b4498222235", "h": "b3e317e47e", "category": "design", "feeling": "praise", "topic": "user friendly", "problems": [], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "9739ca5ed0d1d3d0", "h": "19ca697724", "category": "other", "feeling": "mixed", "topic": "categorize notifications", "problems": ["new"], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "973fb2e15a129343", "h": "f6046bb269", "category": "other", "feeling": "mixed", "topic": "investment advice", "problems": [], "list": 1, "model": "gemini/gemini-2.5-flash"}
+{"id": "9748bb014628c6c9", "h": "76db7c6f90", "category": "support", "feeling": "mixed", "topic": "clear explanation needed", "problems": ["new"], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "974a61366e85fd10", "h": "33e7eee6c1", "category": "speed", "feeling": "complaint", "topic": "slow app performance", "problems": ["slow"], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "979b20efcfed085d", "h": "f95e9e9a0e", "category": "speed", "feeling": "complaint", "topic": "freezing issue", "problems": ["slow"], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "97aaac0166f891ed", "h": "4514f7f3f6", "category": "design", "feeling": "mixed", "topic": "shariah compliant filter", "problems": ["data"], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "98308f4b38a4e7a2", "h": "92199e6e71", "category": "other", "feeling": "praise", "topic": "grateful trading app", "problems": [], "list": 1, "model": "gemini/gemini-2.5-flash"}
+{"id": "9872b3ec4e5f9ab3", "h": "b0653ecd44", "category": "design", "feeling": "praise", "topic": "informative app", "problems": [], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "98822d561bc9d7d2", "h": "80599de702", "category": "design", "feeling": "complaint", "topic": "outdated indicators", "problems": ["tools"], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "999ead85f6159ae9", "h": "48404306bc", "category": "design", "feeling": "mixed", "topic": "stock screening information", "problems": ["data"], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "99a16677067bcb3f", "h": "9505019686", "category": "design", "feeling": "praise", "topic": "helpful insights", "problems": [], "list": 1, "model": "gemini/gemini-2.5-flash"}
@@ -446,6 +465,7 @@
 {"id": "9c35213f1d3ce44f", "h": "cf5049b438", "category": "other", "feeling": "praise", "topic": "good job", "problems": [], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "9dba4ab6d8ebe527", "h": "49c1eb7f03", "category": "orders", "feeling": "complaint", "topic": "limit order not working", "problems": ["orders"], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "9dc8423d08e63d4f", "h": "79daa3a898", "category": "design", "feeling": "praise", "topic": "easy to operate", "problems": [], "list": 1, "model": "gemini/gemini-2.5-flash"}
+{"id": "9e188e6d35eb73cf", "h": "550939b304", "category": "charges", "feeling": "complaint", "topic": "high charges", "problems": ["charges"], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "9e47db3446f8f095", "h": "a9d112f43e", "category": "charges", "feeling": "mixed", "topic": "birthday brokerage waiver request", "problems": [], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "9e71533c612ee943", "h": "dde51c3623", "category": "mf", "feeling": "complaint", "topic": "swp issues and demat confusion", "problems": ["funds"], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "9ef87fc471842ae1", "h": "91ee040d1e", "category": "design", "feeling": "mixed", "topic": "regional languages", "problems": ["new"], "list": 1, "model": "gemini/gemini-2.5-flash"}
@@ -540,6 +560,7 @@
 {"id": "b8acfcfe89c2c239", "h": "a67e590af6", "category": "charges", "feeling": "complaint", "topic": "high brokerage charges", "problems": ["charges"], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "b93ca2abb5b219b7", "h": "3c1935d8be", "category": "payments", "feeling": "complaint", "topic": "profit money not deposited", "problems": ["balance"], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "b9d8faa243f11a60", "h": "24dd91e31f", "category": "design", "feeling": "praise", "topic": "accurate information", "problems": [], "list": 1, "model": "gemini/gemini-2.5-flash"}
+{"id": "ba1b8e3641be0cc0", "h": "19b7d4a36d", "category": "design", "feeling": "praise", "topic": "very easy app", "problems": [], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "ba1d63e93a72425e", "h": "b5afbbf4d3", "category": "design", "feeling": "praise", "topic": "very useful app", "problems": [], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "bc06504e13a63ad7", "h": "fded011af7", "category": "charges", "feeling": "complaint", "topic": "high charges and no support", "problems": ["charges", "support"], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "bc2af02e26547c57", "h": "c7664d9547", "category": "design", "feeling": "mixed", "topic": "missing chart features", "problems": ["chart_sl"], "list": 1, "model": "gemini/gemini-2.5-flash"}
@@ -561,6 +582,7 @@
 {"id": "c2089e2d2aaabae5", "h": "111217a6b1", "category": "design", "feeling": "praise", "topic": "great for beginners and experts", "problems": [], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "c2910200afddef52", "h": "d41601f27a", "category": "support", "feeling": "mixed", "topic": "feedback calls inconvenience", "problems": ["calls"], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "c3217c742cc88c1e", "h": "1874037eac", "category": "orders", "feeling": "complaint", "topic": "unable to buy options", "problems": ["orders"], "list": 1, "model": "gemini/gemini-2.5-flash"}
+{"id": "c34f197c3abf1ea5", "h": "352d9324fa", "category": "speed", "feeling": "praise", "topic": "works great", "problems": [], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "c42e686822a3ca56", "h": "55e1d20f9c", "category": "orders", "feeling": "complaint", "topic": "missing ipo application", "problems": ["orders", "support"], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "c45a8c4803aa4672", "h": "90201bf1df", "category": "other", "feeling": "mixed", "topic": "irrelevant review", "problems": [], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "c4c8de75f165b08d", "h": "cb5bcb0b10", "category": "charges", "feeling": "mixed", "topic": "charges complaint", "problems": ["charges"], "list": 1, "model": "gemini/gemini-2.5-flash"}
@@ -664,6 +686,7 @@
 {"id": "e4810f844ebd1c2c", "h": "08bad5e72a", "category": "speed", "feeling": "complaint", "topic": "app not working after update", "problems": ["slow"], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "e502e2fdf2ad59a7", "h": "562005d94c", "category": "charges", "feeling": "complaint", "topic": "negative account balance", "problems": ["balance"], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "e53a8a61f9d655af", "h": "ecd07ac5b6", "category": "payments", "feeling": "complaint", "topic": "withdrawal delay", "problems": ["withdrawal"], "list": 1, "model": "gemini/gemini-2.5-flash"}
+{"id": "e651c384de94dae6", "h": "e3179be7e6", "category": "design", "feeling": "praise", "topic": "nice trading application", "problems": [], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "e6a6cbe76d607e11", "h": "5f76ac5fd3", "category": "other", "feeling": "praise", "topic": "nice picture", "problems": [], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "e76529c6ec1640bb", "h": "f701f6c0bf", "category": "speed", "feeling": "complaint", "topic": "application stability", "problems": ["slow"], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "e7b181da2a48d03c", "h": "43f4e084d9", "category": "payments", "feeling": "complaint", "topic": "unauthorized money debit", "problems": ["balance"], "list": 1, "model": "gemini/gemini-2.5-flash"}
@@ -675,6 +698,7 @@
 {"id": "eaed2c57664cb3eb", "h": "eb25b44b28", "category": "design", "feeling": "complaint", "topic": "net worth error", "problems": ["portfolio"], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "eb01ce1b87a14fb3", "h": "4946f6f920", "category": "design", "feeling": "complaint", "topic": "unilateral folio creation", "problems": ["portfolio"], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "eb20e19f1b02151a", "h": "2a05dd26c9", "category": "design", "feeling": "praise", "topic": "user friendly interface", "problems": [], "list": 1, "model": "gemini/gemini-2.5-flash"}
+{"id": "eb44562549d111c9", "h": "3b46b0025a", "category": "other", "feeling": "praise", "topic": "best trading app", "problems": [], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "ebaa63304eb4d687", "h": "469938370e", "category": "payments", "feeling": "complaint", "topic": "net banking payment failure", "problems": ["add_money", "login"], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "ec2a8f0935c0b1db", "h": "0fcb67fad2", "category": "other", "feeling": "praise", "topic": "maintain trust", "problems": [], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "eceaef025ee3290a", "h": "b0a0437ee2", "category": "support", "feeling": "complaint", "topic": "spam marketing calls", "problems": ["calls"], "list": 1, "model": "gemini/gemini-2.5-flash"}
@@ -694,12 +718,14 @@
 {"id": "f29c0bbc25ccc113", "h": "ccebfe61a8", "category": "design", "feeling": "mixed", "topic": "scalper option layout change", "problems": ["layout"], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "f2d0813f84d74736", "h": "84cc944210", "category": "charges", "feeling": "complaint", "topic": "high charges", "problems": ["charges"], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "f41fb9d05f612f87", "h": "17bf85cda7", "category": "launches", "feeling": "complaint", "topic": "ai insights", "problems": ["support"], "list": 1, "model": "gemini/gemini-2.5-flash"}
+{"id": "f4633c2d07e89f49", "h": "3802929882", "category": "other", "feeling": "praise", "topic": "smooth performance", "problems": [], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "f5311d60db321f31", "h": "949c140306", "category": "charges", "feeling": "complaint", "topic": "high brokerage charges", "problems": [], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "f54d85187db5233f", "h": "aab0c11448", "category": "design", "feeling": "praise", "topic": "all in one investment app", "problems": [], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "f56772db53de4f5d", "h": "ddff08ef99", "category": "design", "feeling": "complaint", "topic": "mini chart gui forced", "problems": ["layout"], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "f6090b409825510c", "h": "b8980c16c2", "category": "orders", "feeling": "complaint", "topic": "glitch in transaction history", "problems": ["orders"], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "f678243ce3781993", "h": "72b4cf6bd9", "category": "speed", "feeling": "praise", "topic": "fast execution", "problems": [], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "f691de43cc0cbcfc", "h": "b0c30120b4", "category": "charges", "feeling": "mixed", "topic": "high charges", "problems": ["charges"], "list": 1, "model": "gemini/gemini-2.5-flash"}
+{"id": "f760727cd0130509", "h": "ac56ea67c0", "category": "other", "feeling": "praise", "topic": "good app", "problems": [], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "f776208a32c6c05c", "h": "37dfc7714d", "category": "other", "feeling": "praise", "topic": "good app option", "problems": [], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "f7becc9c8b7cf998", "h": "40260951aa", "category": "orders", "feeling": "complaint", "topic": "auto execute and square off rules", "problems": ["orders"], "list": 1, "model": "gemini/gemini-2.5-flash"}
 {"id": "f7f06b5f6364134e", "h": "52fbb56d63", "category": "other", "feeling": "complaint", "topic": "recommend not to use", "problems": [], "list": 1, "model": "gemini/gemini-2.5-flash"}
