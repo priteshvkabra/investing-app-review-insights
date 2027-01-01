@@ -116,7 +116,7 @@ def test_headline_claims_only_what_the_numbers_show():
 
 
 def unusual_report(*days, campaign=False):
-    return {"baseline": {"one_star_share": 0.09}, "campaign": {"flag": campaign}, "unusual_days": list(days)}
+    return {"baseline": {"one_star_share": 0.09}, "signals": {"campaign": {"flag": campaign}}, "unusual_days": list(days)}
 
 
 LOW = {"reviews": 100, "stars": {"1": 17, "4": 10, "5": 60}, "usual_reviews": 90, "reasons": ["1-star share 17% vs usual 9%"]}

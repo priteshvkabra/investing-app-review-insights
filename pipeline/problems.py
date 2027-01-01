@@ -160,7 +160,7 @@ def unusual(report: dict, problems: list[dict]) -> dict | None:
         happy = sum(u["stars"]["4"] + u["stars"]["5"] for u in busy) / sum(u["reviews"] for u in busy)
         if not low:
             summary.append(f"{pct(happy)} of these reviews gave 4 or 5 stars.")
-        if (report.get("campaign") or {}).get("flag"):
+        if ((report.get("signals") or {}).get("campaign") or {}).get("flag"):
             summary.append("Some reviews repeat the same words, so this may be a review campaign.")
     seen = sorted(((sum(ist_day(r["at"]) in dates for r in p["reviews"]), p["name"]) for p in problems), key=lambda x: (-x[0], x[1]))
     common = [f"“{name}” ({n} reviews)" for n, name in seen if n >= MIN_REVIEWS][:2]
