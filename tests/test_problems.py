@@ -113,6 +113,10 @@ def test_headline_claims_only_what_the_numbers_show():
         "The complaint growing fastest is “App hangs or runs slowly.” 6 reviews mention it this week.")
     calm = {**base, "change": {**base["change"], "real": False}, "ai": {"top_pains": [{**top, "trend": "steady"}]}}
     assert present.headline(calm) == "Groww's average rating stayed about the same this week, at 4.28."
+    slow = {"before": 4.61, "now": 4.28}
+    assert present.headline({**calm, "slide": slow}) == (
+        "Groww's average rating stayed about the same this week, at 4.28. But it is clearly lower than four weeks ago, when it was 4.61.")
+    assert "four weeks ago" not in present.headline({**base, "slide": slow})         # the fall is already in the first sentence
 
 
 def unusual_report(*days, campaign=False):

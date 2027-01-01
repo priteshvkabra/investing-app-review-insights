@@ -57,6 +57,9 @@ def headline(report) -> str:
         out = f"{name}'s average rating stayed about the same this week, at {avg:.2f}."
     else:
         out = f"{name}'s average rating this week was {avg:.2f}."
+    slow = report.get("slide")
+    if slow and not (c and c["real"] and c["delta"] < 0):       # a fall this week is already in the first sentence
+        out += f" But it is clearly lower than four weeks ago, when it was {slow['before']:.2f}."
     rising = [p for p in (report.get("ai") or {}).get("top_pains", []) if p["trend"] in ("new", "growing") and p["weeks"][3] >= 5]
     if rising:
         top = max(rising, key=lambda p: (p["weeks"][3] - max(p["weeks"][:3]), p["weeks"][3]))

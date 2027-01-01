@@ -106,19 +106,33 @@ def weekly_trend(all_rows, end: datetime, weeks: int = 12) -> list[dict]:
     return out[::-1]
 
 
-def change(trend: list[dict]) -> dict | None:
-    """This week against last week, and whether the change is bigger than chance (95% confidence).
-    With 70 reviews, an average can jump by half a star for no reason at all."""
-    if len(trend) < 2:
-        return None
-
+def _gap(before: dict, now: dict, sure: float, least: float) -> bool:
+    """Whether two weeks' ratings differ by more than chance. With 70 reviews, an average
+    can jump by half a star for no reason at all."""
     def spread(w):
         n, m = w["reviews"], sum(int(s) * c for s, c in w["stars"].items()) / w["reviews"]
         return m, sum(c * (int(s) - m) ** 2 for s, c in w["stars"].items()) / n / n
-    (m1, v1), (m2, v2) = spread(trend[-2]), spread(trend[-1])
-    return {"before": trend[-2]["avg_rating"], "now": trend[-1]["avg_rating"],
-            "delta": round(trend[-1]["avg_rating"] - trend[-2]["avg_rating"], 2),
-            "real": abs(m2 - m1) > 1.96 * (v1 + v2) ** 0.5 and round(abs(m2 - m1), 2) >= 0.05}
+    (m1, v1), (m2, v2) = spread(before), spread(now)
+    return abs(m2 - m1) > sure * (v1 + v2) ** 0.5 and round(abs(m2 - m1), 2) >= least
+
+
+def change(trend: list[dict]) -> dict | None:
+    """This week against last week, and whether the change is bigger than chance (95% confidence)."""
+    if len(trend) < 2:
+        return None
+    before, now = trend[-2], trend[-1]
+    return {"before": before["avg_rating"], "now": now["avg_rating"],
+            "delta": round(now["avg_rating"] - before["avg_rating"], 2), "real": _gap(before, now, 1.96, 0.05)}
+
+
+def slide(trend: list[dict]) -> dict | None:
+    """A fall over four weeks that no single week shows. It is a second test on the same
+    rating, so it has to be surer (99% confidence) and bigger (0.1 stars)."""
+    if len(trend) < 5:
+        return None
+    before, now = trend[-5], trend[-1]
+    fell = now["avg_rating"] < before["avg_rating"] and _gap(before, now, 2.58, 0.1)
+    return {"before": before["avg_rating"], "now": now["avg_rating"]} if fell else None
 
 
 def build(store: dict, now: datetime) -> dict:
@@ -142,4 +156,5 @@ def build(store: dict, now: datetime) -> dict:
         "unusual_days": unusual_days(win, base),
         "weekly_trend": trend,
         "change": change(trend),
+        "slide": slide(trend),
     }
