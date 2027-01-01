@@ -2,9 +2,9 @@
  "app": "dhan",
  "app_name": "Dhan",
  "trigger": "manual",
- "generated_at": "2027-01-01T15:56:24Z",
- "fetched": 5490,
- "new_or_edited": 58,
+ "generated_at": "2027-01-01T17:23:47Z",
+ "fetched": 5581,
+ "new_or_edited": 118,
  "window": {
   "start": "2026-12-20",
   "end": "2026-12-26"
@@ -15,27 +15,27 @@
   "end": "2026-12-26"
  },
  "summary": {
-  "reviews": 2825,
+  "reviews": 2823,
   "avg_rating": 4.93,
   "stars": {
    "1": 30,
    "2": 7,
    "3": 14,
    "4": 24,
-   "5": 2750
+   "5": 2748
   },
   "one_star_share": 0.0106,
   "happy_share": 0.9819
  },
  "baseline": {
-  "reviews": 3280,
+  "reviews": 3279,
   "avg_rating": 4.82,
   "stars": {
    "1": 102,
    "2": 27,
    "3": 26,
    "4": 62,
-   "5": 3063
+   "5": 3062
   },
   "one_star_share": 0.0311,
   "happy_share": 0.9527
@@ -85,17 +85,17 @@
   },
   {
    "day": "2026-12-23",
-   "reviews": 270,
+   "reviews": 268,
    "avg_rating": 4.91,
    "stars": {
     "1": 4,
     "2": 2,
     "3": 0,
     "4": 3,
-    "5": 261
+    "5": 259
    },
-   "one_star_share": 0.0148,
-   "happy_share": 0.9778
+   "one_star_share": 0.0149,
+   "happy_share": 0.9776
   },
   {
    "day": "2026-12-24",
@@ -154,6 +154,7 @@
    },
    "one_star_share": 0.0086,
    "happy_share": 0.988,
+   "usual_reviews": 123,
    "reasons": [
     "582 reviews vs usual 123"
    ]
@@ -171,6 +172,7 @@
    },
    "one_star_share": 0.0,
    "happy_share": 0.9979,
+   "usual_reviews": 104,
    "reasons": [
     "477 reviews vs usual 104"
    ]
@@ -207,17 +209,17 @@
   },
   {
    "week_ending": "2026-12-05",
-   "reviews": 300,
-   "avg_rating": 4.38,
+   "reviews": 299,
+   "avg_rating": 4.37,
    "stars": {
     "1": 36,
     "2": 6,
     "3": 4,
     "4": 17,
-    "5": 237
+    "5": 236
    },
-   "one_star_share": 0.12,
-   "happy_share": 0.8467
+   "one_star_share": 0.1204,
+   "happy_share": 0.8462
   },
   {
    "week_ending": "2026-12-12",
@@ -249,14 +251,14 @@
   },
   {
    "week_ending": "2026-12-26",
-   "reviews": 2825,
+   "reviews": 2823,
    "avg_rating": 4.93,
    "stars": {
     "1": 30,
     "2": 7,
     "3": 14,
     "4": 24,
-    "5": 2750
+    "5": 2748
    },
    "one_star_share": 0.0106,
    "happy_share": 0.9819
@@ -271,7 +273,7 @@
  "signals": {
   "campaign": {
    "flag": true,
-   "duplicate_share": 0.0755
+   "duplicate_share": 0.0756
   },
   "replies": {
    "reviews": 124,
@@ -354,7 +356,7 @@
   },
   "sample": {
    "unhappy": 139,
-   "happy": 4306,
+   "happy": 4304,
    "too_short": 22,
    "happy_read": 400
   },
@@ -386,7 +388,7 @@
     "mentions": 43,
     "complaints": 13,
     "praise": 30,
-    "complaint_share": 0.1162,
+    "complaint_share": 0.1161,
     "happy_complaints": 1,
     "rating_drag": 0.004
    },
@@ -406,7 +408,7 @@
     "mentions": 14,
     "complaints": 13,
     "praise": 1,
-    "complaint_share": 0.1162,
+    "complaint_share": 0.1161,
     "happy_complaints": 1,
     "rating_drag": 0.009
    },
@@ -524,8 +526,8 @@
      "stars": 3,
      "day": "2026-12-22"
     },
-    "summary": "Users face complex menus, cluttered screens, and left-right swipe gestures that fail to switch between tabs smoothly.",
-    "idea": "Simplify the interface and make tab swipes smooth."
+    "summary": "Users face complex tabs, hidden withdrawal buttons, and hard navigation while trying to use the interface.",
+    "idea": "Move the withdrawal button next to add money and make tab swipes smoother."
    },
    {
     "key": "withdrawal",
@@ -548,8 +550,8 @@
      "stars": 1,
      "day": "2026-12-14"
     },
-    "summary": "Users wait days for money withdrawals and find the button placed at the bottom of the screen.",
-    "idea": "Move the withdrawal button higher and speed up transfers."
+    "summary": "Users wait days for money to reach their bank or find funds missing from their accounts.",
+    "idea": "Process money withdrawals instantly and credit funds to user banks much faster."
    },
    {
     "key": "orders",
@@ -572,8 +574,8 @@
      "stars": 3,
      "day": "2026-12-14"
     },
-    "summary": "Users face unexpected order rejections, late executions, and problems with IPO mandate statuses.",
-    "idea": "Fix order placement and show clear IPO mandate statuses."
+    "summary": "Users face unexpected order rejections, late execution, and funds locked during intraday trading.",
+    "idea": "Make order placement and exit actions instant and reliable without unexpected rejections."
    },
    {
     "key": "slow",
@@ -596,8 +598,8 @@
      "stars": 2,
      "day": "2026-12-20"
     },
-    "summary": "Users notice the app hangs frequently, especially while making orders, booking profits, or loading positions.",
-    "idea": "Stop the app from freezing during order placement."
+    "summary": "Users face app freezing, lag, and delays while making orders and booking profits.",
+    "idea": "Remove lag on the trading screen so order placement works without hanging."
    },
    {
     "key": "charts",
@@ -620,8 +622,8 @@
      "stars": 2,
      "day": "2026-12-03"
     },
-    "summary": "Users find that trading charts lag, show runtime errors on small timeframes, and sometimes fail to open.",
-    "idea": "Fix chart loading errors and reduce lag on small timeframes."
+    "summary": "Users see charts freeze, lag, or fail to open completely after app updates.",
+    "idea": "Fix chart loading so trading view graphs open instantly without freezing."
    },
    {
     "key": "support",
@@ -644,8 +646,8 @@
      "stars": 2,
      "day": "2026-12-23"
     },
-    "summary": "Users reach only automated chat bots and receive slow or unhelpful responses from customer service.",
-    "idea": "Add human chat support inside the help section."
+    "summary": "Users face slow chat responses and struggle to reach human customer support agents.",
+    "idea": "Add human support agents to the chat to help users resolve issues quickly."
    },
    {
     "key": "tools",
@@ -668,8 +670,8 @@
      "stars": 1,
      "day": "2026-12-07"
     },
-    "summary": "Users miss options chain in scalper mode and cannot use all TradingView indicators on mobile.",
-    "idea": "Add options chain to scalper mode and bring all indicators."
+    "summary": "Users miss option chains in scalper mode and cannot use all trading view indicators.",
+    "idea": "Add option chains directly inside scalper mode and bring all indicators back."
    },
    {
     "key": "prices",
@@ -692,8 +694,8 @@
      "stars": 1,
      "day": "2026-12-24"
     },
-    "summary": "Users see delayed price updates, incorrect high and low values, and differences between exchange candles.",
-    "idea": "Show live prices matching exchange data without delay."
+    "summary": "Users see delayed price updates, candle differences, and wrong high and low values on live charts.",
+    "idea": "Match live candlestick prices directly with exchange data to show correct values."
    },
    {
     "key": "charges",
@@ -712,8 +714,8 @@
     "rating_drag": 0.004,
     "version": null,
     "quote": null,
-    "summary": "Users face unexpected shipping charges on gold and find margin trading features active by default.",
-    "idea": "Turn off margin trading by default and show all gold fees."
+    "summary": "Users face unexpected fees, hidden shipping charges on gold, and automatic margin trading interest.",
+    "idea": "Show all active margin trading and shipping fees clearly before purchase."
    },
    {
     "key": "kyc",
@@ -736,8 +738,8 @@
      "stars": 1,
      "day": "2026-11-29"
     },
-    "summary": "Users face difficult face scans during account opening and struggle to find a close account option.",
-    "idea": "Fix face scan steps and add a clear account close button."
+    "summary": "Users face failed face scans during account opening and hidden options for account closure.",
+    "idea": "Simplify the face scan step and add a direct account closure button."
    }
   ],
   "launches": [
@@ -760,18 +762,25 @@
     "complaints": 3
    }
   ],
-  "spike": null,
+  "spike": {
+   "label": "25 Dec and 26 Dec",
+   "reasons": [
+    "1,059 reviews came in. The usual number is 227."
+   ],
+   "summary": "99% of these reviews gave 4 or 5 stars. Some reviews repeat the same words, so this may be a review campaign. No single problem stood out.",
+   "top_categories": []
+  },
   "ideas": [
    {
-    "title": "Stop the app from freezing during order placement",
+    "title": "Remove lag on the trading screen so order placement works without hanging",
     "why": "7 reviews in the last 4 weeks say: “App hangs or runs slowly.”"
    },
    {
-    "title": "Fix chart loading errors and reduce lag on small timeframes",
+    "title": "Fix chart loading so trading view graphs open instantly without freezing",
     "why": "7 reviews in the last 4 weeks say: “Charts do not load or freeze.”"
    },
    {
-    "title": "Add human chat support inside the help section",
+    "title": "Add human support agents to the chat to help users resolve issues quickly",
     "why": "7 reviews in the last 4 weeks say: “Customer support is hard to reach or does not help.”"
    }
   ]
@@ -803,7 +812,7 @@
     "name": "Orders and execution",
     "shares": [
      0.105,
-     0.1162
+     0.1161
     ]
    },
    {
@@ -819,7 +828,7 @@
     "name": "Withdrawals and payments",
     "shares": [
      0.158,
-     0.1162
+     0.1161
     ]
    },
    {

@@ -2,9 +2,9 @@
  "app": "zerodha",
  "app_name": "Zerodha Kite",
  "trigger": "manual",
- "generated_at": "2027-01-01T15:51:34Z",
- "fetched": 501,
- "new_or_edited": 0,
+ "generated_at": "2027-01-01T17:23:36Z",
+ "fetched": 502,
+ "new_or_edited": 2,
  "window": {
   "start": "2026-12-20",
   "end": "2026-12-26"
@@ -478,8 +478,8 @@
      "stars": 1,
      "day": "2026-12-20"
     },
-    "summary": "Users see cluttered and confusing elements on the home and holding screens after the recent app update.",
-    "idea": "Add settings to let users hide the home tab and extra bars."
+    "summary": "Users state the home screen and watchlist show too many crowded elements, flashing items, and confusing tabs after the update.",
+    "idea": "Allow users to hide the home tab and customize the watchlist and layout view."
    },
    {
     "key": "charts",
@@ -507,8 +507,8 @@
      "stars": 1,
      "day": "2026-12-24"
     },
-    "summary": "Users face infinite loops and failing charts when they try to open stock graphs and change time frames.",
-    "idea": "Fix graph loading errors and time frame switching bugs."
+    "summary": "Users report that index and stock charts fail to load, take too long, or go into infinite loops when changing timeframes.",
+    "idea": "Fix chart loading errors and ensure timeframe switching works smoothly without loops."
    },
    {
     "key": "data",
@@ -531,8 +531,8 @@
      "stars": 5,
      "day": "2026-12-23"
     },
-    "summary": "Users find missing fundamental data and only see five stocks under top gainers on the home tab.",
-    "idea": "Show a full list of movers and bring back previous company details."
+    "summary": "Users note that company fundamentals show incorrect metrics, and the gainers and losers list shows only five stocks.",
+    "idea": "Show the full list of gainers and losers and correct the fundamental ratios."
    },
    {
     "key": "slow",
@@ -555,8 +555,8 @@
      "stars": 3,
      "day": "2026-12-22"
     },
-    "summary": "Users face app hanging, lagging charts, and maintenance screens during trading hours.",
-    "idea": "Resolve app freezing issues and reduce chart syncing delays."
+    "summary": "Users face app lagging, freezing, and hanging issues when checking charts and candles during trading hours.",
+    "idea": "Resolve app hanging and lagging issues during chart viewing and trading."
    },
    {
     "key": "privacy",
@@ -584,8 +584,8 @@
      "stars": 3,
      "day": "2026-12-24"
     },
-    "summary": "Users find their total portfolio value and invested amount directly exposed on the home screen upon login.",
-    "idea": "Add a toggle switch to hide portfolio overview on the home tab."
+    "summary": "Users complain that their portfolio balance and invested amounts are fully visible on the home screen immediately upon login.",
+    "idea": "Add a setting to hide the portfolio overview and account balance on the home screen."
    },
    {
     "key": "prices",
@@ -608,8 +608,8 @@
      "stars": 1,
      "day": "2026-12-23"
     },
-    "summary": "Users notice delayed stock prices and fluctuating digits that require manual refreshing to show real figures.",
-    "idea": "Speed up price updates and fix profit and loss display bugs."
+    "summary": "Users notice that stock and option prices update very slowly or show wrong figures that require manual refreshing.",
+    "idea": "Speed up price updates so they match current market rates without manual refreshing."
    },
    {
     "key": "charges",
@@ -632,8 +632,8 @@
      "stars": 1,
      "day": "2026-12-11"
     },
-    "summary": "Users complain about high brokerage fees, commission rates, and automatic upfront annual maintenance charges.",
-    "idea": "Lower brokerage rates and add manual payment control for annual fees."
+    "summary": "Users feel that the yearly maintenance fees and brokerage charges are too high compared to other investing platforms.",
+    "idea": "Lower brokerage and yearly maintenance charges for traders and small investors."
    },
    {
     "key": "tools",
@@ -656,8 +656,8 @@
      "stars": 5,
      "day": "2026-11-29"
     },
-    "summary": "Users struggle to find option chains and switch between multiple charts smoothly on mobile.",
-    "idea": "Add a direct option chain button and a chart swapping tool."
+    "summary": "Users find it hard to open option chains or split charts without manually searching for strike prices.",
+    "idea": "Add a shortcut to view option chains directly from the opened stock chart."
    },
    {
     "key": "drawings",
@@ -680,8 +680,8 @@
      "stars": 2,
      "day": "2026-12-10"
     },
-    "summary": "Users lose trend lines and support markings on charts because the auto save feature shows errors.",
-    "idea": "Implement automatic saving for all chart drawings and line markers."
+    "summary": "Users state that trend lines, support markings, and chart drawings disappear or give error messages when saving.",
+    "idea": "Implement automatic saving for all chart drawings and trend lines so they stay."
    },
    {
     "key": "removed",
@@ -704,8 +704,8 @@
      "stars": 1,
      "day": "2026-12-20"
     },
-    "summary": "Users miss previous features like clean tabs, bullish and bearish indicators, and spot options after the update.",
-    "idea": "Bring back previous tab designs and technical indicator options."
+    "summary": "Users mention that useful features, clean tabs, and specific spot prices were removed or hidden in the recent update.",
+    "idea": "Bring back previous tab designs and the option to hide spot prices and tickers."
    }
   ],
   "launches": [
@@ -731,15 +731,15 @@
   "spike": null,
   "ideas": [
    {
-    "title": "Add a toggle switch to hide portfolio overview on the home tab",
+    "title": "Add a setting to hide the portfolio overview and account balance on the home screen",
     "why": "11 reviews in the last 4 weeks say: “Portfolio value is visible to people nearby.”"
    },
    {
-    "title": "Speed up price updates and fix profit and loss display bugs",
+    "title": "Speed up price updates so they match current market rates without manual refreshing",
     "why": "11 reviews in the last 4 weeks say: “Prices update late.”"
    },
    {
-    "title": "Bring back previous tab designs and technical indicator options",
+    "title": "Bring back previous tab designs and the option to hide spot prices and tickers",
     "why": "9 reviews in the last 4 weeks say: “Useful features were removed.”"
    }
   ]

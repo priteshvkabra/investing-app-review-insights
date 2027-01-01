@@ -8,7 +8,7 @@
    "accent": "#00D09C",
    "ok": true,
    "data_through": "2026-12-26",
-   "generated_at": "2027-01-01T15:43:12Z",
+   "generated_at": "2027-01-01T17:23:02Z",
    "summary": {
     "reviews": 742,
     "avg_rating": 4.29,
@@ -275,7 +275,7 @@
    "accent": "#3D5AFE",
    "ok": true,
    "data_through": "2026-12-26",
-   "generated_at": "2027-01-01T15:48:01Z",
+   "generated_at": "2027-01-01T17:23:33Z",
    "summary": {
     "reviews": 440,
     "avg_rating": 4.1,
@@ -503,7 +503,7 @@
    "accent": "#387ED1",
    "ok": true,
    "data_through": "2026-12-26",
-   "generated_at": "2027-01-01T15:51:34Z",
+   "generated_at": "2027-01-01T17:23:36Z",
    "summary": {
     "reviews": 124,
     "avg_rating": 3.31,
@@ -726,7 +726,7 @@
    "accent": "#5A298B",
    "ok": true,
    "data_through": "2026-12-26",
-   "generated_at": "2027-01-01T15:54:26Z",
+   "generated_at": "2027-01-01T17:23:39Z",
    "summary": {
     "reviews": 66,
     "avg_rating": 3.88,
@@ -963,29 +963,29 @@
    "accent": "#5B4CF0",
    "ok": true,
    "data_through": "2026-12-26",
-   "generated_at": "2027-01-01T15:56:24Z",
+   "generated_at": "2027-01-01T17:23:47Z",
    "summary": {
-    "reviews": 2825,
+    "reviews": 2823,
     "avg_rating": 4.93,
     "stars": {
      "1": 30,
      "2": 7,
      "3": 14,
      "4": 24,
-     "5": 2750
+     "5": 2748
     },
     "one_star_share": 0.0106,
     "happy_share": 0.9819
    },
    "baseline": {
-    "reviews": 3280,
+    "reviews": 3279,
     "avg_rating": 4.82,
     "stars": {
      "1": 102,
      "2": 27,
      "3": 26,
      "4": 62,
-     "5": 3063
+     "5": 3062
     },
     "one_star_share": 0.0311,
     "happy_share": 0.9527
@@ -1001,7 +1001,7 @@
     },
     {
      "week_ending": "2026-12-05",
-     "avg_rating": 4.38
+     "avg_rating": 4.37
     },
     {
      "week_ending": "2026-12-12",
@@ -1040,9 +1040,9 @@
    "shares": {
     "kyc": 0.0288,
     "speed": 0.151,
-    "orders": 0.1162,
+    "orders": 0.1161,
     "charges": 0.0431,
-    "payments": 0.1162,
+    "payments": 0.1161,
     "support": 0.0575,
     "mf": 0.0072,
     "design": 0.3855,
@@ -1113,7 +1113,7 @@
    },
    "campaign": {
     "flag": true,
-    "duplicate_share": 0.0755
+    "duplicate_share": 0.0756
    },
    "replies": {
     "reviews": 124,

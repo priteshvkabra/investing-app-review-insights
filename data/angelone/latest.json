@@ -2,9 +2,9 @@
  "app": "angelone",
  "app_name": "Angel One",
  "trigger": "manual",
- "generated_at": "2027-01-01T15:48:01Z",
- "fetched": 1885,
- "new_or_edited": 6,
+ "generated_at": "2027-01-01T17:23:33Z",
+ "fetched": 1883,
+ "new_or_edited": 41,
  "window": {
   "start": "2026-12-20",
   "end": "2026-12-26"
@@ -478,8 +478,8 @@
      "stars": 1,
      "day": "2026-12-14"
     },
-    "summary": "Users report heavy brokerage and government fees on the order confirmation screen.",
-    "idea": "Show all brokerage and government fees clearly in rupees before order placement."
+    "summary": "Users report heavy brokerage and government fees shown on the order and profile screens.",
+    "idea": "Show a clear breakdown of every fee in rupees on the order screen."
    },
    {
     "key": "slow",
@@ -502,8 +502,8 @@
      "stars": 3,
      "day": "2026-12-22"
     },
-    "summary": "Users face app lagging, sudden crashes back to the home screen, and freezing during market hours.",
-    "idea": "Fix the background bugs causing sudden screen exits and app freezes."
+    "summary": "Users face app lags and sudden returns to the home screen during market hours.",
+    "idea": "Fix the bug that jumps users back to the home screen."
    },
    {
     "key": "tablet",
@@ -526,8 +526,8 @@
      "stars": 2,
      "day": "2026-12-23"
     },
-    "summary": "Users face app crashes and shell errors immediately upon opening the app on various tablets.",
-    "idea": "Update the core app package to support tablet screen sizes without crashing."
+    "summary": "Users face sudden crashes and error screens immediately upon opening the app on tablets.",
+    "idea": "Update tablet layout code to stop force closing on startup."
    },
    {
     "key": "support",
@@ -550,8 +550,8 @@
      "stars": 1,
      "day": "2026-11-30"
     },
-    "summary": "Users find it impossible to reach the toll free number or get timely email responses from support.",
-    "idea": "Add a direct chat button inside the help section for faster agent replies."
+    "summary": "Users get no replies for months when sending emails or calling the help center about loan and account issues.",
+    "idea": "Add a direct live chat button inside the help center screen."
    },
    {
     "key": "orders",
@@ -574,8 +574,8 @@
      "stars": 1,
      "day": "2026-12-22"
     },
-    "summary": "Users face delayed order execution, hidden positions, and trouble selling shares or applying for ipos.",
-    "idea": "Show order status updates instantly on the portfolio screen without delays."
+    "summary": "Users find themselves unable to sell shares or apply for public offers on the order screen.",
+    "idea": "Fix the public offer application button to accept requests on time."
    },
    {
     "key": "charts",
@@ -598,8 +598,8 @@
      "stars": 3,
      "day": "2026-12-22"
     },
-    "summary": "Users see option premium charts freeze, lag, or fail to load during volatile market sessions.",
-    "idea": "Optimize chart data loading so candles move smoothly without requiring relogin."
+    "summary": "Users see option premium charts freeze or fail to load during volatile trading sessions.",
+    "idea": "Reload frozen option charts automatically when network data arrives."
    },
    {
     "key": "login",
@@ -622,8 +622,8 @@
      "stars": 1,
      "day": "2026-12-22"
     },
-    "summary": "Users get stuck on loading pages, see forbidden errors, or face repeated pin prompts after opening the app.",
-    "idea": "Remove the repeated pin prompt after fingerprint login and fix the loading screen freeze."
+    "summary": "Users face endless loading pages or get forbidden error messages when opening the app.",
+    "idea": "Remove the endless loading loop on the pin entry screen."
    },
    {
     "key": "tools",
@@ -646,8 +646,8 @@
      "stars": 3,
      "day": "2026-12-03"
     },
-    "summary": "Users miss scalper mode, extra technical indicators, and all nifty indices live charts on the trading screen.",
-    "idea": "Add scalper mode and more technical indicators to the main trading screen."
+    "summary": "Users miss scalper mode, sector indices, and extended time frames on the chart screen.",
+    "idea": "Add scalper mode and sector indices to the chart screen."
    },
    {
     "key": "chart_sl",
@@ -670,8 +670,8 @@
      "stars": 1,
      "day": "2026-12-21"
     },
-    "summary": "Users cannot set stop loss and target points directly on the chart or use amount based stop loss.",
-    "idea": "Add editable stop loss and target lines directly onto the price chart."
+    "summary": "Users cannot set stop loss in currency amounts or find target options on the chart screen.",
+    "idea": "Add currency amount boxes for stop loss directly on the chart screen."
    },
    {
     "key": "layout",
@@ -694,8 +694,8 @@
      "stars": 1,
      "day": "2026-12-14"
     },
-    "summary": "Users find the commodity interface, portfolio tab, and option chain layout hard to navigate.",
-    "idea": "Move option chain and position analysis tools onto the same screen."
+    "summary": "Users find the commodity and portfolio screens hard to navigate and understand.",
+    "idea": "Simplify the portfolio screen layout to match simpler broker apps."
    }
   ],
   "launches": [
@@ -715,15 +715,15 @@
   "spike": null,
   "ideas": [
    {
-    "title": "Remove the repeated pin prompt after fingerprint login and fix the loading screen freeze",
+    "title": "Remove the endless loading loop on the pin entry screen",
     "why": "11 reviews in the last 4 weeks say: “App does not open or log in.”"
    },
    {
-    "title": "Add a direct chat button inside the help section for faster agent replies",
+    "title": "Add a direct live chat button inside the help center screen",
     "why": "22 reviews in the last 4 weeks say: “Customer support is hard to reach or does not help.”"
    },
    {
-    "title": "Show order status updates instantly on the portfolio screen without delays",
+    "title": "Fix the public offer application button to accept requests on time",
     "why": "16 reviews in the last 4 weeks say: “Orders execute late or wrongly.”"
    }
   ]
