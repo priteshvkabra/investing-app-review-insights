@@ -67,3 +67,9 @@ def test_sample_is_stable():
     a = [i for i in ids if signals.in_sample(i, 0.3)]
     b = [i for i in ids if signals.in_sample(i, 0.3)]
     assert a == b and 450 < len(a) < 750
+
+
+def test_quotes_with_masked_swearing_are_never_shown():
+    from pipeline import signals
+    assert not signals.safe_quote("suddenly the app crashes and then b********** again")
+    assert signals.safe_quote("suddenly the app crashes and then it opens again")

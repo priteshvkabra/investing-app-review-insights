@@ -62,6 +62,8 @@ def in_sample(review_id: str, rate: float) -> bool:
 
 def safe_quote(text: str) -> bool:
     """The site is public: no abuse and nothing that looks like a person's name."""
+    if "**" in text:                # swearing that the writer or the Play Store masked
+        return False
     if _PROFANITY.search(text):
         return False
     # Two capitalised words in a row, neither of them a common word, looks like a name ("Ravi Kumar").
