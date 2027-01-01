@@ -8,7 +8,7 @@ from google_play_scraper import Sort, reviews
 from pipeline.pii import scrub
 
 PAGE = 200
-MAX_PAGES = 80          # about 16,000 reviews, far more than a week needs
+MAX_PAGES = 120         # about 24,000 reviews, more than 5 busy weeks
 RETRIES = 3
 
 
@@ -72,9 +72,10 @@ def fetch_since(play_id: str, since: datetime) -> list[dict]:
     return out
 
 
-def default_since(newest_stored: str | None, needs_backfill: bool = False) -> datetime:
-    now = datetime.now(timezone.utc)
-    if newest_stored is None or needs_backfill:
-        return now - timedelta(days=36)   # 5 weeks: enough for a 4-week baseline, or to add a new field
-    newest = datetime.strptime(newest_stored, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
-    return newest - timedelta(days=2)     # small overlap catches edited reviews
+def default_since(newest_stored: str | None) -> datetime:
+    """Always read the last 5 weeks again, so late company replies and edited reviews are never missed.
+    After a longer break, start 2 days before the newest review we have."""
+    weeks = datetime.now(timezone.utc) - timedelta(days=36)
+    if newest_stored is None:
+        return weeks
+    return min(weeks, datetime.strptime(newest_stored, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc) - timedelta(days=2))

@@ -10,7 +10,7 @@ import urllib.request
 from email.message import EmailMessage
 
 from pipeline.redact import env, redact
-from pipeline.present import INK, INK_STRONG, LINE, MUTED, d, h, pain_numbers, pct, period, stats_line
+from pipeline.present import INK, INK_STRONG, LINE, MUTED, d, h, pain_numbers, pct, period, stats_line, version_line
 
 FONT = "Inter, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
 
@@ -78,13 +78,14 @@ def weekly(comp: dict, site_url: str) -> tuple[str, str, str]:
             f'<tr><td style="padding-bottom:24px;font-size:14px;color:{MUTED};">{h(stats_line(report))}</td></tr>']
     text = [subject, stats_line(report), ""]
     if ai.get("status") == "ok":
-        rows.append(f'<tr><td style="padding-bottom:24px;">{h(ai["headline"])}</td></tr>')
-        text += [ai["headline"], ""]
-        for i, p in enumerate(ai["top_pains"], 1):
+        lead = report.get("headline") or ai["headline"]
+        rows.append(f'<tr><td style="padding-bottom:24px;">{h(lead)}</td></tr>')
+        text += [lead, ""]
+        for i, p in enumerate(ai["top_pains"][:3], 1):
             nums = pain_numbers(p, focus.get("better"))
             rows.append(f'<tr><td style="padding-bottom:16px;"><div style="font-weight:600;color:{INK_STRONG};">{i}. {h(p["name"])}</div>'
-                        f'<div style="font-size:14px;color:{MUTED};">{h(nums)}</div><div style="padding-top:4px;">{h(p["summary"])}</div></td></tr>')
-            text += [f"{i}. {p['name']}: {nums}", p["summary"], ""]
+                        f'<div style="font-size:14px;color:{MUTED};">{h(nums)}</div><div style="padding-top:4px;">{h(" ".join(filter(None, [p["summary"], version_line(p)])))}</div></td></tr>')
+            text += [f"{i}. {p['name']}: {nums}", *filter(None, [p["summary"], version_line(p)]), ""]
         if ai.get("spike"):
             sp = ai["spike"]
             rows.append(f'<tr><td style="padding-bottom:16px;"><div style="font-weight:600;color:{INK_STRONG};">Unusual day: {h(sp["label"])}</div><div>{h(sp["summary"])}</div></td></tr>')

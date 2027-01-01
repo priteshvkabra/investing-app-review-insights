@@ -19,10 +19,12 @@ def build() -> dict:
                 "data_through": rep["data_through"], "generated_at": rep["generated_at"],
                 "summary": rep["summary"], "baseline": rep["baseline"],
                 "weekly_trend": [{"week_ending": w["week_ending"], "avg_rating": w["avg_rating"]} for w in rep["weekly_trend"]],
+                "change": rep.get("change"),
                 "unusual_days": [{"day": u["day"], "reasons": u["reasons"]} for u in rep["unusual_days"]],
                 "ai_ok": ai.get("status") == "ok" and ai["coverage"]["labelled"] >= MIN_LABELLED,
                 "shares": {c["key"]: c["complaint_share"] for c in ai.get("categories", [])},
                 "drag": {c["key"]: c.get("rating_drag") for c in ai.get("categories", [])},
+                "problems": ai.get("problem_shares", {}),
                 "pains": [p["key"] for p in ai.get("top_pains", [])],
                 "other_share": ai.get("other_share"),
                 "topic_window": rep.get("topic_window"),
@@ -35,18 +37,18 @@ def build() -> dict:
 
 
 def better_rivals(app: dict, apps: list[dict]) -> list[dict]:
-    """For each of the app's top pain points, the rival with a clearly lower share of complaints there."""
+    """For each of the app's problems, the rival with a clearly lower share of its complaints about the same problem."""
     if not app.get("ai_ok"):
         return []
     out = []
     for key in app["pains"]:
-        mine = app["shares"].get(key)
-        rivals = [(r["shares"][key], r) for r in apps
-                  if r["key"] != app["key"] and r.get("ai_ok") and key in r["shares"]]
+        mine = app["problems"].get(key)
+        rivals = [(r["problems"][key], r) for r in apps
+                  if r["key"] != app["key"] and r.get("ai_ok") and key in r["problems"]]
         if mine is None or not rivals:
             continue
         share, best = min(rivals, key=lambda x: (x[0], x[1]["key"]))
         if mine - share >= CLEAR_GAP:
-            out.append({"category": key, "share": mine, "rival": best["name"], "rival_short": best["short"],
+            out.append({"key": key, "share": mine, "rival": best["name"], "rival_short": best["short"],
                         "rival_share": share})
     return out

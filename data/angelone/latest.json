@@ -1,10 +1,10 @@
 {
  "app": "angelone",
  "app_name": "Angel One",
- "trigger": "schedule",
- "generated_at": "2026-12-28T10:20:24Z",
- "fetched": 574,
- "new_or_edited": 467,
+ "trigger": "manual",
+ "generated_at": "2027-01-01T18:12:47Z",
+ "fetched": 1884,
+ "new_or_edited": 16,
  "window": {
   "start": "2026-12-20",
   "end": "2026-12-26"
@@ -15,17 +15,17 @@
   "end": "2026-12-26"
  },
  "summary": {
-  "reviews": 441,
+  "reviews": 440,
   "avg_rating": 4.1,
   "stars": {
    "1": 61,
    "2": 12,
    "3": 30,
    "4": 58,
-   "5": 280
+   "5": 279
   },
-  "one_star_share": 0.138,
-  "happy_share": 0.766
+  "one_star_share": 0.1386,
+  "happy_share": 0.7659
  },
  "baseline": {
   "reviews": 1483,
@@ -38,7 +38,7 @@
    "5": 911
   },
   "one_star_share": 0.18,
-  "happy_share": 0.73
+  "happy_share": 0.7303
  },
  "days": [
   {
@@ -52,22 +52,22 @@
     "4": 10,
     "5": 33
    },
-   "one_star_share": 0.096,
-   "happy_share": 0.827
+   "one_star_share": 0.0962,
+   "happy_share": 0.8269
   },
   {
    "day": "2026-12-21",
-   "reviews": 70,
-   "avg_rating": 4.23,
+   "reviews": 69,
+   "avg_rating": 4.22,
    "stars": {
     "1": 9,
     "2": 1,
     "3": 3,
     "4": 9,
-    "5": 48
+    "5": 47
    },
-   "one_star_share": 0.129,
-   "happy_share": 0.814
+   "one_star_share": 0.1304,
+   "happy_share": 0.8116
   },
   {
    "day": "2026-12-22",
@@ -80,8 +80,8 @@
     "4": 5,
     "5": 49
    },
-   "one_star_share": 0.184,
-   "happy_share": 0.711
+   "one_star_share": 0.1842,
+   "happy_share": 0.7105
   },
   {
    "day": "2026-12-23",
@@ -94,7 +94,7 @@
     "4": 11,
     "5": 40
    },
-   "one_star_share": 0.118,
+   "one_star_share": 0.1176,
    "happy_share": 0.75
   },
   {
@@ -108,8 +108,8 @@
     "4": 8,
     "5": 41
    },
-   "one_star_share": 0.185,
-   "happy_share": 0.754
+   "one_star_share": 0.1846,
+   "happy_share": 0.7538
   },
   {
    "day": "2026-12-25",
@@ -122,8 +122,8 @@
     "4": 8,
     "5": 35
    },
-   "one_star_share": 0.107,
-   "happy_share": 0.768
+   "one_star_share": 0.1071,
+   "happy_share": 0.7679
   },
   {
    "day": "2026-12-26",
@@ -136,25 +136,25 @@
     "4": 7,
     "5": 34
    },
-   "one_star_share": 0.13,
-   "happy_share": 0.759
+   "one_star_share": 0.1296,
+   "happy_share": 0.7593
   }
  ],
  "unusual_days": [],
  "weekly_trend": [
   {
    "week_ending": "2026-11-21",
-   "reviews": 296,
-   "avg_rating": 3.76,
+   "reviews": 295,
+   "avg_rating": 3.77,
    "stars": {
-    "1": 67,
+    "1": 66,
     "2": 12,
     "3": 15,
     "4": 33,
     "5": 169
    },
-   "one_star_share": 0.226,
-   "happy_share": 0.682
+   "one_star_share": 0.2237,
+   "happy_share": 0.6847
   },
   {
    "week_ending": "2026-11-28",
@@ -167,8 +167,8 @@
     "4": 43,
     "5": 216
    },
-   "one_star_share": 0.175,
-   "happy_share": 0.73
+   "one_star_share": 0.1746,
+   "happy_share": 0.7296
   },
   {
    "week_ending": "2026-12-05",
@@ -181,8 +181,8 @@
     "4": 40,
     "5": 208
    },
-   "one_star_share": 0.202,
-   "happy_share": 0.715
+   "one_star_share": 0.2017,
+   "happy_share": 0.7147
   },
   {
    "week_ending": "2026-12-12",
@@ -195,8 +195,8 @@
     "4": 38,
     "5": 188
    },
-   "one_star_share": 0.208,
-   "happy_share": 0.681
+   "one_star_share": 0.2078,
+   "happy_share": 0.6807
   },
   {
    "week_ending": "2026-12-19",
@@ -210,24 +210,30 @@
     "5": 299
    },
    "one_star_share": 0.147,
-   "happy_share": 0.78
+   "happy_share": 0.7795
   },
   {
    "week_ending": "2026-12-26",
-   "reviews": 441,
+   "reviews": 440,
    "avg_rating": 4.1,
    "stars": {
     "1": 61,
     "2": 12,
     "3": 30,
     "4": 58,
-    "5": 280
+    "5": 279
    },
-   "one_star_share": 0.138,
-   "happy_share": 0.766
+   "one_star_share": 0.1386,
+   "happy_share": 0.7659
   }
  ],
- "with_text": 148,
+ "change": {
+  "before": 4.12,
+  "now": 4.1,
+  "delta": -0.02,
+  "real": false
+ },
+ "slide": null,
  "signals": {
   "campaign": {
    "flag": false,
@@ -295,279 +301,402 @@
  "ai": {
   "status": "ok",
   "models": [
-   "gemini/gemini-2.5-flash",
-   "groq/openai/gpt-oss-120b"
+   "gemini/gemini-2.5-flash"
   ],
   "coverage": {
-   "labelled": 554,
-   "eligible": 554
+   "labelled": 447,
+   "eligible": 447
   },
   "sample": {
-   "eligible": 554,
-   "picked": 554,
-   "sampled": false
+   "unhappy": 272,
+   "happy": 281,
+   "too_short": 133,
+   "happy_read": 175
   },
-  "other_share": 0.124,
-  "headline": "Users report frustrating app slowness during active trading, missing features, and high brokerage fees affecting profitability.",
+  "other_share": 0.1235,
   "categories": [
    {
     "key": "kyc",
     "name": "Account opening and KYC",
-    "mentions": 7,
-    "complaints": 4,
+    "mentions": 3,
+    "complaints": 0,
     "praise": 3,
-    "complaint_share": 0.013,
+    "complaint_share": 0.0,
     "happy_complaints": 0,
-    "rating_drag": 0.005,
-    "topics": []
+    "rating_drag": null
    },
    {
     "key": "speed",
     "name": "Speed and crashes",
-    "mentions": 97,
-    "complaints": 91,
-    "praise": 6,
-    "complaint_share": 0.296,
-    "happy_complaints": 6,
-    "rating_drag": 0.286,
-    "topics": [
-     {
-      "topic": "app not working",
-      "count": 5
-     },
-     {
-      "topic": "app not opening",
-      "count": 2
-     },
-     {
-      "topic": "app not working on tablet",
-      "count": 2
-     }
-    ],
-    "quote": {
-     "text": "invested mutual fund section goes blank upon reaching there. this bug is there for long not sure why this is not fixed yet.",
-     "stars": 2,
-     "day": "2026-12-08"
-    },
-    "summary": "Traders face severe app freezing, chart lags, and slow loading times during crucial market movements.",
-    "idea": "Optimize chart rendering speed and resolve app hanging issues during market hours."
+    "mentions": 91,
+    "complaints": 86,
+    "praise": 5,
+    "complaint_share": 0.2857,
+    "happy_complaints": 5,
+    "rating_drag": 0.269
    },
    {
     "key": "orders",
     "name": "Orders and execution",
-    "mentions": 32,
-    "complaints": 28,
-    "praise": 4,
-    "complaint_share": 0.091,
-    "happy_complaints": 6,
-    "rating_drag": 0.047,
-    "topics": [
-     {
-      "topic": "unable to sell shares",
-      "count": 2
-     }
-    ]
+    "mentions": 37,
+    "complaints": 26,
+    "praise": 11,
+    "complaint_share": 0.0843,
+    "happy_complaints": 5,
+    "rating_drag": -0.013
    },
    {
     "key": "charges",
     "name": "Charges and fees",
-    "mentions": 47,
-    "complaints": 44,
-    "praise": 3,
+    "mentions": 43,
+    "complaints": 42,
+    "praise": 1,
     "complaint_share": 0.143,
-    "happy_complaints": 5,
-    "rating_drag": 0.127,
-    "topics": [
-     {
-      "topic": "high charges",
-      "count": 5
-     },
-     {
-      "topic": "high brokerage charges",
-      "count": 4
-     },
-     {
-      "topic": "hidden charges",
-      "count": 3
-     }
-    ],
-    "quote": {
-     "text": "very worst app, this app is very slow, and doesn't have the scalper mode as in sahi app, most important heavy charges, I'm going to close my Angel one account.",
-     "stars": 1,
-     "day": "2026-12-26"
-    },
-    "summary": "Investors feel burdened by high delivery fees, unexpected deductions, and excessive overall brokerage costs.",
-    "idea": "Review and clearly display all fee structures before order placement."
+    "happy_complaints": 4,
+    "rating_drag": 0.126
    },
    {
     "key": "payments",
     "name": "Withdrawals and payments",
-    "mentions": 18,
+    "mentions": 14,
     "complaints": 11,
-    "praise": 7,
-    "complaint_share": 0.036,
-    "happy_complaints": 2,
-    "rating_drag": 0.01,
-    "topics": []
+    "praise": 3,
+    "complaint_share": 0.0357,
+    "happy_complaints": 1,
+    "rating_drag": 0.019
    },
    {
     "key": "support",
     "name": "Customer support",
-    "mentions": 27,
-    "complaints": 20,
+    "mentions": 34,
+    "complaints": 27,
     "praise": 7,
-    "complaint_share": 0.065,
-    "happy_complaints": 1,
-    "rating_drag": 0.051,
-    "topics": [
-     {
-      "topic": "poor customer service",
-      "count": 2
-     }
-    ]
+    "complaint_share": 0.0876,
+    "happy_complaints": 3,
+    "rating_drag": 0.058
    },
    {
     "key": "mf",
     "name": "Mutual funds and SIP",
-    "mentions": 5,
-    "complaints": 2,
-    "praise": 3,
-    "complaint_share": 0.007,
-    "happy_complaints": 1,
-    "rating_drag": -0.011,
-    "topics": []
+    "mentions": 10,
+    "complaints": 6,
+    "praise": 4,
+    "complaint_share": 0.0195,
+    "happy_complaints": 2,
+    "rating_drag": -0.016
    },
    {
     "key": "design",
     "name": "Features and design",
-    "mentions": 117,
-    "complaints": 67,
-    "praise": 50,
-    "complaint_share": 0.218,
-    "happy_complaints": 15,
-    "rating_drag": -0.079,
-    "topics": [],
-    "quote": {
-     "text": "i have to calculate overall mtf position size manually. that is not good for traders. we have to take decisions in microseconds.",
-     "stars": 1,
-     "day": "2026-12-04"
-    },
-    "summary": "Users want better tablet support, more indicators, and easier navigation across portfolios and watchlists.",
-    "idea": "Add trading view style scrolling and persistent sorting choices across sessions."
+    "mentions": 99,
+    "complaints": 65,
+    "praise": 34,
+    "complaint_share": 0.2142,
+    "happy_complaints": 11,
+    "rating_drag": -0.077
    },
    {
     "key": "launches",
     "name": "AI and new launches",
-    "mentions": 3,
+    "mentions": 2,
     "complaints": 2,
-    "praise": 1,
-    "complaint_share": 0.007,
-    "happy_complaints": 1,
-    "rating_drag": null,
-    "topics": [
-     {
-      "topic": "other ai tool",
-      "count": 2
-     }
-    ]
+    "praise": 0,
+    "complaint_share": 0.0065,
+    "happy_complaints": 0,
+    "rating_drag": null
    },
    {
     "key": "other",
     "name": "General / other",
-    "mentions": 201,
-    "complaints": 38,
-    "praise": 163,
-    "complaint_share": 0.124,
-    "happy_complaints": 5,
-    "rating_drag": -0.604,
-    "topics": [
-     {
-      "topic": "worst app",
-      "count": 4
-     }
-    ]
+    "mentions": 114,
+    "complaints": 36,
+    "praise": 78,
+    "complaint_share": 0.1235,
+    "happy_complaints": 2,
+    "rating_drag": -0.465
    }
   ],
+  "problem_shares": {
+   "charges": 0.1462,
+   "support": 0.0714,
+   "slow": 0.1364,
+   "login": 0.0391,
+   "tablet": 0.0779,
+   "charts": 0.0487,
+   "prices": 0.0162,
+   "drawings": 0.0065,
+   "orders": 0.0519,
+   "missing": 0.0065,
+   "withdrawal": 0.0227,
+   "add_money": 0.0065,
+   "balance": 0.013,
+   "portfolio": 0.013,
+   "holdings": 0.0097,
+   "chart_sl": 0.0292,
+   "layout": 0.026,
+   "order_steps": 0.0065,
+   "privacy": 0.0,
+   "sibling": 0.0,
+   "accounts": 0.0032,
+   "removed": 0.0195,
+   "tools": 0.0324,
+   "data": 0.0065,
+   "us_stocks": 0.0195,
+   "funds": 0.0097,
+   "kyc": 0.0097,
+   "calls": 0.013,
+   "referral": 0.013,
+   "updates": 0.0032,
+   "install": 0.0
+  },
+  "unlisted": {
+   "complaints": 30,
+   "quote": {
+    "text": "error for top performance tab in large cap, mid cap and small cap not shown in tab",
+    "stars": 1,
+    "day": "2026-12-24"
+   }
+  },
   "top_pains": [
    {
-    "key": "speed",
-    "name": "Speed and crashes",
-    "mentions": 97,
-    "complaints": 91,
-    "praise": 6,
-    "complaint_share": 0.296,
-    "happy_complaints": 6,
-    "rating_drag": 0.286,
-    "topics": [
-     {
-      "topic": "app not working",
-      "count": 5
-     },
-     {
-      "topic": "app not opening",
-      "count": 2
-     },
-     {
-      "topic": "app not working on tablet",
-      "count": 2
-     }
-    ],
-    "quote": {
-     "text": "invested mutual fund section goes blank upon reaching there. this bug is there for long not sure why this is not fixed yet.",
-     "stars": 2,
-     "day": "2026-12-08"
-    },
-    "summary": "Traders face severe app freezing, chart lags, and slow loading times during crucial market movements.",
-    "idea": "Optimize chart rendering speed and resolve app hanging issues during market hours."
-   },
-   {
-    "key": "design",
-    "name": "Features and design",
-    "mentions": 117,
-    "complaints": 67,
-    "praise": 50,
-    "complaint_share": 0.218,
-    "happy_complaints": 15,
-    "rating_drag": -0.079,
-    "topics": [],
-    "quote": {
-     "text": "i have to calculate overall mtf position size manually. that is not good for traders. we have to take decisions in microseconds.",
-     "stars": 1,
-     "day": "2026-12-04"
-    },
-    "summary": "Users want better tablet support, more indicators, and easier navigation across portfolios and watchlists.",
-    "idea": "Add trading view style scrolling and persistent sorting choices across sessions."
-   },
-   {
     "key": "charges",
-    "name": "Charges and fees",
-    "mentions": 47,
-    "complaints": 44,
-    "praise": 3,
-    "complaint_share": 0.143,
-    "happy_complaints": 5,
-    "rating_drag": 0.127,
-    "topics": [
-     {
-      "topic": "high charges",
-      "count": 5
-     },
-     {
-      "topic": "high brokerage charges",
-      "count": 4
-     },
-     {
-      "topic": "hidden charges",
-      "count": 3
-     }
+    "name": "Charges are too high",
+    "weeks": [
+     16,
+     12,
+     11,
+     4
     ],
+    "complaints": 43,
+    "signal": "strong",
+    "trend": "falling",
+    "complaint_share": 0.1462,
+    "happy_complaints": 4,
+    "rating_drag": 0.134,
+    "version": null,
     "quote": {
-     "text": "very worst app, this app is very slow, and doesn't have the scalper mode as in sahi app, most important heavy charges, I'm going to close my Angel one account.",
+     "text": "bad app and don't install it because it show regular growth plan and recover hidden charges",
      "stars": 1,
-     "day": "2026-12-26"
+     "day": "2026-12-14"
     },
-    "summary": "Investors feel burdened by high delivery fees, unexpected deductions, and excessive overall brokerage costs.",
-    "idea": "Review and clearly display all fee structures before order placement."
+    "summary": "Users report high brokerage fees and government taxes on their stock trades.",
+    "idea": "Show all trade fees clearly in rupees on the order placement screen."
+   },
+   {
+    "key": "slow",
+    "name": "App hangs or runs slowly",
+    "weeks": [
+     15,
+     12,
+     7,
+     7
+    ],
+    "complaints": 41,
+    "signal": "strong",
+    "trend": "steady",
+    "complaint_share": 0.1364,
+    "happy_complaints": 4,
+    "rating_drag": 0.118,
+    "version": null,
+    "quote": {
+     "text": "please solve the legging issue the app is not running properly capital on risk thank you",
+     "stars": 3,
+     "day": "2026-12-22"
+    },
+    "summary": "Users face app lags, sudden crashes, and automatic returns to the home screen.",
+    "idea": "Fix screen navigation glitches to stop sudden returns to the home screen."
+   },
+   {
+    "key": "tablet",
+    "name": "App does not work well on tablets",
+    "weeks": [
+     5,
+     7,
+     7,
+     5
+    ],
+    "complaints": 24,
+    "signal": "strong",
+    "trend": "steady",
+    "complaint_share": 0.0779,
+    "happy_complaints": 0,
+    "rating_drag": 0.085,
+    "version": null,
+    "quote": {
+     "text": "apk is best but not supported in my tab so dear angle team update your version",
+     "stars": 2,
+     "day": "2026-12-23"
+    },
+    "summary": "Users face app crashes and shell errors immediately upon opening on various tablets.",
+    "idea": "Update the app package to support tablet screen ratios without crashing."
+   },
+   {
+    "key": "support",
+    "name": "Customer support is hard to reach or does not help",
+    "weeks": [
+     9,
+     4,
+     8,
+     1
+    ],
+    "complaints": 22,
+    "signal": "strong",
+    "trend": "falling",
+    "complaint_share": 0.0714,
+    "happy_complaints": 2,
+    "rating_drag": 0.073,
+    "version": null,
+    "quote": {
+     "text": "bhai ab to aap. coustomer care bhi block karne lage he taki koi jawab dena na pade",
+     "stars": 1,
+     "day": "2026-11-30"
+    },
+    "summary": "Users find it hard to reach customer care and face long delays for loan and account queries.",
+    "idea": "Add a direct callback button inside the help center screen."
+   },
+   {
+    "key": "orders",
+    "name": "Orders execute late or wrongly",
+    "weeks": [
+     3,
+     5,
+     6,
+     2
+    ],
+    "complaints": 16,
+    "signal": "fair",
+    "trend": "falling",
+    "complaint_share": 0.0519,
+    "happy_complaints": 0,
+    "rating_drag": 0.052,
+    "version": null,
+    "quote": {
+     "text": "shame on this app trying to sell my share from past two days unable sell.. for our shares we should struggle so much",
+     "stars": 1,
+     "day": "2026-12-22"
+    },
+    "summary": "Users struggle with delayed order execution, failed stop losses, and inability to sell shares or apply for ipos.",
+    "idea": "Fix the order routing system to process sell requests and ipos instantly."
+   },
+   {
+    "key": "charts",
+    "name": "Charts do not load or freeze",
+    "weeks": [
+     4,
+     4,
+     3,
+     4
+    ],
+    "complaints": 15,
+    "signal": "fair",
+    "trend": "steady",
+    "complaint_share": 0.0487,
+    "happy_complaints": 0,
+    "rating_drag": 0.041,
+    "version": null,
+    "quote": {
+     "text": "The price on the option premium chart keeps getting stuck. plz correct it technical foult",
+     "stars": 3,
+     "day": "2026-12-22"
+    },
+    "summary": "Users see loading delays, frozen option premium charts, and lagging candles during volatile market sessions.",
+    "idea": "Optimize the chart data loader to display candles instantly without freezing."
+   },
+   {
+    "key": "login",
+    "name": "App does not open or log in",
+    "weeks": [
+     2,
+     1,
+     1,
+     7
+    ],
+    "complaints": 11,
+    "signal": "fair",
+    "trend": "growing",
+    "complaint_share": 0.0391,
+    "happy_complaints": 2,
+    "rating_drag": 0.025,
+    "version": null,
+    "quote": {
+     "text": "I have activated fingerprint now again it's asking me to enter pin again to log in inconvenience",
+     "stars": 1,
+     "day": "2026-12-22"
+    },
+    "summary": "Users encounter infinite loading pages, forbidden errors, and repeated pin entry prompts during login.",
+    "idea": "Fix the login authentication flow to accept pin entry on the first try."
+   },
+   {
+    "key": "tools",
+    "name": "Chart tools or indicators are missing",
+    "weeks": [
+     2,
+     3,
+     3,
+     2
+    ],
+    "complaints": 10,
+    "signal": "fair",
+    "trend": "steady",
+    "complaint_share": 0.0324,
+    "happy_complaints": 2,
+    "rating_drag": 0.01,
+    "version": null,
+    "quote": {
+     "text": "need simple scalping interface for option trading. like the other brokers are providing",
+     "stars": 3,
+     "day": "2026-12-03"
+    },
+    "summary": "Users miss scalper mode, specific nifty indices charts, and extra indicators like benchmark rs.",
+    "idea": "Add scalper mode and extra indicators to the chart toolbar."
+   },
+   {
+    "key": "chart_sl",
+    "name": "Stop loss and target are hard to set",
+    "weeks": [
+     0,
+     3,
+     3,
+     3
+    ],
+    "complaints": 9,
+    "signal": "early",
+    "trend": "steady",
+    "complaint_share": 0.0292,
+    "happy_complaints": 2,
+    "rating_drag": 0.017,
+    "version": null,
+    "quote": {
+     "text": "Angel one should add traling stop loss features",
+     "stars": 1,
+     "day": "2026-12-21"
+    },
+    "summary": "Users cannot set stop loss in rupees or place stop loss directly on the charts.",
+    "idea": "Add a draggable stop loss line directly onto the chart screen."
+   },
+   {
+    "key": "layout",
+    "name": "Layout is cluttered or confusing to use",
+    "weeks": [
+     1,
+     2,
+     4,
+     1
+    ],
+    "complaints": 8,
+    "signal": "early",
+    "trend": "steady",
+    "complaint_share": 0.026,
+    "happy_complaints": 2,
+    "rating_drag": 0.011,
+    "version": null,
+    "quote": {
+     "text": "Enterface of commodity is too hard to understand plz don't download worst app",
+     "stars": 1,
+     "day": "2026-12-14"
+    },
+    "summary": "Users find the commodity interface and portfolio tab hard to read and navigate.",
+    "idea": "Redesign the portfolio tab layout to match simple investment value views."
    }
   ],
   "launches": [
@@ -579,24 +708,24 @@
    },
    {
     "name": "other ai tool",
-    "mentions": 3,
-    "praise": 1,
+    "mentions": 2,
+    "praise": 0,
     "complaints": 2
    }
   ],
   "spike": null,
   "ideas": [
    {
-    "title": "Enhance Chart Performance and Speed",
-    "why": "Fix freezing and lag issues so traders can execute orders without losing money."
+    "title": "Fix the login authentication flow to accept pin entry on the first try",
+    "why": "11 reviews in the last 4 weeks say: “App does not open or log in.”"
    },
    {
-    "title": "Improve UI and Add Features",
-    "why": "Provide better tablet optimization and requested indicators to improve user experience."
+    "title": "Add a direct callback button inside the help center screen",
+    "why": "22 reviews in the last 4 weeks say: “Customer support is hard to reach or does not help.”"
    },
    {
-    "title": "Transparent Fee Breakdown",
-    "why": "Show clear charges upfront to build trust regarding delivery and brokerage costs."
+    "title": "Fix the order routing system to process sell requests and ipos instantly",
+    "why": "16 reviews in the last 4 weeks say: “Orders execute late or wrongly.”"
    }
   ]
  },
@@ -611,7 +740,7 @@
     "name": "Account opening and KYC",
     "shares": [
      0.012,
-     0.013
+     0.0
     ]
    },
    {
@@ -619,7 +748,7 @@
     "name": "Speed and crashes",
     "shares": [
      0.283,
-     0.296
+     0.2857
     ]
    },
    {
@@ -627,7 +756,7 @@
     "name": "Orders and execution",
     "shares": [
      0.1,
-     0.091
+     0.0843
     ]
    },
    {
@@ -643,7 +772,7 @@
     "name": "Withdrawals and payments",
     "shares": [
      0.031,
-     0.036
+     0.0357
     ]
    },
    {
@@ -651,7 +780,7 @@
     "name": "Customer support",
     "shares": [
      0.059,
-     0.065
+     0.0876
     ]
    },
    {
@@ -659,7 +788,7 @@
     "name": "Mutual funds and SIP",
     "shares": [
      0.009,
-     0.007
+     0.0195
     ]
    },
    {
@@ -667,7 +796,7 @@
     "name": "Features and design",
     "shares": [
      0.231,
-     0.218
+     0.2142
     ]
    },
    {
@@ -675,7 +804,7 @@
     "name": "AI and new launches",
     "shares": [
      0.006,
-     0.007
+     0.0065
     ]
    },
    {
@@ -683,9 +812,10 @@
     "name": "General / other",
     "shares": [
      0.103,
-     0.124
+     0.1235
     ]
    }
   ]
- }
+ },
+ "headline": "Angel One's average rating stayed about the same this week, at 4.10. The complaint growing fastest is “App does not open or log in.” 7 reviews mention it this week."
 }

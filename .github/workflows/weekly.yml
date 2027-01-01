@@ -2,7 +2,8 @@ name: Weekly review report
 
 on:
   schedule:
-    - cron: "37 2 * * 1"        # Monday 08:07 IST
+    - cron: "7 22 * * 0"        # Monday 03:37 IST. GitHub often starts free runs hours late, so this leaves room.
+    - cron: "37 10 * * 1"       # Monday 16:07 IST, a backup. It stops at once if the first run worked.
   workflow_dispatch:            # the Run workflow button in the Actions tab
     inputs:
       app:
