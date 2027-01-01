@@ -1,161 +1,192 @@
 {
- "_note": "The exact problems, shared by all five apps, so the same problem has the same name everywhere and every week. The AI picks from this list and never adds to it. To add one: put it at the end and raise version by 1. Only reviews marked new are then read again. Never change a key.",
+ "_note": "The exact problems, shared by all five apps, so the same problem has the same name everywhere and every week. The AI picks from this list and never adds to it. To add one: put it at the end and raise version by 1. Only reviews marked new are then read again. Never change a key. topic is the broad topic it belongs to, from categories.json.",
  "version": 1,
  "problems": [
   {
    "key": "charges",
    "name": "Charges are too high",
-   "about": "Brokerage, DP, AMC, delivery or platform charges are high, hidden, unexpected or taken twice, or fees made the balance negative."
+   "about": "Brokerage, DP, AMC, delivery or platform charges are high, hidden, unexpected or taken twice, or fees made the balance negative.",
+   "topic": "charges"
   },
   {
    "key": "support",
    "name": "Customer support is hard to reach or does not help",
-   "about": "The review says it tried support, or names customer care, chat, calls or tickets: no reply, long waits, only bots or standard replies, or not solved."
+   "about": "The review says it tried support, or names customer care, chat, calls or tickets: no reply, long waits, only bots or standard replies, or not solved.",
+   "topic": "support"
   },
   {
    "key": "slow",
    "name": "App hangs or runs slowly",
-   "about": "The whole app freezes, lags, hangs, crashes or closes, or takes long to load. When only the charts do this, use charts."
+   "about": "The whole app freezes, lags, hangs, crashes or closes, or takes long to load. When only the charts do this, use charts.",
+   "topic": "speed"
   },
   {
    "key": "login",
    "name": "App does not open or log in",
-   "about": "Cannot open the app or log in, the login code (OTP) does not arrive, PIN or fingerprint fails, or it logs out again and again. For a stuck new account, use kyc."
+   "about": "Cannot open the app or log in, the login code (OTP) does not arrive, PIN or fingerprint fails, or it logs out again and again. For a stuck new account, use kyc.",
+   "topic": "speed"
   },
   {
    "key": "tablet",
    "name": "App does not work well on tablets",
-   "about": "Does not open, rotate or fit on a tablet, a foldable phone or a Chromebook."
+   "about": "Does not open, rotate or fit on a tablet, a foldable phone or a Chromebook.",
+   "topic": "speed"
   },
   {
    "key": "charts",
    "name": "Charts do not load or freeze",
-   "about": "Charts stay blank, freeze, glitch, do not refresh or need a restart."
+   "about": "Charts stay blank, freeze, glitch, do not refresh or need a restart.",
+   "topic": "speed"
   },
   {
    "key": "prices",
    "name": "Prices update late",
-   "about": "Live prices, option values or profit and loss move late or differ from other platforms."
+   "about": "Live prices, option values or profit and loss move late or differ from other platforms.",
+   "topic": "speed"
   },
   {
    "key": "drawings",
    "name": "Chart drawings or settings are not saved",
-   "about": "Drawings, indicators, layouts or chart settings disappear and must be set again."
+   "about": "Drawings, indicators, layouts or chart settings disappear and must be set again.",
+   "topic": "design"
   },
   {
    "key": "orders",
    "name": "Orders execute late or wrongly",
-   "about": "An order was executed late or at a wrong price, was rejected, or did not go through. Stop loss or target did not work. Not for an IPO that was not allotted."
+   "about": "An order was executed late or at a wrong price, was rejected, or did not go through. Stop loss or target did not work. Not for an IPO that was not allotted.",
+   "topic": "orders"
   },
   {
    "key": "missing",
    "name": "Trades or the exit button are missing on the screen",
-   "about": "A trade that was placed does not show, or the buy, sell or exit button is missing or does nothing."
+   "about": "A trade that was placed does not show, or the buy, sell or exit button is missing or does nothing.",
+   "topic": "orders"
   },
   {
    "key": "withdrawal",
    "name": "Withdrawals or refunds take too long",
-   "about": "Money taken out, sale money or a refund comes late, fails, or costs extra."
+   "about": "Money taken out, sale money or a refund comes late, fails, or costs extra.",
+   "topic": "payments"
   },
   {
    "key": "add_money",
    "name": "Adding money or UPI payments fail",
-   "about": "Deposits, UPI, net banking or bank linking fail, or a bank is not supported."
+   "about": "Deposits, UPI, net banking or bank linking fail, or a bank is not supported.",
+   "topic": "payments"
   },
   {
    "key": "balance",
    "name": "Money is deducted or the balance is wrong without a clear reason",
-   "about": "Money or profit is missing, or the balance went down or negative, and the review names no fee or charge."
+   "about": "Money or profit is missing, or the balance went down or negative, and the review names no fee or charge.",
+   "topic": "payments"
   },
   {
    "key": "portfolio",
    "name": "Portfolio or profit is shown wrongly",
-   "about": "Holdings, average price, returns, profit or loss, or SIP status are wrong, missing or not updated."
+   "about": "Holdings, average price, returns, profit or loss, or SIP status are wrong, missing or not updated.",
+   "topic": "design"
   },
   {
    "key": "holdings",
    "name": "Portfolio view lacks details or filters",
-   "about": "Wants to filter, group, sort or analyse holdings, or see returns, dividends, XIRR or reports that are not there."
+   "about": "Wants to filter, group, sort or analyse holdings, or see returns, dividends, XIRR or reports that are not there.",
+   "topic": "design"
   },
   {
    "key": "chart_sl",
    "name": "Stop loss and target cannot be set on the chart",
-   "about": "Wants to place, see or move stop loss, target or orders directly on the chart."
+   "about": "Wants to place, see or move stop loss, target or orders directly on the chart.",
+   "topic": "design"
   },
   {
    "key": "layout",
    "name": "Layout is cluttered or confusing to use",
-   "about": "The new look, Home tab, menu, option chain or screens are confusing, crowded, ugly or harder to use than before. For the order screen, use order_steps."
+   "about": "The new look, Home tab, menu, option chain or screens are confusing, crowded, ugly or harder to use than before. For the order screen, use order_steps.",
+   "topic": "design"
   },
   {
    "key": "order_steps",
    "name": "Placing an order has become harder",
-   "about": "The screen for placing, changing or closing an order, GTT, limit price or stop loss was changed and is now slower, longer or more confusing. Use this and not layout when the review names orders or selling."
+   "about": "The screen for placing, changing or closing an order, GTT, limit price or stop loss was changed and is now slower, longer or more confusing. Use this and not layout when the review names orders or selling.",
+   "topic": "design"
   },
   {
    "key": "privacy",
    "name": "Portfolio value is visible to people nearby",
-   "about": "The amount shows on the Home tab or on opening the app, and cannot be hidden."
+   "about": "The amount shows on the Home tab or on opening the app, and cannot be hidden.",
+   "topic": "design"
   },
   {
    "key": "sibling",
    "name": "Brother and sister cannot be added to family accounts",
-   "about": "The brother or sister option was removed or is missing in family accounts."
+   "about": "The brother or sister option was removed or is missing in family accounts.",
+   "topic": "design"
   },
   {
    "key": "accounts",
    "name": "Switching between accounts is difficult",
-   "about": "Family or multiple accounts do not switch, keep logging out, or need a separate login each time."
+   "about": "Family or multiple accounts do not switch, keep logging out, or need a separate login each time.",
+   "topic": "design"
   },
   {
    "key": "removed",
    "name": "Useful features were removed",
-   "about": "A named feature, tab, list or option that worked before is gone after an update. Not brother and sister accounts, and not a changed look."
+   "about": "A named feature, tab, list or option that worked before is gone after an update. Not brother and sister accounts, and not a changed look.",
+   "topic": "design"
   },
   {
    "key": "tools",
    "name": "Chart tools or indicators are missing",
-   "about": "Wants indicators, time frames, TradingView, volume, scalping tools, option chain columns or other trading tools."
+   "about": "Wants indicators, time frames, TradingView, volume, scalping tools, option chain columns or other trading tools.",
+   "topic": "design"
   },
   {
    "key": "data",
    "name": "Stock information or watchlist options are missing",
-   "about": "Wants screeners, filters, fundamentals, news, company names, gainers and losers, or better watchlists."
+   "about": "Wants screeners, filters, fundamentals, news, company names, gainers and losers, or better watchlists.",
+   "topic": "design"
   },
   {
    "key": "us_stocks",
    "name": "US stocks are missing or hard to buy",
-   "about": "US stocks cannot be bought, funded, charted or found, or disappeared."
+   "about": "US stocks cannot be bought, funded, charted or found, or disappeared.",
+   "topic": "design"
   },
   {
    "key": "funds",
    "name": "Mutual fund or SIP options are missing or confusing",
-   "about": "SIP, SWP, STP or fund features are missing or confusing, or funds were moved to demat without asking."
+   "about": "SIP, SWP, STP or fund features are missing or confusing, or funds were moved to demat without asking.",
+   "topic": "mf"
   },
   {
    "key": "kyc",
    "name": "Account opening or verification does not go through",
-   "about": "KYC, face check, documents, nominee, bank or mobile change, or account opening is stuck, rejected or slow."
+   "about": "KYC, face check, documents, nominee, bank or mobile change, or account opening is stuck, rejected or slow.",
+   "topic": "kyc"
   },
   {
    "key": "calls",
    "name": "Unwanted sales and spam calls",
-   "about": "Repeated calls or messages selling loans, trading tips or advice."
+   "about": "Repeated calls or messages selling loans, trading tips or advice.",
+   "topic": "other"
   },
   {
    "key": "referral",
    "name": "Referral reward is not paid",
-   "about": "The promised referral or joining reward did not come."
+   "about": "The promised referral or joining reward did not come.",
+   "topic": "other"
   },
   {
    "key": "updates",
    "name": "App asks for updates too often",
-   "about": "Too many updates, or the app blocks use until it is updated."
+   "about": "Too many updates, or the app blocks use until it is updated.",
+   "topic": "design"
   },
   {
    "key": "install",
    "name": "App update does not install or work on some phones",
-   "about": "The update or app does not download, install or run, or the phone is shown as not supported."
+   "about": "The update or app does not download, install or run, or the phone is shown as not supported.",
+   "topic": "speed"
   }
  ]
 }

@@ -56,7 +56,7 @@ def build_prompt(app: dict, batch: list[dict]) -> str:
     return f"""You label Play Store reviews of {app['name']}, an Indian investing app.
 
 For each review choose:
-1. category: exactly one key from this list
+1. category: exactly one key from this short list, never a key from the list in step 4
 {cats}
 2. feeling: "praise", "complaint" or "mixed". Judge by the words, not the stars. A 5-star review that complains about something is "mixed".
 3. topic: 2 to 5 lowercase English words for the specific issue or praise, such as "withdrawal delay", "crash on login", "low brokerage". For category "launches", the topic must be one of {launches} or "other ai tool".
@@ -82,7 +82,7 @@ Reviews:
 def make_validator(n: int):
     cfg = categories()
     keys = {c["key"] for c in cfg["categories"]}
-    feelings = set(cfg["feelings"])
+    feelings, known = set(cfg["feelings"]), problems.listed()
 
     def validate(obj):
         labels = obj.get("labels")
@@ -92,6 +92,8 @@ def make_validator(n: int):
         if sorted(ids) != sorted(f"r{i + 1}" for i in range(n)):
             raise ValueError(f"expected {n} labels with ids r1..r{n}, got {len(ids)}")
         for x in labels:
+            if x.get("category") in known and x["category"] not in keys:      # a problem was named as the topic: use its topic
+                x["category"] = known[x["category"]]["topic"]
             if x.get("category") not in keys:
                 raise ValueError(f"unknown category {x.get('category')!r}")
             if x.get("feeling") not in feelings:

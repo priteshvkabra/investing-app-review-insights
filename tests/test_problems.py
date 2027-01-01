@@ -141,6 +141,15 @@ def test_the_ai_can_pick_only_from_the_list(monkeypatch):
     assert [x["problems"] for x in out] == [["slow"], ["new"], ["charts"], []] and out[0]["list"] == problems.version()
 
 
+def test_a_problem_named_as_the_topic_never_fails_the_batch(monkeypatch):
+    """1 Jan 2027: one "us_stocks" in the topic box threw away 25 good labels, again and again, until the run failed."""
+    cats = {c["key"] for c in classify.categories()["categories"]}
+    assert all(p["topic"] in cats for p in problems.listed().values())
+    ask(monkeypatch, {"labels": [{"id": "r1", "category": "us_stocks", "feeling": "complaint", "topic": "us stocks", "problems": ["us_stocks"]}]})
+    out, _ = classify.label_batch(APP, [rev(1, "2026-12-22")], pause=0)
+    assert out[0]["category"] == "design" and out[0]["problems"] == ["us_stocks"]
+
+
 def test_one_faulty_sentence_never_costs_the_whole_report(monkeypatch):
     found = lambda: [{"key": k, "name": k, "reviews": [rev(1, "2026-12-22")]} for k in ("slow", "charts", "charges", "calls")]
     good = [{"key": k, "summary": "The app freezes frequently.", "idea": "Fix the slowest screen first."} for k in ("slow", "charts", "charges")]

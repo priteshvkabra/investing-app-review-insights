@@ -32,7 +32,6 @@
     "54c16b0e22900edd",
     "601126fcde4992f6",
     "710bab25f256a34b",
-    "7baa58278c61a80c",
     "7dacdf93ef50065f",
     "897a10c62d31e71c",
     "8ae15b27c86d7f8c",
@@ -223,12 +222,9 @@
    "charts": [
     "23d192d119a86cf2",
     "66ed339cd35eb739",
-    "6ad3e0820d91e9bc",
     "7b844e989bb36d62",
-    "7baa58278c61a80c",
     "897a10c62d31e71c",
-    "db6f9c10218c05d7",
-    "dbe5de6f15f2212c"
+    "db6f9c10218c05d7"
    ],
    "calls": [
     "20e6781ea1db7d64",
@@ -241,7 +237,6 @@
    "portfolio": [
     "0755f6ef18836584",
     "16c6414f61591c75",
-    "22c28f40368591a7",
     "3babee0d69dacce5",
     "498d5c5c345e06e5",
     "936ee3317dfc0ce9",
@@ -255,6 +250,7 @@
    "balance": [
     "094bddfb8f91f9ce",
     "09acc69c69f0c7c2",
+    "22c28f40368591a7",
     "6b34081f85320528",
     "a09d54b4260a3cf7",
     "e502e2fdf2ad59a7",
@@ -349,7 +345,6 @@
     "11e14253109536d1",
     "1365d0d50c458c6b",
     "296eb584ae41d398",
-    "3eb23d99a086e636",
     "4d94f6bd00ecd6d1",
     "67d7eb12d7eebd33",
     "69f7a108c5cd7a48",
@@ -357,12 +352,9 @@
     "820d48b45711b009",
     "8bee31d911365a8e",
     "c373153ffc614058",
-    "ce2007bcf70fda65",
     "cec1632d66237711",
     "dca8f23737c6d310",
     "dd90f5de0c039a95",
-    "e25e0ba38f8809dd",
-    "f2e81c0a0781ce33",
     "f6482b50f6501a60"
    ],
    "charges": [
@@ -566,8 +558,6 @@
     "6d81d618a3e01796",
     "8f3969b0c390566f",
     "aa914546d83926da",
-    "b9021992f13a7818",
-    "bc8cfd8bc1e8897f",
     "f60aa54649c879e4"
    ],
    "charts": [
@@ -583,6 +573,8 @@
     "9eaad820059cf4e5",
     "a139c12bee9543e6",
     "b0a8a586fa94a44e",
+    "b9021992f13a7818",
+    "bc8cfd8bc1e8897f",
     "c038fdb46211e414",
     "c4763629d9bc4ebf",
     "c7dfbf2450532928",
@@ -668,7 +660,6 @@
    ],
    "charges": [
     "0c13e645ebf8fb03",
-    "1bf0b8818bbb8e40",
     "28aa173dc5e8dd10",
     "2ec6f67b4b46f6d6",
     "32caad3e5af3db3a",
@@ -682,6 +673,7 @@
     "539736b58f16692f",
     "59048e6beef26c78",
     "a9e5c9e622ee48b4",
+    "b1df4737f8376bac",
     "bc239d34d12cb66f",
     "c59d0fe05ee54b6b",
     "d0bc6d8a6c8295c2",
@@ -705,11 +697,6 @@
    "slow": [
     "38f808d055759e25",
     "787a4af843a52de2",
-    "885541af3d4d4f39",
-    "8b21c4bcba0e5638",
-    "8c4d373d62c0895b",
-    "95d39b87d054fc7c",
-    "9bab5abe3bcf8943",
     "a305ce824e8cbb13",
     "e65be62381b890b8",
     "fff1d4d786bfb433"
@@ -722,7 +709,6 @@
     "e2f2ea85af83f6a7"
    ],
    "withdrawal": [
-    "27c7472fac8317da",
     "800e324022ff9848",
     "8cc504370c71cca0",
     "a9b1c8d37efe2b27",
@@ -732,6 +718,7 @@
    "updates": [
     "0e561f1a315c64af",
     "57abb9405e3fd362",
+    "95d39b87d054fc7c",
     "fb6c0fdb086c79f5"
    ],
    "orders": [
@@ -744,6 +731,13 @@
     "326fd234f6959d4e",
     "5fb72d5b6b45ff9e",
     "82bc44cc8e455ed9"
+   ],
+   "charts": [
+    "885541af3d4d4f39",
+    "8b21c4bcba0e5638",
+    "8c4d373d62c0895b",
+    "9bab5abe3bcf8943",
+    "bbc8e929b37f9931"
    ]
   },
   "dhan": {
@@ -795,22 +789,25 @@
     "d019bb7bf308362f"
    ],
    "slow": [
-    "3031fd22938b28ea",
-    "41b69fcc165214dd",
-    "528f21a45f8d3c5b",
-    "5de4828de94cb83d",
     "865fe6efe9b5cd79",
     "8cfcdd077ab8681d",
-    "91305017745e2435",
-    "98d1cbee7f065e69",
     "9b58a1535ba1554d",
-    "b640abdb4e822bf5",
     "dfd83dabfaf9e557"
    ],
    "login": [
     "4af6fad6656f960f",
     "d603267c36d50918",
     "d7f2063c68ccd55b"
+   ],
+   "charts": [
+    "3031fd22938b28ea",
+    "41b69fcc165214dd",
+    "528f21a45f8d3c5b",
+    "5de4828de94cb83d",
+    "865fe6efe9b5cd79",
+    "91305017745e2435",
+    "98d1cbee7f065e69",
+    "dfd83dabfaf9e557"
    ]
   }
  }
