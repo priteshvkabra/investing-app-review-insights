@@ -1,56 +1,56 @@
 # Category spot check: Dhan
 
-50 random reviews from the week to 2026-12-26. Mark each row right or wrong; the target is at least 45 of 50.
+50 random reviews from the 4 weeks to 2026-12-26. Mark each row right or wrong; the target is at least 45 of 50.
 
-| # | Stars | Review | Category | Feeling | Topic | Right? |
-|---|---|---|---|---|---|---|
-| 1 | 5 | Impressive options tools | Features and design | praise | impressive options tools | |
-| 2 | 5 | Dhan provides access to multiple products, | Features and design | praise | multiple products access | |
-| 3 | 5 | I like the flexibility of creating watchlists for different stocks. | Features and design | praise | flexible watchlists | |
-| 4 | 5 | Easy market segment exploration | Features and design | praise | easy market segment exploration | |
-| 5 | 5 | Multiple tools in one. | Features and design | praise | multiple tools consolidation | |
-| 6 | 5 | Dhan provides flexible trading options. | Features and design | praise | flexible trading options | |
-| 7 | 5 | Interesting trading tools | Features and design | praise | interesting trading tools | |
-| 8 | 5 | Portfolio tracking feels quite convenient. | Features and design | praise | portfolio tracking convenient | |
-| 9 | 5 | ScanX looks great. | AI and new launches | praise | other ai tool | |
-| 10 | 5 | The market section feels neatly structured. | Features and design | praise | market section structured | |
-| 11 | 5 | I like having different order types available because they provide more flexibility while managing trading activities . | Orders and execution | praise | flexible order types | |
-| 12 | 5 | good app nice . | General / other | praise | good app | |
-| 13 | 5 | I like how clearly orders are presented. | Features and design | praise | order presentation | |
-| 14 | 5 | Excellent overall layout. | Features and design | praise | overall layout | |
-| 15 | 5 | The P&L section is useful for reviewing the day's trading activity. | Features and design | praise | p&l section useful | |
-| 16 | 4 | Dhan makes exploring equities feel comfortable, | Features and design | praise | equities exploration | |
-| 17 | 5 | The platform provides access to multiple trading features. | Features and design | praise | multiple trading features | |
-| 18 | 5 | The platform brings investment information together conveniently. | Features and design | praise | investment information | |
-| 19 | 5 | The ETF section adds another investment route. | Mutual funds and SIP | praise | etf section | |
-| 20 | 5 | The application offers an organised approach to regular stock tracking. | Features and design | praise | organised stock tracking | |
-| 21 | 5 | dest app hai aap sabhi download kijiye | General / other | praise | best app recommendation | |
-| 22 | 5 | bast app for trading thank you dhan app | General / other | praise | best app for trading | |
-| 23 | 5 | Easy stock market access | Features and design | praise | stock market access | |
-| 24 | 5 | I enjoy having everything neatly grouped. | Features and design | praise | app grouping | |
-| 25 | 5 | Smooth connections between sections. | Features and design | praise | smooth connections | |
-| 26 | 5 | Market research becomes easier with charts. | Features and design | praise | market research charts | |
-| 27 | 5 | The app helps keep trading information organised and accessible. | Features and design | praise | trading information organised | |
-| 28 | 5 | Essential details stay visible | Features and design | praise | visible details | |
-| 29 | 5 | ex under afc school sobai dow kor | General / other | praise | good app | |
-| 30 | 5 | Indicators look sharp. | Features and design | praise | indicators | |
-| 31 | 5 | Small steps matter. | Features and design | praise | small steps | |
-| 32 | 5 | The charting tools are quite useful, | Features and design | praise | charting tools | |
-| 33 | 5 | Market research feels easier to manage here. | Features and design | praise | market research management | |
-| 34 | 5 | ETF SIPs included. | Mutual funds and SIP | praise | etf sips | |
-| 35 | 5 | Dhan offers accessible features for traders | Features and design | praise | accessible features for traders | |
-| 36 | 5 | Useful platform with several market features, | Features and design | praise | market features | |
-| 37 | 5 | I like how the charts are arranged. | Features and design | praise | chart arrangement | |
-| 38 | 1 | filled completely with completely useless features and interface is terrible, please do make it user friendly,we don't need lot of features just make it user... | Features and design | complaint | user interface | |
-| 39 | 5 | The charts are useful for looking at both recent and historical price movements. | Features and design | praise | useful price charts | |
-| 40 | 5 | Flexible investment options | Features and design | praise | flexible investment options | |
-| 41 | 5 | Useful charts for analysis. | Features and design | praise | analysis charts | |
-| 42 | 5 | Direct mutual funds are accessible. | Mutual funds and SIP | praise | direct mutual funds | |
-| 43 | 5 | super 👌 excellent good service 👍 👌 👏 | General / other | praise | excellent service | |
-| 44 | 5 | Clear fee breakdown. | Charges and fees | praise | fee breakdown | |
-| 45 | 5 | Automated trading possibilities explored | Orders and execution | praise | automated trading possibilities | |
-| 46 | 5 | Dhan brings convenience to everyday market activities. Daily trading | Features and design | praise | convenient trading activities | |
-| 47 | 5 | Convenient stock tracking experience. | Features and design | praise | stock tracking experience | |
-| 48 | 5 | Comfortable app browsing experience. | Features and design | praise | app browsing experience | |
-| 49 | 5 | The interface keeps important details visible. | Features and design | praise | visible important details | |
-| 50 | 5 | The Greeks available in the option chain are useful when analysing options contracts. Having these details accessible helps me study different aspects of an ... | Features and design | praise | option chain greeks | |
+| # | Stars | Review | Category | Feeling | Topic | Problems | Right? |
+|---|---|---|---|---|---|---|---|
+| 1 | 5 | The trading terminal feels quite flexible | Features and design | praise | trading terminal flexibility |  | |
+| 2 | 1 | Don't even think about intraday trading with this thing..lets say u place an MARKET ORDER at particular price at quantity...any sensible trading app would pi... | Orders and execution | complaint | bad market order execution | orders | |
+| 3 | 5 | The app makes market information accessible | Features and design | praise | market information access |  | |
+| 4 | 1 | change this App Name it's not sound Internationally, change dhan app name as like Zenith, Quantix etc | General / other | complaint | app name change |  | |
+| 5 | 1 | Financial tools together | Features and design | praise | financial tools |  | |
+| 6 | 5 | Dhan offers a smooth way to explore portfolios. Portfolio journey | Features and design | praise | portfolio journey |  | |
+| 7 | 1 | Quotes look clean. | Features and design | praise | clean quotes display |  | |
+| 8 | 5 | Easy stock access, Accessible invester tools, and share market trading. All options are available in this app. Highly recommended! | Features and design | praise | accessible investor tools |  | |
+| 9 | 5 | I appreciate the organised layout when switching between different sections. | Features and design | praise | organised layout switching |  | |
+| 10 | 5 | The market section feels neatly structured. | Features and design | praise | market section structured |  | |
+| 11 | 5 | Mutual funds, IPOs and stocks create a wider investment experience. | Mutual funds and SIP | praise | mutual funds ipos stocks |  | |
+| 12 | 5 | I like having different order types available because they provide more flexibility while managing trading activities . | Orders and execution | praise | flexible order types |  | |
+| 13 | 3 | Relevant market news. | Features and design | praise | relevant market news |  | |
+| 14 | 5 | A convenient platform for exploring ETFs, | General / other | praise | etfs |  | |
+| 15 | 5 | The app brings useful investment features into one interface. | Features and design | praise | investment interface features |  | |
+| 16 | 5 | Transparent inspection process and quick credit settlement make the platform very trustworthy. I redeemed my balance for household cleaning supplies and rece... | Withdrawals and payments | praise | quick credit settlement |  | |
+| 17 | 1 | filled completely with completely useless features and interface is terrible, please do make it user friendly,we don't need lot of features just make it user... | Features and design | complaint | cluttered interface | layout | |
+| 18 | 5 | The latest improvements have made the app noticeably faster and more reliable. Downloads are quicker, and the stability is much better than before. Previousl... | Speed and crashes | praise | app speed and stability |  | |
+| 19 | 5 | Enjoy checking market trends. | Features and design | praise | market trends check |  | |
+| 20 | 5 | I like the availability of advanced analytical information through option Greeks. | Features and design | praise | option greeks analytics |  | |
+| 21 | 5 | The app brings market tracking and investment details together., | Features and design | praise | market tracking investment |  | |
+| 22 | 5 | The watchlist makes monitoring different market instruments more organised. | Features and design | praise | watchlist organization |  | |
+| 23 | 5 | The platform makes portfolio exploration simple and convenient | Features and design | praise | portfolio exploration |  | |
+| 24 | 1 | Watchlist colours help. | Features and design | praise | watchlist colors |  | |
+| 25 | 5 | very very nice dhan Stock market trading app very nice apps | General / other | praise | very nice trading app |  | |
+| 26 | 5 | Dhan provides several options for people interested in technical chart analysis. | Features and design | praise | technical chart analysis |  | |
+| 27 | 5 | I like that the platform offers investment choices beyond regular equity stocks. | Features and design | praise | investment choices variety |  | |
+| 28 | 5 | The platform offers a range of tools for people tracking the stock market., | Features and design | praise | stock market tools |  | |
+| 29 | 5 | supubb app and broker...all traders requested plz use demet and trading account for dhan...nice for investment | General / other | praise | superb app and broker |  | |
+| 30 | 5 | best stock trading app ever | General / other | praise | best trading app |  | |
+| 31 | 5 | The straddle chart provides a visual reference for derivatives analysis | Features and design | praise | straddle chart visual reference |  | |
+| 32 | 1 | The drawing are not save in index chart and after the Market closed you are update your candlestick price as the tradingview chart have but when is Market li... | Features and design | complaint | drawings not saved | drawings, prices | |
+| 33 | 1 | The app keeps stock information accessible. | Features and design | praise | accessible stock information |  | |
+| 34 | 5 | Rights issue details are clearly explained here. | Features and design | praise | rights issue details |  | |
+| 35 | 1 | Too many notifications 😭 uninstalling | Features and design | complaint | too many notifications | new | |
+| 36 | 1 | Helpful features for investment tracking. | Features and design | praise | investment tracking |  | |
+| 37 | 5 | I like the flexibility of creating separate watchlists for different stocks | Features and design | praise | creating separate watchlists |  | |
+| 38 | 1 | candle high low showing wrong compare another plateform.. | Features and design | complaint | wrong candle values | prices | |
+| 39 | 5 | The app makes it convenient to review positions and holdings. | Features and design | praise | review positions holdings |  | |
+| 40 | 5 | The order history section is useful for revisiting previous transactions. | Features and design | praise | order history useful |  | |
+| 41 | 5 | I find the watchlist easy to use for following stocks I am researching. | Features and design | praise | easy watchlist use |  | |
+| 42 | 3 | please add the charting watchlist widget | Features and design | mixed | charting watchlist widget | data | |
+| 43 | 5 | The platform provides multiple ways to review price movements. | Features and design | praise | price movements review |  | |
+| 44 | 5 | The charting features make reviewing price action more flexible. | Features and design | praise | charting features price action |  | |
+| 45 | 5 | Dhan offers a clean space for monitoring options market information. | Features and design | praise | options market monitoring |  | |
+| 46 | 5 | I like having access to market charts, watchlists and portfolio details in one application. | Features and design | praise | market charts and watchlists |  | |
+| 47 | 5 | The trade book provides a record of completed transactions that can be referred to during regular account reviews. | Features and design | praise | trade book |  | |
+| 48 | 5 | The charting tools are quite useful, | Features and design | praise | charting tools |  | |
+| 49 | 5 | The dashboard helps me keep an eye on different account activities. | Features and design | praise | dashboard account activities |  | |
+| 50 | 5 | super 👌 excellent good service 👍 👌 👏 | General / other | praise | excellent service |  | |

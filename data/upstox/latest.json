@@ -2,9 +2,9 @@
  "app": "upstox",
  "app_name": "Upstox",
  "trigger": "manual",
- "generated_at": "2026-12-31T11:40:37Z",
- "fetched": 351,
- "new_or_edited": 144,
+ "generated_at": "2027-01-01T14:49:57Z",
+ "fetched": 343,
+ "new_or_edited": 53,
  "window": {
   "start": "2026-12-20",
   "end": "2026-12-26"
@@ -295,9 +295,7 @@
  "ai": {
   "status": "ok",
   "models": [
-   "gemini/gemini-2.5-flash",
-   "gemini/gemini-2.5-flash-lite",
-   "groq/openai/gpt-oss-120b"
+   "gemini/gemini-2.5-flash"
   ],
   "coverage": {
    "labelled": 189,
@@ -309,27 +307,27 @@
    "too_short": 14,
    "happy_read": 93
   },
-  "other_share": 0.113,
+  "other_share": 0.1239,
   "categories": [
    {
     "key": "kyc",
     "name": "Account opening and KYC",
-    "mentions": 3,
-    "complaints": 2,
+    "mentions": 4,
+    "complaints": 3,
     "praise": 1,
-    "complaint_share": 0.0174,
+    "complaint_share": 0.0265,
     "happy_complaints": 0,
     "rating_drag": null
    },
    {
     "key": "speed",
     "name": "Speed and crashes",
-    "mentions": 12,
-    "complaints": 12,
+    "mentions": 17,
+    "complaints": 17,
     "praise": 0,
-    "complaint_share": 0.1043,
-    "happy_complaints": 3,
-    "rating_drag": 0.067
+    "complaint_share": 0.1504,
+    "happy_complaints": 5,
+    "rating_drag": 0.081
    },
    {
     "key": "orders",
@@ -337,59 +335,59 @@
     "mentions": 16,
     "complaints": 15,
     "praise": 1,
-    "complaint_share": 0.1304,
-    "happy_complaints": 4,
-    "rating_drag": 0.08
+    "complaint_share": 0.1327,
+    "happy_complaints": 3,
+    "rating_drag": 0.092
    },
    {
     "key": "charges",
     "name": "Charges and fees",
-    "mentions": 20,
-    "complaints": 20,
+    "mentions": 22,
+    "complaints": 22,
     "praise": 0,
-    "complaint_share": 0.1739,
-    "happy_complaints": 0,
-    "rating_drag": 0.224
+    "complaint_share": 0.1947,
+    "happy_complaints": 1,
+    "rating_drag": 0.227
    },
    {
     "key": "payments",
     "name": "Withdrawals and payments",
-    "mentions": 11,
-    "complaints": 9,
+    "mentions": 8,
+    "complaints": 6,
     "praise": 2,
-    "complaint_share": 0.0783,
+    "complaint_share": 0.0531,
     "happy_complaints": 0,
-    "rating_drag": 0.067
+    "rating_drag": 0.038
    },
    {
     "key": "support",
     "name": "Customer support",
-    "mentions": 13,
-    "complaints": 13,
+    "mentions": 10,
+    "complaints": 10,
     "praise": 0,
-    "complaint_share": 0.113,
-    "happy_complaints": 2,
-    "rating_drag": 0.102
+    "complaint_share": 0.0885,
+    "happy_complaints": 1,
+    "rating_drag": 0.084
    },
    {
     "key": "mf",
     "name": "Mutual funds and SIP",
-    "mentions": 2,
-    "complaints": 1,
+    "mentions": 3,
+    "complaints": 2,
     "praise": 1,
-    "complaint_share": 0.0087,
+    "complaint_share": 0.0177,
     "happy_complaints": 0,
     "rating_drag": null
    },
    {
     "key": "design",
     "name": "Features and design",
-    "mentions": 57,
-    "complaints": 30,
-    "praise": 27,
-    "complaint_share": 0.2609,
-    "happy_complaints": 10,
-    "rating_drag": -0.245
+    "mentions": 53,
+    "complaints": 24,
+    "praise": 29,
+    "complaint_share": 0.2124,
+    "happy_complaints": 7,
+    "rating_drag": -0.252
    },
    {
     "key": "launches",
@@ -404,54 +402,50 @@
    {
     "key": "other",
     "name": "General / other",
-    "mentions": 55,
-    "complaints": 13,
+    "mentions": 56,
+    "complaints": 14,
     "praise": 42,
-    "complaint_share": 0.113,
+    "complaint_share": 0.1239,
     "happy_complaints": 1,
-    "rating_drag": -0.45
+    "rating_drag": -0.438
    }
   ],
   "problem_shares": {
-   "charges": 0.1826,
-   "support": 0.113,
-   "slow": 0.0435,
-   "login": 0.0348,
+   "charges": 0.2035,
+   "support": 0.1593,
+   "slow": 0.0265,
+   "login": 0.0265,
    "tablet": 0.0,
-   "charts": 0.0348,
-   "prices": 0.0261,
+   "charts": 0.0442,
+   "prices": 0.0177,
    "drawings": 0.0,
-   "orders": 0.0696,
-   "missing": 0.0261,
-   "withdrawal": 0.0522,
-   "add_money": 0.0174,
-   "balance": 0.0435,
+   "orders": 0.0708,
+   "missing": 0.0442,
+   "withdrawal": 0.0354,
+   "add_money": 0.0088,
+   "balance": 0.0442,
    "portfolio": 0.0,
-   "holdings": 0.0261,
-   "chart_sl": 0.0087,
-   "layout": 0.0957,
-   "order_steps": 0.0261,
+   "holdings": 0.0177,
+   "chart_sl": 0.0088,
+   "layout": 0.0885,
+   "order_steps": 0.0442,
    "privacy": 0.0,
    "sibling": 0.0,
    "accounts": 0.0,
-   "removed": 0.0087,
-   "tools": 0.0348,
-   "data": 0.0174,
-   "us_stocks": 0.0174,
-   "funds": 0.0087,
-   "kyc": 0.0174,
-   "calls": 0.0174,
-   "referral": 0.0435,
-   "updates": 0.0348,
-   "install": 0.0
+   "removed": 0.0,
+   "tools": 0.0265,
+   "data": 0.0177,
+   "us_stocks": 0.0,
+   "funds": 0.0088,
+   "kyc": 0.0265,
+   "calls": 0.0177,
+   "referral": 0.0442,
+   "updates": 0.0354,
+   "install": 0.0088
   },
   "unlisted": {
-   "complaints": 4,
-   "quote": {
-    "text": "please add ut bot indicator for smooth option trading in ce pe also",
-    "stars": 2,
-    "day": "2026-12-07"
-   }
+   "complaints": 2,
+   "quote": null
   },
   "top_pains": [
    {
@@ -459,86 +453,86 @@
     "name": "Charges are too high",
     "weeks": [
      6,
-     9,
-     3,
-     3
+     8,
+     5,
+     4
     ],
-    "complaints": 21,
+    "complaints": 23,
     "signal": "strong",
     "trend": "steady",
-    "complaint_share": 0.1826,
-    "happy_complaints": 0,
-    "rating_drag": 0.237,
+    "complaint_share": 0.2035,
+    "happy_complaints": 1,
+    "rating_drag": 0.24,
     "version": null,
     "quote": {
      "text": "there was a scam when u open demate account they say lifetime free no amc after one year amc will be charged",
      "stars": 2,
      "day": "2026-12-23"
     },
-    "summary": "Users report unexpectedly high and undisclosed charges, including AMC and DP fees, leading to financial loss.",
-    "idea": "Clearly display all applicable charges upfront to avoid user confusion."
+    "summary": "Users face unexpected fees like bank account changes, demat maintenance, and pledge charges without any prior notice.",
+    "idea": "Show all upcoming account charges and maintenance fees clearly before users open an account."
    },
    {
     "key": "support",
     "name": "Customer support is hard to reach or does not help",
     "weeks": [
-     2,
-     3,
      4,
+     3,
+     7,
      4
     ],
-    "complaints": 13,
+    "complaints": 18,
     "signal": "fair",
     "trend": "steady",
-    "complaint_share": 0.113,
+    "complaint_share": 0.1593,
     "happy_complaints": 4,
-    "rating_drag": 0.062,
+    "rating_drag": 0.122,
     "version": null,
     "quote": {
      "text": "hard to connect support team and hard to understand about missing stocks",
      "stars": 2,
      "day": "2026-12-01"
     },
-    "summary": "Users find it difficult to reach support and feel their issues are ignored or unresolved.",
-    "idea": "Improve customer support accessibility and responsiveness to resolve user issues."
+    "summary": "Users face chat bots and unresponsive support teams when they reach out for help with trades or rewards.",
+    "idea": "Connect users directly to human customer care agents during market hours for urgent issues."
    },
    {
     "key": "layout",
     "name": "Layout is cluttered or confusing to use",
     "weeks": [
      2,
-     2,
-     7,
-     0
+     3,
+     4,
+     1
     ],
-    "complaints": 11,
+    "complaints": 10,
     "signal": "fair",
     "trend": "falling",
-    "complaint_share": 0.0957,
-    "happy_complaints": 1,
-    "rating_drag": 0.095,
+    "complaint_share": 0.0885,
+    "happy_complaints": 2,
+    "rating_drag": 0.072,
     "version": null,
     "quote": {
      "text": "very complicated ui after recent updates. very hard to find stock option chain. make app simple and user friendly.",
      "stars": 1,
      "day": "2026-12-02"
     },
-    "summary": "App interface changes make navigation confusing and hinder trading activities.",
-    "idea": "Stabilize the user interface and reduce the frequency of design changes."
+    "summary": "Users find recent updates have made the font, order screens, and option chain interfaces messy and confusing.",
+    "idea": "Bring back the previous interface design for option chains and order placement screens."
    },
    {
     "key": "orders",
     "name": "Orders execute late or wrongly",
     "weeks": [
      0,
-     4,
+     5,
      2,
-     2
+     1
     ],
     "complaints": 8,
     "signal": "early",
     "trend": "steady",
-    "complaint_share": 0.0696,
+    "complaint_share": 0.0708,
     "happy_complaints": 1,
     "rating_drag": 0.066,
     "version": null,
@@ -547,56 +541,32 @@
      "stars": 1,
      "day": "2026-12-24"
     },
-    "summary": "Orders execute late or incorrectly, causing financial losses for traders.",
-    "idea": "Ensure reliable and timely order execution to prevent trading losses."
+    "summary": "Users face glitches where limit prices only take one value, orders fail to execute, or trades do not square off.",
+    "idea": "Allow entering multiple limit prices correctly on the order placement screen without errors."
    },
    {
-    "key": "withdrawal",
-    "name": "Withdrawals or refunds take too long",
+    "key": "charts",
+    "name": "Charts do not load or freeze",
     "weeks": [
-     0,
-     4,
+     2,
+     1,
      2,
      0
     ],
-    "complaints": 6,
-    "signal": "early",
-    "trend": "steady",
-    "complaint_share": 0.0522,
-    "happy_complaints": 0,
-    "rating_drag": 0.06,
-    "version": null,
-    "quote": {
-     "text": "even if you place a withdrawal request on Friday morning, they will delay payout till next week over the weekend.",
-     "stars": 2,
-     "day": "2026-12-19"
-    },
-    "summary": "Withdrawals and refunds are delayed, with additional charges for immediate processing.",
-    "idea": "Expedite withdrawal processing and reduce associated fees."
-   },
-   {
-    "key": "slow",
-    "name": "App hangs or runs slowly",
-    "weeks": [
-     2,
-     1,
-     1,
-     1
-    ],
     "complaints": 5,
     "signal": "early",
-    "trend": "steady",
-    "complaint_share": 0.0435,
-    "happy_complaints": 1,
-    "rating_drag": 0.022,
+    "trend": "falling",
+    "complaint_share": 0.0442,
+    "happy_complaints": 3,
+    "rating_drag": -0.006,
     "version": null,
     "quote": {
-     "text": "sometimes it's hang , please correct it, otherwise overall good....",
-     "stars": 3,
-     "day": "2026-12-22"
+     "text": "getting stuck whether chart or prices it is happening from last 1 month. i have done everything uninstalling reinstalling.",
+     "stars": 2,
+     "day": "2026-12-11"
     },
-    "summary": "The app hangs, lags, or displays errors, impacting usability.",
-    "idea": "Optimize app performance to ensure smooth and consistent operation."
+    "summary": "Users notice scalper charts and ticker menus freeze, lag, or fail to load prices properly.",
+    "idea": "Fix internet connection loading issues on scalper spot charts to prevent freezing."
    },
    {
     "key": "balance",
@@ -610,17 +580,41 @@
     "complaints": 5,
     "signal": "early",
     "trend": "steady",
-    "complaint_share": 0.0435,
+    "complaint_share": 0.0442,
     "happy_complaints": 0,
-    "rating_drag": 0.049,
+    "rating_drag": 0.054,
     "version": null,
     "quote": {
      "text": "Dacoit application deducts undeclared money and then spld my number to agencies and I am getting spam investment calls everyday. Don't trust them at all",
      "stars": 1,
      "day": "2026-12-25"
     },
-    "summary": "Money is deducted without clear explanation, leading to negative account balances.",
-    "idea": "Provide transparent explanations for all balance deductions."
+    "summary": "Users see random negative balances and missing withdrawal funds without clear transaction history details.",
+    "idea": "Display clear breakdown reasons for every balance deduction directly in the transaction history."
+   },
+   {
+    "key": "order_steps",
+    "name": "Placing an order has become harder",
+    "weeks": [
+     0,
+     0,
+     4,
+     1
+    ],
+    "complaints": 5,
+    "signal": "early",
+    "trend": "steady",
+    "complaint_share": 0.0442,
+    "happy_complaints": 2,
+    "rating_drag": 0.016,
+    "version": null,
+    "quote": {
+     "text": "stick to one flow for adding riggers and sl, its frustating, changing flows every now and then",
+     "stars": 1,
+     "day": "2026-12-24"
+    },
+    "summary": "Users struggle with changes to stop loss settings, trigger flows, and target percentage calculations.",
+    "idea": "Keep stop loss and target setting steps consistent across app updates without manual calculations."
    },
    {
     "key": "referral",
@@ -634,7 +628,7 @@
     "complaints": 5,
     "signal": "early",
     "trend": "steady",
-    "complaint_share": 0.0435,
+    "complaint_share": 0.0442,
     "happy_complaints": 1,
     "rating_drag": 0.032,
     "version": null,
@@ -643,8 +637,32 @@
      "stars": 1,
      "day": "2026-12-09"
     },
-    "summary": "Users do not receive promised referral rewards, leading to frustration and distrust.",
-    "idea": "Ensure timely and accurate payment of referral rewards."
+    "summary": "Users do not receive referral rewards because invite links fail to track successfully when friends join.",
+    "idea": "Add a manual referral code entry option to track invite rewards reliably."
+   },
+   {
+    "key": "missing",
+    "name": "Trades or the exit button are missing on the screen",
+    "weeks": [
+     1,
+     2,
+     2,
+     0
+    ],
+    "complaints": 5,
+    "signal": "early",
+    "trend": "falling",
+    "complaint_share": 0.0442,
+    "happy_complaints": 1,
+    "rating_drag": 0.032,
+    "version": null,
+    "quote": {
+     "text": "why is my US stocks completely liquidated in all the companies.what is wrong with this app",
+     "stars": 1,
+     "day": "2026-12-07"
+    },
+    "summary": "Users find buy and sell buttons, holdings authorization, and US stocks completely missing after recent updates.",
+    "idea": "Restore buy and sell buttons and holdings authorization options on the trading screen."
    },
    {
     "key": "updates",
@@ -658,7 +676,7 @@
     "complaints": 4,
     "signal": "early",
     "trend": "steady",
-    "complaint_share": 0.0348,
+    "complaint_share": 0.0354,
     "happy_complaints": 1,
     "rating_drag": null,
     "version": null,
@@ -667,32 +685,8 @@
      "stars": 1,
      "day": "2026-12-08"
     },
-    "summary": "The app requires updates, disrupting user experience.",
-    "idea": "Reduce the frequency of mandatory app updates."
-   },
-   {
-    "key": "login",
-    "name": "App does not open or log in",
-    "weeks": [
-     1,
-     0,
-     0,
-     3
-    ],
-    "complaints": 4,
-    "signal": "early",
-    "trend": "steady",
-    "complaint_share": 0.0348,
-    "happy_complaints": 1,
-    "rating_drag": null,
-    "version": null,
-    "quote": {
-     "text": "I can't login to my account and it is asking for a new account verification. Worst experience I'm going through",
-     "stars": 1,
-     "day": "2026-12-22"
-    },
-    "summary": "Users are unable to log in to their accounts or face verification issues.",
-    "idea": "Resolve login issues and simplify account verification processes."
+    "summary": "Users are forced to install new app updates every few days before they can trade.",
+    "idea": "Allow users to skip app updates and trade on the current version."
    }
   ],
   "launches": [
@@ -706,16 +700,16 @@
   "spike": null,
   "ideas": [
    {
-    "title": "Ensure reliable and timely order execution to prevent trading losses",
+    "title": "Allow entering multiple limit prices correctly on the order placement screen without errors",
     "why": "8 reviews in the last 4 weeks say: “Orders execute late or wrongly.”"
    },
    {
-    "title": "Expedite withdrawal processing and reduce associated fees",
-    "why": "6 reviews in the last 4 weeks say: “Withdrawals or refunds take too long.”"
+    "title": "Fix internet connection loading issues on scalper spot charts to prevent freezing",
+    "why": "5 reviews in the last 4 weeks say: “Charts do not load or freeze.”"
    },
    {
-    "title": "Optimize app performance to ensure smooth and consistent operation",
-    "why": "5 reviews in the last 4 weeks say: “App hangs or runs slowly.”"
+    "title": "Display clear breakdown reasons for every balance deduction directly in the transaction history",
+    "why": "5 reviews in the last 4 weeks say: “Money is deducted or the balance is wrong without a clear reason.”"
    }
   ]
  },
@@ -732,7 +726,7 @@
     "shares": [
      0.022,
      0.025,
-     0.0174
+     0.0265
     ]
    },
    {
@@ -741,7 +735,7 @@
     "shares": [
      0.157,
      0.174,
-     0.1043
+     0.1504
     ]
    },
    {
@@ -750,7 +744,7 @@
     "shares": [
      0.082,
      0.091,
-     0.1304
+     0.1327
     ]
    },
    {
@@ -759,7 +753,7 @@
     "shares": [
      0.172,
      0.207,
-     0.1739
+     0.1947
     ]
    },
    {
@@ -768,7 +762,7 @@
     "shares": [
      0.082,
      0.05,
-     0.0783
+     0.0531
     ]
    },
    {
@@ -777,7 +771,7 @@
     "shares": [
      0.075,
      0.058,
-     0.113
+     0.0885
     ]
    },
    {
@@ -786,7 +780,7 @@
     "shares": [
      0.022,
      0.017,
-     0.0087
+     0.0177
     ]
    },
    {
@@ -795,7 +789,7 @@
     "shares": [
      0.261,
      0.264,
-     0.2609
+     0.2124
     ]
    },
    {
@@ -813,7 +807,7 @@
     "shares": [
      0.119,
      0.116,
-     0.113
+     0.1239
     ]
    }
   ]

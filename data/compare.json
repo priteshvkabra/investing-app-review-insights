@@ -6,7 +6,7 @@
    "name": "Groww",
    "short": "Groww",
    "accent": "#00D09C",
-   "ok": true,
+   "ok": false,
    "data_through": "2026-12-26",
    "generated_at": "2026-12-28T10:17:33Z",
    "summary": {
@@ -209,19 +209,19 @@
    "accent": "#3D5AFE",
    "ok": true,
    "data_through": "2026-12-26",
-   "generated_at": "2026-12-28T10:20:24Z",
+   "generated_at": "2027-01-01T14:44:09Z",
    "summary": {
-    "reviews": 441,
+    "reviews": 440,
     "avg_rating": 4.1,
     "stars": {
      "1": 61,
      "2": 12,
      "3": 30,
      "4": 58,
-     "5": 280
+     "5": 279
     },
-    "one_star_share": 0.138,
-    "happy_share": 0.766
+    "one_star_share": 0.1386,
+    "happy_share": 0.7659
    },
    "baseline": {
     "reviews": 1483,
@@ -234,12 +234,12 @@
      "5": 911
     },
     "one_star_share": 0.18,
-    "happy_share": 0.73
+    "happy_share": 0.7303
    },
    "weekly_trend": [
     {
      "week_ending": "2026-11-21",
-     "avg_rating": 3.76
+     "avg_rating": 3.77
     },
     {
      "week_ending": "2026-11-28",
@@ -262,40 +262,84 @@
      "avg_rating": 4.1
     }
    ],
-   "change": null,
+   "change": {
+    "before": 4.12,
+    "now": 4.1,
+    "delta": -0.02,
+    "real": false
+   },
    "unusual_days": [],
    "ai_ok": true,
    "shares": {
-    "kyc": 0.013,
-    "speed": 0.296,
-    "orders": 0.091,
-    "charges": 0.143,
-    "payments": 0.036,
-    "support": 0.065,
-    "mf": 0.007,
-    "design": 0.218,
-    "launches": 0.007,
-    "other": 0.124
+    "kyc": 0.0067,
+    "speed": 0.2676,
+    "orders": 0.0802,
+    "charges": 0.1539,
+    "payments": 0.0267,
+    "support": 0.0702,
+    "mf": 0.0167,
+    "design": 0.2473,
+    "launches": 0.0033,
+    "other": 0.1274
    },
    "drag": {
-    "kyc": 0.005,
-    "speed": 0.286,
-    "orders": 0.047,
-    "charges": 0.127,
-    "payments": 0.01,
-    "support": 0.051,
-    "mf": -0.011,
-    "design": -0.079,
+    "kyc": -0.006,
+    "speed": 0.237,
+    "orders": 0.053,
+    "charges": 0.148,
+    "payments": -0.0,
+    "support": 0.046,
+    "mf": -0.007,
+    "design": -0.039,
     "launches": null,
-    "other": -0.604
+    "other": -0.599
    },
-   "problems": {},
+   "problems": {
+    "charges": 0.1371,
+    "support": 0.0635,
+    "slow": 0.1305,
+    "login": 0.0369,
+    "tablet": 0.0835,
+    "charts": 0.0468,
+    "prices": 0.01,
+    "drawings": 0.0067,
+    "orders": 0.0401,
+    "missing": 0.01,
+    "withdrawal": 0.0201,
+    "add_money": 0.0067,
+    "balance": 0.0234,
+    "portfolio": 0.0167,
+    "holdings": 0.0134,
+    "chart_sl": 0.0234,
+    "layout": 0.0201,
+    "order_steps": 0.0,
+    "privacy": 0.0,
+    "sibling": 0.0,
+    "accounts": 0.0033,
+    "removed": 0.0201,
+    "tools": 0.0468,
+    "data": 0.0134,
+    "us_stocks": 0.0201,
+    "funds": 0.0067,
+    "kyc": 0.01,
+    "calls": 0.0134,
+    "referral": 0.0134,
+    "updates": 0.0033,
+    "install": 0.0067
+   },
    "pains": [
-    "speed",
-    "design",
-    "charges"
+    "charges",
+    "slow",
+    "tablet",
+    "support",
+    "tools",
+    "charts",
+    "orders",
+    "login",
+    "balance",
+    "chart_sl"
    ],
-   "other_share": 0.124,
+   "other_share": 0.1274,
    "topic_window": {
     "start": "2026-11-29",
     "end": "2026-12-26"
@@ -362,7 +406,29 @@
      ]
     }
    ],
-   "better": []
+   "better": [
+    {
+     "key": "charges",
+     "share": 0.1371,
+     "rival": "Dhan",
+     "rival_short": "Dhan",
+     "rival_share": 0.0257
+    },
+    {
+     "key": "slow",
+     "share": 0.1305,
+     "rival": "Upstox",
+     "rival_short": "Upstox",
+     "rival_share": 0.0265
+    },
+    {
+     "key": "tablet",
+     "share": 0.0835,
+     "rival": "Dhan",
+     "rival_short": "Dhan",
+     "rival_share": 0.0
+    }
+   ]
   },
   {
    "key": "zerodha",
@@ -371,32 +437,32 @@
    "accent": "#387ED1",
    "ok": true,
    "data_through": "2026-12-26",
-   "generated_at": "2026-12-28T10:23:03Z",
+   "generated_at": "2027-01-01T14:47:18Z",
    "summary": {
-    "reviews": 125,
-    "avg_rating": 3.3,
+    "reviews": 124,
+    "avg_rating": 3.31,
     "stars": {
-     "1": 34,
+     "1": 33,
      "2": 11,
      "3": 18,
      "4": 8,
      "5": 54
     },
-    "one_star_share": 0.272,
-    "happy_share": 0.496
+    "one_star_share": 0.2661,
+    "happy_share": 0.5
    },
    "baseline": {
-    "reviews": 353,
+    "reviews": 351,
     "avg_rating": 3.61,
     "stars": {
      "1": 82,
      "2": 18,
-     "3": 33,
+     "3": 32,
      "4": 42,
-     "5": 178
+     "5": 177
     },
-    "one_star_share": 0.232,
-    "happy_share": 0.623
+    "one_star_share": 0.2336,
+    "happy_share": 0.6239
    },
    "weekly_trend": [
     {
@@ -409,11 +475,11 @@
     },
     {
      "week_ending": "2026-12-05",
-     "avg_rating": 3.97
+     "avg_rating": 3.95
     },
     {
      "week_ending": "2026-12-12",
-     "avg_rating": 3.39
+     "avg_rating": 3.4
     },
     {
      "week_ending": "2026-12-19",
@@ -421,55 +487,99 @@
     },
     {
      "week_ending": "2026-12-26",
-     "avg_rating": 3.3
+     "avg_rating": 3.31
     }
    ],
-   "change": null,
+   "change": {
+    "before": 3.22,
+    "now": 3.31,
+    "delta": 0.09,
+    "real": false
+   },
    "unusual_days": [],
    "ai_ok": true,
    "shares": {
-    "kyc": 0.004,
-    "speed": 0.156,
-    "orders": 0.054,
-    "charges": 0.036,
-    "payments": 0.013,
-    "support": 0.009,
-    "mf": 0.022,
-    "design": 0.661,
-    "launches": 0.004,
-    "other": 0.04
+    "kyc": 0.0047,
+    "speed": 0.2417,
+    "orders": 0.0332,
+    "charges": 0.0521,
+    "payments": 0.0047,
+    "support": 0.0284,
+    "mf": 0.019,
+    "design": 0.5782,
+    "launches": 0.0047,
+    "other": 0.0332
    },
    "drag": {
     "kyc": null,
-    "speed": 0.155,
-    "orders": 0.048,
-    "charges": 0.001,
+    "speed": 0.18,
+    "orders": 0.02,
+    "charges": 0.022,
     "payments": null,
-    "support": -0.136,
+    "support": -0.13,
     "mf": 0.006,
-    "design": 0.145,
+    "design": 0.138,
     "launches": null,
-    "other": -0.144
+    "other": -0.149
    },
-   "problems": {},
+   "problems": {
+    "charges": 0.0427,
+    "support": 0.0284,
+    "slow": 0.0664,
+    "login": 0.0142,
+    "tablet": 0.0047,
+    "charts": 0.09,
+    "prices": 0.0284,
+    "drawings": 0.0379,
+    "orders": 0.0237,
+    "missing": 0.0047,
+    "withdrawal": 0.0095,
+    "add_money": 0.0,
+    "balance": 0.0047,
+    "portfolio": 0.0142,
+    "holdings": 0.0142,
+    "chart_sl": 0.0284,
+    "layout": 0.2227,
+    "order_steps": 0.0047,
+    "privacy": 0.0427,
+    "sibling": 0.0,
+    "accounts": 0.0142,
+    "removed": 0.0284,
+    "tools": 0.0284,
+    "data": 0.0332,
+    "us_stocks": 0.0142,
+    "funds": 0.0095,
+    "kyc": 0.0047,
+    "calls": 0.0142,
+    "referral": 0.0,
+    "updates": 0.0,
+    "install": 0.0142
+   },
    "pains": [
-    "design",
-    "speed",
-    "orders"
+    "layout",
+    "charts",
+    "slow",
+    "charges",
+    "privacy",
+    "drawings",
+    "data",
+    "tools",
+    "support",
+    "prices"
    ],
-   "other_share": 0.04,
+   "other_share": 0.0332,
    "topic_window": {
     "start": "2026-11-29",
     "end": "2026-12-26"
    },
    "campaign": {
     "flag": false,
-    "duplicate_share": 0.022
+    "duplicate_share": 0.0227
    },
    "replies": {
-    "reviews": 116,
-    "rate": 0.793,
-    "median_hours": 21.9
+    "reviews": 115,
+    "rate": 0.8609,
+    "median_hours": 25.0
    },
    "rivals": [
     {
@@ -519,7 +629,15 @@
      ]
     }
    ],
-   "better": []
+   "better": [
+    {
+     "key": "layout",
+     "share": 0.2227,
+     "rival": "Angel One",
+     "rival_short": "Angel",
+     "rival_share": 0.0201
+    }
+   ]
   },
   {
    "key": "upstox",
@@ -528,7 +646,7 @@
    "accent": "#5A298B",
    "ok": true,
    "data_through": "2026-12-26",
-   "generated_at": "2026-12-31T11:40:37Z",
+   "generated_at": "2027-01-01T14:49:57Z",
    "summary": {
     "reviews": 66,
     "avg_rating": 3.88,
@@ -590,75 +708,75 @@
    "unusual_days": [],
    "ai_ok": true,
    "shares": {
-    "kyc": 0.0174,
-    "speed": 0.1043,
-    "orders": 0.1304,
-    "charges": 0.1739,
-    "payments": 0.0783,
-    "support": 0.113,
-    "mf": 0.0087,
-    "design": 0.2609,
+    "kyc": 0.0265,
+    "speed": 0.1504,
+    "orders": 0.1327,
+    "charges": 0.1947,
+    "payments": 0.0531,
+    "support": 0.0885,
+    "mf": 0.0177,
+    "design": 0.2124,
     "launches": 0.0,
-    "other": 0.113
+    "other": 0.1239
    },
    "drag": {
     "kyc": null,
-    "speed": 0.067,
-    "orders": 0.08,
-    "charges": 0.224,
-    "payments": 0.067,
-    "support": 0.102,
+    "speed": 0.081,
+    "orders": 0.092,
+    "charges": 0.227,
+    "payments": 0.038,
+    "support": 0.084,
     "mf": null,
-    "design": -0.245,
+    "design": -0.252,
     "launches": null,
-    "other": -0.45
+    "other": -0.438
    },
    "problems": {
-    "charges": 0.1826,
-    "support": 0.113,
-    "slow": 0.0435,
-    "login": 0.0348,
+    "charges": 0.2035,
+    "support": 0.1593,
+    "slow": 0.0265,
+    "login": 0.0265,
     "tablet": 0.0,
-    "charts": 0.0348,
-    "prices": 0.0261,
+    "charts": 0.0442,
+    "prices": 0.0177,
     "drawings": 0.0,
-    "orders": 0.0696,
-    "missing": 0.0261,
-    "withdrawal": 0.0522,
-    "add_money": 0.0174,
-    "balance": 0.0435,
+    "orders": 0.0708,
+    "missing": 0.0442,
+    "withdrawal": 0.0354,
+    "add_money": 0.0088,
+    "balance": 0.0442,
     "portfolio": 0.0,
-    "holdings": 0.0261,
-    "chart_sl": 0.0087,
-    "layout": 0.0957,
-    "order_steps": 0.0261,
+    "holdings": 0.0177,
+    "chart_sl": 0.0088,
+    "layout": 0.0885,
+    "order_steps": 0.0442,
     "privacy": 0.0,
     "sibling": 0.0,
     "accounts": 0.0,
-    "removed": 0.0087,
-    "tools": 0.0348,
-    "data": 0.0174,
-    "us_stocks": 0.0174,
-    "funds": 0.0087,
-    "kyc": 0.0174,
-    "calls": 0.0174,
-    "referral": 0.0435,
-    "updates": 0.0348,
-    "install": 0.0
+    "removed": 0.0,
+    "tools": 0.0265,
+    "data": 0.0177,
+    "us_stocks": 0.0,
+    "funds": 0.0088,
+    "kyc": 0.0265,
+    "calls": 0.0177,
+    "referral": 0.0442,
+    "updates": 0.0354,
+    "install": 0.0088
    },
    "pains": [
     "charges",
     "support",
     "layout",
     "orders",
-    "withdrawal",
-    "slow",
+    "charts",
     "balance",
+    "order_steps",
     "referral",
-    "updates",
-    "login"
+    "missing",
+    "updates"
    ],
-   "other_share": 0.113,
+   "other_share": 0.1239,
    "topic_window": {
     "start": "2026-11-29",
     "end": "2026-12-26"
@@ -720,7 +838,29 @@
      ]
     }
    ],
-   "better": []
+   "better": [
+    {
+     "key": "charges",
+     "share": 0.2035,
+     "rival": "Dhan",
+     "rival_short": "Dhan",
+     "rival_share": 0.0257
+    },
+    {
+     "key": "support",
+     "share": 0.1593,
+     "rival": "Zerodha Kite",
+     "rival_short": "Kite",
+     "rival_share": 0.0284
+    },
+    {
+     "key": "layout",
+     "share": 0.0885,
+     "rival": "Angel One",
+     "rival_short": "Angel",
+     "rival_share": 0.0201
+    }
+   ]
   },
   {
    "key": "dhan",
@@ -729,32 +869,32 @@
    "accent": "#5B4CF0",
    "ok": true,
    "data_through": "2026-12-26",
-   "generated_at": "2026-12-28T10:25:06Z",
+   "generated_at": "2027-01-01T14:51:55Z",
    "summary": {
-    "reviews": 2842,
+    "reviews": 2826,
     "avg_rating": 4.93,
     "stars": {
-     "1": 31,
+     "1": 30,
      "2": 7,
      "3": 14,
      "4": 24,
-     "5": 2766
+     "5": 2751
     },
-    "one_star_share": 0.011,
+    "one_star_share": 0.0106,
     "happy_share": 0.982
    },
    "baseline": {
-    "reviews": 3293,
+    "reviews": 3281,
     "avg_rating": 4.82,
     "stars": {
      "1": 102,
      "2": 27,
-     "3": 27,
+     "3": 26,
      "4": 62,
-     "5": 3075
+     "5": 3064
     },
-    "one_star_share": 0.031,
-    "happy_share": 0.953
+    "one_star_share": 0.0311,
+    "happy_share": 0.9528
    },
    "weekly_trend": [
     {
@@ -782,65 +922,109 @@
      "avg_rating": 4.93
     }
    ],
-   "change": null,
+   "change": {
+    "before": 4.93,
+    "now": 4.93,
+    "delta": 0.0,
+    "real": false
+   },
    "unusual_days": [
     {
      "day": "2026-12-25",
      "reasons": [
-      "586 reviews vs usual 123"
+      "582 reviews vs usual 123"
      ]
     },
     {
      "day": "2026-12-26",
      "reasons": [
-      "481 reviews vs usual 104"
+      "477 reviews vs usual 104"
      ]
     }
    ],
    "ai_ok": true,
    "shares": {
-    "kyc": 0.036,
-    "speed": 0.036,
-    "orders": 0.143,
-    "charges": 0.036,
-    "payments": 0.036,
-    "support": 0.107,
-    "mf": 0.0,
-    "design": 0.429,
-    "launches": 0.0,
-    "other": 0.179
+    "kyc": 0.0343,
+    "speed": 0.1715,
+    "orders": 0.1201,
+    "charges": 0.0257,
+    "payments": 0.1385,
+    "support": 0.0515,
+    "mf": 0.0086,
+    "design": 0.2843,
+    "launches": 0.0257,
+    "other": 0.1398
    },
    "drag": {
-    "kyc": null,
-    "speed": null,
-    "orders": 0.018,
-    "charges": 0.008,
-    "payments": null,
-    "support": null,
-    "mf": -0.0,
-    "design": -0.308,
-    "launches": -0.002,
-    "other": 0.009
+    "kyc": 0.003,
+    "speed": 0.014,
+    "orders": 0.008,
+    "charges": 0.004,
+    "payments": 0.01,
+    "support": 0.005,
+    "mf": -0.003,
+    "design": -0.172,
+    "launches": 0.001,
+    "other": -0.001
    },
-   "problems": {},
+   "problems": {
+    "charges": 0.0257,
+    "support": 0.0772,
+    "slow": 0.06,
+    "login": 0.0257,
+    "tablet": 0.0,
+    "charts": 0.06,
+    "prices": 0.0343,
+    "drawings": 0.0172,
+    "orders": 0.06,
+    "missing": 0.0086,
+    "withdrawal": 0.1214,
+    "add_money": 0.0,
+    "balance": 0.0172,
+    "portfolio": 0.0257,
+    "holdings": 0.0528,
+    "chart_sl": 0.0,
+    "layout": 0.0858,
+    "order_steps": 0.0172,
+    "privacy": 0.0086,
+    "sibling": 0.0,
+    "accounts": 0.0,
+    "removed": 0.0086,
+    "tools": 0.0343,
+    "data": 0.0343,
+    "us_stocks": 0.0172,
+    "funds": 0.0086,
+    "kyc": 0.0343,
+    "calls": 0.0,
+    "referral": 0.0086,
+    "updates": 0.0,
+    "install": 0.0086
+   },
    "pains": [
-    "design",
+    "withdrawal",
+    "layout",
+    "support",
+    "slow",
+    "charts",
     "orders",
-    "support"
+    "kyc",
+    "tools",
+    "prices",
+    "portfolio"
    ],
-   "other_share": 0.179,
+   "other_share": 0.1398,
    "topic_window": {
     "start": "2026-11-29",
     "end": "2026-12-26"
    },
    "campaign": {
     "flag": true,
-    "duplicate_share": 0.075
+    "duplicate_share": 0.0755
    },
    "replies": {
     "reviews": 124,
-    "rate": 0.839,
-    "median_hours": 42.3
+    "rate": 0.871,
+    "median_hours": 49.1
    },
    "rivals": [
     {
@@ -906,7 +1090,22 @@
      ]
     }
    ],
-   "better": []
+   "better": [
+    {
+     "key": "withdrawal",
+     "share": 0.1214,
+     "rival": "Zerodha Kite",
+     "rival_short": "Kite",
+     "rival_share": 0.0095
+    },
+    {
+     "key": "layout",
+     "share": 0.0858,
+     "rival": "Angel One",
+     "rival_short": "Angel",
+     "rival_share": 0.0201
+    }
+   ]
   }
  ]
 }
