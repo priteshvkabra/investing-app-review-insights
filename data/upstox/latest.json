@@ -1,0 +1,868 @@
+{
+ "app": "upstox",
+ "app_name": "Upstox",
+ "trigger": "manual",
+ "generated_at": "2026-09-29T04:00:00Z",
+ "fetched": 1266,
+ "new_or_edited": 0,
+ "window": {
+  "start": "2026-09-20",
+  "end": "2026-09-26"
+ },
+ "data_through": "2026-09-26",
+ "topic_window": {
+  "start": "2026-08-30",
+  "end": "2026-09-26"
+ },
+ "summary": {
+  "reviews": 152,
+  "avg_rating": 3.47,
+  "stars": {
+   "1": 41,
+   "2": 8,
+   "3": 15,
+   "4": 14,
+   "5": 74
+  },
+  "one_star_share": 0.2697,
+  "happy_share": 0.5789
+ },
+ "baseline": {
+  "reviews": 620,
+  "avg_rating": 3.81,
+  "stars": {
+   "1": 148,
+   "2": 22,
+   "3": 24,
+   "4": 33,
+   "5": 393
+  },
+  "one_star_share": 0.2387,
+  "happy_share": 0.6871
+ },
+ "days": [
+  {
+   "day": "2026-09-20",
+   "reviews": 8,
+   "avg_rating": 2.75,
+   "stars": {
+    "1": 3,
+    "2": 0,
+    "3": 3,
+    "4": 0,
+    "5": 2
+   },
+   "one_star_share": 0.375,
+   "happy_share": 0.25
+  },
+  {
+   "day": "2026-09-21",
+   "reviews": 39,
+   "avg_rating": 3.54,
+   "stars": {
+    "1": 9,
+    "2": 2,
+    "3": 5,
+    "4": 5,
+    "5": 18
+   },
+   "one_star_share": 0.2308,
+   "happy_share": 0.5897
+  },
+  {
+   "day": "2026-09-22",
+   "reviews": 20,
+   "avg_rating": 3.15,
+   "stars": {
+    "1": 7,
+    "2": 1,
+    "3": 2,
+    "4": 2,
+    "5": 8
+   },
+   "one_star_share": 0.35,
+   "happy_share": 0.5
+  },
+  {
+   "day": "2026-09-23",
+   "reviews": 24,
+   "avg_rating": 3.75,
+   "stars": {
+    "1": 5,
+    "2": 2,
+    "3": 1,
+    "4": 2,
+    "5": 14
+   },
+   "one_star_share": 0.2083,
+   "happy_share": 0.6667
+  },
+  {
+   "day": "2026-09-24",
+   "reviews": 23,
+   "avg_rating": 3.39,
+   "stars": {
+    "1": 8,
+    "2": 1,
+    "3": 1,
+    "4": 0,
+    "5": 13
+   },
+   "one_star_share": 0.3478,
+   "happy_share": 0.5652
+  },
+  {
+   "day": "2026-09-25",
+   "reviews": 27,
+   "avg_rating": 3.89,
+   "stars": {
+    "1": 5,
+    "2": 2,
+    "3": 0,
+    "4": 4,
+    "5": 16
+   },
+   "one_star_share": 0.1852,
+   "happy_share": 0.7407
+  },
+  {
+   "day": "2026-09-26",
+   "reviews": 11,
+   "avg_rating": 2.91,
+   "stars": {
+    "1": 4,
+    "2": 0,
+    "3": 3,
+    "4": 1,
+    "5": 3
+   },
+   "one_star_share": 0.3636,
+   "happy_share": 0.3636
+  }
+ ],
+ "unusual_days": [
+  {
+   "day": "2026-09-22",
+   "reviews": 20,
+   "avg_rating": 3.15,
+   "stars": {
+    "1": 7,
+    "2": 1,
+    "3": 2,
+    "4": 2,
+    "5": 8
+   },
+   "one_star_share": 0.35,
+   "happy_share": 0.5,
+   "usual_reviews": 26,
+   "reasons": [
+    "average rating 3.15 vs usual 3.84"
+   ]
+  }
+ ],
+ "weekly_trend": [
+  {
+   "week_ending": "2026-08-08",
+   "reviews": 118,
+   "avg_rating": 3.4,
+   "stars": {
+    "1": 37,
+    "2": 8,
+    "3": 4,
+    "4": 9,
+    "5": 60
+   },
+   "one_star_share": 0.3136,
+   "happy_share": 0.5847
+  },
+  {
+   "week_ending": "2026-08-15",
+   "reviews": 133,
+   "avg_rating": 3.66,
+   "stars": {
+    "1": 38,
+    "2": 2,
+    "3": 3,
+    "4": 14,
+    "5": 76
+   },
+   "one_star_share": 0.2857,
+   "happy_share": 0.6767
+  },
+  {
+   "week_ending": "2026-08-22",
+   "reviews": 174,
+   "avg_rating": 3.91,
+   "stars": {
+    "1": 35,
+    "2": 5,
+    "3": 8,
+    "4": 19,
+    "5": 107
+   },
+   "one_star_share": 0.2011,
+   "happy_share": 0.7241
+  },
+  {
+   "week_ending": "2026-08-29",
+   "reviews": 179,
+   "avg_rating": 3.69,
+   "stars": {
+    "1": 46,
+    "2": 9,
+    "3": 7,
+    "4": 9,
+    "5": 108
+   },
+   "one_star_share": 0.257,
+   "happy_share": 0.6536
+  },
+  {
+   "week_ending": "2026-09-05",
+   "reviews": 148,
+   "avg_rating": 3.9,
+   "stars": {
+    "1": 33,
+    "2": 5,
+    "3": 4,
+    "4": 8,
+    "5": 98
+   },
+   "one_star_share": 0.223,
+   "happy_share": 0.7162
+  },
+  {
+   "week_ending": "2026-09-12",
+   "reviews": 140,
+   "avg_rating": 3.88,
+   "stars": {
+    "1": 34,
+    "2": 5,
+    "3": 2,
+    "4": 2,
+    "5": 97
+   },
+   "one_star_share": 0.2429,
+   "happy_share": 0.7071
+  },
+  {
+   "week_ending": "2026-09-19",
+   "reviews": 153,
+   "avg_rating": 3.79,
+   "stars": {
+    "1": 35,
+    "2": 3,
+    "3": 11,
+    "4": 14,
+    "5": 90
+   },
+   "one_star_share": 0.2288,
+   "happy_share": 0.6797
+  },
+  {
+   "week_ending": "2026-09-26",
+   "reviews": 152,
+   "avg_rating": 3.47,
+   "stars": {
+    "1": 41,
+    "2": 8,
+    "3": 15,
+    "4": 14,
+    "5": 74
+   },
+   "one_star_share": 0.2697,
+   "happy_share": 0.5789
+  }
+ ],
+ "change": {
+  "before": 3.79,
+  "now": 3.47,
+  "delta": -0.32,
+  "real": false
+ },
+ "signals": {
+  "campaign": {
+   "flag": false,
+   "duplicate_share": 0.0
+  },
+  "replies": {
+   "reviews": 144,
+   "rate": 0.9792,
+   "median_hours": 0.3
+  },
+  "rivals": [
+   {
+    "rival": "groww",
+    "name": "Groww",
+    "reviews": 6,
+    "switching": 2,
+    "quotes": [
+     {
+      "text": "It is the worst application for investment, they charge very high. It is good to switch to groww aap.",
+      "stars": 1,
+      "day": "2026-08-31"
+     }
+    ]
+   },
+   {
+    "rival": "zerodha",
+    "name": "Zerodha Kite",
+    "reviews": 6,
+    "switching": 2,
+    "quotes": [
+     {
+      "text": "The NON CAS auto square off time is 3.20 compared to zerodha which is 3.25. if you are an intraday trader you will not have an edge to zerodha users. I personally have lost money because of short cutoff time.",
+      "stars": 1,
+      "day": "2026-09-02"
+     }
+    ]
+   },
+   {
+    "rival": "dhan",
+    "name": "Dhan",
+    "reviews": 4,
+    "switching": 1,
+    "quotes": []
+   },
+   {
+    "rival": "angelone",
+    "name": "Angel One",
+    "reviews": 3,
+    "switching": 0,
+    "quotes": [
+     {
+      "text": "worst app for trading and referral and earn use angelone for trading and referral and best customer service angel one ,worst service upstox",
+      "stars": 1,
+      "day": "2026-09-14"
+     },
+     {
+      "text": "bhailog koi download mat karna ye yearly charges katne lga hai 354 rupees bina baat ke.Isse aacha angelone install karo wo yearly charges nahi katata hai.",
+      "stars": 1,
+      "day": "2026-09-09"
+     }
+    ]
+   }
+  ]
+ },
+ "ai": {
+  "status": "ok",
+  "models": [
+   "gemini/gemini-2.5-flash"
+  ],
+  "coverage": {
+   "labelled": 334,
+   "eligible": 334
+  },
+  "sample": {
+   "unhappy": 174,
+   "happy": 174,
+   "too_short": 22,
+   "happy_read": 160
+  },
+  "other_share": 0.0739,
+  "categories": [
+   {
+    "key": "kyc",
+    "name": "Account opening and KYC",
+    "mentions": 11,
+    "complaints": 11,
+    "praise": 0,
+    "complaint_share": 0.0537,
+    "happy_complaints": 0,
+    "rating_drag": 0.061
+   },
+   {
+    "key": "speed",
+    "name": "Speed and crashes",
+    "mentions": 40,
+    "complaints": 35,
+    "praise": 5,
+    "complaint_share": 0.1721,
+    "happy_complaints": 7,
+    "rating_drag": 0.111
+   },
+   {
+    "key": "orders",
+    "name": "Orders and execution",
+    "mentions": 10,
+    "complaints": 9,
+    "praise": 1,
+    "complaint_share": 0.0439,
+    "happy_complaints": 2,
+    "rating_drag": 0.028
+   },
+   {
+    "key": "charges",
+    "name": "Charges and fees",
+    "mentions": 54,
+    "complaints": 49,
+    "praise": 5,
+    "complaint_share": 0.2411,
+    "happy_complaints": 8,
+    "rating_drag": 0.187
+   },
+   {
+    "key": "payments",
+    "name": "Withdrawals and payments",
+    "mentions": 15,
+    "complaints": 15,
+    "praise": 0,
+    "complaint_share": 0.0732,
+    "happy_complaints": 1,
+    "rating_drag": 0.072
+   },
+   {
+    "key": "support",
+    "name": "Customer support",
+    "mentions": 15,
+    "complaints": 12,
+    "praise": 3,
+    "complaint_share": 0.0585,
+    "happy_complaints": 1,
+    "rating_drag": 0.039
+   },
+   {
+    "key": "mf",
+    "name": "Mutual funds and SIP",
+    "mentions": 5,
+    "complaints": 4,
+    "praise": 1,
+    "complaint_share": 0.0195,
+    "happy_complaints": 1,
+    "rating_drag": 0.002
+   },
+   {
+    "key": "design",
+    "name": "Features and design",
+    "mentions": 93,
+    "complaints": 53,
+    "praise": 40,
+    "complaint_share": 0.2592,
+    "happy_complaints": 13,
+    "rating_drag": -0.151
+   },
+   {
+    "key": "launches",
+    "name": "AI and new launches",
+    "mentions": 1,
+    "complaints": 1,
+    "praise": 0,
+    "complaint_share": 0.0049,
+    "happy_complaints": 0,
+    "rating_drag": null
+   },
+   {
+    "key": "other",
+    "name": "General / other",
+    "mentions": 90,
+    "complaints": 15,
+    "praise": 75,
+    "complaint_share": 0.0739,
+    "happy_complaints": 3,
+    "rating_drag": -0.484
+   }
+  ],
+  "problem_shares": {
+   "charges": 0.2258,
+   "support": 0.0829,
+   "slow": 0.069,
+   "login": 0.0244,
+   "tablet": 0.0049,
+   "charts": 0.0488,
+   "prices": 0.0146,
+   "drawings": 0.0146,
+   "orders": 0.0341,
+   "missing": 0.0098,
+   "withdrawal": 0.0634,
+   "add_money": 0.0098,
+   "balance": 0.0537,
+   "portfolio": 0.0098,
+   "holdings": 0.0098,
+   "chart_sl": 0.0146,
+   "layout": 0.1415,
+   "order_steps": 0.0049,
+   "privacy": 0.0,
+   "sibling": 0.0,
+   "accounts": 0.0,
+   "removed": 0.0049,
+   "tools": 0.0244,
+   "data": 0.0251,
+   "us_stocks": 0.0146,
+   "funds": 0.0195,
+   "kyc": 0.0585,
+   "calls": 0.0,
+   "referral": 0.0153,
+   "updates": 0.0049,
+   "install": 0.0153
+  },
+  "unlisted": {
+   "complaints": 10,
+   "quote": {
+    "text": "Can see without making account and have to analyse the good app forcing to make account to see research recommendation of the stocks",
+    "stars": 2,
+    "day": "2026-09-23"
+   }
+  },
+  "top_pains": [
+   {
+    "key": "charges",
+    "name": "Charges are too high",
+    "weeks": [
+     10,
+     11,
+     13,
+     12
+    ],
+    "complaints": 46,
+    "signal": "strong",
+    "trend": "steady",
+    "complaint_share": 0.2258,
+    "happy_complaints": 7,
+    "rating_drag": 0.199,
+    "version": null,
+    "quote": {
+     "text": "this app worst don't download the app you lose your money high charges totally this worst",
+     "stars": 1,
+     "day": "2026-09-23"
+    },
+    "summary": "Users see high transaction fees, hidden charges, and unexpected account maintenance costs on their portfolio pages.",
+    "idea": "Show all brokerage fees and yearly maintenance costs clearly on the order confirmation screen."
+   },
+   {
+    "key": "layout",
+    "name": "Layout is cluttered or confusing to use",
+    "weeks": [
+     3,
+     4,
+     8,
+     14
+    ],
+    "complaints": 29,
+    "signal": "strong",
+    "trend": "growing",
+    "complaint_share": 0.1415,
+    "happy_complaints": 3,
+    "rating_drag": 0.1,
+    "version": {
+     "version": "3.34",
+     "share": 0.1818,
+     "other_share": 0.0441,
+     "first_seen": "2026-09-09"
+    },
+    "quote": {
+     "text": "Keep UI simple don't complicate it. recently the UI has become more and more complex. keep it minimal and pleasing on the eyes",
+     "stars": 3,
+     "day": "2026-09-21"
+    },
+    "summary": "Users find the app layout confusing when watchlist items reset automatically and the portfolio interface changes suddenly.",
+    "idea": "Bring back the previous portfolio screen design and keep watchlist items locked on the chosen exchange."
+   },
+   {
+    "key": "support",
+    "name": "Customer support is hard to reach or does not help",
+    "weeks": [
+     5,
+     2,
+     4,
+     6
+    ],
+    "complaints": 17,
+    "signal": "fair",
+    "trend": "growing",
+    "complaint_share": 0.0829,
+    "happy_complaints": 1,
+    "rating_drag": 0.083,
+    "version": null,
+    "quote": {
+     "text": "i suggests you don't use this app. in this app there are too many charges. and customer care not that much supportive .use another trading app.",
+     "stars": 1,
+     "day": "2026-09-02"
+    },
+    "summary": "Users cannot reach customer service agents through the app to fix document rejection, name mismatch, and withdrawal errors.",
+    "idea": "Add a direct chat button on the profile page to connect users with support agents quickly."
+   },
+   {
+    "key": "slow",
+    "name": "App hangs or runs slowly",
+    "weeks": [
+     4,
+     3,
+     5,
+     2
+    ],
+    "complaints": 14,
+    "signal": "fair",
+    "trend": "steady",
+    "complaint_share": 0.069,
+    "happy_complaints": 2,
+    "rating_drag": 0.062,
+    "version": null,
+    "quote": {
+     "text": "app performance is very poor 🥵many times stuck",
+     "stars": 1,
+     "day": "2026-09-21"
+    },
+    "summary": "Users face sudden app freezing, network timeout errors, and blank home pages during live trading hours.",
+    "idea": "Fix the background connection error on the home screen to stop the app from freezing."
+   },
+   {
+    "key": "withdrawal",
+    "name": "Withdrawals or refunds take too long",
+    "weeks": [
+     1,
+     1,
+     6,
+     5
+    ],
+    "complaints": 13,
+    "signal": "fair",
+    "trend": "steady",
+    "complaint_share": 0.0634,
+    "happy_complaints": 0,
+    "rating_drag": 0.065,
+    "version": null,
+    "quote": {
+     "text": "I have worst experience in recent time and they not give profit amount tread on same day and withdrawal amount taken too much time credit n my account",
+     "stars": 1,
+     "day": "2026-09-18"
+    },
+    "summary": "Users face long delays and missing instant withdrawal options on the funds payout screen.",
+    "idea": "Restore the instant withdrawal button on the fund transfer page so users get money same day."
+   },
+   {
+    "key": "kyc",
+    "name": "Account opening or verification does not go through",
+    "weeks": [
+     3,
+     1,
+     3,
+     5
+    ],
+    "complaints": 12,
+    "signal": "fair",
+    "trend": "growing",
+    "complaint_share": 0.0585,
+    "happy_complaints": 0,
+    "rating_drag": 0.067,
+    "version": null,
+    "quote": {
+     "text": "bad interface. I'm a new user. trying to sign up using my phone number. but it didn't work",
+     "stars": 1,
+     "day": "2026-09-20"
+    },
+    "summary": "Users get stuck on the sign up page with phone numbers and cannot submit account closure requests.",
+    "idea": "Add a direct account closure button inside the profile settings menu for easy exit."
+   },
+   {
+    "key": "balance",
+    "name": "Money is deducted or the balance is wrong without a clear reason",
+    "weeks": [
+     2,
+     4,
+     2,
+     3
+    ],
+    "complaints": 11,
+    "signal": "fair",
+    "trend": "steady",
+    "complaint_share": 0.0537,
+    "happy_complaints": 1,
+    "rating_drag": 0.058,
+    "version": null,
+    "quote": {
+     "text": "waste app ever if we add funds then funds are gone don't download this even once",
+     "stars": 1,
+     "day": "2026-09-08"
+    },
+    "summary": "Users see unexpected negative balances and missing funds on their wallet page without any prior warning.",
+    "idea": "Display a detailed transaction breakdown on the funds page explaining every negative balance."
+   },
+   {
+    "key": "charts",
+    "name": "Charts do not load or freeze",
+    "weeks": [
+     2,
+     2,
+     1,
+     5
+    ],
+    "complaints": 10,
+    "signal": "fair",
+    "trend": "growing",
+    "complaint_share": 0.0488,
+    "happy_complaints": 1,
+    "rating_drag": 0.046,
+    "version": null,
+    "quote": {
+     "text": "very good opetion but some time slowly movement chat when I checked Anther app is defarent was showing chat and movement Please clear the issue",
+     "stars": 5,
+     "day": "2026-09-21"
+    },
+    "summary": "Users find stock charts staying completely blank or freezing when switching between different tabs.",
+    "idea": "Fix the chart rendering bug so real-time strike charts load instantly without manual refreshing."
+   },
+   {
+    "key": "orders",
+    "name": "Orders execute late or wrongly",
+    "weeks": [
+     3,
+     2,
+     1,
+     1
+    ],
+    "complaints": 7,
+    "signal": "early",
+    "trend": "steady",
+    "complaint_share": 0.0341,
+    "happy_complaints": 0,
+    "rating_drag": 0.035,
+    "version": null,
+    "quote": {
+     "text": "worst application to trade . After you close your trade the trade is not closed yet.",
+     "stars": 1,
+     "day": "2026-09-10"
+    },
+    "summary": "Users notice target exits moving to pending orders and face slippages during market entry and exit.",
+    "idea": "Allow users to exit at market price directly from open positions without canceling previous limit orders."
+   },
+   {
+    "key": "login",
+    "name": "App does not open or log in",
+    "weeks": [
+     3,
+     1,
+     1,
+     0
+    ],
+    "complaints": 5,
+    "signal": "early",
+    "trend": "falling",
+    "complaint_share": 0.0244,
+    "happy_complaints": 1,
+    "rating_drag": 0.02,
+    "version": null,
+    "quote": {
+     "text": "not available log in option already pan active account show 1 year problem facing",
+     "stars": 1,
+     "day": "2026-09-02"
+    },
+    "summary": "Users get locked out of their accounts and fail to open the login page after reinstalling the app.",
+    "idea": "Fix the login verification screen error so users can sign in using their phone numbers."
+   }
+  ],
+  "launches": [
+   {
+    "name": "Trading Copilot",
+    "mentions": 0,
+    "praise": 0,
+    "complaints": 0
+   },
+   {
+    "name": "other ai tool",
+    "mentions": 1,
+    "praise": 0,
+    "complaints": 1
+   }
+  ],
+  "spike": {
+   "label": "22 Sep",
+   "reasons": [
+    "35% of reviews gave 1 star. The usual share is 24%."
+   ],
+   "summary": "The most common complaint was “Charges are too high” (4 reviews).",
+   "top_categories": []
+  },
+  "ideas": [
+   {
+    "title": "Add a direct account closure button inside the profile settings menu for easy exit",
+    "why": "12 reviews in the last 4 weeks say: “Account opening or verification does not go through.”"
+   },
+   {
+    "title": "Fix the chart rendering bug so real-time strike charts load instantly without manual refreshing",
+    "why": "10 reviews in the last 4 weeks say: “Charts do not load or freeze.”"
+   },
+   {
+    "title": "Fix the background connection error on the home screen to stop the app from freezing",
+    "why": "14 reviews in the last 4 weeks say: “App hangs or runs slowly.”"
+   }
+  ]
+ },
+ "category_trend": {
+  "weeks": [
+   "2026-09-26"
+  ],
+  "rows": [
+   {
+    "key": "kyc",
+    "name": "Account opening and KYC",
+    "shares": [
+     0.0537
+    ]
+   },
+   {
+    "key": "speed",
+    "name": "Speed and crashes",
+    "shares": [
+     0.1721
+    ]
+   },
+   {
+    "key": "orders",
+    "name": "Orders and execution",
+    "shares": [
+     0.0439
+    ]
+   },
+   {
+    "key": "charges",
+    "name": "Charges and fees",
+    "shares": [
+     0.2411
+    ]
+   },
+   {
+    "key": "payments",
+    "name": "Withdrawals and payments",
+    "shares": [
+     0.0732
+    ]
+   },
+   {
+    "key": "support",
+    "name": "Customer support",
+    "shares": [
+     0.0585
+    ]
+   },
+   {
+    "key": "mf",
+    "name": "Mutual funds and SIP",
+    "shares": [
+     0.0195
+    ]
+   },
+   {
+    "key": "design",
+    "name": "Features and design",
+    "shares": [
+     0.2592
+    ]
+   },
+   {
+    "key": "launches",
+    "name": "AI and new launches",
+    "shares": [
+     0.0049
+    ]
+   },
+   {
+    "key": "other",
+    "name": "General / other",
+    "shares": [
+     0.0739
+    ]
+   }
+  ]
+ },
+ "headline": "Upstox's average rating stayed about the same this week, at 3.47. The complaint growing fastest is “Layout is cluttered or confusing to use.” 14 reviews mention it this week."
+}

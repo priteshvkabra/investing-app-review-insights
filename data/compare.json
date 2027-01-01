@@ -1,0 +1,1167 @@
+{
+ "focus": "groww",
+ "apps": [
+  {
+   "key": "groww",
+   "name": "Groww",
+   "short": "Groww",
+   "accent": "#00D09C",
+   "ok": true,
+   "data_through": "2026-09-26",
+   "generated_at": "2026-09-29T04:00:00Z",
+   "summary": {
+    "reviews": 1040,
+    "avg_rating": 4.35,
+    "stars": {
+     "1": 121,
+     "2": 18,
+     "3": 21,
+     "4": 91,
+     "5": 789
+    },
+    "one_star_share": 0.1163,
+    "happy_share": 0.8462
+   },
+   "baseline": {
+    "reviews": 4582,
+    "avg_rating": 4.35,
+    "stars": {
+     "1": 509,
+     "2": 77,
+     "3": 157,
+     "4": 380,
+     "5": 3459
+    },
+    "one_star_share": 0.1111,
+    "happy_share": 0.8378
+   },
+   "weekly_trend": [
+    {
+     "week_ending": "2026-08-08",
+     "avg_rating": 4.45
+    },
+    {
+     "week_ending": "2026-08-15",
+     "avg_rating": 4.42
+    },
+    {
+     "week_ending": "2026-08-22",
+     "avg_rating": 4.45
+    },
+    {
+     "week_ending": "2026-08-29",
+     "avg_rating": 4.31
+    },
+    {
+     "week_ending": "2026-09-05",
+     "avg_rating": 4.36
+    },
+    {
+     "week_ending": "2026-09-12",
+     "avg_rating": 4.41
+    },
+    {
+     "week_ending": "2026-09-19",
+     "avg_rating": 4.34
+    },
+    {
+     "week_ending": "2026-09-26",
+     "avg_rating": 4.35
+    }
+   ],
+   "change": {
+    "before": 4.34,
+    "now": 4.35,
+    "delta": 0.01,
+    "real": false
+   },
+   "unusual_days": [],
+   "ai_ok": true,
+   "shares": {
+    "kyc": 0.0486,
+    "speed": 0.1672,
+    "orders": 0.1038,
+    "charges": 0.1611,
+    "payments": 0.0607,
+    "support": 0.104,
+    "mf": 0.0236,
+    "design": 0.1964,
+    "launches": 0.0165,
+    "other": 0.118
+   },
+   "drag": {
+    "kyc": 0.041,
+    "speed": 0.098,
+    "orders": 0.072,
+    "charges": 0.078,
+    "payments": 0.023,
+    "support": 0.099,
+    "mf": 0.003,
+    "design": -0.196,
+    "launches": 0.004,
+    "other": -0.371
+   },
+   "problems": {
+    "charges": 0.1624,
+    "support": 0.1485,
+    "slow": 0.1052,
+    "login": 0.0233,
+    "tablet": 0.0016,
+    "charts": 0.0268,
+    "prices": 0.0198,
+    "drawings": 0.0042,
+    "orders": 0.0668,
+    "missing": 0.0152,
+    "withdrawal": 0.0387,
+    "add_money": 0.0055,
+    "balance": 0.0295,
+    "portfolio": 0.0237,
+    "holdings": 0.0099,
+    "chart_sl": 0.0133,
+    "layout": 0.0717,
+    "order_steps": 0.0079,
+    "privacy": 0.0013,
+    "sibling": 0.0,
+    "accounts": 0.0062,
+    "removed": 0.0233,
+    "tools": 0.0327,
+    "data": 0.0151,
+    "us_stocks": 0.0031,
+    "funds": 0.0168,
+    "kyc": 0.0541,
+    "calls": 0.0053,
+    "referral": 0.0013,
+    "updates": 0.0211,
+    "install": 0.0079
+   },
+   "pains": [
+    "support",
+    "charges",
+    "slow",
+    "layout",
+    "orders",
+    "kyc",
+    "tools",
+    "withdrawal",
+    "charts",
+    "login"
+   ],
+   "other_share": 0.118,
+   "topic_window": {
+    "start": "2026-08-30",
+    "end": "2026-09-26"
+   },
+   "campaign": {
+    "flag": false,
+    "duplicate_share": 0.0
+   },
+   "replies": {
+    "reviews": 522,
+    "rate": 0.9904,
+    "median_hours": 0.1
+   },
+   "rivals": [
+    {
+     "rival": "zerodha",
+     "name": "Zerodha Kite",
+     "reviews": 11,
+     "switching": 0,
+     "quotes": [
+      {
+       "text": "using several years today opened zerodha for low brokerage and easy gift share option.",
+       "stars": 1,
+       "day": "2026-09-02"
+      },
+      {
+       "text": "Nice platform for Trading, but for some INTRADAY stocks margin Money is less compared with zerodha",
+       "stars": 5,
+       "day": "2026-09-01"
+      }
+     ]
+    },
+    {
+     "rival": "dhan",
+     "name": "Dhan",
+     "reviews": 7,
+     "switching": 1,
+     "quotes": [
+      {
+       "text": "mental punda chat...la scalping on off switch edu bro back switch um anga dhan da irukku touch ayuttu Oder vilunthu 10000 loss da thayolli oluinga atha thukku illana vera broker dha pakkanum",
+       "stars": 1,
+       "day": "2026-09-03"
+      }
+     ]
+    },
+    {
+     "rival": "angelone",
+     "name": "Angel One",
+     "reviews": 5,
+     "switching": 1,
+     "quotes": [
+      {
+       "text": "superb one much better than its competitors especially angel one ..,",
+       "stars": 5,
+       "day": "2026-08-31"
+      }
+     ]
+    },
+    {
+     "rival": "upstox",
+     "name": "Upstox",
+     "reviews": 2,
+     "switching": 0,
+     "quotes": [
+      {
+       "text": "Hidden charges not use the app buy sell charge square off charge account mobile nabar edit chanrge hazro charge ,better upstox , dhan , zaroda",
+       "stars": 1,
+       "day": "2026-09-11"
+      }
+     ]
+    }
+   ],
+   "better": [
+    {
+     "key": "support",
+     "share": 0.1485,
+     "rival": "Zerodha Kite",
+     "rival_short": "Kite",
+     "rival_share": 0.069
+    },
+    {
+     "key": "charges",
+     "share": 0.1624,
+     "rival": "Zerodha Kite",
+     "rival_short": "Kite",
+     "rival_share": 0.0575
+    }
+   ]
+  },
+  {
+   "key": "angelone",
+   "name": "Angel One",
+   "short": "Angel",
+   "accent": "#3D5AFE",
+   "ok": true,
+   "data_through": "2026-09-26",
+   "generated_at": "2026-09-29T04:00:00Z",
+   "summary": {
+    "reviews": 441,
+    "avg_rating": 3.63,
+    "stars": {
+     "1": 118,
+     "2": 19,
+     "3": 21,
+     "4": 34,
+     "5": 249
+    },
+    "one_star_share": 0.2676,
+    "happy_share": 0.6417
+   },
+   "baseline": {
+    "reviews": 1604,
+    "avg_rating": 3.97,
+    "stars": {
+     "1": 304,
+     "2": 37,
+     "3": 86,
+     "4": 150,
+     "5": 1027
+    },
+    "one_star_share": 0.1895,
+    "happy_share": 0.7338
+   },
+   "weekly_trend": [
+    {
+     "week_ending": "2026-08-08",
+     "avg_rating": 3.91
+    },
+    {
+     "week_ending": "2026-08-15",
+     "avg_rating": 4.01
+    },
+    {
+     "week_ending": "2026-08-22",
+     "avg_rating": 4.08
+    },
+    {
+     "week_ending": "2026-08-29",
+     "avg_rating": 3.93
+    },
+    {
+     "week_ending": "2026-09-05",
+     "avg_rating": 3.98
+    },
+    {
+     "week_ending": "2026-09-12",
+     "avg_rating": 4.03
+    },
+    {
+     "week_ending": "2026-09-19",
+     "avg_rating": 3.97
+    },
+    {
+     "week_ending": "2026-09-26",
+     "avg_rating": 3.63
+    }
+   ],
+   "change": {
+    "before": 3.97,
+    "now": 3.63,
+    "delta": -0.34,
+    "real": true
+   },
+   "unusual_days": [
+    {
+     "day": "2026-09-26",
+     "reasons": [
+      "1-star share 27% vs usual 11%",
+      "average rating 3.66 vs usual 4.22"
+     ]
+    }
+   ],
+   "ai_ok": true,
+   "shares": {
+    "kyc": 0.0361,
+    "speed": 0.2907,
+    "orders": 0.1239,
+    "charges": 0.1141,
+    "payments": 0.0465,
+    "support": 0.078,
+    "mf": 0.0129,
+    "design": 0.1755,
+    "launches": 0.0,
+    "other": 0.1223
+   },
+   "drag": {
+    "kyc": 0.019,
+    "speed": 0.261,
+    "orders": 0.103,
+    "charges": 0.085,
+    "payments": 0.048,
+    "support": 0.066,
+    "mf": 0.005,
+    "design": -0.166,
+    "launches": null,
+    "other": -0.566
+   },
+   "problems": {
+    "charges": 0.1193,
+    "support": 0.0955,
+    "slow": 0.1745,
+    "login": 0.0413,
+    "tablet": 0.0496,
+    "charts": 0.0387,
+    "prices": 0.0181,
+    "drawings": 0.0103,
+    "orders": 0.1213,
+    "missing": 0.0181,
+    "withdrawal": 0.0258,
+    "add_money": 0.0103,
+    "balance": 0.0336,
+    "portfolio": 0.0103,
+    "holdings": 0.0026,
+    "chart_sl": 0.0129,
+    "layout": 0.0336,
+    "order_steps": 0.0,
+    "privacy": 0.0,
+    "sibling": 0.0,
+    "accounts": 0.0,
+    "removed": 0.0134,
+    "tools": 0.0242,
+    "data": 0.0181,
+    "us_stocks": 0.0,
+    "funds": 0.0077,
+    "kyc": 0.0336,
+    "calls": 0.0155,
+    "referral": 0.0026,
+    "updates": 0.0077,
+    "install": 0.0
+   },
+   "pains": [
+    "slow",
+    "orders",
+    "charges",
+    "support",
+    "tablet",
+    "login",
+    "charts",
+    "kyc",
+    "layout",
+    "balance"
+   ],
+   "other_share": 0.1223,
+   "topic_window": {
+    "start": "2026-08-30",
+    "end": "2026-09-26"
+   },
+   "campaign": {
+    "flag": false,
+    "duplicate_share": 0.0146
+   },
+   "replies": {
+    "reviews": 326,
+    "rate": 0.9939,
+    "median_hours": 0.1
+   },
+   "rivals": [
+    {
+     "rival": "groww",
+     "name": "Groww",
+     "reviews": 5,
+     "switching": 1,
+     "quotes": [
+      {
+       "text": "very good app. very user friendly. I found it far better than groww",
+       "stars": 5,
+       "day": "2026-09-26"
+      }
+     ]
+    },
+    {
+     "rival": "zerodha",
+     "name": "Zerodha Kite",
+     "reviews": 5,
+     "switching": 0,
+     "quotes": [
+      {
+       "text": "You can't apply OFS practically and Lot of time IPO rejected after mandate accept. and very heavy app. I m using zerodha, upstox and Angel one.In these Angel one is worst.",
+       "stars": 1,
+       "day": "2026-09-10"
+      },
+      {
+       "text": "why not you show event mark like zerodha",
+       "stars": 2,
+       "day": "2026-09-13"
+      }
+     ]
+    },
+    {
+     "rival": "upstox",
+     "name": "Upstox",
+     "reviews": 4,
+     "switching": 0,
+     "quotes": [
+      {
+       "text": "You can't apply OFS practically and Lot of time IPO rejected after mandate accept. and very heavy app. I m using zerodha, upstox and Angel one.In these Angel one is worst.",
+       "stars": 1,
+       "day": "2026-09-10"
+      },
+      {
+       "text": "I have my demat account in upstox as well as angel but I like angel better. There are some things and features of upstox which are better. Like I can see XIRR on my investments. Please add that in Angel.",
+       "stars": 2,
+       "day": "2026-09-13"
+      }
+     ]
+    },
+    {
+     "rival": "dhan",
+     "name": "Dhan",
+     "reviews": 2,
+     "switching": 1,
+     "quotes": []
+    }
+   ],
+   "better": [
+    {
+     "key": "slow",
+     "share": 0.1745,
+     "rival": "Zerodha Kite",
+     "rival_short": "Kite",
+     "rival_share": 0.0575
+    },
+    {
+     "key": "orders",
+     "share": 0.1213,
+     "rival": "Upstox",
+     "rival_short": "Upstox",
+     "rival_share": 0.0341
+    },
+    {
+     "key": "charges",
+     "share": 0.1193,
+     "rival": "Zerodha Kite",
+     "rival_short": "Kite",
+     "rival_share": 0.0575
+    }
+   ]
+  },
+  {
+   "key": "zerodha",
+   "name": "Zerodha Kite",
+   "short": "Kite",
+   "accent": "#387ED1",
+   "ok": true,
+   "data_through": "2026-09-26",
+   "generated_at": "2026-09-29T04:00:00Z",
+   "summary": {
+    "reviews": 101,
+    "avg_rating": 3.66,
+    "stars": {
+     "1": 25,
+     "2": 6,
+     "3": 4,
+     "4": 9,
+     "5": 57
+    },
+    "one_star_share": 0.2475,
+    "happy_share": 0.6535
+   },
+   "baseline": {
+    "reviews": 464,
+    "avg_rating": 3.91,
+    "stars": {
+     "1": 92,
+     "2": 18,
+     "3": 21,
+     "4": 41,
+     "5": 292
+    },
+    "one_star_share": 0.1983,
+    "happy_share": 0.7177
+   },
+   "weekly_trend": [
+    {
+     "week_ending": "2026-08-08",
+     "avg_rating": 3.85
+    },
+    {
+     "week_ending": "2026-08-15",
+     "avg_rating": 3.77
+    },
+    {
+     "week_ending": "2026-08-22",
+     "avg_rating": 3.8
+    },
+    {
+     "week_ending": "2026-08-29",
+     "avg_rating": 4.02
+    },
+    {
+     "week_ending": "2026-09-05",
+     "avg_rating": 3.87
+    },
+    {
+     "week_ending": "2026-09-12",
+     "avg_rating": 3.86
+    },
+    {
+     "week_ending": "2026-09-19",
+     "avg_rating": 3.92
+    },
+    {
+     "week_ending": "2026-09-26",
+     "avg_rating": 3.66
+    }
+   ],
+   "change": {
+    "before": 3.92,
+    "now": 3.66,
+    "delta": -0.26,
+    "real": false
+   },
+   "unusual_days": [
+    {
+     "day": "2026-09-24",
+     "reasons": [
+      "1-star share 45% vs usual 20%",
+      "average rating 3.10 vs usual 3.94"
+     ]
+    }
+   ],
+   "ai_ok": true,
+   "shares": {
+    "kyc": 0.0287,
+    "speed": 0.2414,
+    "orders": 0.0977,
+    "charges": 0.0805,
+    "payments": 0.0345,
+    "support": 0.0747,
+    "mf": 0.0,
+    "design": 0.3736,
+    "launches": 0.0115,
+    "other": 0.0575
+   },
+   "drag": {
+    "kyc": 0.03,
+    "speed": 0.207,
+    "orders": 0.041,
+    "charges": 0.045,
+    "payments": 0.031,
+    "support": -0.194,
+    "mf": null,
+    "design": -0.178,
+    "launches": null,
+    "other": -0.044
+   },
+   "problems": {
+    "charges": 0.0575,
+    "support": 0.069,
+    "slow": 0.0575,
+    "login": 0.0345,
+    "tablet": 0.0115,
+    "charts": 0.1437,
+    "prices": 0.0345,
+    "drawings": 0.0172,
+    "orders": 0.0747,
+    "missing": 0.0115,
+    "withdrawal": 0.0172,
+    "add_money": 0.0,
+    "balance": 0.0287,
+    "portfolio": 0.0057,
+    "holdings": 0.023,
+    "chart_sl": 0.0575,
+    "layout": 0.092,
+    "order_steps": 0.0115,
+    "privacy": 0.0057,
+    "sibling": 0.0,
+    "accounts": 0.0057,
+    "removed": 0.0057,
+    "tools": 0.069,
+    "data": 0.0575,
+    "us_stocks": 0.0057,
+    "funds": 0.0057,
+    "kyc": 0.0345,
+    "calls": 0.0172,
+    "referral": 0.0,
+    "updates": 0.0,
+    "install": 0.0
+   },
+   "pains": [
+    "charts",
+    "layout",
+    "orders",
+    "tools",
+    "support",
+    "slow",
+    "charges",
+    "data",
+    "chart_sl",
+    "kyc"
+   ],
+   "other_share": 0.0575,
+   "topic_window": {
+    "start": "2026-08-30",
+    "end": "2026-09-26"
+   },
+   "campaign": {
+    "flag": false,
+    "duplicate_share": 0.0
+   },
+   "replies": {
+    "reviews": 102,
+    "rate": 0.5588,
+    "median_hours": 17.0
+   },
+   "rivals": [
+    {
+     "rival": "groww",
+     "name": "Groww",
+     "reviews": 10,
+     "switching": 3,
+     "quotes": [
+      {
+       "text": "Ipo mandate has many issues. Most of the time it takes a lot more time to upload a mandate to gpay/phonepe after application as compared to competitors like groww/angelone. Sometimes it doesn't even raise a mandate.",
+       "stars": 1,
+       "day": "2026-08-31"
+      }
+     ]
+    },
+    {
+     "rival": "angelone",
+     "name": "Angel One",
+     "reviews": 4,
+     "switching": 2,
+     "quotes": [
+      {
+       "text": "Ipo mandate has many issues. Most of the time it takes a lot more time to upload a mandate to gpay/phonepe after application as compared to competitors like groww/angelone. Sometimes it doesn't even raise a mandate.",
+       "stars": 1,
+       "day": "2026-08-31"
+      }
+     ]
+    },
+    {
+     "rival": "dhan",
+     "name": "Dhan",
+     "reviews": 3,
+     "switching": 1,
+     "quotes": []
+    },
+    {
+     "rival": "upstox",
+     "name": "Upstox",
+     "reviews": 1,
+     "switching": 0,
+     "quotes": []
+    }
+   ],
+   "better": [
+    {
+     "key": "charts",
+     "share": 0.1437,
+     "rival": "Groww",
+     "rival_short": "Groww",
+     "rival_share": 0.0268
+    },
+    {
+     "key": "layout",
+     "share": 0.092,
+     "rival": "Angel One",
+     "rival_short": "Angel",
+     "rival_share": 0.0336
+    }
+   ]
+  },
+  {
+   "key": "upstox",
+   "name": "Upstox",
+   "short": "Upstox",
+   "accent": "#5A298B",
+   "ok": true,
+   "data_through": "2026-09-26",
+   "generated_at": "2026-09-29T04:00:00Z",
+   "summary": {
+    "reviews": 152,
+    "avg_rating": 3.47,
+    "stars": {
+     "1": 41,
+     "2": 8,
+     "3": 15,
+     "4": 14,
+     "5": 74
+    },
+    "one_star_share": 0.2697,
+    "happy_share": 0.5789
+   },
+   "baseline": {
+    "reviews": 620,
+    "avg_rating": 3.81,
+    "stars": {
+     "1": 148,
+     "2": 22,
+     "3": 24,
+     "4": 33,
+     "5": 393
+    },
+    "one_star_share": 0.2387,
+    "happy_share": 0.6871
+   },
+   "weekly_trend": [
+    {
+     "week_ending": "2026-08-08",
+     "avg_rating": 3.4
+    },
+    {
+     "week_ending": "2026-08-15",
+     "avg_rating": 3.66
+    },
+    {
+     "week_ending": "2026-08-22",
+     "avg_rating": 3.91
+    },
+    {
+     "week_ending": "2026-08-29",
+     "avg_rating": 3.69
+    },
+    {
+     "week_ending": "2026-09-05",
+     "avg_rating": 3.9
+    },
+    {
+     "week_ending": "2026-09-12",
+     "avg_rating": 3.88
+    },
+    {
+     "week_ending": "2026-09-19",
+     "avg_rating": 3.79
+    },
+    {
+     "week_ending": "2026-09-26",
+     "avg_rating": 3.47
+    }
+   ],
+   "change": {
+    "before": 3.79,
+    "now": 3.47,
+    "delta": -0.32,
+    "real": false
+   },
+   "unusual_days": [
+    {
+     "day": "2026-09-22",
+     "reasons": [
+      "average rating 3.15 vs usual 3.84"
+     ]
+    }
+   ],
+   "ai_ok": true,
+   "shares": {
+    "kyc": 0.0537,
+    "speed": 0.1721,
+    "orders": 0.0439,
+    "charges": 0.2411,
+    "payments": 0.0732,
+    "support": 0.0585,
+    "mf": 0.0195,
+    "design": 0.2592,
+    "launches": 0.0049,
+    "other": 0.0739
+   },
+   "drag": {
+    "kyc": 0.061,
+    "speed": 0.111,
+    "orders": 0.028,
+    "charges": 0.187,
+    "payments": 0.072,
+    "support": 0.039,
+    "mf": 0.002,
+    "design": -0.151,
+    "launches": null,
+    "other": -0.484
+   },
+   "problems": {
+    "charges": 0.2258,
+    "support": 0.0829,
+    "slow": 0.069,
+    "login": 0.0244,
+    "tablet": 0.0049,
+    "charts": 0.0488,
+    "prices": 0.0146,
+    "drawings": 0.0146,
+    "orders": 0.0341,
+    "missing": 0.0098,
+    "withdrawal": 0.0634,
+    "add_money": 0.0098,
+    "balance": 0.0537,
+    "portfolio": 0.0098,
+    "holdings": 0.0098,
+    "chart_sl": 0.0146,
+    "layout": 0.1415,
+    "order_steps": 0.0049,
+    "privacy": 0.0,
+    "sibling": 0.0,
+    "accounts": 0.0,
+    "removed": 0.0049,
+    "tools": 0.0244,
+    "data": 0.0251,
+    "us_stocks": 0.0146,
+    "funds": 0.0195,
+    "kyc": 0.0585,
+    "calls": 0.0,
+    "referral": 0.0153,
+    "updates": 0.0049,
+    "install": 0.0153
+   },
+   "pains": [
+    "charges",
+    "layout",
+    "support",
+    "slow",
+    "withdrawal",
+    "kyc",
+    "balance",
+    "charts",
+    "orders",
+    "login"
+   ],
+   "other_share": 0.0739,
+   "topic_window": {
+    "start": "2026-08-30",
+    "end": "2026-09-26"
+   },
+   "campaign": {
+    "flag": false,
+    "duplicate_share": 0.0
+   },
+   "replies": {
+    "reviews": 144,
+    "rate": 0.9792,
+    "median_hours": 0.3
+   },
+   "rivals": [
+    {
+     "rival": "groww",
+     "name": "Groww",
+     "reviews": 6,
+     "switching": 2,
+     "quotes": [
+      {
+       "text": "It is the worst application for investment, they charge very high. It is good to switch to groww aap.",
+       "stars": 1,
+       "day": "2026-08-31"
+      }
+     ]
+    },
+    {
+     "rival": "zerodha",
+     "name": "Zerodha Kite",
+     "reviews": 6,
+     "switching": 2,
+     "quotes": [
+      {
+       "text": "The NON CAS auto square off time is 3.20 compared to zerodha which is 3.25. if you are an intraday trader you will not have an edge to zerodha users. I personally have lost money because of short cutoff time.",
+       "stars": 1,
+       "day": "2026-09-02"
+      }
+     ]
+    },
+    {
+     "rival": "dhan",
+     "name": "Dhan",
+     "reviews": 4,
+     "switching": 1,
+     "quotes": []
+    },
+    {
+     "rival": "angelone",
+     "name": "Angel One",
+     "reviews": 3,
+     "switching": 0,
+     "quotes": [
+      {
+       "text": "worst app for trading and referral and earn use angelone for trading and referral and best customer service angel one ,worst service upstox",
+       "stars": 1,
+       "day": "2026-09-14"
+      },
+      {
+       "text": "bhailog koi download mat karna ye yearly charges katne lga hai 354 rupees bina baat ke.Isse aacha angelone install karo wo yearly charges nahi katata hai.",
+       "stars": 1,
+       "day": "2026-09-09"
+      }
+     ]
+    }
+   ],
+   "better": [
+    {
+     "key": "charges",
+     "share": 0.2258,
+     "rival": "Zerodha Kite",
+     "rival_short": "Kite",
+     "rival_share": 0.0575
+    },
+    {
+     "key": "layout",
+     "share": 0.1415,
+     "rival": "Angel One",
+     "rival_short": "Angel",
+     "rival_share": 0.0336
+    },
+    {
+     "key": "withdrawal",
+     "share": 0.0634,
+     "rival": "Dhan",
+     "rival_short": "Dhan",
+     "rival_share": 0.0061
+    }
+   ]
+  },
+  {
+   "key": "dhan",
+   "name": "Dhan",
+   "short": "Dhan",
+   "accent": "#5B4CF0",
+   "ok": true,
+   "data_through": "2026-09-26",
+   "generated_at": "2026-09-29T04:00:00Z",
+   "summary": {
+    "reviews": 287,
+    "avg_rating": 4.43,
+    "stars": {
+     "1": 32,
+     "2": 4,
+     "3": 7,
+     "4": 9,
+     "5": 235
+    },
+    "one_star_share": 0.1115,
+    "happy_share": 0.8502
+   },
+   "baseline": {
+    "reviews": 472,
+    "avg_rating": 3.86,
+    "stars": {
+     "1": 107,
+     "2": 14,
+     "3": 21,
+     "4": 25,
+     "5": 305
+    },
+    "one_star_share": 0.2267,
+    "happy_share": 0.6992
+   },
+   "weekly_trend": [
+    {
+     "week_ending": "2026-08-08",
+     "avg_rating": 3.38
+    },
+    {
+     "week_ending": "2026-08-15",
+     "avg_rating": 3.55
+    },
+    {
+     "week_ending": "2026-08-22",
+     "avg_rating": 3.19
+    },
+    {
+     "week_ending": "2026-08-29",
+     "avg_rating": 3.11
+    },
+    {
+     "week_ending": "2026-09-05",
+     "avg_rating": 3.47
+    },
+    {
+     "week_ending": "2026-09-12",
+     "avg_rating": 2.88
+    },
+    {
+     "week_ending": "2026-09-19",
+     "avg_rating": 4.58
+    },
+    {
+     "week_ending": "2026-09-26",
+     "avg_rating": 4.43
+    }
+   ],
+   "change": {
+    "before": 4.58,
+    "now": 4.43,
+    "delta": -0.15,
+    "real": false
+   },
+   "unusual_days": [],
+   "ai_ok": true,
+   "shares": {
+    "kyc": 0.0183,
+    "speed": 0.2239,
+    "orders": 0.163,
+    "charges": 0.0777,
+    "payments": 0.0487,
+    "support": 0.0693,
+    "mf": 0.0145,
+    "design": 0.2872,
+    "launches": 0.0,
+    "other": 0.0975
+   },
+   "drag": {
+    "kyc": 0.002,
+    "speed": 0.142,
+    "orders": 0.073,
+    "charges": 0.036,
+    "payments": 0.036,
+    "support": 0.047,
+    "mf": -0.047,
+    "design": -0.462,
+    "launches": -0.06,
+    "other": 0.026
+   },
+   "problems": {
+    "charges": 0.0754,
+    "support": 0.0693,
+    "slow": 0.0914,
+    "login": 0.0487,
+    "tablet": 0.0,
+    "charts": 0.0853,
+    "prices": 0.0122,
+    "drawings": 0.0206,
+    "orders": 0.1546,
+    "missing": 0.0183,
+    "withdrawal": 0.0061,
+    "add_money": 0.0122,
+    "balance": 0.0365,
+    "portfolio": 0.0244,
+    "holdings": 0.0206,
+    "chart_sl": 0.029,
+    "layout": 0.0716,
+    "order_steps": 0.0244,
+    "privacy": 0.0,
+    "sibling": 0.0,
+    "accounts": 0.0,
+    "removed": 0.0,
+    "tools": 0.0556,
+    "data": 0.0351,
+    "us_stocks": 0.0061,
+    "funds": 0.0206,
+    "kyc": 0.0305,
+    "calls": 0.0061,
+    "referral": 0.0,
+    "updates": 0.0,
+    "install": 0.0061
+   },
+   "pains": [
+    "orders",
+    "slow",
+    "charts",
+    "charges",
+    "support",
+    "layout",
+    "login",
+    "tools",
+    "balance",
+    "kyc"
+   ],
+   "other_share": 0.0975,
+   "topic_window": {
+    "start": "2026-08-30",
+    "end": "2026-09-26"
+   },
+   "campaign": {
+    "flag": true,
+    "duplicate_share": 0.0492
+   },
+   "replies": {
+    "reviews": 105,
+    "rate": 0.8381,
+    "median_hours": 82.0
+   },
+   "rivals": [
+    {
+     "rival": "zerodha",
+     "name": "Zerodha Kite",
+     "reviews": 6,
+     "switching": 0,
+     "quotes": [
+      {
+       "text": "Good App, there should be full screen mode, just like zerodha. In mobile screen it will be usefull.",
+       "stars": 5,
+       "day": "2026-09-16"
+      },
+      {
+       "text": "good app. Forever order triggered should be reflect in mail too just like zerodha.",
+       "stars": 4,
+       "day": "2026-09-26"
+      }
+     ]
+    },
+    {
+     "rival": "groww",
+     "name": "Groww",
+     "reviews": 5,
+     "switching": 0,
+     "quotes": [
+      {
+       "text": "1 > currency pair derivatives not appeared despite currency derivatives segment is active , 2 > need to simplified login experience with google account based login like groww android application",
+       "stars": 1,
+       "day": "2026-09-23"
+      }
+     ]
+    }
+   ],
+   "better": [
+    {
+     "key": "orders",
+     "share": 0.1546,
+     "rival": "Upstox",
+     "rival_short": "Upstox",
+     "rival_share": 0.0341
+    },
+    {
+     "key": "charts",
+     "share": 0.0853,
+     "rival": "Groww",
+     "rival_short": "Groww",
+     "rival_share": 0.0268
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,823 @@
+{
+ "app": "dhan",
+ "app_name": "Dhan",
+ "trigger": "manual",
+ "generated_at": "2026-09-29T04:00:00Z",
+ "fetched": 1127,
+ "new_or_edited": 0,
+ "window": {
+  "start": "2026-09-20",
+  "end": "2026-09-26"
+ },
+ "data_through": "2026-09-26",
+ "topic_window": {
+  "start": "2026-08-30",
+  "end": "2026-09-26"
+ },
+ "summary": {
+  "reviews": 287,
+  "avg_rating": 4.43,
+  "stars": {
+   "1": 32,
+   "2": 4,
+   "3": 7,
+   "4": 9,
+   "5": 235
+  },
+  "one_star_share": 0.1115,
+  "happy_share": 0.8502
+ },
+ "baseline": {
+  "reviews": 472,
+  "avg_rating": 3.86,
+  "stars": {
+   "1": 107,
+   "2": 14,
+   "3": 21,
+   "4": 25,
+   "5": 305
+  },
+  "one_star_share": 0.2267,
+  "happy_share": 0.6992
+ },
+ "days": [
+  {
+   "day": "2026-09-20",
+   "reviews": 21,
+   "avg_rating": 4.76,
+   "stars": {
+    "1": 1,
+    "2": 0,
+    "3": 0,
+    "4": 1,
+    "5": 19
+   },
+   "one_star_share": 0.0476,
+   "happy_share": 0.9524
+  },
+  {
+   "day": "2026-09-21",
+   "reviews": 59,
+   "avg_rating": 4.86,
+   "stars": {
+    "1": 2,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 57
+   },
+   "one_star_share": 0.0339,
+   "happy_share": 0.9661
+  },
+  {
+   "day": "2026-09-22",
+   "reviews": 19,
+   "avg_rating": 3.0,
+   "stars": {
+    "1": 8,
+    "2": 1,
+    "3": 1,
+    "4": 1,
+    "5": 8
+   },
+   "one_star_share": 0.4211,
+   "happy_share": 0.4737
+  },
+  {
+   "day": "2026-09-23",
+   "reviews": 11,
+   "avg_rating": 2.73,
+   "stars": {
+    "1": 5,
+    "2": 0,
+    "3": 2,
+    "4": 1,
+    "5": 3
+   },
+   "one_star_share": 0.4545,
+   "happy_share": 0.3636
+  },
+  {
+   "day": "2026-09-24",
+   "reviews": 59,
+   "avg_rating": 4.39,
+   "stars": {
+    "1": 8,
+    "2": 1,
+    "3": 0,
+    "4": 1,
+    "5": 49
+   },
+   "one_star_share": 0.1356,
+   "happy_share": 0.8475
+  },
+  {
+   "day": "2026-09-25",
+   "reviews": 47,
+   "avg_rating": 4.11,
+   "stars": {
+    "1": 7,
+    "2": 2,
+    "3": 3,
+    "4": 2,
+    "5": 33
+   },
+   "one_star_share": 0.1489,
+   "happy_share": 0.7447
+  },
+  {
+   "day": "2026-09-26",
+   "reviews": 71,
+   "avg_rating": 4.87,
+   "stars": {
+    "1": 1,
+    "2": 0,
+    "3": 1,
+    "4": 3,
+    "5": 66
+   },
+   "one_star_share": 0.0141,
+   "happy_share": 0.9718
+  }
+ ],
+ "unusual_days": [],
+ "weekly_trend": [
+  {
+   "week_ending": "2026-08-08",
+   "reviews": 86,
+   "avg_rating": 3.38,
+   "stars": {
+    "1": 28,
+    "2": 2,
+    "3": 6,
+    "4": 9,
+    "5": 41
+   },
+   "one_star_share": 0.3256,
+   "happy_share": 0.5814
+  },
+  {
+   "week_ending": "2026-08-15",
+   "reviews": 97,
+   "avg_rating": 3.55,
+   "stars": {
+    "1": 22,
+    "2": 10,
+    "3": 4,
+    "4": 15,
+    "5": 46
+   },
+   "one_star_share": 0.2268,
+   "happy_share": 0.6289
+  },
+  {
+   "week_ending": "2026-08-22",
+   "reviews": 96,
+   "avg_rating": 3.19,
+   "stars": {
+    "1": 35,
+    "2": 7,
+    "3": 3,
+    "4": 7,
+    "5": 44
+   },
+   "one_star_share": 0.3646,
+   "happy_share": 0.5312
+  },
+  {
+   "week_ending": "2026-08-29",
+   "reviews": 76,
+   "avg_rating": 3.11,
+   "stars": {
+    "1": 29,
+    "2": 4,
+    "3": 3,
+    "4": 10,
+    "5": 30
+   },
+   "one_star_share": 0.3816,
+   "happy_share": 0.5263
+  },
+  {
+   "week_ending": "2026-09-05",
+   "reviews": 74,
+   "avg_rating": 3.47,
+   "stars": {
+    "1": 23,
+    "2": 2,
+    "3": 5,
+    "4": 5,
+    "5": 39
+   },
+   "one_star_share": 0.3108,
+   "happy_share": 0.5946
+  },
+  {
+   "week_ending": "2026-09-12",
+   "reviews": 86,
+   "avg_rating": 2.88,
+   "stars": {
+    "1": 33,
+    "2": 6,
+    "3": 13,
+    "4": 6,
+    "5": 28
+   },
+   "one_star_share": 0.3837,
+   "happy_share": 0.3953
+  },
+  {
+   "week_ending": "2026-09-19",
+   "reviews": 236,
+   "avg_rating": 4.58,
+   "stars": {
+    "1": 22,
+    "2": 2,
+    "3": 0,
+    "4": 4,
+    "5": 208
+   },
+   "one_star_share": 0.0932,
+   "happy_share": 0.8983
+  },
+  {
+   "week_ending": "2026-09-26",
+   "reviews": 287,
+   "avg_rating": 4.43,
+   "stars": {
+    "1": 32,
+    "2": 4,
+    "3": 7,
+    "4": 9,
+    "5": 235
+   },
+   "one_star_share": 0.1115,
+   "happy_share": 0.8502
+  }
+ ],
+ "change": {
+  "before": 4.58,
+  "now": 4.43,
+  "delta": -0.15,
+  "real": false
+ },
+ "signals": {
+  "campaign": {
+   "flag": true,
+   "duplicate_share": 0.0492
+  },
+  "replies": {
+   "reviews": 105,
+   "rate": 0.8381,
+   "median_hours": 82.0
+  },
+  "rivals": [
+   {
+    "rival": "zerodha",
+    "name": "Zerodha Kite",
+    "reviews": 6,
+    "switching": 0,
+    "quotes": [
+     {
+      "text": "Good App, there should be full screen mode, just like zerodha. In mobile screen it will be usefull.",
+      "stars": 5,
+      "day": "2026-09-16"
+     },
+     {
+      "text": "good app. Forever order triggered should be reflect in mail too just like zerodha.",
+      "stars": 4,
+      "day": "2026-09-26"
+     }
+    ]
+   },
+   {
+    "rival": "groww",
+    "name": "Groww",
+    "reviews": 5,
+    "switching": 0,
+    "quotes": [
+     {
+      "text": "1 > currency pair derivatives not appeared despite currency derivatives segment is active , 2 > need to simplified login experience with google account based login like groww android application",
+      "stars": 1,
+      "day": "2026-09-23"
+     }
+    ]
+   }
+  ]
+ },
+ "ai": {
+  "status": "ok",
+  "models": [
+   "gemini/gemini-2.5-flash"
+  ],
+  "coverage": {
+   "labelled": 496,
+   "eligible": 496
+  },
+  "sample": {
+   "unhappy": 133,
+   "happy": 474,
+   "too_short": 16,
+   "happy_read": 363
+  },
+  "other_share": 0.0975,
+  "categories": [
+   {
+    "key": "kyc",
+    "name": "Account opening and KYC",
+    "mentions": 11,
+    "complaints": 3,
+    "praise": 8,
+    "complaint_share": 0.0183,
+    "happy_complaints": 0,
+    "rating_drag": 0.002
+   },
+   {
+    "key": "speed",
+    "name": "Speed and crashes",
+    "mentions": 50,
+    "complaints": 36,
+    "praise": 14,
+    "complaint_share": 0.2239,
+    "happy_complaints": 3,
+    "rating_drag": 0.142
+   },
+   {
+    "key": "orders",
+    "name": "Orders and execution",
+    "mentions": 49,
+    "complaints": 26,
+    "praise": 23,
+    "complaint_share": 0.163,
+    "happy_complaints": 3,
+    "rating_drag": 0.073
+   },
+   {
+    "key": "charges",
+    "name": "Charges and fees",
+    "mentions": 17,
+    "complaints": 12,
+    "praise": 5,
+    "complaint_share": 0.0777,
+    "happy_complaints": 3,
+    "rating_drag": 0.036
+   },
+   {
+    "key": "payments",
+    "name": "Withdrawals and payments",
+    "mentions": 12,
+    "complaints": 8,
+    "praise": 4,
+    "complaint_share": 0.0487,
+    "happy_complaints": 0,
+    "rating_drag": 0.036
+   },
+   {
+    "key": "support",
+    "name": "Customer support",
+    "mentions": 12,
+    "complaints": 11,
+    "praise": 1,
+    "complaint_share": 0.0693,
+    "happy_complaints": 1,
+    "rating_drag": 0.047
+   },
+   {
+    "key": "mf",
+    "name": "Mutual funds and SIP",
+    "mentions": 28,
+    "complaints": 2,
+    "praise": 26,
+    "complaint_share": 0.0145,
+    "happy_complaints": 1,
+    "rating_drag": -0.047
+   },
+   {
+    "key": "design",
+    "name": "Features and design",
+    "mentions": 231,
+    "complaints": 43,
+    "praise": 188,
+    "complaint_share": 0.2872,
+    "happy_complaints": 14,
+    "rating_drag": -0.462
+   },
+   {
+    "key": "launches",
+    "name": "AI and new launches",
+    "mentions": 31,
+    "complaints": 0,
+    "praise": 31,
+    "complaint_share": 0.0,
+    "happy_complaints": 0,
+    "rating_drag": -0.06
+   },
+   {
+    "key": "other",
+    "name": "General / other",
+    "mentions": 55,
+    "complaints": 16,
+    "praise": 39,
+    "complaint_share": 0.0975,
+    "happy_complaints": 0,
+    "rating_drag": 0.026
+   }
+  ],
+  "problem_shares": {
+   "charges": 0.0754,
+   "support": 0.0693,
+   "slow": 0.0914,
+   "login": 0.0487,
+   "tablet": 0.0,
+   "charts": 0.0853,
+   "prices": 0.0122,
+   "drawings": 0.0206,
+   "orders": 0.1546,
+   "missing": 0.0183,
+   "withdrawal": 0.0061,
+   "add_money": 0.0122,
+   "balance": 0.0365,
+   "portfolio": 0.0244,
+   "holdings": 0.0206,
+   "chart_sl": 0.029,
+   "layout": 0.0716,
+   "order_steps": 0.0244,
+   "privacy": 0.0,
+   "sibling": 0.0,
+   "accounts": 0.0,
+   "removed": 0.0,
+   "tools": 0.0556,
+   "data": 0.0351,
+   "us_stocks": 0.0061,
+   "funds": 0.0206,
+   "kyc": 0.0305,
+   "calls": 0.0061,
+   "referral": 0.0,
+   "updates": 0.0,
+   "install": 0.0061
+  },
+  "unlisted": {
+   "complaints": 11,
+   "quote": {
+    "text": "The price alert notification doesn't work many times. Whenever I set it, it shows that it has been added, but it isn't.",
+    "stars": 3,
+    "day": "2026-09-06"
+   }
+  },
+  "top_pains": [
+   {
+    "key": "orders",
+    "name": "Orders execute late or wrongly",
+    "weeks": [
+     6,
+     7,
+     6,
+     6
+    ],
+    "complaints": 25,
+    "signal": "strong",
+    "trend": "steady",
+    "complaint_share": 0.1546,
+    "happy_complaints": 1,
+    "rating_drag": 0.124,
+    "version": null,
+    "quote": {
+     "text": "it's difficult to buy and sell in this plat form grow is better than dhan",
+     "stars": 1,
+     "day": "2026-08-30"
+    },
+    "summary": "Users report delayed stop loss execution, unexpected auto square off, and trailing stop losses resulting in losses during live trading.",
+    "idea": "Add a clear confirmation screen for all stop loss and auto square off triggers."
+   },
+   {
+    "key": "slow",
+    "name": "App hangs or runs slowly",
+    "weeks": [
+     4,
+     3,
+     4,
+     4
+    ],
+    "complaints": 15,
+    "signal": "fair",
+    "trend": "steady",
+    "complaint_share": 0.0914,
+    "happy_complaints": 1,
+    "rating_drag": 0.071,
+    "version": null,
+    "quote": {
+     "text": "aap টি বর্তমানে একদমই শোলো চলে টের করতে অসুবিধা হয়",
+     "stars": 1,
+     "day": "2026-09-22"
+    },
+    "summary": "Traders experience lagging interfaces, slow click responses, and app freezes while trying to exit positions or view real time updates.",
+    "idea": "Reduce screen loading times and remove UI lags during high volume trading hours."
+   },
+   {
+    "key": "charts",
+    "name": "Charts do not load or freeze",
+    "weeks": [
+     3,
+     5,
+     2,
+     4
+    ],
+    "complaints": 14,
+    "signal": "fair",
+    "trend": "steady",
+    "complaint_share": 0.0853,
+    "happy_complaints": 0,
+    "rating_drag": 0.065,
+    "version": null,
+    "quote": {
+     "text": "when loading charts charts got hang while changing time frame facing such problem don't know reason",
+     "stars": 3,
+     "day": "2026-09-25"
+    },
+    "summary": "Traders see blank screens, frozen layouts, and slow loading times when switching time frames or opening charts.",
+    "idea": "Fix chart freezing by optimizing time frame switching and data loading speeds."
+   },
+   {
+    "key": "charges",
+    "name": "Charges are too high",
+    "weeks": [
+     2,
+     3,
+     3,
+     4
+    ],
+    "complaints": 12,
+    "signal": "fair",
+    "trend": "steady",
+    "complaint_share": 0.0754,
+    "happy_complaints": 2,
+    "rating_drag": 0.049,
+    "version": null,
+    "quote": {
+     "text": "charges very high brokrej and plus government charges",
+     "stars": 1,
+     "day": "2026-09-15"
+    },
+    "summary": "Users face hidden transaction fees, high brokerage costs, and unexpected slippages during intraday and derivatives trading.",
+    "idea": "Display all brokerage and transaction costs clearly on the order placement screen."
+   },
+   {
+    "key": "support",
+    "name": "Customer support is hard to reach or does not help",
+    "weeks": [
+     2,
+     6,
+     2,
+     1
+    ],
+    "complaints": 11,
+    "signal": "fair",
+    "trend": "falling",
+    "complaint_share": 0.0693,
+    "happy_complaints": 1,
+    "rating_drag": 0.052,
+    "version": null,
+    "quote": {
+     "text": "very bad slippage problem margin problem customer main to Ai laga rakha hai ak he baat 100 baar bolta hai😡",
+     "stars": 1,
+     "day": "2026-09-23"
+    },
+    "summary": "Traders get unhelpful automated bot responses and report that customer support executives are unreachable and rude.",
+    "idea": "Provide a direct option to connect with a human support agent inside the app."
+   },
+   {
+    "key": "layout",
+    "name": "Layout is cluttered or confusing to use",
+    "weeks": [
+     1,
+     7,
+     1,
+     2
+    ],
+    "complaints": 11,
+    "signal": "fair",
+    "trend": "steady",
+    "complaint_share": 0.0716,
+    "happy_complaints": 2,
+    "rating_drag": 0.032,
+    "version": null,
+    "quote": {
+     "text": "such a waste application. just given the so many options to make the user confuse and most of them are useless..",
+     "stars": 1,
+     "day": "2026-09-23"
+    },
+    "summary": "Users find the interface cluttered with too many options and struggle to read the very small font sizes.",
+    "idea": "Add a font size setting and simplify the main trading screen layout."
+   },
+   {
+    "key": "login",
+    "name": "App does not open or log in",
+    "weeks": [
+     1,
+     2,
+     3,
+     2
+    ],
+    "complaints": 8,
+    "signal": "early",
+    "trend": "steady",
+    "complaint_share": 0.0487,
+    "happy_complaints": 0,
+    "rating_drag": 0.038,
+    "version": null,
+    "quote": {
+     "text": "0.1⭐ very bad service aadha ghanta 🤮baithane ke bad bhi OTP nahin a Raha 🤣🤣🤣",
+     "stars": 1,
+     "day": "2026-09-22"
+    },
+    "summary": "Users face repeated logouts, delayed OTP delivery, and recurring errors when trying to open the app or enter their pin.",
+    "idea": "Streamline the login process with faster OTP delivery and google account access."
+   },
+   {
+    "key": "tools",
+    "name": "Chart tools or indicators are missing",
+    "weeks": [
+     2,
+     1,
+     3,
+     2
+    ],
+    "complaints": 8,
+    "signal": "early",
+    "trend": "steady",
+    "complaint_share": 0.0556,
+    "happy_complaints": 4,
+    "rating_drag": 0.003,
+    "version": null,
+    "quote": {
+     "text": "Multiple time frame display sequence should be manageable by user not fixed sequence.",
+     "stars": 3,
+     "day": "2026-09-23"
+    },
+    "summary": "Traders miss technical indicators like volume candles, moving average crossings, and replay modes on charts and option chains.",
+    "idea": "Add volume candles, moving average alerts, and a historical replay mode for option chains."
+   },
+   {
+    "key": "balance",
+    "name": "Money is deducted or the balance is wrong without a clear reason",
+    "weeks": [
+     1,
+     1,
+     2,
+     2
+    ],
+    "complaints": 6,
+    "signal": "early",
+    "trend": "steady",
+    "complaint_share": 0.0365,
+    "happy_complaints": 0,
+    "rating_drag": 0.032,
+    "version": null,
+    "quote": {
+     "text": "i onest review this app is not right because this app monny block problem account clossed esu 🥺",
+     "stars": 1,
+     "day": "2026-09-07"
+    },
+    "summary": "Users notice missing funds, blocked money, and negative balances in their trading accounts without clear reasons.",
+    "idea": "Show a transparent fund ledger breakdown explaining every balance deduction and margin block."
+   },
+   {
+    "key": "kyc",
+    "name": "Account opening or verification does not go through",
+    "weeks": [
+     1,
+     2,
+     1,
+     1
+    ],
+    "complaints": 5,
+    "signal": "early",
+    "trend": "steady",
+    "complaint_share": 0.0305,
+    "happy_complaints": 0,
+    "rating_drag": 0.027,
+    "version": null,
+    "quote": {
+     "text": "very bad app design, no nominee appointed despite giving info during the account opening, cant choose to print nominee name on statement",
+     "stars": 1,
+     "day": "2026-09-10"
+    },
+    "summary": "Users struggle with repeated selfie rejections during onboarding and find no straightforward link to close their accounts.",
+    "idea": "Simplify the selfie verification steps and add an account closure link in the settings."
+   }
+  ],
+  "launches": [
+   {
+    "name": "Fuzz",
+    "mentions": 0,
+    "praise": 0,
+    "complaints": 0
+   },
+   {
+    "name": "TradingCharts",
+    "mentions": 11,
+    "praise": 11,
+    "complaints": 0
+   },
+   {
+    "name": "other ai tool",
+    "mentions": 20,
+    "praise": 20,
+    "complaints": 0
+   }
+  ],
+  "spike": null,
+  "ideas": [
+   {
+    "title": "Display all brokerage and transaction costs clearly on the order placement screen",
+    "why": "12 reviews in the last 4 weeks say: “Charges are too high.”"
+   },
+   {
+    "title": "Provide a direct option to connect with a human support agent inside the app",
+    "why": "11 reviews in the last 4 weeks say: “Customer support is hard to reach or does not help.”"
+   },
+   {
+    "title": "Add a font size setting and simplify the main trading screen layout",
+    "why": "11 reviews in the last 4 weeks say: “Layout is cluttered or confusing to use.”"
+   }
+  ]
+ },
+ "category_trend": {
+  "weeks": [
+   "2026-09-26"
+  ],
+  "rows": [
+   {
+    "key": "kyc",
+    "name": "Account opening and KYC",
+    "shares": [
+     0.0183
+    ]
+   },
+   {
+    "key": "speed",
+    "name": "Speed and crashes",
+    "shares": [
+     0.2239
+    ]
+   },
+   {
+    "key": "orders",
+    "name": "Orders and execution",
+    "shares": [
+     0.163
+    ]
+   },
+   {
+    "key": "charges",
+    "name": "Charges and fees",
+    "shares": [
+     0.0777
+    ]
+   },
+   {
+    "key": "payments",
+    "name": "Withdrawals and payments",
+    "shares": [
+     0.0487
+    ]
+   },
+   {
+    "key": "support",
+    "name": "Customer support",
+    "shares": [
+     0.0693
+    ]
+   },
+   {
+    "key": "mf",
+    "name": "Mutual funds and SIP",
+    "shares": [
+     0.0145
+    ]
+   },
+   {
+    "key": "design",
+    "name": "Features and design",
+    "shares": [
+     0.2872
+    ]
+   },
+   {
+    "key": "launches",
+    "name": "AI and new launches",
+    "shares": [
+     0.0
+    ]
+   },
+   {
+    "key": "other",
+    "name": "General / other",
+    "shares": [
+     0.0975
+    ]
+   }
+  ]
+ },
+ "headline": "Dhan's average rating stayed about the same this week, at 4.43."
+}

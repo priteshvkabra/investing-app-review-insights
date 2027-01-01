@@ -1,0 +1,868 @@
+{
+ "app": "angelone",
+ "app_name": "Angel One",
+ "trigger": "manual",
+ "generated_at": "2026-09-29T04:00:00Z",
+ "fetched": 3565,
+ "new_or_edited": 0,
+ "window": {
+  "start": "2026-09-20",
+  "end": "2026-09-26"
+ },
+ "data_through": "2026-09-26",
+ "topic_window": {
+  "start": "2026-08-30",
+  "end": "2026-09-26"
+ },
+ "summary": {
+  "reviews": 441,
+  "avg_rating": 3.63,
+  "stars": {
+   "1": 118,
+   "2": 19,
+   "3": 21,
+   "4": 34,
+   "5": 249
+  },
+  "one_star_share": 0.2676,
+  "happy_share": 0.6417
+ },
+ "baseline": {
+  "reviews": 1604,
+  "avg_rating": 3.97,
+  "stars": {
+   "1": 304,
+   "2": 37,
+   "3": 86,
+   "4": 150,
+   "5": 1027
+  },
+  "one_star_share": 0.1895,
+  "happy_share": 0.7338
+ },
+ "days": [
+  {
+   "day": "2026-09-20",
+   "reviews": 69,
+   "avg_rating": 4.1,
+   "stars": {
+    "1": 12,
+    "2": 1,
+    "3": 3,
+    "4": 5,
+    "5": 48
+   },
+   "one_star_share": 0.1739,
+   "happy_share": 0.7681
+  },
+  {
+   "day": "2026-09-21",
+   "reviews": 80,
+   "avg_rating": 3.41,
+   "stars": {
+    "1": 26,
+    "2": 6,
+    "3": 1,
+    "4": 3,
+    "5": 44
+   },
+   "one_star_share": 0.325,
+   "happy_share": 0.5875
+  },
+  {
+   "day": "2026-09-22",
+   "reviews": 70,
+   "avg_rating": 3.56,
+   "stars": {
+    "1": 21,
+    "2": 3,
+    "3": 3,
+    "4": 2,
+    "5": 41
+   },
+   "one_star_share": 0.3,
+   "happy_share": 0.6143
+  },
+  {
+   "day": "2026-09-23",
+   "reviews": 61,
+   "avg_rating": 3.44,
+   "stars": {
+    "1": 18,
+    "2": 3,
+    "3": 5,
+    "4": 4,
+    "5": 31
+   },
+   "one_star_share": 0.2951,
+   "happy_share": 0.5738
+  },
+  {
+   "day": "2026-09-24",
+   "reviews": 58,
+   "avg_rating": 3.72,
+   "stars": {
+    "1": 13,
+    "2": 1,
+    "3": 6,
+    "4": 7,
+    "5": 31
+   },
+   "one_star_share": 0.2241,
+   "happy_share": 0.6552
+  },
+  {
+   "day": "2026-09-25",
+   "reviews": 47,
+   "avg_rating": 3.49,
+   "stars": {
+    "1": 13,
+    "2": 3,
+    "3": 2,
+    "4": 6,
+    "5": 23
+   },
+   "one_star_share": 0.2766,
+   "happy_share": 0.617
+  },
+  {
+   "day": "2026-09-26",
+   "reviews": 56,
+   "avg_rating": 3.66,
+   "stars": {
+    "1": 15,
+    "2": 2,
+    "3": 1,
+    "4": 7,
+    "5": 31
+   },
+   "one_star_share": 0.2679,
+   "happy_share": 0.6786
+  }
+ ],
+ "unusual_days": [
+  {
+   "day": "2026-09-26",
+   "reviews": 56,
+   "avg_rating": 3.66,
+   "stars": {
+    "1": 15,
+    "2": 2,
+    "3": 1,
+    "4": 7,
+    "5": 31
+   },
+   "one_star_share": 0.2679,
+   "happy_share": 0.6786,
+   "usual_reviews": 47,
+   "reasons": [
+    "1-star share 27% vs usual 11%",
+    "average rating 3.66 vs usual 4.22"
+   ]
+  }
+ ],
+ "weekly_trend": [
+  {
+   "week_ending": "2026-08-08",
+   "reviews": 410,
+   "avg_rating": 3.91,
+   "stars": {
+    "1": 78,
+    "2": 14,
+    "3": 20,
+    "4": 54,
+    "5": 244
+   },
+   "one_star_share": 0.1902,
+   "happy_share": 0.7268
+  },
+  {
+   "week_ending": "2026-08-15",
+   "reviews": 484,
+   "avg_rating": 4.01,
+   "stars": {
+    "1": 84,
+    "2": 15,
+    "3": 24,
+    "4": 51,
+    "5": 310
+   },
+   "one_star_share": 0.1736,
+   "happy_share": 0.7459
+  },
+  {
+   "week_ending": "2026-08-22",
+   "reviews": 492,
+   "avg_rating": 4.08,
+   "stars": {
+    "1": 76,
+    "2": 15,
+    "3": 31,
+    "4": 44,
+    "5": 326
+   },
+   "one_star_share": 0.1545,
+   "happy_share": 0.752
+  },
+  {
+   "week_ending": "2026-08-29",
+   "reviews": 475,
+   "avg_rating": 3.93,
+   "stars": {
+    "1": 97,
+    "2": 8,
+    "3": 26,
+    "4": 45,
+    "5": 299
+   },
+   "one_star_share": 0.2042,
+   "happy_share": 0.7242
+  },
+  {
+   "week_ending": "2026-09-05",
+   "reviews": 396,
+   "avg_rating": 3.98,
+   "stars": {
+    "1": 73,
+    "2": 12,
+    "3": 17,
+    "4": 43,
+    "5": 251
+   },
+   "one_star_share": 0.1843,
+   "happy_share": 0.7424
+  },
+  {
+   "week_ending": "2026-09-12",
+   "reviews": 345,
+   "avg_rating": 4.03,
+   "stars": {
+    "1": 64,
+    "2": 6,
+    "3": 19,
+    "4": 23,
+    "5": 233
+   },
+   "one_star_share": 0.1855,
+   "happy_share": 0.742
+  },
+  {
+   "week_ending": "2026-09-19",
+   "reviews": 388,
+   "avg_rating": 3.97,
+   "stars": {
+    "1": 70,
+    "2": 11,
+    "3": 24,
+    "4": 39,
+    "5": 244
+   },
+   "one_star_share": 0.1804,
+   "happy_share": 0.7294
+  },
+  {
+   "week_ending": "2026-09-26",
+   "reviews": 441,
+   "avg_rating": 3.63,
+   "stars": {
+    "1": 118,
+    "2": 19,
+    "3": 21,
+    "4": 34,
+    "5": 249
+   },
+   "one_star_share": 0.2676,
+   "happy_share": 0.6417
+  }
+ ],
+ "change": {
+  "before": 3.97,
+  "now": 3.63,
+  "delta": -0.34,
+  "real": true
+ },
+ "signals": {
+  "campaign": {
+   "flag": false,
+   "duplicate_share": 0.0146
+  },
+  "replies": {
+   "reviews": 326,
+   "rate": 0.9939,
+   "median_hours": 0.1
+  },
+  "rivals": [
+   {
+    "rival": "groww",
+    "name": "Groww",
+    "reviews": 5,
+    "switching": 1,
+    "quotes": [
+     {
+      "text": "very good app. very user friendly. I found it far better than groww",
+      "stars": 5,
+      "day": "2026-09-26"
+     }
+    ]
+   },
+   {
+    "rival": "zerodha",
+    "name": "Zerodha Kite",
+    "reviews": 5,
+    "switching": 0,
+    "quotes": [
+     {
+      "text": "You can't apply OFS practically and Lot of time IPO rejected after mandate accept. and very heavy app. I m using zerodha, upstox and Angel one.In these Angel one is worst.",
+      "stars": 1,
+      "day": "2026-09-10"
+     },
+     {
+      "text": "why not you show event mark like zerodha",
+      "stars": 2,
+      "day": "2026-09-13"
+     }
+    ]
+   },
+   {
+    "rival": "upstox",
+    "name": "Upstox",
+    "reviews": 4,
+    "switching": 0,
+    "quotes": [
+     {
+      "text": "You can't apply OFS practically and Lot of time IPO rejected after mandate accept. and very heavy app. I m using zerodha, upstox and Angel one.In these Angel one is worst.",
+      "stars": 1,
+      "day": "2026-09-10"
+     },
+     {
+      "text": "I have my demat account in upstox as well as angel but I like angel better. There are some things and features of upstox which are better. Like I can see XIRR on my investments. Please add that in Angel.",
+      "stars": 2,
+      "day": "2026-09-13"
+     }
+    ]
+   },
+   {
+    "rival": "dhan",
+    "name": "Dhan",
+    "reviews": 2,
+    "switching": 1,
+    "quotes": []
+   }
+  ]
+ },
+ "ai": {
+  "status": "ok",
+  "models": [
+   "gemini/gemini-2.5-flash"
+  ],
+  "coverage": {
+   "labelled": 504,
+   "eligible": 504
+  },
+  "sample": {
+   "unhappy": 334,
+   "happy": 286,
+   "too_short": 119,
+   "happy_read": 170
+  },
+  "other_share": 0.1223,
+  "categories": [
+   {
+    "key": "kyc",
+    "name": "Account opening and KYC",
+    "mentions": 16,
+    "complaints": 14,
+    "praise": 2,
+    "complaint_share": 0.0361,
+    "happy_complaints": 2,
+    "rating_drag": 0.019
+   },
+   {
+    "key": "speed",
+    "name": "Speed and crashes",
+    "mentions": 115,
+    "complaints": 109,
+    "praise": 6,
+    "complaint_share": 0.2907,
+    "happy_complaints": 10,
+    "rating_drag": 0.261
+   },
+   {
+    "key": "orders",
+    "name": "Orders and execution",
+    "mentions": 51,
+    "complaints": 48,
+    "praise": 3,
+    "complaint_share": 0.1239,
+    "happy_complaints": 4,
+    "rating_drag": 0.103
+   },
+   {
+    "key": "charges",
+    "name": "Charges and fees",
+    "mentions": 44,
+    "complaints": 43,
+    "praise": 1,
+    "complaint_share": 0.1141,
+    "happy_complaints": 6,
+    "rating_drag": 0.085
+   },
+   {
+    "key": "payments",
+    "name": "Withdrawals and payments",
+    "mentions": 20,
+    "complaints": 18,
+    "praise": 2,
+    "complaint_share": 0.0465,
+    "happy_complaints": 0,
+    "rating_drag": 0.048
+   },
+   {
+    "key": "support",
+    "name": "Customer support",
+    "mentions": 31,
+    "complaints": 29,
+    "praise": 2,
+    "complaint_share": 0.078,
+    "happy_complaints": 1,
+    "rating_drag": 0.066
+   },
+   {
+    "key": "mf",
+    "name": "Mutual funds and SIP",
+    "mentions": 6,
+    "complaints": 5,
+    "praise": 1,
+    "complaint_share": 0.0129,
+    "happy_complaints": 0,
+    "rating_drag": 0.005
+   },
+   {
+    "key": "design",
+    "name": "Features and design",
+    "mentions": 94,
+    "complaints": 62,
+    "praise": 32,
+    "complaint_share": 0.1755,
+    "happy_complaints": 20,
+    "rating_drag": -0.166
+   },
+   {
+    "key": "launches",
+    "name": "AI and new launches",
+    "mentions": 0,
+    "complaints": 0,
+    "praise": 0,
+    "complaint_share": 0.0,
+    "happy_complaints": 0,
+    "rating_drag": null
+   },
+   {
+    "key": "other",
+    "name": "General / other",
+    "mentions": 127,
+    "complaints": 45,
+    "praise": 82,
+    "complaint_share": 0.1223,
+    "happy_complaints": 4,
+    "rating_drag": -0.566
+   }
+  ],
+  "problem_shares": {
+   "charges": 0.1193,
+   "support": 0.0955,
+   "slow": 0.1745,
+   "login": 0.0413,
+   "tablet": 0.0496,
+   "charts": 0.0387,
+   "prices": 0.0181,
+   "drawings": 0.0103,
+   "orders": 0.1213,
+   "missing": 0.0181,
+   "withdrawal": 0.0258,
+   "add_money": 0.0103,
+   "balance": 0.0336,
+   "portfolio": 0.0103,
+   "holdings": 0.0026,
+   "chart_sl": 0.0129,
+   "layout": 0.0336,
+   "order_steps": 0.0,
+   "privacy": 0.0,
+   "sibling": 0.0,
+   "accounts": 0.0,
+   "removed": 0.0134,
+   "tools": 0.0242,
+   "data": 0.0181,
+   "us_stocks": 0.0,
+   "funds": 0.0077,
+   "kyc": 0.0336,
+   "calls": 0.0155,
+   "referral": 0.0026,
+   "updates": 0.0077,
+   "install": 0.0
+  },
+  "unlisted": {
+   "complaints": 18,
+   "quote": {
+    "text": "mobile app top page action like min, indicater option not workingnot selecting worst problem",
+    "stars": 2,
+    "day": "2026-09-25"
+   }
+  },
+  "top_pains": [
+   {
+    "key": "slow",
+    "name": "App hangs or runs slowly",
+    "weeks": [
+     14,
+     11,
+     17,
+     22
+    ],
+    "complaints": 64,
+    "signal": "strong",
+    "trend": "growing",
+    "complaint_share": 0.1745,
+    "happy_complaints": 9,
+    "rating_drag": 0.139,
+    "version": null,
+    "quote": {
+     "text": "not working properly. I like this app layout but unfortunately all time error",
+     "stars": 1,
+     "day": "2026-09-25"
+    },
+    "summary": "Users say the app hangs and runs very slowly during market hours.",
+    "idea": "Speed up the app screens to stop lagging during market hours."
+   },
+   {
+    "key": "orders",
+    "name": "Orders execute late or wrongly",
+    "weeks": [
+     5,
+     9,
+     8,
+     25
+    ],
+    "complaints": 47,
+    "signal": "strong",
+    "trend": "growing",
+    "complaint_share": 0.1213,
+    "happy_complaints": 4,
+    "rating_drag": 0.124,
+    "version": null,
+    "quote": {
+     "text": "order cancellation did not happen. be careful. stock on upper circuit got sold as order cancellation issues. angel must bear losses",
+     "stars": 1,
+     "day": "2026-09-23"
+    },
+    "summary": "Users say orders fail to execute or cancel during trading on the order screen.",
+    "idea": "Fix the order screen so trades execute and cancel instantly."
+   },
+   {
+    "key": "charges",
+    "name": "Charges are too high",
+    "weeks": [
+     7,
+     13,
+     11,
+     14
+    ],
+    "complaints": 45,
+    "signal": "strong",
+    "trend": "growing",
+    "complaint_share": 0.1193,
+    "happy_complaints": 6,
+    "rating_drag": 0.095,
+    "version": null,
+    "quote": {
+     "text": "100 RUPPES AMC IT NOT FREE can use without creating account it have good support for the returns",
+     "stars": 1,
+     "day": "2026-09-23"
+    },
+    "summary": "Users say high charges and annual maintenance fees are deducted from their accounts.",
+    "idea": "List every fee clearly on the payment screen before users trade."
+   },
+   {
+    "key": "support",
+    "name": "Customer support is hard to reach or does not help",
+    "weeks": [
+     6,
+     8,
+     2,
+     21
+    ],
+    "complaints": 37,
+    "signal": "strong",
+    "trend": "growing",
+    "complaint_share": 0.0955,
+    "happy_complaints": 1,
+    "rating_drag": 0.108,
+    "version": null,
+    "quote": {
+     "text": "your contact service is very bad and your employee I'd not behave good",
+     "stars": 1,
+     "day": "2026-09-23"
+    },
+    "summary": "Users say the customer support team fails to reply to helpline messages and calls.",
+    "idea": "Add a direct chat button to connect users with support agents."
+   },
+   {
+    "key": "tablet",
+    "name": "App does not work well on tablets",
+    "weeks": [
+     5,
+     4,
+     3,
+     6
+    ],
+    "complaints": 18,
+    "signal": "fair",
+    "trend": "steady",
+    "complaint_share": 0.0496,
+    "happy_complaints": 3,
+    "rating_drag": 0.029,
+    "version": null,
+    "quote": {
+     "text": "not working on tab s9. earlier it used to be working fine.",
+     "stars": 1,
+     "day": "2026-09-20"
+    },
+    "summary": "Users say the app crashes automatically whenever they open it on tablets.",
+    "idea": "Fix tablet screen layouts to stop the app from crashing."
+   },
+   {
+    "key": "login",
+    "name": "App does not open or log in",
+    "weeks": [
+     3,
+     2,
+     3,
+     8
+    ],
+    "complaints": 16,
+    "signal": "fair",
+    "trend": "growing",
+    "complaint_share": 0.0413,
+    "happy_complaints": 1,
+    "rating_drag": 0.031,
+    "version": {
+     "version": "126.9",
+     "share": 0.0854,
+     "other_share": 0.0111,
+     "first_seen": "2026-09-15"
+    },
+    "quote": {
+     "text": "fingerprint logging option not working after last update.",
+     "stars": 1,
+     "day": "2026-09-21"
+    },
+    "summary": "Users say the fingerprint and biometric login options fail to work after updates.",
+    "idea": "Fix the fingerprint scanner on the login screen."
+   },
+   {
+    "key": "charts",
+    "name": "Charts do not load or freeze",
+    "weeks": [
+     2,
+     3,
+     7,
+     3
+    ],
+    "complaints": 15,
+    "signal": "fair",
+    "trend": "steady",
+    "complaint_share": 0.0387,
+    "happy_complaints": 1,
+    "rating_drag": 0.035,
+    "version": null,
+    "quote": {
+     "text": "This is a very slow app.It takes 1 minute for the chart to load",
+     "stars": 1,
+     "day": "2026-09-16"
+    },
+    "summary": "Users say live option charts hang and prices do not match during market hours.",
+    "idea": "Update the chart screen to load live prices without freezing."
+   },
+   {
+    "key": "kyc",
+    "name": "Account opening or verification does not go through",
+    "weeks": [
+     3,
+     2,
+     7,
+     1
+    ],
+    "complaints": 13,
+    "signal": "fair",
+    "trend": "falling",
+    "complaint_share": 0.0336,
+    "happy_complaints": 2,
+    "rating_drag": 0.027,
+    "version": null,
+    "quote": {
+     "text": "account linked mobile number band ho gaya hai account wapis kaise milega gmail hain mere pass",
+     "stars": 1,
+     "day": "2026-09-20"
+    },
+    "summary": "Users say the account opening page gets stuck after the ekyc step.",
+    "idea": "Fix the account opening page to load the next step after ekyc."
+   },
+   {
+    "key": "layout",
+    "name": "Layout is cluttered or confusing to use",
+    "weeks": [
+     7,
+     3,
+     1,
+     2
+    ],
+    "complaints": 13,
+    "signal": "fair",
+    "trend": "steady",
+    "complaint_share": 0.0336,
+    "happy_complaints": 2,
+    "rating_drag": 0.013,
+    "version": null,
+    "quote": {
+     "text": "first of all please make this application customer friendly.",
+     "stars": 3,
+     "day": "2026-09-23"
+    },
+    "summary": "Users say thewatchlist and menu layouts are cluttered and hard to navigate.",
+    "idea": "Redesign the watchlist menu to be clean and simple."
+   },
+   {
+    "key": "balance",
+    "name": "Money is deducted or the balance is wrong without a clear reason",
+    "weeks": [
+     2,
+     3,
+     3,
+     5
+    ],
+    "complaints": 13,
+    "signal": "fair",
+    "trend": "growing",
+    "complaint_share": 0.0336,
+    "happy_complaints": 0,
+    "rating_drag": 0.042,
+    "version": null,
+    "quote": {
+     "text": "margin mein trade par yah bahut bade rakam aapke portfolio se uda dete Hain. Bina ijaajat ke",
+     "stars": 1,
+     "day": "2026-09-21"
+    },
+    "summary": "Users say extra money and funds disappear from their wallet and demat account.",
+    "idea": "Show a clear breakdown of every fund deduction in the wallet."
+   }
+  ],
+  "launches": [
+   {
+    "name": "Ask Angel",
+    "mentions": 0,
+    "praise": 0,
+    "complaints": 0
+   }
+  ],
+  "spike": {
+   "label": "26 Sep",
+   "reasons": [
+    "27% of reviews gave 1 star. The usual share is 19%."
+   ],
+   "summary": "The most common complaint was “Customer support is hard to reach or does not help” (6 reviews).",
+   "top_categories": []
+  },
+  "ideas": [
+   {
+    "title": "Add a direct chat button to connect users with support agents",
+    "why": "37 reviews in the last 4 weeks say: “Customer support is hard to reach or does not help.”"
+   },
+   {
+    "title": "Fix the fingerprint scanner on the login screen",
+    "why": "16 reviews in the last 4 weeks say: “App does not open or log in.”"
+   },
+   {
+    "title": "Show a clear breakdown of every fund deduction in the wallet",
+    "why": "13 reviews in the last 4 weeks say: “Money is deducted or the balance is wrong without a clear reason.”"
+   }
+  ]
+ },
+ "category_trend": {
+  "weeks": [
+   "2026-09-26"
+  ],
+  "rows": [
+   {
+    "key": "kyc",
+    "name": "Account opening and KYC",
+    "shares": [
+     0.0361
+    ]
+   },
+   {
+    "key": "speed",
+    "name": "Speed and crashes",
+    "shares": [
+     0.2907
+    ]
+   },
+   {
+    "key": "orders",
+    "name": "Orders and execution",
+    "shares": [
+     0.1239
+    ]
+   },
+   {
+    "key": "charges",
+    "name": "Charges and fees",
+    "shares": [
+     0.1141
+    ]
+   },
+   {
+    "key": "payments",
+    "name": "Withdrawals and payments",
+    "shares": [
+     0.0465
+    ]
+   },
+   {
+    "key": "support",
+    "name": "Customer support",
+    "shares": [
+     0.078
+    ]
+   },
+   {
+    "key": "mf",
+    "name": "Mutual funds and SIP",
+    "shares": [
+     0.0129
+    ]
+   },
+   {
+    "key": "design",
+    "name": "Features and design",
+    "shares": [
+     0.1755
+    ]
+   },
+   {
+    "key": "launches",
+    "name": "AI and new launches",
+    "shares": [
+     0.0
+    ]
+   },
+   {
+    "key": "other",
+    "name": "General / other",
+    "shares": [
+     0.1223
+    ]
+   }
+  ]
+ },
+ "headline": "Angel One's average rating fell from 3.97 to 3.63 this week. The complaint growing fastest is “Orders execute late or wrongly.” 25 reviews mention it this week."
+}
