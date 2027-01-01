@@ -5,9 +5,9 @@
   const pct = (x) => (x == null ? '–' : `${Math.round(x * 100)}%`);
   const num = (n) => Number(n).toLocaleString('en-IN');
   const day = (iso, year) => new Date(`${iso.slice(0, 10)}T00:00:00+05:30`).toLocaleDateString('en-GB',
-    { day: 'numeric', month: 'short', ...(year ? { year: 'numeric' } : {}), timeZone: 'Asia/Kolkata' });
+    { day: 'numeric', month: 'short', ...(year ? { year: 'numeric' } : {}), timeZone: 'Asia/Kolkata' }).replace('Sept', 'Sep');
   const when = (iso) => new Date(iso).toLocaleString('en-GB',
-    { day: 'numeric', month: 'short', hour: 'numeric', minute: '2-digit', hour12: true, timeZone: 'Asia/Kolkata' });
+    { day: 'numeric', month: 'short', hour: 'numeric', minute: '2-digit', hour12: true, timeZone: 'Asia/Kolkata' }).replace('Sept', 'Sep');
   // [key, full name, short name for small screens]
   const CATEGORIES = [['kyc', 'Account opening and KYC', 'KYC'], ['speed', 'Speed and crashes', 'Speed'],
     ['orders', 'Orders and execution', 'Orders'], ['charges', 'Charges and fees', 'Charges'],
