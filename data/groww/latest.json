@@ -2,9 +2,9 @@
  "app": "groww",
  "app_name": "Groww",
  "trigger": "manual",
- "generated_at": "2027-01-01T15:13:01Z",
- "fetched": 3850,
- "new_or_edited": 1,
+ "generated_at": "2027-01-01T15:43:12Z",
+ "fetched": 3852,
+ "new_or_edited": 9,
  "window": {
   "start": "2026-12-20",
   "end": "2026-12-26"
@@ -395,144 +395,144 @@
    "too_short": 90,
    "happy_read": 303
   },
-  "other_share": 0.1293,
+  "other_share": 0.1057,
   "categories": [
    {
     "key": "kyc",
     "name": "Account opening and KYC",
-    "mentions": 19,
-    "complaints": 18,
+    "mentions": 23,
+    "complaints": 22,
     "praise": 1,
-    "complaint_share": 0.0391,
+    "complaint_share": 0.0458,
     "happy_complaints": 0,
-    "rating_drag": 0.04
+    "rating_drag": 0.048
    },
    {
     "key": "speed",
     "name": "Speed and crashes",
-    "mentions": 66,
-    "complaints": 60,
-    "praise": 6,
-    "complaint_share": 0.1614,
-    "happy_complaints": 10,
-    "rating_drag": 0.1
+    "mentions": 70,
+    "complaints": 62,
+    "praise": 8,
+    "complaint_share": 0.1589,
+    "happy_complaints": 11,
+    "rating_drag": 0.097
    },
    {
     "key": "orders",
     "name": "Orders and execution",
-    "mentions": 60,
-    "complaints": 53,
-    "praise": 7,
-    "complaint_share": 0.115,
-    "happy_complaints": 4,
-    "rating_drag": 0.105
+    "mentions": 61,
+    "complaints": 52,
+    "praise": 9,
+    "complaint_share": 0.1082,
+    "happy_complaints": 9,
+    "rating_drag": 0.069
    },
    {
     "key": "charges",
     "name": "Charges and fees",
     "mentions": 71,
-    "complaints": 63,
-    "praise": 8,
-    "complaint_share": 0.1888,
+    "complaints": 62,
+    "praise": 9,
+    "complaint_share": 0.1788,
     "happy_complaints": 18,
-    "rating_drag": 0.065
+    "rating_drag": 0.06
    },
    {
     "key": "payments",
     "name": "Withdrawals and payments",
-    "mentions": 34,
-    "complaints": 30,
-    "praise": 4,
-    "complaint_share": 0.0651,
-    "happy_complaints": 2,
-    "rating_drag": 0.061
+    "mentions": 32,
+    "complaints": 29,
+    "praise": 3,
+    "complaint_share": 0.0603,
+    "happy_complaints": 3,
+    "rating_drag": 0.056
    },
    {
     "key": "support",
     "name": "Customer support",
-    "mentions": 46,
-    "complaints": 40,
+    "mentions": 51,
+    "complaints": 45,
     "praise": 6,
-    "complaint_share": 0.0868,
-    "happy_complaints": 3,
-    "rating_drag": 0.077
+    "complaint_share": 0.0936,
+    "happy_complaints": 2,
+    "rating_drag": 0.088
    },
    {
     "key": "mf",
     "name": "Mutual funds and SIP",
     "mentions": 24,
-    "complaints": 16,
-    "praise": 8,
-    "complaint_share": 0.0347,
-    "happy_complaints": 3,
-    "rating_drag": 0.014
+    "complaints": 17,
+    "praise": 7,
+    "complaint_share": 0.0354,
+    "happy_complaints": 5,
+    "rating_drag": 0.01
    },
    {
     "key": "design",
     "name": "Features and design",
-    "mentions": 174,
-    "complaints": 77,
-    "praise": 97,
-    "complaint_share": 0.1775,
-    "happy_complaints": 25,
-    "rating_drag": -0.231
+    "mentions": 189,
+    "complaints": 91,
+    "praise": 98,
+    "complaint_share": 0.2092,
+    "happy_complaints": 38,
+    "rating_drag": -0.311
    },
    {
     "key": "launches",
     "name": "AI and new launches",
-    "mentions": 8,
-    "complaints": 1,
-    "praise": 7,
-    "complaint_share": 0.0022,
+    "mentions": 6,
+    "complaints": 2,
+    "praise": 4,
+    "complaint_share": 0.0042,
     "happy_complaints": 0,
-    "rating_drag": -0.007
+    "rating_drag": -0.002
    },
    {
     "key": "other",
     "name": "General / other",
-    "mentions": 145,
-    "complaints": 50,
-    "praise": 95,
-    "complaint_share": 0.1293,
-    "happy_complaints": 5,
-    "rating_drag": -0.409
+    "mentions": 120,
+    "complaints": 46,
+    "praise": 74,
+    "complaint_share": 0.1057,
+    "happy_complaints": 4,
+    "rating_drag": -0.265
    }
   ],
   "problem_shares": {
-   "charges": 0.1844,
-   "support": 0.1129,
-   "slow": 0.112,
-   "login": 0.0278,
-   "tablet": 0.0065,
-   "charts": 0.0152,
-   "prices": 0.0087,
-   "drawings": 0.0043,
-   "orders": 0.0586,
-   "missing": 0.0217,
-   "withdrawal": 0.0282,
-   "add_money": 0.0152,
-   "balance": 0.0239,
-   "portfolio": 0.0195,
-   "holdings": 0.0087,
-   "chart_sl": 0.0195,
-   "layout": 0.0239,
-   "order_steps": 0.0065,
-   "privacy": 0.0,
-   "sibling": 0.0304,
-   "accounts": 0.0087,
-   "removed": 0.0174,
-   "tools": 0.0174,
-   "data": 0.0087,
-   "us_stocks": 0.0065,
-   "funds": 0.0195,
-   "kyc": 0.0369,
-   "calls": 0.013,
-   "referral": 0.0022,
-   "updates": 0.0022,
-   "install": 0.0087
+   "charges": 0.1705,
+   "support": 0.1123,
+   "slow": 0.1135,
+   "login": 0.0266,
+   "tablet": 0.0104,
+   "charts": 0.0166,
+   "prices": 0.0166,
+   "drawings": 0.0062,
+   "orders": 0.0666,
+   "missing": 0.0146,
+   "withdrawal": 0.0354,
+   "add_money": 0.0146,
+   "balance": 0.0416,
+   "portfolio": 0.0329,
+   "holdings": 0.0125,
+   "chart_sl": 0.025,
+   "layout": 0.0333,
+   "order_steps": 0.0062,
+   "privacy": 0.0021,
+   "sibling": 0.027,
+   "accounts": 0.0104,
+   "removed": 0.0146,
+   "tools": 0.0349,
+   "data": 0.0146,
+   "us_stocks": 0.0062,
+   "funds": 0.0208,
+   "kyc": 0.0354,
+   "calls": 0.0125,
+   "referral": 0.0021,
+   "updates": 0.0021,
+   "install": 0.0083
   },
   "unlisted": {
-   "complaints": 13,
+   "complaints": 22,
    "quote": {
     "text": "very bad service if you choose GROWW Prime. every user please don't choose GROWW Prime",
     "stars": 2,
@@ -544,64 +544,64 @@
     "key": "charges",
     "name": "Charges are too high",
     "weeks": [
-     16,
-     15,
+     14,
+     14,
      14,
      16
     ],
-    "complaints": 61,
+    "complaints": 58,
     "signal": "strong",
     "trend": "steady",
-    "complaint_share": 0.1844,
-    "happy_complaints": 17,
-    "rating_drag": 0.077,
+    "complaint_share": 0.1705,
+    "happy_complaints": 16,
+    "rating_drag": 0.072,
     "version": null,
     "quote": {
      "text": "this app operating easily but charges very high rs 100 profit 120 on the charges heavy loss in app using",
      "stars": 1,
      "day": "2026-12-24"
     },
-    "summary": "Users report high trade fees and extra charges during margin trading and mutual fund investments.",
-    "idea": "Show all brokerage fees and charges upfront on the order confirmation screen."
+    "summary": "Users see high brokerage fees and extra trade costs compared to other discount traders.",
+    "idea": "Show a clear breakdown of every brokerage fee and tax before the final trade confirmation."
    },
    {
     "key": "support",
     "name": "Customer support is hard to reach or does not help",
     "weeks": [
      11,
-     20,
-     8,
-     13
+     21,
+     10,
+     12
     ],
-    "complaints": 52,
+    "complaints": 54,
     "signal": "strong",
     "trend": "steady",
-    "complaint_share": 0.1129,
+    "complaint_share": 0.1123,
     "happy_complaints": 1,
-    "rating_drag": 0.133,
+    "rating_drag": 0.138,
     "version": null,
     "quote": {
-     "text": "it's vary poor customer support service I have 3-5 time try to connect the cc agent but no one connect i worth service quality",
-     "stars": 1,
-     "day": "2026-12-25"
+     "text": "Redeemed portfolio still showing after 1 month. Worst response from Groww support team. Not fixing it.",
+     "stars": 3,
+     "day": "2026-12-26"
     },
-    "summary": "Users wait on calls for long durations and receive no replies from the customer care team.",
-    "idea": "Add a direct callback request button inside the help section of the app."
+    "summary": "Users wait a long time on calls or chats and get no help from customer service.",
+    "idea": "Add a direct chat callback button inside the help section for faster human assistance."
    },
    {
     "key": "slow",
     "name": "App hangs or runs slowly",
     "weeks": [
-     5,
+     7,
      11,
-     5,
-     21
+     8,
+     19
     ],
-    "complaints": 42,
+    "complaints": 45,
     "signal": "strong",
     "trend": "growing",
-    "complaint_share": 0.112,
-    "happy_complaints": 5,
+    "complaint_share": 0.1135,
+    "happy_complaints": 7,
     "rating_drag": 0.079,
     "version": null,
     "quote": {
@@ -609,56 +609,128 @@
      "stars": 1,
      "day": "2026-12-24"
     },
-    "summary": "The app freezes and stutters while scrolling through pages or running live trading sessions.",
-    "idea": "Remove scrolling animations on the trading screen to stop the app from lagging."
+    "summary": "The app freezes and stutters while scrolling screens or placing trades during market hours.",
+    "idea": "Reduce screen rendering lag so scrolling charts and placing trades feels fast and smooth."
    },
    {
     "key": "orders",
     "name": "Orders execute late or wrongly",
     "weeks": [
      6,
-     6,
-     6,
-     9
+     9,
+     5,
+     12
     ],
-    "complaints": 27,
+    "complaints": 32,
     "signal": "strong",
     "trend": "growing",
-    "complaint_share": 0.0586,
-    "happy_complaints": 1,
-    "rating_drag": 0.06,
+    "complaint_share": 0.0666,
+    "happy_complaints": 2,
+    "rating_drag": 0.068,
     "version": null,
     "quote": {
-     "text": "App gets stuck. order execution got delayed on 22/12/2026 morning session. had to face लॉस due to late execution.",
-     "stars": 5,
+     "text": "App is having some glitch. I bought 1 share and the transaction was successful, but when I sold it; the app shows the bought transaction was unsuccessful. Quite weird",
+     "stars": 1,
+     "day": "2026-12-22"
+    },
+    "summary": "Stop loss triggers incorrectly and the sell button fails during busy market sessions.",
+    "idea": "Fix order routing so stop loss triggers correctly and sell buttons respond instantly on taps."
+   },
+   {
+    "key": "balance",
+    "name": "Money is deducted or the balance is wrong without a clear reason",
+    "weeks": [
+     8,
+     4,
+     3,
+     5
+    ],
+    "complaints": 20,
+    "signal": "strong",
+    "trend": "steady",
+    "complaint_share": 0.0416,
+    "happy_complaints": 3,
+    "rating_drag": 0.04,
+    "version": null,
+    "quote": {
+     "text": "Deducts money for no reason. I think this app steals money from small poor people's accounts.",
+     "stars": 1,
      "day": "2026-12-23"
     },
-    "summary": "Stop loss triggers happen at wrong prices and sell buttons fail during market hours.",
-    "idea": "Show a clear confirmation pop-up before executing exit orders during high volatility."
+    "summary": "Wallets show unexpected negative balances and money gets debited without permission during settlements.",
+    "idea": "Show a detailed ledger of every wallet debit and settlement right inside the portfolio tab."
    },
    {
     "key": "kyc",
     "name": "Account opening or verification does not go through",
     "weeks": [
-     4,
-     6,
-     4,
-     3
+     3,
+     7,
+     5,
+     2
+    ],
+    "complaints": 17,
+    "signal": "fair",
+    "trend": "falling",
+    "complaint_share": 0.0354,
+    "happy_complaints": 0,
+    "rating_drag": 0.041,
+    "version": null,
+    "quote": {
+     "text": "Taken money and opening someone else account in my mobile number and Gmail whom I don't know even",
+     "stars": 1,
+     "day": "2026-12-11"
+    },
+    "summary": "Users cannot go back to fix typos during account sign up and esign steps fail often.",
+    "idea": "Add a back button on every account setup step to let users fix personal details."
+   },
+   {
+    "key": "withdrawal",
+    "name": "Withdrawals or refunds take too long",
+    "weeks": [
+     7,
+     2,
+     2,
+     6
     ],
     "complaints": 17,
     "signal": "fair",
     "trend": "steady",
-    "complaint_share": 0.0369,
-    "happy_complaints": 0,
-    "rating_drag": 0.042,
+    "complaint_share": 0.0354,
+    "happy_complaints": 1,
+    "rating_drag": 0.038,
     "version": null,
     "quote": {
-     "text": "they want all your information pan card mobile number and don'tet the user figure out the app without entering all this information don't download this app",
+     "text": "Pathetic experience, they didn't settle the amount with bank on time that's why I'm unable to apply for another ipo.",
      "stars": 1,
      "day": "2026-12-24"
     },
-    "summary": "Users cannot go back to fix typing mistakes during the document signing and personal details step.",
-    "idea": "Add a back button on every personal details and esign verification screen."
+    "summary": "Bank transfers and fund redemptions take many months or get delayed without proper reasons.",
+    "idea": "Show live bank transfer progress steps on the withdrawal screen until money hits the account."
+   },
+   {
+    "key": "layout",
+    "name": "Layout is cluttered or confusing to use",
+    "weeks": [
+     3,
+     2,
+     5,
+     6
+    ],
+    "complaints": 16,
+    "signal": "fair",
+    "trend": "growing",
+    "complaint_share": 0.0333,
+    "happy_complaints": 2,
+    "rating_drag": 0.023,
+    "version": null,
+    "quote": {
+     "text": "it shows wrong dates of amount deducted. sip and first installment ui is confusing.",
+     "stars": 2,
+     "day": "2026-12-26"
+    },
+    "summary": "New chart updates look cluttered and make the buy and sell buttons confusing to tap.",
+    "idea": "Move buy and sell buttons to their original clear spots and make fonts larger."
    },
    {
     "key": "sibling",
@@ -666,119 +738,47 @@
     "weeks": [
      6,
      4,
-     3,
+     2,
      1
     ],
-    "complaints": 14,
+    "complaints": 13,
     "signal": "fair",
     "trend": "falling",
-    "complaint_share": 0.0304,
-    "happy_complaints": 5,
-    "rating_drag": 0.014,
+    "complaint_share": 0.027,
+    "happy_complaints": 4,
+    "rating_drag": 0.015,
     "version": null,
     "quote": {
      "text": "Why can't we add a brother or sister in the switch option? I don't like this. Groww should give this option as my brother is ready to share his portfolio.",
      "stars": 1,
      "day": "2026-12-24"
     },
-    "summary": "Users cannot find the option to add a brother or sister under family account settings.",
-    "idea": "Put back the brother and sister relationship selection in the family members list."
+    "summary": "The switch option inside family accounts removes the ability to add a brother or sister.",
+    "idea": "Bring back the brother and sister addition toggle inside family account settings."
    },
    {
-    "key": "withdrawal",
-    "name": "Withdrawals or refunds take too long",
+    "key": "tools",
+    "name": "Chart tools or indicators are missing",
     "weeks": [
      5,
-     2,
-     2,
-     4
-    ],
-    "complaints": 13,
-    "signal": "fair",
-    "trend": "steady",
-    "complaint_share": 0.0282,
-    "happy_complaints": 1,
-    "rating_drag": 0.027,
-    "version": null,
-    "quote": {
-     "text": "Pathetic experience, they didn't settle the amount with bank on time that's why I'm unable to apply for another ipo.",
-     "stars": 1,
-     "day": "2026-12-24"
-    },
-    "summary": "Users wait for months to receive their redeemed amounts and fund transfer requests back into bank accounts.",
-    "idea": "Display the exact bank transfer date next to the pending withdrawal request."
-   },
-   {
-    "key": "layout",
-    "name": "Layout is cluttered or confusing to use",
-    "weeks": [
      3,
      1,
-     2,
-     5
-    ],
-    "complaints": 11,
-    "signal": "fair",
-    "trend": "growing",
-    "complaint_share": 0.0239,
-    "happy_complaints": 1,
-    "rating_drag": 0.018,
-    "version": null,
-    "quote": {
-     "text": "The new default charts looks horrible and misses details unlike older charts",
-     "stars": 1,
-     "day": "2026-12-24"
-    },
-    "summary": "The app screen looks cluttered with scalper options and new charts hiding important details.",
-    "idea": "Let users choose between the old chart view and the new scalper panel layout."
-   },
-   {
-    "key": "funds",
-    "name": "Mutual fund or SIP options are missing or confusing",
-    "weeks": [
-     2,
-     2,
-     0,
-     5
-    ],
-    "complaints": 9,
-    "signal": "early",
-    "trend": "growing",
-    "complaint_share": 0.0195,
-    "happy_complaints": 2,
-    "rating_drag": 0.016,
-    "version": null,
-    "quote": {
-     "text": "it shows wrong dates of amount deducted. sip and first installment ui is confusing.",
-     "stars": 2,
-     "day": "2026-12-26"
-    },
-    "summary": "Direct mutual fund plans are missing and regular plans show up instead during investment steps.",
-    "idea": "Add a direct plan filter right at the top of the mutual fund search page."
-   },
-   {
-    "key": "order_steps",
-    "name": "Placing an order has become harder",
-    "weeks": [
-     0,
-     0,
-     0,
      3
     ],
-    "complaints": 3,
-    "signal": "early",
-    "trend": "new",
-    "complaint_share": 0.0065,
-    "happy_complaints": 0,
-    "rating_drag": null,
+    "complaints": 12,
+    "signal": "fair",
+    "trend": "steady",
+    "complaint_share": 0.0349,
+    "happy_complaints": 7,
+    "rating_drag": 0.002,
     "version": null,
     "quote": {
-     "text": "bad for intraday trading, sl order is confusing",
-     "stars": 3,
-     "day": "2026-12-21"
+     "text": "please add volume column in option chain please bring an update",
+     "stars": 1,
+     "day": "2026-12-26"
     },
-    "summary": "Users accidentally touch fast mode order buttons and close futures and options positions by mistake.",
-    "idea": "Turn off one tap order placement by default for futures and options trading."
+    "summary": "Option chains miss volume columns and charts lack previous day high and low indicators.",
+    "idea": "Add volume columns and previous day high indicators directly inside option chain charts."
    }
   ],
   "launches": [
@@ -796,26 +796,26 @@
    },
    {
     "name": "AI Insights",
-    "mentions": 4,
-    "praise": 4,
+    "mentions": 2,
+    "praise": 2,
     "complaints": 0
    },
    {
     "name": "US stocks",
     "mentions": 1,
+    "praise": 0,
+    "complaints": 1
+   },
+   {
+    "name": "Bonds",
+    "mentions": 1,
     "praise": 1,
     "complaints": 0
    },
    {
-    "name": "Bonds",
-    "mentions": 0,
-    "praise": 0,
-    "complaints": 0
-   },
-   {
     "name": "other ai tool",
-    "mentions": 2,
-    "praise": 2,
+    "mentions": 1,
+    "praise": 1,
     "complaints": 0
    }
   ],
@@ -824,21 +824,21 @@
    "reasons": [
     "17% of reviews gave 1 star. The usual share is 9%."
    ],
-   "summary": "The most common complaints were “App hangs or runs slowly” (13 reviews) and “Charges are too high” (11 reviews).",
+   "summary": "The most common complaints were “App hangs or runs slowly” (11 reviews) and “Charges are too high” (11 reviews).",
    "top_categories": []
   },
   "ideas": [
    {
-    "title": "Show a clear confirmation pop-up before executing exit orders during high volatility",
-    "why": "27 reviews in the last 4 weeks say: “Orders execute late or wrongly.”"
+    "title": "Fix order routing so stop loss triggers correctly and sell buttons respond instantly on taps",
+    "why": "32 reviews in the last 4 weeks say: “Orders execute late or wrongly.”"
    },
    {
-    "title": "Let users choose between the old chart view and the new scalper panel layout",
-    "why": "11 reviews in the last 4 weeks say: “Layout is cluttered or confusing to use.”"
+    "title": "Move buy and sell buttons to their original clear spots and make fonts larger",
+    "why": "16 reviews in the last 4 weeks say: “Layout is cluttered or confusing to use.”"
    },
    {
-    "title": "Add a direct plan filter right at the top of the mutual fund search page",
-    "why": "9 reviews in the last 4 weeks say: “Mutual fund or SIP options are missing or confusing.”"
+    "title": "Show a detailed ledger of every wallet debit and settlement right inside the portfolio tab",
+    "why": "20 reviews in the last 4 weeks say: “Money is deducted or the balance is wrong without a clear reason.”"
    }
   ]
  },
@@ -853,7 +853,7 @@
     "name": "Account opening and KYC",
     "shares": [
      0.045,
-     0.0391
+     0.0458
     ]
    },
    {
@@ -861,7 +861,7 @@
     "name": "Speed and crashes",
     "shares": [
      0.14,
-     0.1614
+     0.1589
     ]
    },
    {
@@ -869,7 +869,7 @@
     "name": "Orders and execution",
     "shares": [
      0.123,
-     0.115
+     0.1082
     ]
    },
    {
@@ -877,7 +877,7 @@
     "name": "Charges and fees",
     "shares": [
      0.14,
-     0.1888
+     0.1788
     ]
    },
    {
@@ -885,7 +885,7 @@
     "name": "Withdrawals and payments",
     "shares": [
      0.074,
-     0.0651
+     0.0603
     ]
    },
    {
@@ -893,7 +893,7 @@
     "name": "Customer support",
     "shares": [
      0.082,
-     0.0868
+     0.0936
     ]
    },
    {
@@ -901,7 +901,7 @@
     "name": "Mutual funds and SIP",
     "shares": [
      0.025,
-     0.0347
+     0.0354
     ]
    },
    {
@@ -909,7 +909,7 @@
     "name": "Features and design",
     "shares": [
      0.239,
-     0.1775
+     0.2092
     ]
    },
    {
@@ -917,7 +917,7 @@
     "name": "AI and new launches",
     "shares": [
      0.021,
-     0.0022
+     0.0042
     ]
    },
    {
@@ -925,10 +925,10 @@
     "name": "General / other",
     "shares": [
      0.111,
-     0.1293
+     0.1057
     ]
    }
   ]
  },
- "headline": "Groww's average rating fell from 4.47 to 4.29 this week. The complaint growing fastest is “App hangs or runs slowly.” 21 reviews mention it this week."
+ "headline": "Groww's average rating fell from 4.47 to 4.29 this week. The complaint growing fastest is “App hangs or runs slowly.” 19 reviews mention it this week."
 }

@@ -2,9 +2,9 @@
  "app": "angelone",
  "app_name": "Angel One",
  "trigger": "manual",
- "generated_at": "2027-01-01T15:13:48Z",
- "fetched": 1889,
- "new_or_edited": 1,
+ "generated_at": "2027-01-01T15:48:01Z",
+ "fetched": 1885,
+ "new_or_edited": 6,
  "window": {
   "start": "2026-12-20",
   "end": "2026-12-26"
@@ -317,143 +317,143 @@
    {
     "key": "kyc",
     "name": "Account opening and KYC",
-    "mentions": 5,
-    "complaints": 2,
+    "mentions": 3,
+    "complaints": 0,
     "praise": 3,
-    "complaint_share": 0.0067,
+    "complaint_share": 0.0,
     "happy_complaints": 0,
-    "rating_drag": -0.006
+    "rating_drag": null
    },
    {
     "key": "speed",
     "name": "Speed and crashes",
-    "mentions": 81,
-    "complaints": 76,
+    "mentions": 91,
+    "complaints": 86,
     "praise": 5,
-    "complaint_share": 0.2601,
-    "happy_complaints": 4,
-    "rating_drag": 0.232
+    "complaint_share": 0.2857,
+    "happy_complaints": 5,
+    "rating_drag": 0.269
    },
    {
     "key": "orders",
     "name": "Orders and execution",
-    "mentions": 28,
-    "complaints": 25,
-    "praise": 3,
-    "complaint_share": 0.0833,
-    "happy_complaints": 2,
-    "rating_drag": 0.054
+    "mentions": 37,
+    "complaints": 26,
+    "praise": 11,
+    "complaint_share": 0.0843,
+    "happy_complaints": 5,
+    "rating_drag": -0.013
    },
    {
     "key": "charges",
     "name": "Charges and fees",
-    "mentions": 45,
-    "complaints": 43,
-    "praise": 2,
-    "complaint_share": 0.1501,
-    "happy_complaints": 3,
-    "rating_drag": 0.135
+    "mentions": 43,
+    "complaints": 42,
+    "praise": 1,
+    "complaint_share": 0.143,
+    "happy_complaints": 4,
+    "rating_drag": 0.126
    },
    {
     "key": "payments",
     "name": "Withdrawals and payments",
-    "mentions": 11,
-    "complaints": 8,
+    "mentions": 14,
+    "complaints": 11,
     "praise": 3,
-    "complaint_share": 0.0266,
+    "complaint_share": 0.0357,
     "happy_complaints": 1,
-    "rating_drag": 0.007
+    "rating_drag": 0.019
    },
    {
     "key": "support",
     "name": "Customer support",
-    "mentions": 26,
-    "complaints": 21,
-    "praise": 5,
-    "complaint_share": 0.0699,
-    "happy_complaints": 1,
-    "rating_drag": 0.053
+    "mentions": 34,
+    "complaints": 27,
+    "praise": 7,
+    "complaint_share": 0.0876,
+    "happy_complaints": 3,
+    "rating_drag": 0.058
    },
    {
     "key": "mf",
     "name": "Mutual funds and SIP",
-    "mentions": 9,
-    "complaints": 5,
+    "mentions": 10,
+    "complaints": 6,
     "praise": 4,
-    "complaint_share": 0.0167,
+    "complaint_share": 0.0195,
     "happy_complaints": 2,
-    "rating_drag": -0.014
+    "rating_drag": -0.016
    },
    {
     "key": "design",
     "name": "Features and design",
-    "mentions": 110,
-    "complaints": 78,
-    "praise": 32,
-    "complaint_share": 0.2598,
-    "happy_complaints": 13,
-    "rating_drag": 0.001
+    "mentions": 99,
+    "complaints": 65,
+    "praise": 34,
+    "complaint_share": 0.2142,
+    "happy_complaints": 11,
+    "rating_drag": -0.077
    },
    {
     "key": "launches",
     "name": "AI and new launches",
     "mentions": 2,
-    "complaints": 1,
-    "praise": 1,
-    "complaint_share": 0.0033,
+    "complaints": 2,
+    "praise": 0,
+    "complaint_share": 0.0065,
     "happy_complaints": 0,
     "rating_drag": null
    },
    {
     "key": "other",
     "name": "General / other",
-    "mentions": 130,
-    "complaints": 35,
-    "praise": 95,
+    "mentions": 114,
+    "complaints": 36,
+    "praise": 78,
     "complaint_share": 0.1235,
     "happy_complaints": 2,
-    "rating_drag": -0.651
+    "rating_drag": -0.465
    }
   ],
   "problem_shares": {
-   "charges": 0.1435,
-   "support": 0.0633,
-   "slow": 0.1367,
-   "login": 0.0434,
-   "tablet": 0.0799,
-   "charts": 0.0466,
-   "prices": 0.01,
-   "drawings": 0.0067,
-   "orders": 0.0433,
-   "missing": 0.0067,
-   "withdrawal": 0.02,
-   "add_money": 0.0067,
-   "balance": 0.0233,
-   "portfolio": 0.0167,
-   "holdings": 0.0167,
-   "chart_sl": 0.0233,
-   "layout": 0.0167,
-   "order_steps": 0.0,
+   "charges": 0.1462,
+   "support": 0.0714,
+   "slow": 0.1364,
+   "login": 0.0391,
+   "tablet": 0.0779,
+   "charts": 0.0487,
+   "prices": 0.0162,
+   "drawings": 0.0065,
+   "orders": 0.0519,
+   "missing": 0.0065,
+   "withdrawal": 0.0227,
+   "add_money": 0.0065,
+   "balance": 0.013,
+   "portfolio": 0.013,
+   "holdings": 0.0097,
+   "chart_sl": 0.0292,
+   "layout": 0.026,
+   "order_steps": 0.0065,
    "privacy": 0.0,
    "sibling": 0.0,
-   "accounts": 0.0033,
-   "removed": 0.02,
-   "tools": 0.0533,
-   "data": 0.02,
-   "us_stocks": 0.02,
-   "funds": 0.0033,
-   "kyc": 0.01,
-   "calls": 0.0133,
-   "referral": 0.0133,
-   "updates": 0.0033,
-   "install": 0.0067
+   "accounts": 0.0032,
+   "removed": 0.0195,
+   "tools": 0.0324,
+   "data": 0.0065,
+   "us_stocks": 0.0195,
+   "funds": 0.0097,
+   "kyc": 0.0097,
+   "calls": 0.013,
+   "referral": 0.013,
+   "updates": 0.0032,
+   "install": 0.0
   },
   "unlisted": {
-   "complaints": 8,
+   "complaints": 30,
    "quote": {
-    "text": "Please provide an option to directly buy mutual funds using ledger balance without withdrawal to bank account.",
-    "stars": 4,
-    "day": "2026-12-21"
+    "text": "error for top performance tab in large cap, mid cap and small cap not shown in tab",
+    "stars": 1,
+    "day": "2026-12-24"
    }
   },
   "top_pains": [
@@ -463,47 +463,47 @@
     "weeks": [
      16,
      12,
-     10,
-     3
+     11,
+     4
     ],
-    "complaints": 41,
+    "complaints": 43,
     "signal": "strong",
     "trend": "falling",
-    "complaint_share": 0.1435,
-    "happy_complaints": 3,
-    "rating_drag": 0.133,
+    "complaint_share": 0.1462,
+    "happy_complaints": 4,
+    "rating_drag": 0.134,
     "version": null,
     "quote": {
      "text": "bad app and don't install it because it show regular growth plan and recover hidden charges",
      "stars": 1,
      "day": "2026-12-14"
     },
-    "summary": "Users see unexpected brokerage and annual maintenance fees deducted from their accounts.",
-    "idea": "List every charge clearly on the order screen before trade confirmation."
+    "summary": "Users report heavy brokerage and government fees on the order confirmation screen.",
+    "idea": "Show all brokerage and government fees clearly in rupees before order placement."
    },
    {
     "key": "slow",
     "name": "App hangs or runs slowly",
     "weeks": [
      15,
-     10,
+     12,
      7,
-     8
+     7
     ],
-    "complaints": 40,
+    "complaints": 41,
     "signal": "strong",
     "trend": "steady",
-    "complaint_share": 0.1367,
-    "happy_complaints": 2,
-    "rating_drag": 0.12,
+    "complaint_share": 0.1364,
+    "happy_complaints": 4,
+    "rating_drag": 0.118,
     "version": null,
     "quote": {
      "text": "please solve the legging issue the app is not running properly capital on risk thank you",
      "stars": 3,
      "day": "2026-12-22"
     },
-    "summary": "Users face sudden app crashes and freezing screens while trading on tablets and mobile devices.",
-    "idea": "Fix screen freezing and app crashes on tablets and mobile devices."
+    "summary": "Users face app lagging, sudden crashes back to the home screen, and freezing during market hours.",
+    "idea": "Fix the background bugs causing sudden screen exits and app freezes."
    },
    {
     "key": "tablet",
@@ -517,7 +517,7 @@
     "complaints": 24,
     "signal": "strong",
     "trend": "steady",
-    "complaint_share": 0.0799,
+    "complaint_share": 0.0779,
     "happy_complaints": 0,
     "rating_drag": 0.085,
     "version": null,
@@ -527,103 +527,79 @@
      "day": "2026-12-23"
     },
     "summary": "Users face app crashes and shell errors immediately upon opening the app on various tablets.",
-    "idea": "Make the app compatible with Lenovo, Xiaomi, Redmi, and Galaxy tablet models."
+    "idea": "Update the core app package to support tablet screen sizes without crashing."
    },
    {
     "key": "support",
     "name": "Customer support is hard to reach or does not help",
     "weeks": [
-     7,
+     9,
      4,
-     7,
+     8,
      1
     ],
-    "complaints": 19,
-    "signal": "fair",
+    "complaints": 22,
+    "signal": "strong",
     "trend": "falling",
-    "complaint_share": 0.0633,
-    "happy_complaints": 1,
-    "rating_drag": 0.067,
+    "complaint_share": 0.0714,
+    "happy_complaints": 2,
+    "rating_drag": 0.073,
     "version": null,
     "quote": {
-     "text": "apps to glitch.... disappointed customer service....don't use this angel one app....not recommended to anyone.....",
+     "text": "bhai ab to aap. coustomer care bhi block karne lage he taki koi jawab dena na pade",
      "stars": 1,
-     "day": "2026-12-03"
+     "day": "2026-11-30"
     },
-    "summary": "Users wait months for ticket resolutions and find toll free numbers unreachable through customer care.",
-    "idea": "Add a direct chat button inside the app to reach support agents instantly."
-   },
-   {
-    "key": "tools",
-    "name": "Chart tools or indicators are missing",
-    "weeks": [
-     3,
-     2,
-     6,
-     5
-    ],
-    "complaints": 16,
-    "signal": "fair",
-    "trend": "steady",
-    "complaint_share": 0.0533,
-    "happy_complaints": 3,
-    "rating_drag": 0.023,
-    "version": null,
-    "quote": {
-     "text": "Angel one should add traling stop loss features",
-     "stars": 1,
-     "day": "2026-12-21"
-    },
-    "summary": "Users miss features like scalper mode, trailing stop loss, bigger time frames, and more indicators.",
-    "idea": "Add scalper mode and trailing stop loss options to the trading screen."
-   },
-   {
-    "key": "charts",
-    "name": "Charts do not load or freeze",
-    "weeks": [
-     3,
-     4,
-     3,
-     4
-    ],
-    "complaints": 14,
-    "signal": "fair",
-    "trend": "steady",
-    "complaint_share": 0.0466,
-    "happy_complaints": 0,
-    "rating_drag": 0.037,
-    "version": null,
-    "quote": {
-     "text": "The price on the option premium chart keeps getting stuck. plz correct it technical foult",
-     "stars": 3,
-     "day": "2026-12-22"
-    },
-    "summary": "Users watch option premium charts and candles freeze or fail to load during volatile market hours.",
-    "idea": "Speed up chart loading times and keep candle movements smooth during market hours."
+    "summary": "Users find it impossible to reach the toll free number or get timely email responses from support.",
+    "idea": "Add a direct chat button inside the help section for faster agent replies."
    },
    {
     "key": "orders",
     "name": "Orders execute late or wrongly",
     "weeks": [
-     4,
      3,
-     4,
+     5,
+     6,
      2
     ],
-    "complaints": 13,
+    "complaints": 16,
     "signal": "fair",
-    "trend": "steady",
-    "complaint_share": 0.0433,
-    "happy_complaints": 2,
-    "rating_drag": 0.035,
+    "trend": "falling",
+    "complaint_share": 0.0519,
+    "happy_complaints": 0,
+    "rating_drag": 0.052,
     "version": null,
     "quote": {
      "text": "shame on this app trying to sell my share from past two days unable sell.. for our shares we should struggle so much",
      "stars": 1,
      "day": "2026-12-22"
     },
-    "summary": "Users face order execution delays and stop loss failures that result in unexpected trading losses.",
-    "idea": "Ensure stop loss orders execute instantly without any delay on the order screen."
+    "summary": "Users face delayed order execution, hidden positions, and trouble selling shares or applying for ipos.",
+    "idea": "Show order status updates instantly on the portfolio screen without delays."
+   },
+   {
+    "key": "charts",
+    "name": "Charts do not load or freeze",
+    "weeks": [
+     4,
+     4,
+     3,
+     4
+    ],
+    "complaints": 15,
+    "signal": "fair",
+    "trend": "steady",
+    "complaint_share": 0.0487,
+    "happy_complaints": 0,
+    "rating_drag": 0.041,
+    "version": null,
+    "quote": {
+     "text": "The price on the option premium chart keeps getting stuck. plz correct it technical foult",
+     "stars": 3,
+     "day": "2026-12-22"
+    },
+    "summary": "Users see option premium charts freeze, lag, or fail to load during volatile market sessions.",
+    "idea": "Optimize chart data loading so candles move smoothly without requiring relogin."
    },
    {
     "key": "login",
@@ -632,12 +608,12 @@
      2,
      1,
      1,
-     8
+     7
     ],
-    "complaints": 12,
+    "complaints": 11,
     "signal": "fair",
     "trend": "growing",
-    "complaint_share": 0.0434,
+    "complaint_share": 0.0391,
     "happy_complaints": 2,
     "rating_drag": 0.025,
     "version": null,
@@ -646,56 +622,80 @@
      "stars": 1,
      "day": "2026-12-22"
     },
-    "summary": "Users face infinite loading pages, forty three forbidden errors, and login pin rejection errors.",
-    "idea": "Remove infinite loading screens and fix login pin acceptance issues."
+    "summary": "Users get stuck on loading pages, see forbidden errors, or face repeated pin prompts after opening the app.",
+    "idea": "Remove the repeated pin prompt after fingerprint login and fix the loading screen freeze."
    },
    {
-    "key": "balance",
-    "name": "Money is deducted or the balance is wrong without a clear reason",
+    "key": "tools",
+    "name": "Chart tools or indicators are missing",
     "weeks": [
-     0,
-     4,
      2,
-     1
+     3,
+     3,
+     2
     ],
-    "complaints": 7,
-    "signal": "early",
+    "complaints": 10,
+    "signal": "fair",
     "trend": "steady",
-    "complaint_share": 0.0233,
-    "happy_complaints": 1,
-    "rating_drag": 0.018,
+    "complaint_share": 0.0324,
+    "happy_complaints": 2,
+    "rating_drag": 0.01,
     "version": null,
     "quote": {
-     "text": "angel one comodity mai trap ho rha h crudeoil bad rha h mera premium minus ho rha glt h ye",
-     "stars": 2,
-     "day": "2026-12-17"
+     "text": "need simple scalping interface for option trading. like the other brokers are providing",
+     "stars": 3,
+     "day": "2026-12-03"
     },
-    "summary": "Users notice negative fund balances, missing daily profits, and unclear deductions on option trades.",
-    "idea": "Show a clear breakdown of fund deductions and profit settlements on the balance page."
+    "summary": "Users miss scalper mode, extra technical indicators, and all nifty indices live charts on the trading screen.",
+    "idea": "Add scalper mode and more technical indicators to the main trading screen."
    },
    {
     "key": "chart_sl",
-    "name": "Stop loss and target cannot be set on the chart",
+    "name": "Stop loss and target are hard to set",
     "weeks": [
      0,
+     3,
+     3,
+     3
+    ],
+    "complaints": 9,
+    "signal": "early",
+    "trend": "steady",
+    "complaint_share": 0.0292,
+    "happy_complaints": 2,
+    "rating_drag": 0.017,
+    "version": null,
+    "quote": {
+     "text": "Angel one should add traling stop loss features",
+     "stars": 1,
+     "day": "2026-12-21"
+    },
+    "summary": "Users cannot set stop loss and target points directly on the chart or use amount based stop loss.",
+    "idea": "Add editable stop loss and target lines directly onto the price chart."
+   },
+   {
+    "key": "layout",
+    "name": "Layout is cluttered or confusing to use",
+    "weeks": [
+     1,
      2,
      4,
      1
     ],
-    "complaints": 7,
+    "complaints": 8,
     "signal": "early",
     "trend": "steady",
-    "complaint_share": 0.0233,
-    "happy_complaints": 3,
-    "rating_drag": 0.002,
+    "complaint_share": 0.026,
+    "happy_complaints": 2,
+    "rating_drag": 0.011,
     "version": null,
     "quote": {
-     "text": "there is no any tp and sl option on chart",
+     "text": "Enterface of commodity is too hard to understand plz don't download worst app",
      "stars": 1,
-     "day": "2026-12-20"
+     "day": "2026-12-14"
     },
-    "summary": "Users cannot set stop loss and target points directly on the price chart during trading.",
-    "idea": "Add drag and drop stop loss and target points directly onto the live chart."
+    "summary": "Users find the commodity interface, portfolio tab, and option chain layout hard to navigate.",
+    "idea": "Move option chain and position analysis tools onto the same screen."
    }
   ],
   "launches": [
@@ -708,23 +708,23 @@
    {
     "name": "other ai tool",
     "mentions": 2,
-    "praise": 1,
-    "complaints": 1
+    "praise": 0,
+    "complaints": 2
    }
   ],
   "spike": null,
   "ideas": [
    {
-    "title": "Remove infinite loading screens and fix login pin acceptance issues",
-    "why": "12 reviews in the last 4 weeks say: “App does not open or log in.”"
+    "title": "Remove the repeated pin prompt after fingerprint login and fix the loading screen freeze",
+    "why": "11 reviews in the last 4 weeks say: “App does not open or log in.”"
    },
    {
-    "title": "Add a direct chat button inside the app to reach support agents instantly",
-    "why": "19 reviews in the last 4 weeks say: “Customer support is hard to reach or does not help.”"
+    "title": "Add a direct chat button inside the help section for faster agent replies",
+    "why": "22 reviews in the last 4 weeks say: “Customer support is hard to reach or does not help.”"
    },
    {
-    "title": "Add scalper mode and trailing stop loss options to the trading screen",
-    "why": "16 reviews in the last 4 weeks say: “Chart tools or indicators are missing.”"
+    "title": "Show order status updates instantly on the portfolio screen without delays",
+    "why": "16 reviews in the last 4 weeks say: “Orders execute late or wrongly.”"
    }
   ]
  },
@@ -739,7 +739,7 @@
     "name": "Account opening and KYC",
     "shares": [
      0.012,
-     0.0067
+     0.0
     ]
    },
    {
@@ -747,7 +747,7 @@
     "name": "Speed and crashes",
     "shares": [
      0.283,
-     0.2601
+     0.2857
     ]
    },
    {
@@ -755,7 +755,7 @@
     "name": "Orders and execution",
     "shares": [
      0.1,
-     0.0833
+     0.0843
     ]
    },
    {
@@ -763,7 +763,7 @@
     "name": "Charges and fees",
     "shares": [
      0.165,
-     0.1501
+     0.143
     ]
    },
    {
@@ -771,7 +771,7 @@
     "name": "Withdrawals and payments",
     "shares": [
      0.031,
-     0.0266
+     0.0357
     ]
    },
    {
@@ -779,7 +779,7 @@
     "name": "Customer support",
     "shares": [
      0.059,
-     0.0699
+     0.0876
     ]
    },
    {
@@ -787,7 +787,7 @@
     "name": "Mutual funds and SIP",
     "shares": [
      0.009,
-     0.0167
+     0.0195
     ]
    },
    {
@@ -795,7 +795,7 @@
     "name": "Features and design",
     "shares": [
      0.231,
-     0.2598
+     0.2142
     ]
    },
    {
@@ -803,7 +803,7 @@
     "name": "AI and new launches",
     "shares": [
      0.006,
-     0.0033
+     0.0065
     ]
    },
    {
@@ -816,5 +816,5 @@
    }
   ]
  },
- "headline": "Angel One's average rating stayed about the same this week, at 4.10. The complaint growing fastest is “App does not open or log in.” 8 reviews mention it this week."
+ "headline": "Angel One's average rating stayed about the same this week, at 4.10. The complaint growing fastest is “App does not open or log in.” 7 reviews mention it this week."
 }
