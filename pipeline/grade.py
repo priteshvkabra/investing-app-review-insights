@@ -1,10 +1,11 @@
 """How well does the AI pick problems? Compares its saved labels with reviews sorted by reading (tests/gold/problems.json).
 
-python -m pipeline.grade [end day]     no AI calls: it only reads the labels a normal run has already saved
+python -m pipeline.grade [key file]     no AI calls: it only reads the labels a normal run has already saved
 - found: how many of the key's picks the AI also made
 - right: how many of the AI's picks are in the key
 """
 import sys
+from pathlib import Path
 
 from pipeline import classify, problems
 from pipeline.paths import ROOT, load_json
@@ -22,8 +23,8 @@ def main() -> int:
 
     from pipeline import store
     from pipeline.metrics import ist_day
-    gold = load_json(ROOT / "tests" / "gold" / "problems.json")
-    start = (date.fromisoformat(gold["end"]) - timedelta(days=27)).isoformat()
+    gold = load_json(Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "tests" / "gold" / "problems.json")
+    start = gold.get("start") or (date.fromisoformat(gold["end"]) - timedelta(days=27)).isoformat()
     rows = []
     for app, key in gold["apps"].items():
         labels = {i: l for i, l in classify.load_labels(app).items() if "problems" in l or l["feeling"] == "praise"}
