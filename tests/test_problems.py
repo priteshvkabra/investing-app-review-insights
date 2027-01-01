@@ -115,17 +115,29 @@ def test_headline_claims_only_what_the_numbers_show():
     assert present.headline(calm) == "Groww's average rating stayed about the same this week, at 4.28."
 
 
-def test_unusual_days_count_only_what_was_said_on_them():
-    day = {"reviews": 100, "stars": {"1": 17}, "reasons": ["1-star share 17% vs usual 9%"]}
-    report = {"baseline": {"one_star_share": 0.09}, "unusual_days": [
-        {**day, "day": "2026-12-22"}, {**day, "day": "2026-12-23"}, {**day, "day": "2026-12-24"},
-        {**day, "day": "2026-12-26", "reasons": ["586 reviews vs usual 123"]}]}
-    found = [{"name": "The exit button fails", "reviews": [rev(i, "2026-12-22") for i in range(4)] + [rev(9, "2026-12-26")]},
-             {"name": "Rare", "reviews": [rev(20, "2026-12-23")]}]
-    u = problems.unusual(report, found)
+def unusual_report(*days, campaign=False):
+    return {"baseline": {"one_star_share": 0.09}, "campaign": {"flag": campaign}, "unusual_days": list(days)}
+
+
+LOW = {"reviews": 100, "stars": {"1": 17, "4": 10, "5": 60}, "usual_reviews": 90, "reasons": ["1-star share 17% vs usual 9%"]}
+BUSY = {"reviews": 500, "stars": {"1": 5, "4": 40, "5": 450}, "usual_reviews": 110, "reasons": ["500 reviews vs usual 110"]}
+
+
+def test_unusual_days_say_what_happened_and_what_was_said_on_them():
+    found = [{"name": "The exit button fails", "reviews": [rev(i, "2026-12-22") for i in range(4)] + [rev(9, "2026-12-27")]}]
+    u = problems.unusual(unusual_report({**LOW, "day": "2026-12-22"}, {**LOW, "day": "2026-12-23"}, {**LOW, "day": "2026-12-24"}), found)
     assert u["label"] == "22 to 24 Dec" and u["reasons"] == ["17% of reviews gave 1 star. The usual share is 9%."]
-    assert u["summary"] == "The most common complaints were “The exit button fails” (4 reviews)."
-    assert problems.unusual({**report, "unusual_days": report["unusual_days"][3:]}, found) is None
+    assert u["summary"] == "The most common complaint was “The exit button fails” (4 reviews)."
+
+
+def test_days_with_far_more_reviews_are_explained_too():
+    """1 Jan 2027: Dhan had 5 times its usual reviews on two days. The page showed it, and the PDF said "No unusual days"."""
+    u = problems.unusual(unusual_report({**BUSY, "day": "2026-12-25"}, {**BUSY, "day": "2026-12-26"}, campaign=True), [])
+    assert u["label"] == "25 Dec and 26 Dec" and u["reasons"] == ["1,000 reviews came in. The usual number is 220."]
+    assert u["summary"] == "98% of these reviews gave 4 or 5 stars. Some reviews repeat the same words, so this may be a review campaign. No single problem stood out."
+    both = problems.unusual(unusual_report({**LOW, "day": "2026-12-22"}, {**BUSY, "day": "2026-12-26"}), [])
+    assert both["reasons"] == ["On 22 Dec: 17% of reviews gave 1 star. The usual share is 9%.", "On 26 Dec: 500 reviews came in. The usual number is 110."]
+    assert problems.unusual(unusual_report(), []) is None                                     # only then may anything say "no unusual days"
 
 
 # ---------- the AI's part ----------

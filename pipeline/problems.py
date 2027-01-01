@@ -143,15 +143,27 @@ def ideas(problems: list[dict], n: int = 3) -> list[dict]:
 
 
 def unusual(report: dict, problems: list[dict]) -> dict | None:
-    """The days when ratings dropped, together, and which of the problems users reported on them."""
-    days = [u for u in report["unusual_days"] if any("star" in why or "rating" in why for why in u["reasons"])]
+    """Every unusual day of the week in one card: what was unusual, and what users reported on those days.
+    It is None only when no day was unusual, so the page, the PDF and the email always agree."""
+    days = report["unusual_days"]
     if not days:
         return None
-    dates = {u["day"] for u in days}
+    low = [u for u in days if any("star" in why or "rating" in why for why in u["reasons"])]
+    busy = [u for u in days if any("reviews vs usual" in why for why in u["reasons"])]
+    on = lambda part: "" if len(part) == len(days) else f"On {day_list([u['day'] for u in part])}: "      # named only when it was not all of them
+    reasons, summary, dates = [], [], {u["day"] for u in days}
+    if low:
+        share = sum(u["stars"]["1"] for u in low) / sum(u["reviews"] for u in low)
+        reasons.append(f"{on(low)}{pct(share)} of reviews gave 1 star. The usual share is {pct(report['baseline']['one_star_share'])}.")
+    if busy:
+        reasons.append(f"{on(busy)}{sum(u['reviews'] for u in busy):,} reviews came in. The usual number is {sum(u['usual_reviews'] for u in busy):,}.")
+        happy = sum(u["stars"]["4"] + u["stars"]["5"] for u in busy) / sum(u["reviews"] for u in busy)
+        if not low:
+            summary.append(f"{pct(happy)} of these reviews gave 4 or 5 stars.")
+        if (report.get("campaign") or {}).get("flag"):
+            summary.append("Some reviews repeat the same words, so this may be a review campaign.")
     seen = sorted(((sum(ist_day(r["at"]) in dates for r in p["reviews"]), p["name"]) for p in problems), key=lambda x: (-x[0], x[1]))
     common = [f"“{name}” ({n} reviews)" for n, name in seen if n >= MIN_REVIEWS][:2]
-    share = sum(u["stars"]["1"] for u in days) / sum(u["reviews"] for u in days)
-    return {"label": day_list(sorted(dates)),
-            "reasons": [f"{pct(share)} of reviews gave 1 star. The usual share is {pct(report['baseline']['one_star_share'])}."],
-            "summary": ("The most common complaints were " + join(common) + ".") if common else "Users reported many different problems.",
-            "top_categories": []}
+    summary.append(("The most common complaint was " if len(common) == 1 else "The most common complaints were ") + join(common) + "." if common
+                   else "No single problem stood out.")
+    return {"label": day_list(sorted(dates)), "reasons": reasons, "summary": " ".join(summary), "top_categories": []}

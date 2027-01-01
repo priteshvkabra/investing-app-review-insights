@@ -83,7 +83,7 @@ def unusual_days(window_rows, baseline_rows) -> list[dict]:
         if s["reviews"] >= n_mean + max(3 * n_sd, 30):
             reasons.append(f"{s['reviews']} reviews vs usual {n_mean:.0f}")
         if reasons:
-            out.append({"day": day, **s, "reasons": reasons})
+            out.append({"day": day, **s, "usual_reviews": round(n_mean), "reasons": reasons})
     return out
 
 
