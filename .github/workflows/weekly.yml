@@ -14,7 +14,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: weekly-report
+  group: sept-test
   cancel-in-progress: false
 
 jobs:
@@ -27,10 +27,6 @@ jobs:
       TRIGGER: ${{ github.event_name == 'schedule' && 'schedule' || 'manual' }}
       GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-      SMTP_USER: ${{ secrets.SMTP_USER }}
-      SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
-      ALERT_EMAIL: ${{ secrets.ALERT_EMAIL }}
-      BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
       SITE_URL: ${{ vars.SITE_URL }}
     steps:
       - uses: actions/checkout@v5
@@ -43,7 +39,7 @@ jobs:
       - name: Run report
         id: run
         continue-on-error: true
-        run: python -m pipeline.run --app "$APP" --trigger "$TRIGGER"
+        run: python -m pipeline.sept $([ "$APP" = all ] || echo "$APP")
       - name: Save results to the repo
         if: always()
         run: |
