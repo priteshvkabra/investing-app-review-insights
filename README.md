@@ -43,7 +43,7 @@ Then once: compare the apps, make the PDFs, email the weekly summary, publish to
 
 **Trust rules.** Numbers come only from code, and AI text with a digit in it is rejected. The summary sentence is written by code, so it cannot claim more than the numbers show. A quote that is not word for word in the reviews fails the run. Public quotes skip abuse and anything that looks like a name. Personal details are removed before any AI call.
 
-**Checking the AI.** `tests/gold/problems.json` holds 640 reviews that were read and sorted under the shared problems. `python -m pipeline.grade` compares them with the labels the AI saved. It needs no AI calls. The target is at least 80% found and 80% right.
+**Checking the AI.** `tests/gold/problems.json` holds 640 reviews that were read and sorted under the shared problems. `python -m pipeline.grade` compares them with the labels the AI saved. It needs no AI calls. The target is at least 80% found and 80% right. On 1 Jan 2027 the stricter check, where any extra pick counts as wrong, gave 84% and 88% on reviews of September 2026, and 81% and 83% on reviews of November 2026. The list of problems was made from December reviews. The answers were sorted by Claude, not by an outside person.
 
 **Failure rules.** Each AI model is retried, then the next one takes over. Finished labels are saved, so the next run continues from there. If an app still fails, its last good report stays up with its date, the site says so, the other apps still update, and you get an email. A backup run on Monday afternoon retries only what failed.
 
