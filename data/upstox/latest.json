@@ -2,7 +2,7 @@
  "app": "upstox",
  "app_name": "Upstox",
  "trigger": "manual",
- "generated_at": "2027-01-01T14:57:53Z",
+ "generated_at": "2027-01-01T15:03:36Z",
  "fetched": 343,
  "new_or_edited": 1,
  "window": {
@@ -469,8 +469,8 @@
      "stars": 2,
      "day": "2026-12-23"
     },
-    "summary": "Users face unexpected account fees like inactivity charges, pledge fees, and annual maintenance charges without prior notice.",
-    "idea": "List every fee amount clearly on the account page before users make changes."
+    "summary": "Users see unexpected debits like inactivity fees, bank modification costs, and sudden maintenance charges without prior notice.",
+    "idea": "List all potential fees clearly on the profile screen before users make changes."
    },
    {
     "key": "support",
@@ -493,8 +493,8 @@
      "stars": 2,
      "day": "2026-12-01"
     },
-    "summary": "Users trying to reach help during trades only get automated bot replies or no response at all.",
-    "idea": "Connect users to a real chat agent instantly from the trade screen."
+    "summary": "Users trying to resolve trade errors or missing referral rewards only reach automated bots or unresponsive staff.",
+    "idea": "Connect users directly to human support agents when trade errors happen."
    },
    {
     "key": "layout",
@@ -517,8 +517,8 @@
      "stars": 1,
      "day": "2026-12-02"
     },
-    "summary": "Users finding the latest update report confusing fonts, messy option chain screens, and hard-to-use order pages.",
-    "idea": "Restore the previous clean layout and font style for the option chain."
+    "summary": "Users find recent updates have changed fonts, cluttered option chains, and made the order screen overly complicated.",
+    "idea": "Restore the previous simpler interface layout for the option chain and order screens."
    },
    {
     "key": "orders",
@@ -541,8 +541,8 @@
      "stars": 1,
      "day": "2026-12-24"
     },
-    "summary": "Users placing intraday market or limit orders face delayed execution, wrong buy prices, and rejected positions.",
-    "idea": "Show live market execution status clearly on the order book page."
+    "summary": "Users face delayed execution, rejected limit prices, and orders getting stuck during critical market hours.",
+    "idea": "Allow users to enter dual limit prices seamlessly on the order placement screen."
    },
    {
     "key": "charts",
@@ -565,8 +565,8 @@
      "stars": 2,
      "day": "2026-12-11"
     },
-    "summary": "Users looking at scalper charts and ticker menus find them freezing, lagging, or failing to load.",
-    "idea": "Fix the chart loading glitch on the scalping mode screen."
+    "summary": "Users notice scalper charts freeze like still photos and fail to load prices properly during trading.",
+    "idea": "Fix the scalper chart loading loop on the ticker menu screen."
    },
    {
     "key": "balance",
@@ -585,12 +585,12 @@
     "rating_drag": 0.054,
     "version": null,
     "quote": {
-     "text": "Dacoit application deducts undeclared money and then spld my number to agencies and I am getting spam investment calls everyday. Don't trust them at all",
+     "text": "again and again getting negative balance daily just again opening account and Even after doing nothing from that account..... plsss answer me what was that ??",
      "stars": 1,
-     "day": "2026-12-25"
+     "day": "2026-12-03"
     },
-    "summary": "Users checking their funds see unexplained deductions and negative balances appearing in their accounts.",
-    "idea": "Show a clear breakdown of every debit transaction in the funds history tab."
+    "summary": "Users find account balances going into negative amounts and transaction histories showing missing deposit and withdrawal amounts.",
+    "idea": "Display a detailed breakdown of every fund deduction directly in the ledger."
    },
    {
     "key": "order_steps",
@@ -613,8 +613,8 @@
      "stars": 1,
      "day": "2026-12-24"
     },
-    "summary": "Users setting stop-losses and target prices find the new process forces manual math instead of percentages.",
-    "idea": "Add back the percentage option for setting stop loss and targets on order forms."
+    "summary": "Users struggle because stop loss settings and target percentages now require manual calculations instead of automatic adjustments.",
+    "idea": "Add back automatic percentage calculations for target and stop loss steps."
    },
    {
     "key": "referral",
@@ -637,8 +637,8 @@
      "stars": 1,
      "day": "2026-12-09"
     },
-    "summary": "Users sharing invite links report that rewards are never paid and links fail to track signups.",
-    "idea": "Add a referral code box on the invite screen to track friends reliably."
+    "summary": "Users inviting friends find that referral links fail to track and reward money is never credited.",
+    "idea": "Add a manual referral code entry box on the invite screen."
    },
    {
     "key": "missing",
@@ -661,8 +661,8 @@
      "stars": 1,
      "day": "2026-12-07"
     },
-    "summary": "Users updating the app find buy and sell buttons missing, holdings unauthorisable, and US stocks wiped out.",
-    "idea": "Place the buy and sell buttons back visibly on the option chain screen."
+    "summary": "Users discover that buy and sell buttons, holdings authorization, and US stocks disappear after app updates.",
+    "idea": "Keep trade buttons permanently visible on the option chain and holdings screens."
    },
    {
     "key": "updates",
@@ -685,8 +685,8 @@
      "stars": 1,
      "day": "2026-12-08"
     },
-    "summary": "Users opening the app are forced to download new updates every few days before trading.",
-    "idea": "Let users continue trading on the current app version without forcing updates."
+    "summary": "Users are forced to install new app versions every few days before the platform will work.",
+    "idea": "Allow users to trade on older app versions without mandatory updates."
    }
   ],
   "launches": [
@@ -700,15 +700,15 @@
   "spike": null,
   "ideas": [
    {
-    "title": "Show live market execution status clearly on the order book page",
+    "title": "Allow users to enter dual limit prices seamlessly on the order placement screen",
     "why": "8 reviews in the last 4 weeks say: “Orders execute late or wrongly.”"
    },
    {
-    "title": "Fix the chart loading glitch on the scalping mode screen",
+    "title": "Fix the scalper chart loading loop on the ticker menu screen",
     "why": "5 reviews in the last 4 weeks say: “Charts do not load or freeze.”"
    },
    {
-    "title": "Show a clear breakdown of every debit transaction in the funds history tab",
+    "title": "Display a detailed breakdown of every fund deduction directly in the ledger",
     "why": "5 reviews in the last 4 weeks say: “Money is deducted or the balance is wrong without a clear reason.”"
    }
   ]

@@ -2,7 +2,7 @@
  "app": "angelone",
  "app_name": "Angel One",
  "trigger": "manual",
- "generated_at": "2027-01-01T14:57:26Z",
+ "generated_at": "2027-01-01T15:02:39Z",
  "fetched": 1889,
  "new_or_edited": 1,
  "window": {
@@ -474,12 +474,12 @@
     "rating_drag": 0.139,
     "version": null,
     "quote": {
-     "text": "very worst app, this app is very slow, and doesn't have the scalper mode as in sahi app, most important heavy charges, I'm going to close my Angel one account.",
+     "text": "bad app and don't install it because it show regular growth plan and recover hidden charges",
      "stars": 1,
-     "day": "2026-12-26"
+     "day": "2026-12-14"
     },
-    "summary": "Users report high brokerage fees and surprise maintenance charges on their accounts.",
-    "idea": "Show all brokerage fees and charges clearly on the order confirmation screen."
+    "summary": "Users report that brokerage charges, annual maintenance fees, and transaction fees are too high.",
+    "idea": "Show all brokerage and AMC fee amounts clearly on the account page."
    },
    {
     "key": "slow",
@@ -502,8 +502,8 @@
      "stars": 3,
      "day": "2026-12-22"
     },
-    "summary": "Users face loading screens and app crashes on the home screen during market hours.",
-    "idea": "Optimize app performance to stop crashes and reduce loading time."
+    "summary": "Users face hanging, loading screens, and sudden returns to the home screen during use.",
+    "idea": "Fix the app freeze and sudden screen closing bugs on the main dashboard."
    },
    {
     "key": "tablet",
@@ -526,8 +526,8 @@
      "stars": 1,
      "day": "2026-12-24"
     },
-    "summary": "Users face app crashes and shell errors immediately upon opening on various Android tablets.",
-    "idea": "Fix layout and shell errors to make the app work on tablets."
+    "summary": "Users report that the app crashes and forces close upon opening on various tablet models.",
+    "idea": "Fix app crash errors that occur immediately upon opening on tablet screens."
    },
    {
     "key": "support",
@@ -550,8 +550,8 @@
      "stars": 1,
      "day": "2026-12-03"
     },
-    "summary": "Users report unanswered emails, closed tickets, and unreachable toll free numbers for customer care.",
-    "idea": "Connect users to live customer support agents through the help section."
+    "summary": "Users report that support team emails, ticket raises, and loan processing remain unanswered for months.",
+    "idea": "Add a direct chat button to the support page for quick issue resolution."
    },
    {
     "key": "tools",
@@ -574,8 +574,8 @@
      "stars": 1,
      "day": "2026-12-21"
     },
-    "summary": "Users cannot set stop loss in rupees, add benchmark indicators, or view all nifty indices live charts.",
-    "idea": "Add stop loss in rupees and extra indicators to the chart screen."
+    "summary": "Users state that trailing stop loss, indicators, and index live charts are missing from screens.",
+    "idea": "Add trailing stop loss and live index chart options to the trading screen."
    },
    {
     "key": "charts",
@@ -598,8 +598,8 @@
      "stars": 3,
      "day": "2026-12-22"
     },
-    "summary": "Users find option premium charts freezing, lagging, and failing to load during volatile market sessions.",
-    "idea": "Fix chart loading speed so prices update without freezing."
+    "summary": "Users report that option premium charts freeze, lag, and fail to load during market hours.",
+    "idea": "Fix the chart loading freeze and lag issues on the option trading screen."
    },
    {
     "key": "orders",
@@ -622,8 +622,8 @@
      "stars": 1,
      "day": "2026-11-30"
     },
-    "summary": "Users face delayed order execution, failed stop loss triggers, and wrong trade placements.",
-    "idea": "Speed up order execution and fix stop loss triggers on the trading screen."
+    "summary": "Users report order execution delays, stop loss failures, and unwanted carry forward trades.",
+    "idea": "Fix stop loss execution failures and order delays on the order placement screen."
    },
    {
     "key": "login",
@@ -646,8 +646,8 @@
      "stars": 1,
      "day": "2026-12-22"
     },
-    "summary": "Users face infinite loading pages and wrong pin errors when trying to log into the app.",
-    "idea": "Fix login errors so users can open the app without getting stuck."
+    "summary": "Users report getting stuck on loading pages, pin errors, and repeat pin requests after fingerprint activation.",
+    "idea": "Fix the login pin error and remove repeat pin prompts after fingerprint setup."
    },
    {
     "key": "balance",
@@ -670,8 +670,8 @@
      "stars": 2,
      "day": "2026-12-17"
     },
-    "summary": "Users notice missing profits in funds, unexpected minus amounts, and unauthorized money deductions.",
-    "idea": "Show clear fund breakdown details for every profit and deduction on the balance screen."
+    "summary": "Users report that profits are missing from funds and balances show negative amounts after trades.",
+    "idea": "Show clear profit and fund deduction details on the wallet balance page."
    },
    {
     "key": "chart_sl",
@@ -694,8 +694,8 @@
      "stars": 1,
      "day": "2026-12-20"
     },
-    "summary": "Users cannot set or see stop loss and target points directly on the trading chart.",
-    "idea": "Add stop loss and target buttons directly onto the chart screen."
+    "summary": "Users state that stop loss and target points cannot be set or viewed directly on charts.",
+    "idea": "Add stop loss and target points directly onto the chart screen."
    }
   ],
   "launches": [
@@ -715,15 +715,15 @@
   "spike": null,
   "ideas": [
    {
-    "title": "Fix login errors so users can open the app without getting stuck",
+    "title": "Fix the login pin error and remove repeat pin prompts after fingerprint setup",
     "why": "10 reviews in the last 4 weeks say: “App does not open or log in.”"
    },
    {
-    "title": "Connect users to live customer support agents through the help section",
+    "title": "Add a direct chat button to the support page for quick issue resolution",
     "why": "19 reviews in the last 4 weeks say: “Customer support is hard to reach or does not help.”"
    },
    {
-    "title": "Add stop loss in rupees and extra indicators to the chart screen",
+    "title": "Add trailing stop loss and live index chart options to the trading screen",
     "why": "14 reviews in the last 4 weeks say: “Chart tools or indicators are missing.”"
    }
   ]

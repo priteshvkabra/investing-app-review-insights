@@ -2,7 +2,7 @@
  "app": "zerodha",
  "app_name": "Zerodha Kite",
  "trigger": "manual",
- "generated_at": "2027-01-01T14:57:49Z",
+ "generated_at": "2027-01-01T15:02:45Z",
  "fetched": 502,
  "new_or_edited": 0,
  "window": {
@@ -478,8 +478,8 @@
      "stars": 1,
      "day": "2026-12-20"
     },
-    "summary": "Users state the latest home page and technical screens feel crowded with too much new data and clutter.",
-    "idea": "Remove extra items and restore the clean user interface on the home page."
+    "summary": "Users report that the recent home screen update crowds too much data and covers important spots.",
+    "idea": "Remove extra items and restore the clean profile view on the home screen."
    },
    {
     "key": "charts",
@@ -502,8 +502,8 @@
      "stars": 1,
      "day": "2026-12-24"
     },
-    "summary": "Users report that candlestick charts fail to open or load during live trading sessions.",
-    "idea": "Fix the loading errors so graphs open properly on mobile devices."
+    "summary": "Traders note that candles and graphs freeze or fail to open on mobile devices.",
+    "idea": "Fix the chart loading errors and ensure candles appear steadily during market hours."
    },
    {
     "key": "slow",
@@ -526,8 +526,8 @@
      "stars": 1,
      "day": "2026-12-26"
     },
-    "summary": "Users notice the app hangs, lags, and struggles to sync data during market hours.",
-    "idea": "Optimize app speed so digit fluctuation and screen loading happen instantly."
+    "summary": "Users state that console tabs fail to open and the app hangs during high activity.",
+    "idea": "Speed up the app response time and fix lagging digit updates."
    },
    {
     "key": "charges",
@@ -550,8 +550,8 @@
      "stars": 1,
      "day": "2026-12-11"
     },
-    "summary": "Users complain that brokerage fees, yearly maintenance costs, and transaction charges are too high.",
-    "idea": "Reduce brokerage rates and add an option to stop auto debit for yearly fees."
+    "summary": "Investors complain that yearly maintenance and intraday fees auto-debit and add up quickly.",
+    "idea": "Add a manual payment option for annual charges before any amount gets auto-debited."
    },
    {
     "key": "privacy",
@@ -574,8 +574,8 @@
      "stars": 3,
      "day": "2026-12-24"
     },
-    "summary": "Users find their total portfolio value exposed on the home screen as soon as they log in.",
-    "idea": "Add a toggle switch on the account overview section to hide invested amounts."
+    "summary": "Users find that portfolio values and account overview amounts appear openly on the home screen login.",
+    "idea": "Add a hide toggle button for the invested amount on the home tab."
    },
    {
     "key": "drawings",
@@ -598,8 +598,8 @@
      "stars": 4,
      "day": "2026-12-16"
     },
-    "summary": "Users report that trend lines and support markings disappear after closing the chart or app.",
-    "idea": "Build an automatic save feature for all chart drawings and preferences."
+    "summary": "Traders report that support lines and trend drawings disappear after closing the chart.",
+    "idea": "Build an automatic save feature so chart drawings stay in place."
    },
    {
     "key": "data",
@@ -622,8 +622,8 @@
      "stars": 3,
      "day": "2026-12-11"
     },
-    "summary": "Users see missing fundamentals, confusing stock ticker names, and unavailable technical data on stock pages.",
-    "idea": "Show full company names and bring back complete fundamental data on stock pages."
+    "summary": "Users mention that company fundamentals show errors and ticker names confuse normal people.",
+    "idea": "Show full company names alongside ticker names on stock detail pages."
    },
    {
     "key": "tools",
@@ -642,8 +642,8 @@
     "rating_drag": 0.034,
     "version": null,
     "quote": null,
-    "summary": "Users find it hard to check option chains without closing active charts or finding closing prices.",
-    "idea": "Add option chain access directly inside the chart view."
+    "summary": "Traders note that they must close index charts to check option chains.",
+    "idea": "Add quick access buttons for option chains directly inside the active chart screen."
    },
    {
     "key": "support",
@@ -666,8 +666,8 @@
      "stars": 1,
      "day": "2026-12-22"
     },
-    "summary": "Users state that customer support chat fails to load and replies take too long.",
-    "idea": "Fix the chat loading issue and ensure faster support responses."
+    "summary": "Users state that chat windows fail to load and settlement queries get slow replies.",
+    "idea": "Fix the support chat loading errors and speed up agent replies."
    },
    {
     "key": "prices",
@@ -690,8 +690,8 @@
      "stars": 1,
      "day": "2026-12-23"
     },
-    "summary": "Users notice stock and option prices freeze or update with a delay during live trading.",
-    "idea": "Fix the lag so stock and option prices update instantly on the screen."
+    "summary": "Traders report that option live values and stock prices stay stuck for seconds during trades.",
+    "idea": "Fix the data lag so option prices update instantly without manual refreshing."
    }
   ],
   "launches": [
@@ -717,15 +717,15 @@
   "spike": null,
   "ideas": [
    {
-    "title": "Add a toggle switch on the account overview section to hide invested amounts",
+    "title": "Add a hide toggle button for the invested amount on the home tab",
     "why": "9 reviews in the last 4 weeks say: “Portfolio value is visible to people nearby.”"
    },
    {
-    "title": "Reduce brokerage rates and add an option to stop auto debit for yearly fees",
+    "title": "Add a manual payment option for annual charges before any amount gets auto-debited",
     "why": "9 reviews in the last 4 weeks say: “Charges are too high.”"
    },
    {
-    "title": "Build an automatic save feature for all chart drawings and preferences",
+    "title": "Build an automatic save feature so chart drawings stay in place",
     "why": "8 reviews in the last 4 weeks say: “Chart drawings or settings are not saved.”"
    }
   ]

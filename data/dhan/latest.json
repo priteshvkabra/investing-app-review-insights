@@ -2,9 +2,9 @@
  "app": "dhan",
  "app_name": "Dhan",
  "trigger": "manual",
- "generated_at": "2027-01-01T14:59:05Z",
- "fetched": 5416,
- "new_or_edited": 9,
+ "generated_at": "2027-01-01T15:03:43Z",
+ "fetched": 5419,
+ "new_or_edited": 3,
  "window": {
   "start": "2026-12-20",
   "end": "2026-12-26"
@@ -524,8 +524,8 @@
      "stars": 1,
      "day": "2026-12-22"
     },
-    "summary": "Users state that fund payouts take a whole day or up to one week to reach their bank accounts.",
-    "idea": "Add an instant payout button on the fund transfer screen for quick bank transfers."
+    "summary": "Users say selling stocks takes an entire day to add funds, and the withdrawal button sits at the bottom.",
+    "idea": "Add an instant withdrawal button next to the add money option on the funds screen."
    },
    {
     "key": "layout",
@@ -548,8 +548,8 @@
      "stars": 3,
      "day": "2026-12-22"
     },
-    "summary": "Users report that tab swipes are unresponsive, purchase dates are missing, and menus feel confusing and cluttered.",
-    "idea": "Redesign the menu layout to place the money withdrawal button right beside the deposit option."
+    "summary": "Users say left and right swipes fail to switch tabs, and purchase dates are missing in holdings reports.",
+    "idea": "Make left and right swipes switch tabs smoothly and show stock purchase dates in holdings."
    },
    {
     "key": "support",
@@ -572,8 +572,8 @@
      "stars": 2,
      "day": "2026-12-23"
     },
-    "summary": "Users mention that the in-app chat is very slow, agents lack product knowledge, and emails go unanswered.",
-    "idea": "Add a direct callback button on the help screen to connect users with trained agents."
+    "summary": "Users say the chat is very slow, customer care agents lack knowledge, and bank issues take days to fix.",
+    "idea": "Train support staff on margin trading features and make the chat respond faster."
    },
    {
     "key": "slow",
@@ -596,8 +596,8 @@
      "stars": 2,
      "day": "2026-12-20"
     },
-    "summary": "Users face constant app hanging and lagging while placing orders or booking profits during live trading hours.",
-    "idea": "Clear unnecessary background processes in the mobile app code to stop screens from freezing."
+    "summary": "Users say the app hangs while placing orders, booking profits, and scrolling through charts.",
+    "idea": "Fix the app to stop hanging during order placement and profit booking."
    },
    {
     "key": "charts",
@@ -620,8 +620,8 @@
      "stars": 2,
      "day": "2026-12-03"
     },
-    "summary": "Users find that trading charts fail to open after updates, show wrong candle data, or lag during Pine Script loading.",
-    "idea": "Fix the charting library code to load the trading view candles without runtime errors."
+    "summary": "Users say trading charts lag, show wrong candles, and fail to open after app updates.",
+    "idea": "Fix chart loading failures and make indicators load without runtime errors."
    },
    {
     "key": "orders",
@@ -644,8 +644,8 @@
      "stars": 3,
      "day": "2026-12-14"
     },
-    "summary": "Users face sudden order rejections due to insufficient funds and experience pending IPO mandate statuses after approval.",
-    "idea": "Show the exact available trading margin clearly on the order placement screen before final confirmation."
+    "summary": "Users say market orders execute wrongly, stop loss orders trigger errors, and IPO status stays pending.",
+    "idea": "Show clear payment status on the IPO screen after mandate approval."
    },
    {
     "key": "kyc",
@@ -668,8 +668,8 @@
      "stars": 1,
      "day": "2026-11-29"
     },
-    "summary": "Users struggle with the face scan during account opening and find no clear option to close their demat accounts.",
-    "idea": "Add a direct account closure button inside the profile settings menu."
+    "summary": "Users say face scans fail during account opening, and account closure requires struggling with dark patterns.",
+    "idea": "Add a simple account closure button inside the profile settings screen."
    },
    {
     "key": "tools",
@@ -688,8 +688,8 @@
     "rating_drag": null,
     "version": null,
     "quote": null,
-    "summary": "Users miss the option chain inside scalper mode and report that chart timeframe changes alter all columns at once.",
-    "idea": "Add the option chain directly inside the mobile scalper mode screen."
+    "summary": "Users say option chain is missing in scalper mode, and time frames change across all columns in layouts.",
+    "idea": "Add the option chain directly inside the scalper mode mobile screen."
    },
    {
     "key": "prices",
@@ -712,8 +712,8 @@
      "stars": 1,
      "day": "2026-12-23"
     },
-    "summary": "Users notice that live candlestick prices and drawing saves differ from the actual exchange data.",
-    "idea": "Sync the live price feed directly with the exchange data source to stop candle mismatches."
+    "summary": "Users say index data and candlestick prices lag behind live trading view charts by fifteen minutes.",
+    "idea": "Sync live candlestick prices with trading view charts in real time."
    },
    {
     "key": "portfolio",
@@ -736,8 +736,8 @@
      "stars": 1,
      "day": "2026-12-24"
     },
-    "summary": "Users report a mismatch in target and stop loss percentages and see portfolios suddenly disappear due to glitches.",
-    "idea": "Fix the state sync bug on the order confirmation screen to show correct profit and loss values."
+    "summary": "Users say portfolios disappear completely for months, and trail stop loss percentages show mismatches.",
+    "idea": "Fix portfolio display bugs so users can see their investments without glitches."
    }
   ],
   "launches": [
@@ -763,15 +763,15 @@
   "spike": null,
   "ideas": [
    {
-    "title": "Fix the state sync bug on the order confirmation screen to show correct profit and loss values",
+    "title": "Fix portfolio display bugs so users can see their investments without glitches",
     "why": "3 reviews in the last 4 weeks say: “Portfolio or profit is shown wrongly.”"
    },
    {
-    "title": "Clear unnecessary background processes in the mobile app code to stop screens from freezing",
+    "title": "Fix the app to stop hanging during order placement and profit booking",
     "why": "7 reviews in the last 4 weeks say: “App hangs or runs slowly.”"
    },
    {
-    "title": "Fix the charting library code to load the trading view candles without runtime errors",
+    "title": "Fix chart loading failures and make indicators load without runtime errors",
     "why": "7 reviews in the last 4 weeks say: “Charts do not load or freeze.”"
    }
   ]
