@@ -2,9 +2,9 @@
  "app": "dhan",
  "app_name": "Dhan",
  "trigger": "manual",
- "generated_at": "2027-01-01T17:23:47Z",
- "fetched": 5581,
- "new_or_edited": 118,
+ "generated_at": "2027-01-01T18:13:09Z",
+ "fetched": 5619,
+ "new_or_edited": 45,
  "window": {
   "start": "2026-12-20",
   "end": "2026-12-26"
@@ -181,17 +181,17 @@
  "weekly_trend": [
   {
    "week_ending": "2026-11-21",
-   "reviews": 613,
+   "reviews": 612,
    "avg_rating": 4.65,
    "stars": {
     "1": 44,
     "2": 3,
     "3": 6,
     "4": 17,
-    "5": 543
+    "5": 542
    },
-   "one_star_share": 0.0718,
-   "happy_share": 0.9135
+   "one_star_share": 0.0719,
+   "happy_share": 0.9134
   },
   {
    "week_ending": "2026-11-28",
@@ -270,6 +270,7 @@
   "delta": 0.0,
   "real": false
  },
+ "slide": null,
  "signals": {
   "campaign": {
    "flag": true,
@@ -526,8 +527,8 @@
      "stars": 3,
      "day": "2026-12-22"
     },
-    "summary": "Users face complex tabs, hidden withdrawal buttons, and hard navigation while trying to use the interface.",
-    "idea": "Move the withdrawal button next to add money and make tab swipes smoother."
+    "summary": "Users swipe between tabs, apply for IPOs, and view cluttered buttons on mobile screens.",
+    "idea": "Move the withdrawal button beside the add money option and simplify screen navigation."
    },
    {
     "key": "withdrawal",
@@ -550,8 +551,8 @@
      "stars": 1,
      "day": "2026-12-14"
     },
-    "summary": "Users wait days for money to reach their bank or find funds missing from their accounts.",
-    "idea": "Process money withdrawals instantly and credit funds to user banks much faster."
+    "summary": "Users wait days for funds, check disappearing balances, and request money from their accounts.",
+    "idea": "Add an instant withdrawal button to the funds screen for faster bank transfers."
    },
    {
     "key": "orders",
@@ -574,8 +575,8 @@
      "stars": 3,
      "day": "2026-12-14"
     },
-    "summary": "Users face unexpected order rejections, late execution, and funds locked during intraday trading.",
-    "idea": "Make order placement and exit actions instant and reliable without unexpected rejections."
+    "summary": "Users place market orders, face option sale rejections, and deal with unexecuted night orders.",
+    "idea": "Stop executing cancelled orders in the morning and show correct fund status for trades."
    },
    {
     "key": "slow",
@@ -598,8 +599,8 @@
      "stars": 2,
      "day": "2026-12-20"
     },
-    "summary": "Users face app freezing, lag, and delays while making orders and booking profits.",
-    "idea": "Remove lag on the trading screen so order placement works without hanging."
+    "summary": "Users face lagging trading charts, hanging positions, and slow order making.",
+    "idea": "Fix the app freeze on the order and position screens during high market traffic."
    },
    {
     "key": "charts",
@@ -622,8 +623,8 @@
      "stars": 2,
      "day": "2026-12-03"
     },
-    "summary": "Users see charts freeze, lag, or fail to open completely after app updates.",
-    "idea": "Fix chart loading so trading view graphs open instantly without freezing."
+    "summary": "Users update the app and find trading charts freezing, lagging, or failing to open.",
+    "idea": "Make sure trading view connects properly and opens charts right after app updates."
    },
    {
     "key": "support",
@@ -646,8 +647,8 @@
      "stars": 2,
      "day": "2026-12-23"
     },
-    "summary": "Users face slow chat responses and struggle to reach human customer support agents.",
-    "idea": "Add human support agents to the chat to help users resolve issues quickly."
+    "summary": "Users deal with slow chat support, AI bots, and unhelpful responses about bank issues.",
+    "idea": "Connect users directly to human support agents instead of relying on AI chat."
    },
    {
     "key": "tools",
@@ -670,8 +671,8 @@
      "stars": 1,
      "day": "2026-12-07"
     },
-    "summary": "Users miss option chains in scalper mode and cannot use all trading view indicators.",
-    "idea": "Add option chains directly inside scalper mode and bring all indicators back."
+    "summary": "Users look for option chains in scalper mode and try to use all trading view indicators.",
+    "idea": "Add the option chain directly into scalper mode on the mobile app."
    },
    {
     "key": "prices",
@@ -694,8 +695,8 @@
      "stars": 1,
      "day": "2026-12-24"
     },
-    "summary": "Users see delayed price updates, candle differences, and wrong high and low values on live charts.",
-    "idea": "Match live candlestick prices directly with exchange data to show correct values."
+    "summary": "Users see late data, wrong high and low candles, and price differences with NSE exchange.",
+    "idea": "Sync live candlestick prices on index charts to match trading view data."
    },
    {
     "key": "charges",
@@ -714,8 +715,8 @@
     "rating_drag": 0.004,
     "version": null,
     "quote": null,
-    "summary": "Users face unexpected fees, hidden shipping charges on gold, and automatic margin trading interest.",
-    "idea": "Show all active margin trading and shipping fees clearly before purchase."
+    "summary": "Users see unexpected shipping fees on gold vault purchases and active margin trading interest.",
+    "idea": "Add a toggle to easily disable margin trading features in account settings."
    },
    {
     "key": "kyc",
@@ -738,8 +739,8 @@
      "stars": 1,
      "day": "2026-11-29"
     },
-    "summary": "Users face failed face scans during account opening and hidden options for account closure.",
-    "idea": "Simplify the face scan step and add a direct account closure button."
+    "summary": "Users struggle with face scans for opening accounts and find no account closure options.",
+    "idea": "Add a direct account closure button inside the app profile settings."
    }
   ],
   "launches": [
@@ -772,15 +773,15 @@
   },
   "ideas": [
    {
-    "title": "Remove lag on the trading screen so order placement works without hanging",
+    "title": "Fix the app freeze on the order and position screens during high market traffic",
     "why": "7 reviews in the last 4 weeks say: “App hangs or runs slowly.”"
    },
    {
-    "title": "Fix chart loading so trading view graphs open instantly without freezing",
+    "title": "Make sure trading view connects properly and opens charts right after app updates",
     "why": "7 reviews in the last 4 weeks say: “Charts do not load or freeze.”"
    },
    {
-    "title": "Add human support agents to the chat to help users resolve issues quickly",
+    "title": "Connect users directly to human support agents instead of relying on AI chat",
     "why": "7 reviews in the last 4 weeks say: “Customer support is hard to reach or does not help.”"
    }
   ]

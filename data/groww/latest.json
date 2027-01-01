@@ -2,9 +2,9 @@
  "app": "groww",
  "app_name": "Groww",
  "trigger": "manual",
- "generated_at": "2027-01-01T17:23:02Z",
- "fetched": 3844,
- "new_or_edited": 14,
+ "generated_at": "2027-01-01T18:12:16Z",
+ "fetched": 3848,
+ "new_or_edited": 6,
  "window": {
   "start": "2026-12-20",
   "end": "2026-12-26"
@@ -309,6 +309,10 @@
   "delta": -0.18,
   "real": true
  },
+ "slide": {
+  "before": 4.5,
+  "now": 4.29
+ },
  "signals": {
   "campaign": {
    "flag": false,
@@ -565,8 +569,8 @@
      "stars": 1,
      "day": "2026-12-24"
     },
-    "summary": "Users state that brokerage fees, mutual fund expense ratios, and trade charges are too high.",
-    "idea": "List every fee clearly on the trade confirmation screen."
+    "summary": "Users state that brokerage fees and margin trading facility charges are higher than other discount trading apps.",
+    "idea": "Show all brokerage and trading fees clearly on the order screen before trade placement."
    },
    {
     "key": "support",
@@ -589,8 +593,8 @@
      "stars": 3,
      "day": "2026-12-26"
     },
-    "summary": "Users report long wait times on calls and unhelpful responses from customer support agents.",
-    "idea": "Add a direct callback request button inside the help section."
+    "summary": "Users report long waiting times on phone calls and no replies from customer care agents.",
+    "idea": "Add a direct chat callback button inside the help section for faster agent connection."
    },
    {
     "key": "slow",
@@ -613,8 +617,8 @@
      "stars": 1,
      "day": "2026-12-24"
     },
-    "summary": "Users find the app hanging, freezing, and running slowly during trading sessions.",
-    "idea": "Remove heavy animations on the stock chart and trading screens."
+    "summary": "Users face app freezing, lagging, and UI stuttering during heavy market hours and chart scrolling.",
+    "idea": "Optimize chart scrolling performance for high refresh rate screens and heavy market loads."
    },
    {
     "key": "orders",
@@ -637,8 +641,8 @@
      "stars": 1,
      "day": "2026-12-22"
     },
-    "summary": "Users face delayed execution, stuck exit buttons, and unexpected stop loss triggers during options trades.",
-    "idea": "Add a confirmation prompt before executing market orders during high volatility."
+    "summary": "Users face stop loss triggers away from price, delayed order execution, and failed exit buttons in options trading.",
+    "idea": "Highlight the exit button in a larger size on the open positions screen."
    },
    {
     "key": "balance",
@@ -661,8 +665,8 @@
      "stars": 1,
      "day": "2026-12-23"
     },
-    "summary": "Users notice money being debited or balances showing negative amounts without permission or reason.",
-    "idea": "Show a clear transaction breakdown before deducting funds from the wallet."
+    "summary": "Users find unexpected negative balances and sudden money deductions from their wallet without authorization.",
+    "idea": "Display a detailed transaction breakdown before making any automatic wallet deduction."
    },
    {
     "key": "kyc",
@@ -685,8 +689,8 @@
      "stars": 1,
      "day": "2026-12-11"
     },
-    "summary": "Users get stuck during account opening when they cannot go back to fix wrong details.",
-    "idea": "Add a back button on every step of the verification process."
+    "summary": "Users face failure during e sign steps and cannot go back to correct mistaken personal details.",
+    "idea": "Add a back button on the document review screen to let users edit details."
    },
    {
     "key": "withdrawal",
@@ -709,8 +713,8 @@
      "stars": 1,
      "day": "2026-12-24"
     },
-    "summary": "Users face long delays when redeeming portfolios and withdrawing money to their bank accounts.",
-    "idea": "Show the exact settlement date on the withdrawal status screen."
+    "summary": "Users face long delays when redeeming funds and transferring money back to their bank accounts.",
+    "idea": "Show exact expected settlement dates on the withdrawal confirmation screen."
    },
    {
     "key": "layout",
@@ -733,8 +737,8 @@
      "stars": 2,
      "day": "2026-12-26"
     },
-    "summary": "Users find the new default charts, font size, and cluttered layout confusing to navigate.",
-    "idea": "Let users switch back to the older chart layout in settings."
+    "summary": "Users find the updated charts, default scalper options, and clustered portfolio sections confusing to navigate.",
+    "idea": "Provide a layout toggle in settings to switch back to the older chart view."
    },
    {
     "key": "sibling",
@@ -757,8 +761,8 @@
      "stars": 1,
      "day": "2026-12-24"
     },
-    "summary": "Users miss the option to add brothers and sisters to family accounts in the switch menu.",
-    "idea": "Add sibling accounts back to the family members list."
+    "summary": "Users cannot add brothers or sisters to family accounts after recent policy and feature removals.",
+    "idea": "Bring back the brother and sister option inside the family members list."
    },
    {
     "key": "tools",
@@ -781,8 +785,8 @@
      "stars": 1,
      "day": "2026-12-26"
     },
-    "summary": "Users miss technical indicators like volume columns, previous day high and low, and option chain filters.",
-    "idea": "Add volume columns and day high indicators to the option chain screen."
+    "summary": "Users miss indicators like previous day high low lines and volume columns in the option chain.",
+    "idea": "Add a volume column and previous day high low indicators inside the option chain."
    }
   ],
   "launches": [
@@ -833,15 +837,15 @@
   },
   "ideas": [
    {
-    "title": "Add a confirmation prompt before executing market orders during high volatility",
+    "title": "Highlight the exit button in a larger size on the open positions screen",
     "why": "32 reviews in the last 4 weeks say: “Orders execute late or wrongly.”"
    },
    {
-    "title": "Let users switch back to the older chart layout in settings",
+    "title": "Provide a layout toggle in settings to switch back to the older chart view",
     "why": "16 reviews in the last 4 weeks say: “Layout is cluttered or confusing to use.”"
    },
    {
-    "title": "Show a clear transaction breakdown before deducting funds from the wallet",
+    "title": "Display a detailed transaction breakdown before making any automatic wallet deduction",
     "why": "20 reviews in the last 4 weeks say: “Money is deducted or the balance is wrong without a clear reason.”"
    }
   ]

@@ -2,9 +2,9 @@
  "app": "zerodha",
  "app_name": "Zerodha Kite",
  "trigger": "manual",
- "generated_at": "2027-01-01T17:23:36Z",
- "fetched": 502,
- "new_or_edited": 2,
+ "generated_at": "2027-01-01T18:12:53Z",
+ "fetched": 500,
+ "new_or_edited": 0,
  "window": {
   "start": "2026-12-20",
   "end": "2026-12-26"
@@ -232,6 +232,10 @@
   "now": 3.31,
   "delta": 0.09,
   "real": false
+ },
+ "slide": {
+  "before": 4.11,
+  "now": 3.31
  },
  "signals": {
   "campaign": {
@@ -478,8 +482,8 @@
      "stars": 1,
      "day": "2026-12-20"
     },
-    "summary": "Users state the home screen and watchlist show too many crowded elements, flashing items, and confusing tabs after the update.",
-    "idea": "Allow users to hide the home tab and customize the watchlist and layout view."
+    "summary": "Users state the home screen contains cluttered widgets and mandatory market banners that take up watchlist space.",
+    "idea": "Add settings to hide the home tab and let users view only the watchlist."
    },
    {
     "key": "charts",
@@ -507,8 +511,8 @@
      "stars": 1,
      "day": "2026-12-24"
     },
-    "summary": "Users report that index and stock charts fail to load, take too long, or go into infinite loops when changing timeframes.",
-    "idea": "Fix chart loading errors and ensure timeframe switching works smoothly without loops."
+    "summary": "Users report that index charts fail to open or stay stuck in infinite loading loops.",
+    "idea": "Fix the chart loading sequence so index graphs open instantly without freezing."
    },
    {
     "key": "data",
@@ -531,8 +535,8 @@
      "stars": 5,
      "day": "2026-12-23"
     },
-    "summary": "Users note that company fundamentals show incorrect metrics, and the gainers and losers list shows only five stocks.",
-    "idea": "Show the full list of gainers and losers and correct the fundamental ratios."
+    "summary": "Users mention company fundamentals show different ratios and category lists restrict movers to five items.",
+    "idea": "Show a full list button to view all top gainers and losers on the home screen."
    },
    {
     "key": "slow",
@@ -555,8 +559,8 @@
      "stars": 3,
      "day": "2026-12-22"
     },
-    "summary": "Users face app lagging, freezing, and hanging issues when checking charts and candles during trading hours.",
-    "idea": "Resolve app hanging and lagging issues during chart viewing and trading."
+    "summary": "Users find the app hangs and shows constant maintenance errors during live trading sessions.",
+    "idea": "Remove app glitches and lag issues to keep the intraday charting smooth."
    },
    {
     "key": "privacy",
@@ -584,8 +588,8 @@
      "stars": 3,
      "day": "2026-12-24"
     },
-    "summary": "Users complain that their portfolio balance and invested amounts are fully visible on the home screen immediately upon login.",
-    "idea": "Add a setting to hide the portfolio overview and account balance on the home screen."
+    "summary": "Users complain that the portfolio invested amount appears directly on the home screen upon login.",
+    "idea": "Provide a toggle switch on the home screen to hide the total portfolio value."
    },
    {
     "key": "prices",
@@ -608,8 +612,8 @@
      "stars": 1,
      "day": "2026-12-23"
     },
-    "summary": "Users notice that stock and option prices update very slowly or show wrong figures that require manual refreshing.",
-    "idea": "Speed up price updates so they match current market rates without manual refreshing."
+    "summary": "Users notice that option prices and profit figures load late and require manual page refreshing.",
+    "idea": "Speed up price refresh rates so stock and option values update instantly."
    },
    {
     "key": "charges",
@@ -632,8 +636,8 @@
      "stars": 1,
      "day": "2026-12-11"
     },
-    "summary": "Users feel that the yearly maintenance fees and brokerage charges are too high compared to other investing platforms.",
-    "idea": "Lower brokerage and yearly maintenance charges for traders and small investors."
+    "summary": "Users feel that annual maintenance fees and brokerage rates are too high for small traders.",
+    "idea": "Lower the brokerage and yearly account maintenance charges for regular traders."
    },
    {
     "key": "tools",
@@ -656,8 +660,8 @@
      "stars": 5,
      "day": "2026-11-29"
     },
-    "summary": "Users find it hard to open option chains or split charts without manually searching for strike prices.",
-    "idea": "Add a shortcut to view option chains directly from the opened stock chart."
+    "summary": "Users say they cannot view option chains directly alongside index charts in split screen mode.",
+    "idea": "Add an option chain shortcut inside the split chart layout for faster access."
    },
    {
     "key": "drawings",
@@ -680,8 +684,8 @@
      "stars": 2,
      "day": "2026-12-10"
     },
-    "summary": "Users state that trend lines, support markings, and chart drawings disappear or give error messages when saving.",
-    "idea": "Implement automatic saving for all chart drawings and trend lines so they stay."
+    "summary": "Users report that trend lines and support markings disappear from charts after closing the app.",
+    "idea": "Implement an automatic save feature for all chart drawings and technical lines."
    },
    {
     "key": "removed",
@@ -704,8 +708,8 @@
      "stars": 1,
      "day": "2026-12-20"
     },
-    "summary": "Users mention that useful features, clean tabs, and specific spot prices were removed or hidden in the recent update.",
-    "idea": "Bring back previous tab designs and the option to hide spot prices and tickers."
+    "summary": "Users state that useful tools like bullish and bearish indicators were taken out in the update.",
+    "idea": "Bring back support and resistance pricing details under the technical section."
    }
   ],
   "launches": [
@@ -731,15 +735,15 @@
   "spike": null,
   "ideas": [
    {
-    "title": "Add a setting to hide the portfolio overview and account balance on the home screen",
+    "title": "Provide a toggle switch on the home screen to hide the total portfolio value",
     "why": "11 reviews in the last 4 weeks say: “Portfolio value is visible to people nearby.”"
    },
    {
-    "title": "Speed up price updates so they match current market rates without manual refreshing",
+    "title": "Speed up price refresh rates so stock and option values update instantly",
     "why": "11 reviews in the last 4 weeks say: “Prices update late.”"
    },
    {
-    "title": "Bring back previous tab designs and the option to hide spot prices and tickers",
+    "title": "Bring back support and resistance pricing details under the technical section",
     "why": "9 reviews in the last 4 weeks say: “Useful features were removed.”"
    }
   ]
@@ -832,5 +836,5 @@
    }
   ]
  },
- "headline": "Zerodha Kite's average rating stayed about the same this week, at 3.31. The complaint growing fastest is “Layout is cluttered or confusing to use.” 30 reviews mention it this week."
+ "headline": "Zerodha Kite's average rating stayed about the same this week, at 3.31. But it is clearly lower than four weeks ago, when it was 4.11. The complaint growing fastest is “Layout is cluttered or confusing to use.” 30 reviews mention it this week."
 }

@@ -2,9 +2,9 @@
  "app": "angelone",
  "app_name": "Angel One",
  "trigger": "manual",
- "generated_at": "2027-01-01T17:23:33Z",
- "fetched": 1883,
- "new_or_edited": 41,
+ "generated_at": "2027-01-01T18:12:47Z",
+ "fetched": 1884,
+ "new_or_edited": 16,
  "window": {
   "start": "2026-12-20",
   "end": "2026-12-26"
@@ -233,6 +233,7 @@
   "delta": -0.02,
   "real": false
  },
+ "slide": null,
  "signals": {
   "campaign": {
    "flag": false,
@@ -478,8 +479,8 @@
      "stars": 1,
      "day": "2026-12-14"
     },
-    "summary": "Users report heavy brokerage and government fees shown on the order and profile screens.",
-    "idea": "Show a clear breakdown of every fee in rupees on the order screen."
+    "summary": "Users report high brokerage fees and government taxes on their stock trades.",
+    "idea": "Show all trade fees clearly in rupees on the order placement screen."
    },
    {
     "key": "slow",
@@ -502,8 +503,8 @@
      "stars": 3,
      "day": "2026-12-22"
     },
-    "summary": "Users face app lags and sudden returns to the home screen during market hours.",
-    "idea": "Fix the bug that jumps users back to the home screen."
+    "summary": "Users face app lags, sudden crashes, and automatic returns to the home screen.",
+    "idea": "Fix screen navigation glitches to stop sudden returns to the home screen."
    },
    {
     "key": "tablet",
@@ -526,8 +527,8 @@
      "stars": 2,
      "day": "2026-12-23"
     },
-    "summary": "Users face sudden crashes and error screens immediately upon opening the app on tablets.",
-    "idea": "Update tablet layout code to stop force closing on startup."
+    "summary": "Users face app crashes and shell errors immediately upon opening on various tablets.",
+    "idea": "Update the app package to support tablet screen ratios without crashing."
    },
    {
     "key": "support",
@@ -550,8 +551,8 @@
      "stars": 1,
      "day": "2026-11-30"
     },
-    "summary": "Users get no replies for months when sending emails or calling the help center about loan and account issues.",
-    "idea": "Add a direct live chat button inside the help center screen."
+    "summary": "Users find it hard to reach customer care and face long delays for loan and account queries.",
+    "idea": "Add a direct callback button inside the help center screen."
    },
    {
     "key": "orders",
@@ -574,8 +575,8 @@
      "stars": 1,
      "day": "2026-12-22"
     },
-    "summary": "Users find themselves unable to sell shares or apply for public offers on the order screen.",
-    "idea": "Fix the public offer application button to accept requests on time."
+    "summary": "Users struggle with delayed order execution, failed stop losses, and inability to sell shares or apply for ipos.",
+    "idea": "Fix the order routing system to process sell requests and ipos instantly."
    },
    {
     "key": "charts",
@@ -598,8 +599,8 @@
      "stars": 3,
      "day": "2026-12-22"
     },
-    "summary": "Users see option premium charts freeze or fail to load during volatile trading sessions.",
-    "idea": "Reload frozen option charts automatically when network data arrives."
+    "summary": "Users see loading delays, frozen option premium charts, and lagging candles during volatile market sessions.",
+    "idea": "Optimize the chart data loader to display candles instantly without freezing."
    },
    {
     "key": "login",
@@ -622,8 +623,8 @@
      "stars": 1,
      "day": "2026-12-22"
     },
-    "summary": "Users face endless loading pages or get forbidden error messages when opening the app.",
-    "idea": "Remove the endless loading loop on the pin entry screen."
+    "summary": "Users encounter infinite loading pages, forbidden errors, and repeated pin entry prompts during login.",
+    "idea": "Fix the login authentication flow to accept pin entry on the first try."
    },
    {
     "key": "tools",
@@ -646,8 +647,8 @@
      "stars": 3,
      "day": "2026-12-03"
     },
-    "summary": "Users miss scalper mode, sector indices, and extended time frames on the chart screen.",
-    "idea": "Add scalper mode and sector indices to the chart screen."
+    "summary": "Users miss scalper mode, specific nifty indices charts, and extra indicators like benchmark rs.",
+    "idea": "Add scalper mode and extra indicators to the chart toolbar."
    },
    {
     "key": "chart_sl",
@@ -670,8 +671,8 @@
      "stars": 1,
      "day": "2026-12-21"
     },
-    "summary": "Users cannot set stop loss in currency amounts or find target options on the chart screen.",
-    "idea": "Add currency amount boxes for stop loss directly on the chart screen."
+    "summary": "Users cannot set stop loss in rupees or place stop loss directly on the charts.",
+    "idea": "Add a draggable stop loss line directly onto the chart screen."
    },
    {
     "key": "layout",
@@ -694,8 +695,8 @@
      "stars": 1,
      "day": "2026-12-14"
     },
-    "summary": "Users find the commodity and portfolio screens hard to navigate and understand.",
-    "idea": "Simplify the portfolio screen layout to match simpler broker apps."
+    "summary": "Users find the commodity interface and portfolio tab hard to read and navigate.",
+    "idea": "Redesign the portfolio tab layout to match simple investment value views."
    }
   ],
   "launches": [
@@ -715,15 +716,15 @@
   "spike": null,
   "ideas": [
    {
-    "title": "Remove the endless loading loop on the pin entry screen",
+    "title": "Fix the login authentication flow to accept pin entry on the first try",
     "why": "11 reviews in the last 4 weeks say: “App does not open or log in.”"
    },
    {
-    "title": "Add a direct live chat button inside the help center screen",
+    "title": "Add a direct callback button inside the help center screen",
     "why": "22 reviews in the last 4 weeks say: “Customer support is hard to reach or does not help.”"
    },
    {
-    "title": "Fix the public offer application button to accept requests on time",
+    "title": "Fix the order routing system to process sell requests and ipos instantly",
     "why": "16 reviews in the last 4 weeks say: “Orders execute late or wrongly.”"
    }
   ]

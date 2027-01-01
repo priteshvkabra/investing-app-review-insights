@@ -2,9 +2,9 @@
  "app": "upstox",
  "app_name": "Upstox",
  "trigger": "manual",
- "generated_at": "2027-01-01T17:23:39Z",
+ "generated_at": "2027-01-01T18:12:58Z",
  "fetched": 341,
- "new_or_edited": 5,
+ "new_or_edited": 19,
  "window": {
   "start": "2026-12-20",
   "end": "2026-12-26"
@@ -233,6 +233,7 @@
   "delta": 0.14,
   "real": false
  },
+ "slide": null,
  "signals": {
   "campaign": {
    "flag": false,
@@ -473,8 +474,8 @@
      "stars": 2,
      "day": "2026-12-23"
     },
-    "summary": "Users see unexpected account modification fees, double DP fees, and extra withdrawal charges without prior notice.",
-    "idea": "Show all applicable fees clearly on the order and profile screens."
+    "summary": "Users see unexpected debits for bank modifications, double DP fees, and new AMC charges without prior notice.",
+    "idea": "List all potential fees clearly before account opening and notify users before any new charge."
    },
    {
     "key": "support",
@@ -497,8 +498,8 @@
      "stars": 2,
      "day": "2026-12-01"
     },
-    "summary": "Users face unresponsive customer care and bots on chat during urgent trading hours and ticket queries.",
-    "idea": "Connect users directly to human agents during live trading hours."
+    "summary": "Users find live support unreachable by phone during urgent trades and say bots ignore their proof.",
+    "idea": "Connect users directly to human agents during trade hours when they report urgent financial losses."
    },
    {
     "key": "layout",
@@ -521,8 +522,8 @@
      "stars": 1,
      "day": "2026-12-02"
     },
-    "summary": "Users find the user interface and font changes confusing after recent app updates on the main screens.",
-    "idea": "Restore the previous clean font and simpler interface design layout."
+    "summary": "Users find the updated user interface confusing, with hard-to-read fonts and cluttered screens after updates.",
+    "idea": "Restore the previous clean layout style and let users keep their preferred font size."
    },
    {
     "key": "orders",
@@ -545,8 +546,8 @@
      "stars": 1,
      "day": "2026-12-24"
     },
-    "summary": "Users face delayed order execution, failed square offs, and wrong trade books during market hours.",
-    "idea": "Fix order book sync errors on the trade placement screen."
+    "summary": "Users report that orders fail to execute during market hours, or square off incorrectly leading to losses.",
+    "idea": "Fix order routing bugs so trades execute at the exact time users press the button."
    },
    {
     "key": "order_steps",
@@ -569,8 +570,8 @@
      "stars": 1,
      "day": "2026-12-24"
     },
-    "summary": "Users struggle with flow changes for stop loss, target setting, and GTT orders.",
-    "idea": "Keep a single fixed flow for stop loss and target orders."
+    "summary": "Users struggle with layout changes in order placement screens, stop loss settings, and GTT processes.",
+    "idea": "Keep one stable layout for stop loss and GTT order screens without changing it every update."
    },
    {
     "key": "slow",
@@ -593,8 +594,8 @@
      "stars": 3,
      "day": "2026-12-22"
     },
-    "summary": "Users face app hanging issues, chart lags, and unexpected error messages during navigation.",
-    "idea": "Reduce chart loading times and stop random app crashes."
+    "summary": "Users face app hanging, lagging charts, and error messages pop up during active market hours.",
+    "idea": "Reduce chart loading times and stop error screens from blocking access to portfolios."
    },
    {
     "key": "tools",
@@ -617,8 +618,8 @@
      "stars": 2,
      "day": "2026-12-07"
     },
-    "summary": "Users cannot find specific chart tools like earning dates, delta volume, and updated TradingView charts.",
-    "idea": "Add volume delta and earning dates to the chart view options."
+    "summary": "Users miss specific tools like earning dates, volume delta indicators, and updated TradingView charts.",
+    "idea": "Add volume delta indicators and earning dates directly inside the chart view."
    },
    {
     "key": "balance",
@@ -641,8 +642,8 @@
      "stars": 1,
      "day": "2026-12-08"
     },
-    "summary": "Users see unexpected negative balances and delayed fund reflections in their transaction history.",
-    "idea": "Show clear breakdown of ledger funds on the balance screen."
+    "summary": "Users see unexpected negative balances and delayed reversals after cancelling their withdrawal requests.",
+    "idea": "Show a clear breakdown of transaction history and fund holds on the wallet screen."
    },
    {
     "key": "referral",
@@ -665,8 +666,8 @@
      "stars": 1,
      "day": "2026-12-09"
     },
-    "summary": "Users report that referral links fail to track successfully and promised rewards are not paid.",
-    "idea": "Add a manual referral code entry option on the invite screen."
+    "summary": "Users state that referral links fail to track successfully and promised reward money is never paid out.",
+    "idea": "Add a manual referral code entry box to track friend invites reliably and pay rewards."
    },
    {
     "key": "updates",
@@ -689,8 +690,8 @@
      "stars": 1,
      "day": "2026-12-08"
     },
-    "summary": "Users are forced to install app updates every few days before using the app.",
-    "idea": "Make app updates optional so users can trade without forced downloads."
+    "summary": "Users get forced to download app updates every few days just to keep the app working.",
+    "idea": "Allow users to trade without forcing them to update the app every single day."
    }
   ],
   "launches": [
@@ -704,15 +705,15 @@
   "spike": null,
   "ideas": [
    {
-    "title": "Fix order book sync errors on the trade placement screen",
+    "title": "Fix order routing bugs so trades execute at the exact time users press the button",
     "why": "10 reviews in the last 4 weeks say: “Orders execute late or wrongly.”"
    },
    {
-    "title": "Keep a single fixed flow for stop loss and target orders",
+    "title": "Keep one stable layout for stop loss and GTT order screens without changing it every update",
     "why": "9 reviews in the last 4 weeks say: “Placing an order has become harder.”"
    },
    {
-    "title": "Reduce chart loading times and stop random app crashes",
+    "title": "Reduce chart loading times and stop error screens from blocking access to portfolios",
     "why": "6 reviews in the last 4 weeks say: “App hangs or runs slowly.”"
    }
   ]
