@@ -2,9 +2,9 @@
  "app": "dhan",
  "app_name": "Dhan",
  "trigger": "manual",
- "generated_at": "2027-01-01T15:03:43Z",
- "fetched": 5419,
- "new_or_edited": 3,
+ "generated_at": "2027-01-01T15:09:15Z",
+ "fetched": 5416,
+ "new_or_edited": 0,
  "window": {
   "start": "2026-12-20",
   "end": "2026-12-26"
@@ -358,74 +358,74 @@
    "too_short": 22,
    "happy_read": 400
   },
-  "other_share": 0.1398,
+  "other_share": 0.1044,
   "categories": [
    {
     "key": "kyc",
     "name": "Account opening and KYC",
-    "mentions": 5,
+    "mentions": 4,
     "complaints": 4,
-    "praise": 1,
+    "praise": 0,
     "complaint_share": 0.0343,
     "happy_complaints": 0,
-    "rating_drag": 0.003
+    "rating_drag": null
    },
    {
     "key": "speed",
     "name": "Speed and crashes",
-    "mentions": 26,
+    "mentions": 24,
     "complaints": 20,
-    "praise": 6,
-    "complaint_share": 0.1715,
+    "praise": 4,
+    "complaint_share": 0.1717,
     "happy_complaints": 0,
     "rating_drag": 0.014
    },
    {
     "key": "orders",
     "name": "Orders and execution",
-    "mentions": 34,
-    "complaints": 14,
-    "praise": 20,
-    "complaint_share": 0.1201,
+    "mentions": 42,
+    "complaints": 15,
+    "praise": 27,
+    "complaint_share": 0.1288,
     "happy_complaints": 0,
-    "rating_drag": 0.008
+    "rating_drag": 0.006
    },
    {
     "key": "charges",
     "name": "Charges and fees",
-    "mentions": 11,
+    "mentions": 12,
     "complaints": 3,
-    "praise": 8,
-    "complaint_share": 0.0257,
+    "praise": 9,
+    "complaint_share": 0.0258,
     "happy_complaints": 0,
     "rating_drag": 0.004
    },
    {
     "key": "payments",
     "name": "Withdrawals and payments",
-    "mentions": 14,
+    "mentions": 15,
     "complaints": 13,
-    "praise": 1,
-    "complaint_share": 0.1385,
+    "praise": 2,
+    "complaint_share": 0.1387,
     "happy_complaints": 1,
     "rating_drag": 0.01
    },
    {
     "key": "support",
     "name": "Customer support",
-    "mentions": 6,
-    "complaints": 6,
-    "praise": 0,
-    "complaint_share": 0.0515,
+    "mentions": 7,
+    "complaints": 5,
+    "praise": 2,
+    "complaint_share": 0.0429,
     "happy_complaints": 0,
-    "rating_drag": 0.005
+    "rating_drag": 0.003
    },
    {
     "key": "mf",
     "name": "Mutual funds and SIP",
-    "mentions": 13,
+    "mentions": 12,
     "complaints": 1,
-    "praise": 12,
+    "praise": 11,
     "complaint_share": 0.0086,
     "happy_complaints": 0,
     "rating_drag": -0.003
@@ -433,61 +433,61 @@
    {
     "key": "design",
     "name": "Features and design",
-    "mentions": 382,
-    "complaints": 30,
-    "praise": 352,
-    "complaint_share": 0.2843,
+    "mentions": 378,
+    "complaints": 34,
+    "praise": 344,
+    "complaint_share": 0.319,
     "happy_complaints": 1,
-    "rating_drag": -0.172
+    "rating_drag": -0.16
    },
    {
     "key": "launches",
     "name": "AI and new launches",
-    "mentions": 13,
+    "mentions": 12,
     "complaints": 3,
-    "praise": 10,
-    "complaint_share": 0.0257,
+    "praise": 9,
+    "complaint_share": 0.0258,
     "happy_complaints": 0,
     "rating_drag": 0.001
    },
    {
     "key": "other",
     "name": "General / other",
-    "mentions": 35,
-    "complaints": 10,
-    "praise": 25,
-    "complaint_share": 0.1398,
-    "happy_complaints": 2,
-    "rating_drag": -0.001
+    "mentions": 33,
+    "complaints": 9,
+    "praise": 24,
+    "complaint_share": 0.1044,
+    "happy_complaints": 1,
+    "rating_drag": 0.002
    }
   ],
   "problem_shares": {
-   "charges": 0.0257,
-   "support": 0.0772,
-   "slow": 0.06,
-   "login": 0.0257,
+   "charges": 0.0343,
+   "support": 0.0687,
+   "slow": 0.0773,
+   "login": 0.0258,
    "tablet": 0.0,
-   "charts": 0.06,
+   "charts": 0.0687,
    "prices": 0.0343,
    "drawings": 0.0172,
-   "orders": 0.06,
-   "missing": 0.0086,
-   "withdrawal": 0.1214,
+   "orders": 0.0601,
+   "missing": 0.0258,
+   "withdrawal": 0.1215,
    "add_money": 0.0,
    "balance": 0.0172,
-   "portfolio": 0.0257,
+   "portfolio": 0.0172,
    "holdings": 0.0528,
    "chart_sl": 0.0,
-   "layout": 0.0858,
+   "layout": 0.0687,
    "order_steps": 0.0172,
    "privacy": 0.0086,
    "sibling": 0.0,
    "accounts": 0.0,
    "removed": 0.0086,
    "tools": 0.0343,
-   "data": 0.0343,
+   "data": 0.0258,
    "us_stocks": 0.0172,
-   "funds": 0.0086,
+   "funds": 0.0,
    "kyc": 0.0343,
    "calls": 0.0,
    "referral": 0.0086,
@@ -495,7 +495,7 @@
    "install": 0.0086
   },
   "unlisted": {
-   "complaints": 7,
+   "complaints": 8,
    "quote": {
     "text": "Aap dhan aap me ai analysis or NCDEX currency kb tk aed krenge..",
     "stars": 1,
@@ -515,7 +515,7 @@
     "complaints": 11,
     "signal": "fair",
     "trend": "falling",
-    "complaint_share": 0.1214,
+    "complaint_share": 0.1215,
     "happy_complaints": 1,
     "rating_drag": 0.008,
     "version": null,
@@ -524,56 +524,8 @@
      "stars": 1,
      "day": "2026-12-22"
     },
-    "summary": "Users say selling stocks takes an entire day to add funds, and the withdrawal button sits at the bottom.",
-    "idea": "Add an instant withdrawal button next to the add money option on the funds screen."
-   },
-   {
-    "key": "layout",
-    "name": "Layout is cluttered or confusing to use",
-    "weeks": [
-     1,
-     3,
-     3,
-     3
-    ],
-    "complaints": 10,
-    "signal": "fair",
-    "trend": "steady",
-    "complaint_share": 0.0858,
-    "happy_complaints": 0,
-    "rating_drag": 0.007,
-    "version": null,
-    "quote": {
-     "text": "It's 3star for budget friendly for trxns but interface is zero star rating..Groww interface is superb.",
-     "stars": 3,
-     "day": "2026-12-22"
-    },
-    "summary": "Users say left and right swipes fail to switch tabs, and purchase dates are missing in holdings reports.",
-    "idea": "Make left and right swipes switch tabs smoothly and show stock purchase dates in holdings."
-   },
-   {
-    "key": "support",
-    "name": "Customer support is hard to reach or does not help",
-    "weeks": [
-     4,
-     2,
-     1,
-     2
-    ],
-    "complaints": 9,
-    "signal": "early",
-    "trend": "steady",
-    "complaint_share": 0.0772,
-    "happy_complaints": 0,
-    "rating_drag": 0.007,
-    "version": null,
-    "quote": {
-     "text": "very slow chat and some time not working properly",
-     "stars": 2,
-     "day": "2026-12-23"
-    },
-    "summary": "Users say the chat is very slow, customer care agents lack knowledge, and bank issues take days to fix.",
-    "idea": "Train support staff on margin trading features and make the chat respond faster."
+    "summary": "Users wait days for funds to reach their bank accounts after clicking the withdrawal button.",
+    "idea": "Add an instant transfer button on the fund withdrawal screen for faster payouts."
    },
    {
     "key": "slow",
@@ -582,22 +534,22 @@
      1,
      2,
      1,
-     3
+     5
     ],
-    "complaints": 7,
+    "complaints": 9,
     "signal": "early",
-    "trend": "steady",
-    "complaint_share": 0.06,
+    "trend": "growing",
+    "complaint_share": 0.0773,
     "happy_complaints": 0,
-    "rating_drag": 0.005,
+    "rating_drag": 0.007,
     "version": null,
     "quote": {
      "text": "it's a nice app I had agood experience but it take little time to process",
      "stars": 2,
      "day": "2026-12-20"
     },
-    "summary": "Users say the app hangs while placing orders, booking profits, and scrolling through charts.",
-    "idea": "Fix the app to stop hanging during order placement and profit booking."
+    "summary": "The app freezes and tabs fail to switch smoothly when users swipe left or right.",
+    "idea": "Fix swipe gestures so tabs switch instantly without freezing the app."
    },
    {
     "key": "charts",
@@ -606,12 +558,12 @@
      2,
      3,
      2,
-     0
+     1
     ],
-    "complaints": 7,
+    "complaints": 8,
     "signal": "early",
-    "trend": "falling",
-    "complaint_share": 0.06,
+    "trend": "steady",
+    "complaint_share": 0.0687,
     "happy_complaints": 0,
     "rating_drag": 0.005,
     "version": null,
@@ -620,8 +572,56 @@
      "stars": 2,
      "day": "2026-12-03"
     },
-    "summary": "Users say trading charts lag, show wrong candles, and fail to open after app updates.",
-    "idea": "Fix chart loading failures and make indicators load without runtime errors."
+    "summary": "Trading charts lag, load slowly, or fail to open completely after installing app updates.",
+    "idea": "Upgrade the chart loader to display candles immediately without lagging."
+   },
+   {
+    "key": "support",
+    "name": "Customer support is hard to reach or does not help",
+    "weeks": [
+     4,
+     2,
+     1,
+     1
+    ],
+    "complaints": 8,
+    "signal": "early",
+    "trend": "steady",
+    "complaint_share": 0.0687,
+    "happy_complaints": 0,
+    "rating_drag": 0.007,
+    "version": null,
+    "quote": {
+     "text": "very slow chat and some time not working properly",
+     "stars": 2,
+     "day": "2026-12-23"
+    },
+    "summary": "The live chat is very slow, and customer care agents fail to resolve account issues.",
+    "idea": "Assign active support staff to answer chat messages quickly."
+   },
+   {
+    "key": "layout",
+    "name": "Layout is cluttered or confusing to use",
+    "weeks": [
+     1,
+     3,
+     3,
+     1
+    ],
+    "complaints": 8,
+    "signal": "early",
+    "trend": "steady",
+    "complaint_share": 0.0687,
+    "happy_complaints": 0,
+    "rating_drag": 0.005,
+    "version": null,
+    "quote": {
+     "text": "It's 3star for budget friendly for trxns but interface is zero star rating..Groww interface is superb.",
+     "stars": 3,
+     "day": "2026-12-22"
+    },
+    "summary": "The interface feels cluttered, and users cannot easily find the stock purchase date in holdings.",
+    "idea": "Move the stock purchase date directly into the holdings report screen."
    },
    {
     "key": "orders",
@@ -635,7 +635,7 @@
     "complaints": 7,
     "signal": "early",
     "trend": "steady",
-    "complaint_share": 0.06,
+    "complaint_share": 0.0601,
     "happy_complaints": 0,
     "rating_drag": 0.005,
     "version": null,
@@ -644,8 +644,8 @@
      "stars": 3,
      "day": "2026-12-14"
     },
-    "summary": "Users say market orders execute wrongly, stop loss orders trigger errors, and IPO status stays pending.",
-    "idea": "Show clear payment status on the IPO screen after mandate approval."
+    "summary": "Option sell orders get rejected for insufficient funds even when lots are available in the account.",
+    "idea": "Show the exact available lot count clearly on the order placement screen."
    },
    {
     "key": "kyc",
@@ -668,8 +668,32 @@
      "stars": 1,
      "day": "2026-11-29"
     },
-    "summary": "Users say face scans fail during account opening, and account closure requires struggling with dark patterns.",
-    "idea": "Add a simple account closure button inside the profile settings screen."
+    "summary": "The face scan step fails repeatedly, and users cannot find an option to close their accounts.",
+    "idea": "Add a clear account closure button inside the profile settings screen."
+   },
+   {
+    "key": "charges",
+    "name": "Charges are too high",
+    "weeks": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "complaints": 4,
+    "signal": "early",
+    "trend": "steady",
+    "complaint_share": 0.0343,
+    "happy_complaints": 0,
+    "rating_drag": null,
+    "version": null,
+    "quote": {
+     "text": "poor services for ..it does not show p&l report , charges for each trade...in kotakneo it features are super..kindly provide that data like kotakneo",
+     "stars": 1,
+     "day": "2026-12-07"
+    },
+    "summary": "Users get charged unexpected interest because the margin trading feature stays active by default.",
+    "idea": "Add a simple toggle switch to turn off margin trading on the profile screen."
    },
    {
     "key": "tools",
@@ -688,8 +712,8 @@
     "rating_drag": null,
     "version": null,
     "quote": null,
-    "summary": "Users say option chain is missing in scalper mode, and time frames change across all columns in layouts.",
-    "idea": "Add the option chain directly inside the scalper mode mobile screen."
+    "summary": "The scalper mode lacks an option to view the option chain directly on mobile.",
+    "idea": "Add the option chain view directly into the scalper mode screen."
    },
    {
     "key": "prices",
@@ -712,32 +736,8 @@
      "stars": 1,
      "day": "2026-12-23"
     },
-    "summary": "Users say index data and candlestick prices lag behind live trading view charts by fifteen minutes.",
-    "idea": "Sync live candlestick prices with trading view charts in real time."
-   },
-   {
-    "key": "portfolio",
-    "name": "Portfolio or profit is shown wrongly",
-    "weeks": [
-     0,
-     0,
-     0,
-     3
-    ],
-    "complaints": 3,
-    "signal": "early",
-    "trend": "new",
-    "complaint_share": 0.0257,
-    "happy_complaints": 0,
-    "rating_drag": null,
-    "version": null,
-    "quote": {
-     "text": "ye sbse ghatiya app hai point badhte h tab bhi minus hi batata hai chahe put kharido ya call apka nuksan hi dikhayega",
-     "stars": 1,
-     "day": "2026-12-24"
-    },
-    "summary": "Users say portfolios disappear completely for months, and trail stop loss percentages show mismatches.",
-    "idea": "Fix portfolio display bugs so users can see their investments without glitches."
+    "summary": "Candle prices and index drawings fail to save and show delayed data during live market hours.",
+    "idea": "Sync live candle prices instantly with the exchange data feed."
    }
   ],
   "launches": [
@@ -749,30 +749,30 @@
    },
    {
     "name": "TradingCharts",
-    "mentions": 3,
-    "praise": 3,
+    "mentions": 0,
+    "praise": 0,
     "complaints": 0
    },
    {
     "name": "other ai tool",
-    "mentions": 9,
-    "praise": 7,
-    "complaints": 2
+    "mentions": 11,
+    "praise": 8,
+    "complaints": 3
    }
   ],
   "spike": null,
   "ideas": [
    {
-    "title": "Fix portfolio display bugs so users can see their investments without glitches",
-    "why": "3 reviews in the last 4 weeks say: “Portfolio or profit is shown wrongly.”"
+    "title": "Assign active support staff to answer chat messages quickly",
+    "why": "8 reviews in the last 4 weeks say: “Customer support is hard to reach or does not help.”"
    },
    {
-    "title": "Fix the app to stop hanging during order placement and profit booking",
-    "why": "7 reviews in the last 4 weeks say: “App hangs or runs slowly.”"
+    "title": "Move the stock purchase date directly into the holdings report screen",
+    "why": "8 reviews in the last 4 weeks say: “Layout is cluttered or confusing to use.”"
    },
    {
-    "title": "Fix chart loading failures and make indicators load without runtime errors",
-    "why": "7 reviews in the last 4 weeks say: “Charts do not load or freeze.”"
+    "title": "Show the exact available lot count clearly on the order placement screen",
+    "why": "7 reviews in the last 4 weeks say: “Orders execute late or wrongly.”"
    }
   ]
  },
@@ -795,7 +795,7 @@
     "name": "Speed and crashes",
     "shares": [
      0.053,
-     0.1715
+     0.1717
     ]
    },
    {
@@ -803,7 +803,7 @@
     "name": "Orders and execution",
     "shares": [
      0.105,
-     0.1201
+     0.1288
     ]
    },
    {
@@ -811,7 +811,7 @@
     "name": "Charges and fees",
     "shares": [
      0.053,
-     0.0257
+     0.0258
     ]
    },
    {
@@ -819,7 +819,7 @@
     "name": "Withdrawals and payments",
     "shares": [
      0.158,
-     0.1385
+     0.1387
     ]
    },
    {
@@ -827,7 +827,7 @@
     "name": "Customer support",
     "shares": [
      0.079,
-     0.0515
+     0.0429
     ]
    },
    {
@@ -843,7 +843,7 @@
     "name": "Features and design",
     "shares": [
      0.342,
-     0.2843
+     0.319
     ]
    },
    {
@@ -851,7 +851,7 @@
     "name": "AI and new launches",
     "shares": [
      0.0,
-     0.0257
+     0.0258
     ]
    },
    {
@@ -859,10 +859,10 @@
     "name": "General / other",
     "shares": [
      0.132,
-     0.1398
+     0.1044
     ]
    }
   ]
  },
- "headline": "Dhan's average rating stayed about the same this week, at 4.93."
+ "headline": "Dhan's average rating stayed about the same this week, at 4.93. The complaint growing fastest is “App hangs or runs slowly.” 5 reviews mention it this week."
 }

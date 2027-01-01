@@ -2,9 +2,9 @@
  "app": "upstox",
  "app_name": "Upstox",
  "trigger": "manual",
- "generated_at": "2027-01-01T15:03:36Z",
- "fetched": 343,
- "new_or_edited": 1,
+ "generated_at": "2027-01-01T15:08:38Z",
+ "fetched": 342,
+ "new_or_edited": 0,
  "window": {
   "start": "2026-12-20",
   "end": "2026-12-26"
@@ -307,7 +307,7 @@
    "too_short": 14,
    "happy_read": 93
   },
-  "other_share": 0.1239,
+  "other_share": 0.115,
   "categories": [
    {
     "key": "kyc",
@@ -362,32 +362,32 @@
    {
     "key": "support",
     "name": "Customer support",
-    "mentions": 10,
-    "complaints": 10,
+    "mentions": 11,
+    "complaints": 11,
     "praise": 0,
-    "complaint_share": 0.0885,
+    "complaint_share": 0.0973,
     "happy_complaints": 1,
-    "rating_drag": 0.084
+    "rating_drag": 0.095
    },
    {
     "key": "mf",
     "name": "Mutual funds and SIP",
     "mentions": 3,
-    "complaints": 2,
-    "praise": 1,
-    "complaint_share": 0.0177,
+    "complaints": 1,
+    "praise": 2,
+    "complaint_share": 0.0088,
     "happy_complaints": 0,
     "rating_drag": null
    },
    {
     "key": "design",
     "name": "Features and design",
-    "mentions": 53,
-    "complaints": 24,
-    "praise": 29,
-    "complaint_share": 0.2124,
+    "mentions": 55,
+    "complaints": 25,
+    "praise": 30,
+    "complaint_share": 0.2212,
     "happy_complaints": 7,
-    "rating_drag": -0.252
+    "rating_drag": -0.256
    },
    {
     "key": "launches",
@@ -402,17 +402,17 @@
    {
     "key": "other",
     "name": "General / other",
-    "mentions": 56,
-    "complaints": 14,
-    "praise": 42,
-    "complaint_share": 0.1239,
+    "mentions": 53,
+    "complaints": 13,
+    "praise": 40,
+    "complaint_share": 0.115,
     "happy_complaints": 1,
-    "rating_drag": -0.438
+    "rating_drag": -0.414
    }
   ],
   "problem_shares": {
    "charges": 0.2035,
-   "support": 0.1593,
+   "support": 0.1504,
    "slow": 0.0265,
    "login": 0.0265,
    "tablet": 0.0,
@@ -469,8 +469,8 @@
      "stars": 2,
      "day": "2026-12-23"
     },
-    "summary": "Users see unexpected debits like inactivity fees, bank modification costs, and sudden maintenance charges without prior notice.",
-    "idea": "List all potential fees clearly on the profile screen before users make changes."
+    "summary": "Users see unexpected fees like high AMC charges and sudden negative balances without prior notice.",
+    "idea": "List all potential fees clearly on the account page before users sign up."
    },
    {
     "key": "support",
@@ -479,22 +479,22 @@
      4,
      3,
      7,
-     4
+     3
     ],
-    "complaints": 18,
+    "complaints": 17,
     "signal": "fair",
     "trend": "steady",
-    "complaint_share": 0.1593,
-    "happy_complaints": 4,
-    "rating_drag": 0.122,
+    "complaint_share": 0.1504,
+    "happy_complaints": 3,
+    "rating_drag": 0.133,
     "version": null,
     "quote": {
      "text": "hard to connect support team and hard to understand about missing stocks",
      "stars": 2,
      "day": "2026-12-01"
     },
-    "summary": "Users trying to resolve trade errors or missing referral rewards only reach automated bots or unresponsive staff.",
-    "idea": "Connect users directly to human support agents when trade errors happen."
+    "summary": "Users talking to support agents or bots during trade discrepancies get ignored or no response.",
+    "idea": "Add a direct callback button inside the app for active trade issues."
    },
    {
     "key": "layout",
@@ -517,8 +517,8 @@
      "stars": 1,
      "day": "2026-12-02"
     },
-    "summary": "Users find recent updates have changed fonts, cluttered option chains, and made the order screen overly complicated.",
-    "idea": "Restore the previous simpler interface layout for the option chain and order screens."
+    "summary": "Users finding the updated app interface too complicated mention fonts and the OI chain look messy.",
+    "idea": "Restore the previous clean OI chain interface and simpler font style."
    },
    {
     "key": "orders",
@@ -541,8 +541,8 @@
      "stars": 1,
      "day": "2026-12-24"
     },
-    "summary": "Users face delayed execution, rejected limit prices, and orders getting stuck during critical market hours.",
-    "idea": "Allow users to enter dual limit prices seamlessly on the order placement screen."
+    "summary": "Users trying to square off positions see orders fail to execute or place wrongly during live market hours.",
+    "idea": "Add a confirmation prompt to ensure market exit orders execute instantly."
    },
    {
     "key": "charts",
@@ -565,8 +565,8 @@
      "stars": 2,
      "day": "2026-12-11"
     },
-    "summary": "Users notice scalper charts freeze like still photos and fail to load prices properly during trading.",
-    "idea": "Fix the scalper chart loading loop on the ticker menu screen."
+    "summary": "Users looking at scalper charts on sensex find them freezing or failing to load properly.",
+    "idea": "Fix the scalper chart loading loop so spot data updates without freezing."
    },
    {
     "key": "balance",
@@ -589,8 +589,8 @@
      "stars": 1,
      "day": "2026-12-03"
     },
-    "summary": "Users find account balances going into negative amounts and transaction histories showing missing deposit and withdrawal amounts.",
-    "idea": "Display a detailed breakdown of every fund deduction directly in the ledger."
+    "summary": "Users checking transaction history see funds missing, withdrawals delayed, and unexpected negative balances.",
+    "idea": "Show a clear breakdown of every fund deduction directly in the transaction history."
    },
    {
     "key": "order_steps",
@@ -613,8 +613,8 @@
      "stars": 1,
      "day": "2026-12-24"
     },
-    "summary": "Users struggle because stop loss settings and target percentages now require manual calculations instead of automatic adjustments.",
-    "idea": "Add back automatic percentage calculations for target and stop loss steps."
+    "summary": "Users placing GTT and stop loss orders must use manual calculations because flows keep changing.",
+    "idea": "Bring back percentage based targets and stop losses on the order screen."
    },
    {
     "key": "referral",
@@ -637,8 +637,8 @@
      "stars": 1,
      "day": "2026-12-09"
     },
-    "summary": "Users inviting friends find that referral links fail to track and reward money is never credited.",
-    "idea": "Add a manual referral code entry box on the invite screen."
+    "summary": "Users sharing referral links find that successful friend sign ups fail to track rewards.",
+    "idea": "Add a referral code box on the signup page to track rewards properly."
    },
    {
     "key": "missing",
@@ -661,8 +661,8 @@
      "stars": 1,
      "day": "2026-12-07"
     },
-    "summary": "Users discover that buy and sell buttons, holdings authorization, and US stocks disappear after app updates.",
-    "idea": "Keep trade buttons permanently visible on the option chain and holdings screens."
+    "summary": "Users checking option chains find buy and sell buttons disappearing after recent updates.",
+    "idea": "Keep buy and sell buttons fixed at the bottom of the option chain screen."
    },
    {
     "key": "updates",
@@ -685,8 +685,8 @@
      "stars": 1,
      "day": "2026-12-08"
     },
-    "summary": "Users are forced to install new app versions every few days before the platform will work.",
-    "idea": "Allow users to trade on older app versions without mandatory updates."
+    "summary": "Users trying to open the app are forced to download new updates every couple of days.",
+    "idea": "Allow users to trade on older app versions without forcing updates."
    }
   ],
   "launches": [
@@ -700,15 +700,15 @@
   "spike": null,
   "ideas": [
    {
-    "title": "Allow users to enter dual limit prices seamlessly on the order placement screen",
+    "title": "Add a confirmation prompt to ensure market exit orders execute instantly",
     "why": "8 reviews in the last 4 weeks say: “Orders execute late or wrongly.”"
    },
    {
-    "title": "Fix the scalper chart loading loop on the ticker menu screen",
+    "title": "Fix the scalper chart loading loop so spot data updates without freezing",
     "why": "5 reviews in the last 4 weeks say: “Charts do not load or freeze.”"
    },
    {
-    "title": "Display a detailed breakdown of every fund deduction directly in the ledger",
+    "title": "Show a clear breakdown of every fund deduction directly in the transaction history",
     "why": "5 reviews in the last 4 weeks say: “Money is deducted or the balance is wrong without a clear reason.”"
    }
   ]
@@ -771,7 +771,7 @@
     "shares": [
      0.075,
      0.058,
-     0.0885
+     0.0973
     ]
    },
    {
@@ -780,7 +780,7 @@
     "shares": [
      0.022,
      0.017,
-     0.0177
+     0.0088
     ]
    },
    {
@@ -789,7 +789,7 @@
     "shares": [
      0.261,
      0.264,
-     0.2124
+     0.2212
     ]
    },
    {
@@ -807,7 +807,7 @@
     "shares": [
      0.119,
      0.116,
-     0.1239
+     0.115
     ]
    }
   ]
